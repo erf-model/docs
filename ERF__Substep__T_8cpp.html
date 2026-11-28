@@ -1287,29 +1287,30 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00907"></a><span class="lineno">  907</span>&#160;        <span class="comment">// We only add to the flux registers in the final RK step</span></div>
 <div class="line"><a name="l00908"></a><span class="lineno">  908</span>&#160;        <span class="keywordflow">if</span> (l_reflux) {</div>
 <div class="line"><a name="l00909"></a><span class="lineno">  909</span>&#160;            <span class="keywordtype">int</span> strt_comp_reflux = 0;</div>
-<div class="line"><a name="l00910"></a><span class="lineno">  910</span>&#160;            <span class="comment">// For now we don&#39;t reflux (rho theta) because it seems to create issues at c/f boundaries</span></div>
-<div class="line"><a name="l00911"></a><span class="lineno">  911</span>&#160;            <span class="keywordtype">int</span>  num_comp_reflux = 1;</div>
-<div class="line"><a name="l00912"></a><span class="lineno">  912</span>&#160;            <span class="keywordflow">if</span> (level &lt; finest_level) {</div>
-<div class="line"><a name="l00913"></a><span class="lineno">  913</span>&#160;                fr_as_crse-&gt;CrseAdd(mfi,</div>
-<div class="line"><a name="l00914"></a><span class="lineno">  914</span>&#160;                    {{AMREX_D_DECL(&amp;(flux[0]), &amp;(flux[1]), &amp;(flux[2]))}},</div>
-<div class="line"><a name="l00915"></a><span class="lineno">  915</span>&#160;                    <a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>, dtau, strt_comp_reflux, strt_comp_reflux, num_comp_reflux, RunOn::Device);</div>
-<div class="line"><a name="l00916"></a><span class="lineno">  916</span>&#160;            }</div>
-<div class="line"><a name="l00917"></a><span class="lineno">  917</span>&#160;            <span class="keywordflow">if</span> (level &gt; 0) {</div>
-<div class="line"><a name="l00918"></a><span class="lineno">  918</span>&#160;                fr_as_fine-&gt;FineAdd(mfi,</div>
-<div class="line"><a name="l00919"></a><span class="lineno">  919</span>&#160;                    {{AMREX_D_DECL(&amp;(flux[0]), &amp;(flux[1]), &amp;(flux[2]))}},</div>
-<div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;                    <a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>, dtau, strt_comp_reflux, strt_comp_reflux, num_comp_reflux, RunOn::Device);</div>
-<div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;            }</div>
-<div class="line"><a name="l00922"></a><span class="lineno">  922</span>&#160; </div>
-<div class="line"><a name="l00923"></a><span class="lineno">  923</span>&#160;            <span class="comment">// This is necessary here so we don&#39;t go on to the next FArrayBox without</span></div>
-<div class="line"><a name="l00924"></a><span class="lineno">  924</span>&#160;            <span class="comment">// having finished copying the fluxes into the FluxRegisters (since the fluxes</span></div>
-<div class="line"><a name="l00925"></a><span class="lineno">  925</span>&#160;            <span class="comment">// are stored in temporary FArrayBox&#39;s)</span></div>
-<div class="line"><a name="l00926"></a><span class="lineno">  926</span>&#160;            Gpu::streamSynchronize();</div>
-<div class="line"><a name="l00927"></a><span class="lineno">  927</span>&#160; </div>
-<div class="line"><a name="l00928"></a><span class="lineno">  928</span>&#160;        } <span class="comment">// two-way coupling</span></div>
-<div class="line"><a name="l00929"></a><span class="lineno">  929</span>&#160;<span class="preprocessor">#undef CF_OMEGA_STAGE</span></div>
-<div class="line"><a name="l00930"></a><span class="lineno">  930</span>&#160;    } <span class="comment">// mfi</span></div>
-<div class="line"><a name="l00931"></a><span class="lineno">  931</span>&#160;    } <span class="comment">// OMP</span></div>
-<div class="line"><a name="l00932"></a><span class="lineno">  932</span>&#160;}</div>
+<div class="line"><a name="l00910"></a><span class="lineno">  910</span>&#160;            <span class="comment">// rho and (rho theta); only (rho theta) is refluxed (see ERF::post_timestep), since the</span></div>
+<div class="line"><a name="l00911"></a><span class="lineno">  911</span>&#160;            <span class="comment">// coarse/fine faces of a fine level carry the coarse mass flux (CFFaceFluxes)</span></div>
+<div class="line"><a name="l00912"></a><span class="lineno">  912</span>&#160;            <span class="keywordtype">int</span>  num_comp_reflux = 2;</div>
+<div class="line"><a name="l00913"></a><span class="lineno">  913</span>&#160;            <span class="keywordflow">if</span> (level &lt; finest_level) {</div>
+<div class="line"><a name="l00914"></a><span class="lineno">  914</span>&#160;                fr_as_crse-&gt;CrseAdd(mfi,</div>
+<div class="line"><a name="l00915"></a><span class="lineno">  915</span>&#160;                    {{AMREX_D_DECL(&amp;(flux[0]), &amp;(flux[1]), &amp;(flux[2]))}},</div>
+<div class="line"><a name="l00916"></a><span class="lineno">  916</span>&#160;                    <a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>, dtau, strt_comp_reflux, strt_comp_reflux, num_comp_reflux, RunOn::Device);</div>
+<div class="line"><a name="l00917"></a><span class="lineno">  917</span>&#160;            }</div>
+<div class="line"><a name="l00918"></a><span class="lineno">  918</span>&#160;            <span class="keywordflow">if</span> (level &gt; 0) {</div>
+<div class="line"><a name="l00919"></a><span class="lineno">  919</span>&#160;                fr_as_fine-&gt;FineAdd(mfi,</div>
+<div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;                    {{AMREX_D_DECL(&amp;(flux[0]), &amp;(flux[1]), &amp;(flux[2]))}},</div>
+<div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;                    <a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>, dtau, strt_comp_reflux, strt_comp_reflux, num_comp_reflux, RunOn::Device);</div>
+<div class="line"><a name="l00922"></a><span class="lineno">  922</span>&#160;            }</div>
+<div class="line"><a name="l00923"></a><span class="lineno">  923</span>&#160; </div>
+<div class="line"><a name="l00924"></a><span class="lineno">  924</span>&#160;            <span class="comment">// This is necessary here so we don&#39;t go on to the next FArrayBox without</span></div>
+<div class="line"><a name="l00925"></a><span class="lineno">  925</span>&#160;            <span class="comment">// having finished copying the fluxes into the FluxRegisters (since the fluxes</span></div>
+<div class="line"><a name="l00926"></a><span class="lineno">  926</span>&#160;            <span class="comment">// are stored in temporary FArrayBox&#39;s)</span></div>
+<div class="line"><a name="l00927"></a><span class="lineno">  927</span>&#160;            Gpu::streamSynchronize();</div>
+<div class="line"><a name="l00928"></a><span class="lineno">  928</span>&#160; </div>
+<div class="line"><a name="l00929"></a><span class="lineno">  929</span>&#160;        } <span class="comment">// two-way coupling</span></div>
+<div class="line"><a name="l00930"></a><span class="lineno">  930</span>&#160;<span class="preprocessor">#undef CF_OMEGA_STAGE</span></div>
+<div class="line"><a name="l00931"></a><span class="lineno">  931</span>&#160;    } <span class="comment">// mfi</span></div>
+<div class="line"><a name="l00932"></a><span class="lineno">  932</span>&#160;    } <span class="comment">// OMP</span></div>
+<div class="line"><a name="l00933"></a><span class="lineno">  933</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_acc64e1753972a11f986bfc7ac9bd9103"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; dx</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
