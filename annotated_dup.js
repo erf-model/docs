@@ -422,6 +422,7 @@ var annotated_dup =
     [ "SDSampledWeight", "structSDSampledWeight.html", "structSDSampledWeight" ],
     [ "SEBLandMaskView", "structSEBLandMaskView.html", "structSEBLandMaskView" ],
     [ "SEBSkinInitReport", "structSEBSkinInitReport.html", "structSEBSkinInitReport" ],
+    [ "SEBSoilInitReport", "structSEBSoilInitReport.html", "structSEBSoilInitReport" ],
     [ "SedimentationFlux", "structSedimentationFlux.html", "structSedimentationFlux" ],
     [ "ShocColumnData", "structShocColumnData.html", "structShocColumnData" ],
     [ "ShocColumnLayout", "structShocColumnLayout.html", "structShocColumnLayout" ],
