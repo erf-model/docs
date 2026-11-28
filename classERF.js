@@ -245,7 +245,7 @@ var classERF =
     [ "momentum_reflux", "classERF.html#a1f7a97bb3191fde3d5aa782c88869e39", null ],
     [ "momentum_reflux_add_slow", "classERF.html#aff798e77c7bab2420a3447fcc026ad41", null ],
     [ "momentum_reflux_add_sources", "classERF.html#a2899be8534ee68d27cd99f71c230e2e8", null ],
-    [ "momentum_reflux_enabled", "classERF.html#a5d36a086c35b4ebdf07d7e3cafb40802", null ],
+    [ "momentum_reflux_enabled", "classERF.html#a132ad2df0d3866c11465e15049473ce8", null ],
     [ "momentum_reflux_pressure", "classERF.html#af37a82d6404e427687c37ad08f02f889", null ],
     [ "momentum_reflux_reset", "classERF.html#a0eb2f5b11985f105f36672c9ee58a289", null ],
     [ "nested_base_state", "classERF.html#abfceb32e631200a6ee2550291f0d733f", null ],
