@@ -124,6 +124,7 @@ var classERF =
     [ "FillSurfaceStateMultiFabs", "classERF.html#add8dd48cc5fab80e2b807fc9674b9027", null ],
     [ "FindInitialEye", "classERF.html#a2e077291b715bbe369f9f1f414778545", null ],
     [ "fine_volume_average", "classERF.html#a094698a72d86d22d5a028ac1709d412c", null ],
+    [ "flat_heights", "classERF.html#a69cc24b871465ffc3696a001aa243434", null ],
     [ "flush_stations", "classERF.html#a2f84a4855c1ca4eed766a4ea84924918", null ],
     [ "get_cf_implicit_mask", "classERF.html#a9b8c8effea4fce811c9d8f213937d0ac", null ],
     [ "get_eb", "classERF.html#a2ae1074c3047ab0eb8286f73f5d4be0e", null ],

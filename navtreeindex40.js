@@ -1,5 +1,6 @@
 var NAVTREEINDEX40 =
 {
+"classWDM6.html#a9210f170f25732bbeef65bbfe751e22f":[2,0,282,126],
 "classWDM6.html#a92972268ae9b4f0426a2a9502e4f7755":[2,0,282,2],
 "classWDM6.html#a92e3447675961122dcc30936f1c5857f":[2,0,282,105],
 "classWDM6.html#a93f248a202d7e045f85c07d7c9a02d7b":[2,0,282,67],
@@ -248,6 +249,5 @@ var NAVTREEINDEX40 =
 "classWindFarm.html":[2,0,290],
 "classWindFarm.html#a0d274380a6e7a61593459bb0b0f642d2":[2,0,290,36],
 "classWindFarm.html#a18280646bd55077f0a59ea45506a630b":[2,0,290,47],
-"classWindFarm.html#a1be0e27ac213ad5faaf2fb2e114eab48":[2,0,290,1],
-"classWindFarm.html#a1e7104ac1db07cd63cc6bf4acf9c8bd8":[2,0,290,3]
+"classWindFarm.html#a1be0e27ac213ad5faaf2fb2e114eab48":[2,0,290,1]
 };

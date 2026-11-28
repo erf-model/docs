@@ -27,6 +27,7 @@ var structSolverChoice =
     [ "use_source_perturbation", "structSolverChoice.html#acf4c5dd32f370ff1b4a34be383362ac6", null ],
     [ "use_wvel_perturbation", "structSolverChoice.html#a59bb6ad24daba2f97bb6dba5c3ec4834", null ],
     [ "uses_shoc_family", "structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c", null ],
+    [ "zcc_vertical_metric", "structSolverChoice.html#ae07d5914ddb752328b58284c1ebd91b4", null ],
     [ "abl_driver_type", "structSolverChoice.html#ac9e163945c1e63620442ed257d08d5f8", null ],
     [ "abl_geo_forcing", "structSolverChoice.html#ac949dda50e419af79c3915b88319ace2", null ],
     [ "abl_geo_wind_table", "structSolverChoice.html#a11a26e88a82b292dd93fd684ad525375", null ],
@@ -245,5 +246,6 @@ var structSolverChoice =
     [ "windfarm_type", "structSolverChoice.html#acddd5372805f12abc492a8d91527a7f4", null ],
     [ "windfarm_x_shift", "structSolverChoice.html#a96d78f7fbfc3fa502ff56311d3c94604", null ],
     [ "windfarm_y_shift", "structSolverChoice.html#a3916105f740621994c94e04dd2196c60", null ],
-    [ "wrfinput_zlevels_from_file", "structSolverChoice.html#a85621404f1610950710e3ab878b0170b", null ]
+    [ "wrfinput_zlevels_from_file", "structSolverChoice.html#a85621404f1610950710e3ab878b0170b", null ],
+    [ "zcc_vertical_metric_lev", "structSolverChoice.html#af5f7534bfffb36c5ddbb5e50e49172af", null ]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"structEBChoice.html#ad8630487546ba19d7c2e38fd228305e4":[2,0,65,2],
 "structERFHostFabView.html":[2,0,68],
 "structERFHostFabView.html#a54d69ce1fa68d5cee820bd03985ad616":[2,0,68,0],
 "structERFHostFabView.html#a7102aff300f65a83b7d76585c5251478":[2,0,68,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "structInflowLogLaw.html":[2,0,106],
 "structInflowLogLaw.html#a3c04ff7b6f6dc49c5ea10c3955cf1983":[2,0,106,2],
 "structInflowLogLaw.html#a3f880145f174b4cdc35392e60f685883":[2,0,106,4],
-"structInflowLogLaw.html#a6958b47515dc13bc11178702716110fc":[2,0,106,0],
-"structInflowLogLaw.html#a7f7da02554b3aed69f6204278cd4d335":[2,0,106,6]
+"structInflowLogLaw.html#a6958b47515dc13bc11178702716110fc":[2,0,106,0]
 };

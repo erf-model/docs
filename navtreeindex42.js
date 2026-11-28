@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"classerf__auxiliary_1_1AuxiliaryInertTracer.html#af283683a2d3e70424394f9e2dca963fa":[2,0,1,4,8],
 "classerf__auxiliary_1_1AuxiliaryProjection.html":[2,0,1,10],
 "classerf__auxiliary_1_1AuxiliaryProjection.html#abb5a18c372615e189c75ef978098a942":[2,0,1,10,4],
 "classerf__auxiliary_1_1AuxiliaryProjection.html#ac0340862fd7c3ffa95241f70cebb499c":[2,0,1,10,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "classerf__sbm_1_1SBMTransport.html#ab0fbe7db75481ab3bbff514469ae7e4b":[2,0,14,45,23],
 "classerf__sbm_1_1SBMTransport.html#ab9ac745b79f84e02fe2adcf4bbb7db65":[2,0,14,45,39],
 "classerf__sbm_1_1SBMTransport.html#abd68b1822ef81e7fe9fedc689275b126":[2,0,14,45,18],
-"classerf__sbm_1_1SBMTransport.html#acaa8fb56b80cd91ba0700ff5683fcbe9":[2,0,14,45,51],
-"classerf__sbm_1_1SBMTransport.html#acb4dc35a2be472ac6fe8862d51934b16":[2,0,14,45,61]
+"classerf__sbm_1_1SBMTransport.html#acaa8fb56b80cd91ba0700ff5683fcbe9":[2,0,14,45,51]
 };
