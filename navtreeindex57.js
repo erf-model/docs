@@ -1,5 +1,7 @@
 var NAVTREEINDEX57 =
 {
+"structRadChoice.html#a5fd206b265cf844f381c9c238b149001":[2,0,165,82],
+"structRadChoice.html#a624193db9250fe0e0facd659b48a8854":[2,0,165,70],
 "structRadChoice.html#a64990a7c5d3ff2fe2dcc6d819ccde6c8":[2,0,165,42],
 "structRadChoice.html#a65c0d3ff780912072350ae77b863d2c9":[2,0,165,89],
 "structRadChoice.html#a65d6f99594e82b8558ef0afdfbeb6749":[2,0,165,25],
@@ -247,7 +249,5 @@ var NAVTREEINDEX57 =
 "structSDSampledWeight.html#a554dc546eaa78dce941b2354e4365c18":[2,0,205,1],
 "structSDSampledWeight.html#a8787f787193f56681ec41f51243c57c3":[2,0,205,3],
 "structSDSampledWeight.html#a91a2daecc3d3f51e40e70977975e83e3":[2,0,205,2],
-"structSDSampledWeight.html#af1992e4b82d73d542ee5c2405e39bb84":[2,0,205,4],
-"structSEBLandMaskView.html":[2,0,206],
-"structSEBLandMaskView.html#a4c42da2ac5cd10a0a29c1dd8e5c86732":[2,0,206,1]
+"structSDSampledWeight.html#af1992e4b82d73d542ee5c2405e39bb84":[2,0,205,4]
 };

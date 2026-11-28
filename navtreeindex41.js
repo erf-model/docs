@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"classWindFarm.html#a2a7411926b7f581556ab806dc2d9f3db":[2,0,290,28],
+"classWindFarm.html#a2fc81cd15b5bbaec6e10bab30997fa7c":[2,0,290,25],
 "classWindFarm.html#a3248ba59be840e23843bebe9b2c82f36":[2,0,290,0],
 "classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e":[2,0,290,20],
 "classWindFarm.html#a510ceec29875903a4ca1d6e82fcbbf37":[2,0,290,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "classerf__auxiliary_1_1AuxiliaryInertTracer.html#ac49737c6070032422e502a34ce82bbee":[2,0,1,4,11],
 "classerf__auxiliary_1_1AuxiliaryInertTracer.html#ad7701eff23428ad9f70eb9f901dfc3c2":[2,0,1,4,7],
 "classerf__auxiliary_1_1AuxiliaryInertTracer.html#ae16042cf94d7f5dca9c6554a4b70ed86":[2,0,1,4,12],
-"classerf__auxiliary_1_1AuxiliaryInertTracer.html#af283683a2d3e70424394f9e2dca963fa":[2,0,1,4,8],
-"classerf__auxiliary_1_1AuxiliaryProjection.html":[2,0,1,10],
-"classerf__auxiliary_1_1AuxiliaryProjection.html#abb5a18c372615e189c75ef978098a942":[2,0,1,10,4]
+"classerf__auxiliary_1_1AuxiliaryInertTracer.html#af283683a2d3e70424394f9e2dca963fa":[2,0,1,4,8]
 };

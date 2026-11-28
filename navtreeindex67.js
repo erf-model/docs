@@ -1,5 +1,7 @@
 var NAVTREEINDEX67 =
 {
+"structobs__nudging_1_1ObsNudgingView.html#a865772c1afcd50a3a4bfc8df47e54db7":[2,0,27,0,4],
+"structobs__nudging_1_1ObsNudgingView.html#aa212c7fa0ff6bd7fed6a4ce84815c4a6":[2,0,27,0,8],
 "structobs__nudging_1_1ObsNudgingView.html#aa39c0cb66333ec2cbee1c04b9405d035":[2,0,27,0,5],
 "structobs__nudging_1_1ObsNudgingView.html#af48d949a1c27f63806d66d952be7e148":[2,0,27,0,3],
 "structobs__nudging_1_1Profile.html":[2,0,27,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX67 =
 "structsurface__temp__donelan.html#a60c8248e11cdbf55e68ba9a79a26ef90":[2,0,247,8],
 "structsurface__temp__donelan.html#a74f9c407896ea32d26adefc912d69ac0":[2,0,247,0],
 "structsurface__temp__donelan.html#a78d9b2c9e7acc59519c2e5d911e2a83d":[2,0,247,4],
-"structsurface__temp__donelan.html#a954ce69491d34746f20dd837b743b526":[2,0,247,2],
-"structsurface__temp__donelan.html#ab39f101456f06c4711711f1db2cb2751":[2,0,247,7],
-"structsurface__temp__donelan.html#ac568df907108f755ab450ffbcac18041":[2,0,247,9]
+"structsurface__temp__donelan.html#a954ce69491d34746f20dd837b743b526":[2,0,247,2]
 };
