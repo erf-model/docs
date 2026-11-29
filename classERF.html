@@ -7102,16 +7102,16 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;    }</div>
 <div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160; </div>
 <div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;    <span class="comment">//</span></div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;    <span class="comment">// Into bs and z_phys_cc[lev]: the valid cells and the lateral ghost cells inside the domain</span></div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;    <span class="comment">//    (and across a periodic boundary); below and above the domain, z_phys_cc&#39;s ghost cells</span></div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;    <span class="comment">//    come from the columns and bs&#39;s are left to the boundary conditions</span></div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;    <span class="comment">//</span></div>
-<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    <span class="comment">// The average of the nodes, for the offsets of the ghost cells outside the domain</span></div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;    MultiFab zcc_old(<a class="code" href="classERF.html#a31be0f1ae705c52c8ccc520369013284">z_phys_cc</a>[lev]-&gt;boxArray(), <a class="code" href="classERF.html#a31be0f1ae705c52c8ccc520369013284">z_phys_cc</a>[lev]-&gt;DistributionMap(), 1, ngc);</div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    <a class="code" href="ERF__TerrainMetrics_8cpp.html#acc28d890df44cf0082a848c057042178">make_zcc</a>(geom[lev], *<a class="code" href="classERF.html#a93e63e5af35efa564fd4195e8703f84c">z_phys_nd</a>[lev], zcc_old);</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160; </div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;    <a class="code" href="namespacemodule__mp__morr__two__moment.html#a6c92b5839436f4d72dd0f7c2871db0ad">bs</a>.ParallelCopy(bs_col, 0, 0, <a class="code" href="namespaceBaseState.html#a6f8dc3597225ea7941dad615e7f22e91a088c1232c30770df1105d3cdf66ee582">BaseState::num_comps</a>, IntVect(0), IntVect(ngb[0],ngb[1],0),</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;                    geom[lev].periodicity());</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;    <span class="comment">// Into bs and z_phys_cc[lev]: the valid cells and the ghost cells inside the domain (and</span></div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;    <span class="comment">//    across a periodic boundary), the vertical ones too, so that a cell is the same in every</span></div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;    <span class="comment">//    box it is a ghost cell of; below and above the domain, z_phys_cc&#39;s ghost cells come</span></div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;    <span class="comment">//    from the columns and bs&#39;s are left to the boundary conditions</span></div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    <span class="comment">//</span></div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;    <span class="comment">// The average of the nodes, for the offsets of the ghost cells outside the domain</span></div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    MultiFab zcc_old(<a class="code" href="classERF.html#a31be0f1ae705c52c8ccc520369013284">z_phys_cc</a>[lev]-&gt;boxArray(), <a class="code" href="classERF.html#a31be0f1ae705c52c8ccc520369013284">z_phys_cc</a>[lev]-&gt;DistributionMap(), 1, ngc);</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <a class="code" href="ERF__TerrainMetrics_8cpp.html#acc28d890df44cf0082a848c057042178">make_zcc</a>(geom[lev], *<a class="code" href="classERF.html#a93e63e5af35efa564fd4195e8703f84c">z_phys_nd</a>[lev], zcc_old);</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160; </div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;    <a class="code" href="namespacemodule__mp__morr__two__moment.html#a6c92b5839436f4d72dd0f7c2871db0ad">bs</a>.ParallelCopy(bs_col, 0, 0, <a class="code" href="namespaceBaseState.html#a6f8dc3597225ea7941dad615e7f22e91a088c1232c30770df1105d3cdf66ee582">BaseState::num_comps</a>, IntVect(0), ngb, geom[lev].periodicity());</div>
 <div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;    <a class="code" href="classERF.html#a31be0f1ae705c52c8ccc520369013284">z_phys_cc</a>[lev]-&gt;ParallelCopy(zcc_col, 0, 0, 1, IntVect(0,0,ngz), ngc, geom[lev].periodicity());</div>
 <div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160; </div>
 <div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;    Box dom_g(domain);</div>
