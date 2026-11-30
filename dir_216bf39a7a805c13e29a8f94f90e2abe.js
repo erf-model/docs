@@ -33,6 +33,8 @@ var dir_216bf39a7a805c13e29a8f94f90e2abe =
     [ "ERF_SEBSkinInit.H", "ERF__SEBSkinInit_8H.html", "ERF__SEBSkinInit_8H" ],
     [ "ERF_SEBSoilInit.cpp", "ERF__SEBSoilInit_8cpp.html", "ERF__SEBSoilInit_8cpp" ],
     [ "ERF_SEBSoilInit.H", "ERF__SEBSoilInit_8H.html", "ERF__SEBSoilInit_8H" ],
+    [ "ERF_SEBSurfaceMaps.cpp", "ERF__SEBSurfaceMaps_8cpp.html", "ERF__SEBSurfaceMaps_8cpp" ],
+    [ "ERF_SEBSurfaceMaps.H", "ERF__SEBSurfaceMaps_8H.html", "ERF__SEBSurfaceMaps_8H" ],
     [ "ERF_SEBTurbulentFlux.cpp", "ERF__SEBTurbulentFlux_8cpp.html", "ERF__SEBTurbulentFlux_8cpp" ],
     [ "ERF_SEBTurbulentFlux.H", "ERF__SEBTurbulentFlux_8H.html", "ERF__SEBTurbulentFlux_8H" ],
     [ "ERF_SimplifiedSEB.H", "ERF__SimplifiedSEB_8H.html", "ERF__SimplifiedSEB_8H" ],

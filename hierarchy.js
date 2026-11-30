@@ -369,6 +369,8 @@ var hierarchy =
     [ "SEBLandMaskView", "structSEBLandMaskView.html", null ],
     [ "SEBSkinInitReport", "structSEBSkinInitReport.html", null ],
     [ "SEBSoilInitReport", "structSEBSoilInitReport.html", null ],
+    [ "SEBSurfaceMapRange", "structSEBSurfaceMapRange.html", null ],
+    [ "SEBSurfaceMaps", "structSEBSurfaceMaps.html", null ],
     [ "SedimentationFlux", "structSedimentationFlux.html", null ],
     [ "plotfile2d::SelectedSurfacePrecipAccumulationComponents", "structplotfile2d_1_1SelectedSurfacePrecipAccumulationComponents.html", null ],
     [ "plotfile2d::SelectedWaterPathComponents", "structplotfile2d_1_1SelectedWaterPathComponents.html", null ],

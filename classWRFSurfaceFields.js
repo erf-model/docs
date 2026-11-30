@@ -10,6 +10,7 @@ var classWRFSurfaceFields =
       [ "ZNT", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250ad972efac2be9eeffd8056ce5efa0521d", null ],
       [ "ALBEDO", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a6b3e0bc44a0aaaef13d8e4861993fb06", null ],
       [ "ALBBCK", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a10c9ae04d7956570f108e71e389559cc", null ],
+      [ "EMISS", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250ad3a8c44f075e27cbcad67bbdb3deedd7", null ],
       [ "SEAICE", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250aa67fbc3c06e2f51df2d12b40ec330fe5", null ],
       [ "SNOW", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a5b93646ac0ddec8af3c0d78a094d0fc3", null ],
       [ "SNOWH", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a4b5d7248e0b29ebbfda3c213dc3f0410", null ],
