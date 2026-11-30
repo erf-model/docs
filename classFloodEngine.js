@@ -10,6 +10,7 @@ var classFloodEngine =
     [ "start_run", "classFloodEngine.html#a14504349eb170b0bf43b4b43d72bc8ee", null ],
     [ "verify_prerequisites", "classFloodEngine.html#a3e6ed8b2be826469f9bc770252de5919", null ],
     [ "wants_surface_precip", "classFloodEngine.html#a490406ebe19446d2e2495c77f3a9e3b6", null ],
+    [ "wants_surface_pressure", "classFloodEngine.html#a7250753546a60a79cee57fedab3adde8", null ],
     [ "write_checkpoint", "classFloodEngine.html#ab54958d6de77a63724c71435b44a5efe", null ],
     [ "write_plotfile", "classFloodEngine.html#a29be6ccae9cbf1ec6895d7a973a164c6", null ]
 ];

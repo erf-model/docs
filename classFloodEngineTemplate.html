@@ -127,6 +127,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a993c4c2ab0be4c841fd2ea1e7927a8e9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFloodEngineTemplate.html#a993c4c2ab0be4c841fd2ea1e7927a8e9">wants_surface_precip</a> () const override</td></tr>
 <tr class="memdesc:a993c4c2ab0be4c841fd2ea1e7927a8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional: false for an engine that reads no precipitation (default true).  <a href="classFloodEngineTemplate.html#a993c4c2ab0be4c841fd2ea1e7927a8e9">More...</a><br /></td></tr>
 <tr class="separator:a993c4c2ab0be4c841fd2ea1e7927a8e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7478e542a539ef86df3ccdf4b3f7273"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFloodEngineTemplate.html#aa7478e542a539ef86df3ccdf4b3f7273">wants_surface_pressure</a> () const override</td></tr>
+<tr class="memdesc:aa7478e542a539ef86df3ccdf4b3f7273"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional: true for an engine that reads the surface pressure (default false).  <a href="classFloodEngineTemplate.html#aa7478e542a539ef86df3ccdf4b3f7273">More...</a><br /></td></tr>
+<tr class="separator:aa7478e542a539ef86df3ccdf4b3f7273"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d1f82448b7710110842c82f9330795e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFloodEngineTemplate.html#a4d1f82448b7710110842c82f9330795e">write_checkpoint</a> (const std::string &amp;checkpointname) const override</td></tr>
 <tr class="memdesc:a4d1f82448b7710110842c82f9330795e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional: the engine's state under checkpointname/Level_&lt;lev&gt;/.  <a href="classFloodEngineTemplate.html#a4d1f82448b7710110842c82f9330795e">More...</a><br /></td></tr>
 <tr class="separator:a4d1f82448b7710110842c82f9330795e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -170,7 +173,7 @@ Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Advance over [forcing.time, forcing.time + forcing.dt]. forcing.precip_k0 holds this step's liquid and frozen precipitation per atmospheric column [kg/m2]; fill_flood_from_atm_k0 (ERF_FloodGrid.H) copies a component onto the flood grid. </p>
+<p>Advance over [forcing.time, forcing.time + forcing.dt]. forcing.precip_k0 holds this step's liquid and frozen precipitation per atmospheric column [kg/m2]; fill_flood_from_atm_k0 (ERF_FloodGrid.H) copies a component onto the flood grid. forcing.surface_pressure_k0 holds the ground pressure per column [Pa] when <a class="el" href="classFloodEngineTemplate.html#aa7478e542a539ef86df3ccdf4b3f7273" title="Optional: true for an engine that reads the surface pressure (default false).">wants_surface_pressure()</a> returns true. </p>
 
 <p>Implements <a class="el" href="classFloodEngine.html#a1758de14fda24c33d8f339af20b05b9e">FloodEngine</a>.</p>
 
@@ -466,6 +469,35 @@ Public Member Functions</h2></td></tr>
 <p>Optional: false for an engine that reads no precipitation (default true). </p>
 
 <p>Reimplemented from <a class="el" href="classFloodEngine.html#a490406ebe19446d2e2495c77f3a9e3b6">FloodEngine</a>.</p>
+
+</div>
+</div>
+<a id="aa7478e542a539ef86df3ccdf4b3f7273"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7478e542a539ef86df3ccdf4b3f7273">&#9670;&nbsp;</a></span>wants_surface_pressure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FloodEngineTemplate::wants_surface_pressure </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Optional: true for an engine that reads the surface pressure (default false). </p>
+
+<p>Reimplemented from <a class="el" href="classFloodEngine.html#a7250753546a60a79cee57fedab3adde8">FloodEngine</a>.</p>
 
 </div>
 </div>

@@ -2,6 +2,7 @@ var dir_98e32ed4041bba3d36e64b7076b5dd34 =
 [
     [ "ERF_FloodCoupler.cpp", "ERF__FloodCoupler_8cpp.html", null ],
     [ "ERF_FloodCoupler.H", "ERF__FloodCoupler_8H.html", [
+      [ "FloodSurfacePressureSources", "structFloodSurfacePressureSources.html", "structFloodSurfacePressureSources" ],
       [ "FloodCoupler", "classFloodCoupler.html", "classFloodCoupler" ]
     ] ],
     [ "ERF_FloodCouplingParams.cpp", "ERF__FloodCouplingParams_8cpp.html", null ],

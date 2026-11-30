@@ -140,6 +140,9 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFloodSurfacePressureSources.html">FloodSurfacePressureSources</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the coupler finds the surface pressure of a step (<a class="el" href="structFloodForcing.html#a12990b1b6fd6625c3a03bc1426eb0cdd">FloodForcing::surface_pressure_k0</a>), on the flood grid's level.  <a href="structFloodSurfacePressureSources.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFloodCoupler.html">FloodCoupler</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -147,7 +150,7 @@ Classes</h2></td></tr>
 <div class="textblock"><p>The atmosphere side of the flood coupling, shared by every flood engine. </p>
 <p><a class="el" href="classERF.html">ERF</a> holds one <a class="el" href="classFloodCoupler.html">FloodCoupler</a> (std::unique_ptr&lt;FloodCoupler&gt; m_flood_coupler), which owns the flood engine selected by erf.flood.engine. The coupler:</p><ul>
 <li>checks the <a class="el" href="classERF.html">ERF</a> configuration a flood grid needs and builds that grid on the level it refines (erf.flood.anchor_level);</li>
-<li>keeps the microphysics surface precipitation accumulation it saw last, and each step of that level hands the engine the change since then (liquid and frozen), with the wind after the dycore (<a class="el" href="structFloodForcing.html" title="The atmospheric state a flood engine reads for one step.">FloodForcing</a>);</li>
+<li>keeps the microphysics surface precipitation accumulation it saw last, and each step of that level hands the engine the change since then (liquid and frozen), with the wind after the dycore and, when the engine asks for it, the surface pressure (<a class="el" href="structFloodForcing.html" title="The atmospheric state a flood engine reads for one step.">FloodForcing</a>);</li>
 <li>writes the engine's fields into the <a class="el" href="classERF.html">ERF</a> plotfile on request;</li>
 <li>records the flood grid in the checkpoint and refuses a restart onto another one.</li>
 </ul>
