@@ -1,5 +1,11 @@
 var searchData=
 [
-  ['realbdyvars_11283',['RealBdyVars',['../namespaceRealBdyVars.html',1,'']]],
-  ['rrtmgp_11284',['rrtmgp',['../namespacerrtmgp.html',1,'']]]
+  ['amrex_5fbackend_11647',['amrex_backend',['../namespacerrtmgp_1_1amrex__backend.html',1,'rrtmgp']]],
+  ['amrex_5fport_11648',['amrex_port',['../namespacerrtmgp_1_1amrex__port.html',1,'rrtmgp']]],
+  ['detail_11649',['detail',['../namespacerrtmgp_1_1amrex__port_1_1detail.html',1,'rrtmgp::amrex_port']]],
+  ['kokkos_5fbackend_11650',['kokkos_backend',['../namespacerrtmgp_1_1kokkos__backend.html',1,'rrtmgp']]],
+  ['lw_5fdriver_5fdetail_11651',['lw_driver_detail',['../namespacerrtmgp_1_1amrex__port_1_1lw__driver__detail.html',1,'rrtmgp::amrex_port']]],
+  ['realbdyvars_11652',['RealBdyVars',['../namespaceRealBdyVars.html',1,'']]],
+  ['rrtmgp_11653',['rrtmgp',['../namespacerrtmgp.html',1,'']]],
+  ['sw_5fdriver_5fdetail_11654',['sw_driver_detail',['../namespacerrtmgp_1_1amrex__port_1_1sw__driver__detail.html',1,'rrtmgp::amrex_port']]]
 ];

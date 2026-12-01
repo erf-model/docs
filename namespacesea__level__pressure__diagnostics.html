@@ -269,14 +269,14 @@ Here is the caller graph for this function:</div>
 <dl class="section pre"><dt>Precondition</dt><dd>State and heights are finite and physically valid; use zero mixing ratio for dry runs. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;{</div>
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    <span class="keyword">const</span> amrex::Real specific_humidity =</div>
-<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;        <a class="code" href="namespacesea__level__pressure__diagnostics.html#a7182f3ca49cd8040b55b84ad03de57c3">specific_humidity_from_dry_mixing_ratio</a>(<a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a>);</div>
+<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;        <a class="code" href="namespacesea__level__pressure__diagnostics.html#a7182f3ca49cd8040b55b84ad03de57c3">specific_humidity_from_dry_mixing_ratio</a>(<a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a>);</div>
 <div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;    <span class="keyword">const</span> amrex::Real pressure_lowest =</div>
 <div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;        <a class="code" href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a>(dry_density_times_potential_temperature,</div>
-<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;                     <a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a>);</div>
+<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;                     <a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a>);</div>
 <div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;    <span class="keyword">const</span> amrex::Real temperature_lowest =</div>
 <div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;        <a class="code" href="ERF__EOS_8H.html#a5e63b66e00cbd68e3b3fdcc6c0770b92">getTgivenRandRTh</a>(dry_density,</div>
 <div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;                         dry_density_times_potential_temperature,</div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;                         <a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a>);</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;                         <a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a>);</div>
 <div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;    <span class="keyword">const</span> amrex::Real virtual_temperature_lowest =</div>
 <div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;        <a class="code" href="namespacesea__level__pressure__diagnostics.html#a658c60a9d9f3913c0391139a728558a2">virtual_temperature</a>(temperature_lowest, specific_humidity);</div>
 <div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;    <span class="keyword">const</span> amrex::Real virtual_temperature_surface =</div>
@@ -292,7 +292,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;}</div>
 <div class="ttc" id="aERF__EOS_8H_html_a5e63b66e00cbd68e3b3fdcc6c0770b92"><div class="ttname"><a href="ERF__EOS_8H.html#a5e63b66e00cbd68e3b3fdcc6c0770b92">getTgivenRandRTh</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real getTgivenRandRTh(const amrex::Real rho, const amrex::Real rhotheta, const amrex::Real qv=amrex::Real(0))</div><div class="ttdef"><b>Definition:</b> ERF_EOS.H:46</div></div>
 <div class="ttc" id="aERF__EOS_8H_html_ad01b9a993767756c8e6498b986650be9"><div class="ttname"><a href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real getPgivenRTh(const amrex::Real rhotheta, const amrex::Real qv=amrex::Real(0))</div><div class="ttdef"><b>Definition:</b> ERF_EOS.H:81</div></div>
-<div class="ttc" id="anamespaceHSEutils_html_a1e8b5caf26be0ab8a97c021bd4f1a983"><div class="ttname"><a href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">HSEutils::vapor_mixing_ratio</a></div><div class="ttdeci">AMREX_FORCE_INLINE AMREX_GPU_HOST_DEVICE Real vapor_mixing_ratio(const Real p_b, const Real T_b, const Real RH, const bool use_empirical, int which_zone)</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:475</div></div>
+<div class="ttc" id="anamespaceHSEutils_html_a33e0bee8c5487a8ab06bd8fe2695aca1"><div class="ttname"><a href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">HSEutils::vapor_mixing_ratio</a></div><div class="ttdeci">AMREX_FORCE_INLINE AMREX_GPU_HOST_DEVICE Real vapor_mixing_ratio(const Real p_b, const Real T_b, const Real RH, const SatMethod sat_method, int which_zone)</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:475</div></div>
 <div class="ttc" id="anamespacesea__level__pressure__diagnostics_html_a658c60a9d9f3913c0391139a728558a2"><div class="ttname"><a href="namespacesea__level__pressure__diagnostics.html#a658c60a9d9f3913c0391139a728558a2">sea_level_pressure_diagnostics::virtual_temperature</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real virtual_temperature(amrex::Real temperature, amrex::Real specific_humidity) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_SeaLevelPressure.H:54</div></div>
 <div class="ttc" id="anamespacesea__level__pressure__diagnostics_html_a6d0476adac51852c88e0a52078a4f6e9"><div class="ttname"><a href="namespacesea__level__pressure__diagnostics.html#a6d0476adac51852c88e0a52078a4f6e9">sea_level_pressure_diagnostics::reduce_surface_pressure_to_sea_level</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real reduce_surface_pressure_to_sea_level(amrex::Real surface_pressure, amrex::Real temperature_lowest_level, amrex::Real specific_humidity, amrex::Real height_lowest_level, amrex::Real height_surface) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_SeaLevelPressure.H:122</div></div>
 <div class="ttc" id="anamespacesea__level__pressure__diagnostics_html_a7182f3ca49cd8040b55b84ad03de57c3"><div class="ttname"><a href="namespacesea__level__pressure__diagnostics.html#a7182f3ca49cd8040b55b84ad03de57c3">sea_level_pressure_diagnostics::specific_humidity_from_dry_mixing_ratio</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real specific_humidity_from_dry_mixing_ratio(amrex::Real vapor_mixing_ratio) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_SeaLevelPressure.H:41</div></div>
@@ -312,14 +312,20 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a6d0476adac51852c88e0a52078a4f6e9" title=" " alt="" coords="309,187,469,258"/>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a658c60a9d9f3913c0391139a728558a2" title=" " alt="" coords="569,268,722,324"/>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a7182f3ca49cd8040b55b84ad03de57c3" title=" " alt="" coords="268,333,511,389"/>
-<area shape="rect" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983" title=" " alt="" coords="559,377,732,418"/>
+<area shape="rect" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1" title=" " alt="" coords="559,377,732,418"/>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a1f28d2771d140c2ac73836695eee9ed0" title=" " alt="" coords="572,188,719,244"/>
-<area shape="rect" href="namespaceHSEutils.html#a2fb7000d65654e1bd6a9e4d31f9b8ead" title=" " alt="" coords="780,347,995,389"/>
+<area shape="rect" href="namespaceHSEutils.html#af85108bc6714e3a31854cc44760b1779" title=" " alt="" coords="780,347,995,389"/>
 <area shape="rect" href="ERF__EOS_8H.html#a380a4683a461f710517afc27bc29d46f" title=" " alt="" coords="794,413,981,440"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#af412f38784e2b8072356234b0474c6f5" title=" " alt="" coords="1043,355,1129,381"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#afac5e7caca80647972b208a0248b2ed8" title=" " alt="" coords="1229,304,1336,331"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="1436,380,1601,407"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a167b40a4456327e814191f02f472dfb6" title=" " alt="" coords="1177,405,1388,432"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#ad86fa01ee241e5322c5241ccf26db6a9" title=" " alt="" coords="1043,355,1129,381"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a77f923c1c1788f3ed1b03b61f4a695bf" title=" " alt="" coords="1177,355,1315,381"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#addd03c89ffd07a735498e38a13c80853" title=" " alt="" coords="1601,228,1735,255"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4fcb1beb21d985d7090b7d759689af4e" title=" " alt="" coords="1381,304,1511,331"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a2e7fb05f672a0c869c0cb2cc0bcf683d" title=" " alt="" coords="1577,380,1759,407"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a1840d0481016699004db28745c19766a" title=" " alt="" coords="1363,405,1529,432"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a0661c0fcf9a85062dc203a9dc91e19b7" title=" " alt="" coords="1379,456,1513,483"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4a77fa91e0b719d43336b4afea42c586" title=" " alt="" coords="1579,279,1757,305"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="1585,329,1751,356"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a603a956e11b3261bd3447e29aab9f9a4" title=" " alt="" coords="1607,456,1729,483"/>
 </map>
 </div>
 <div class="dynheader">
@@ -468,7 +474,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;            <span class="keyword">const</span> Real dry_density = conserved_arr(i, j, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>);</div>
 <div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;            <span class="keyword">const</span> Real dry_density_times_potential_temperature =</div>
 <div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;                conserved_arr(i, j, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>);</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;            <span class="keyword">const</span> Real <a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a> = vapor_component &lt; 0</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;            <span class="keyword">const</span> Real <a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a> = vapor_component &lt; 0</div>
 <div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;                ? <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a></div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;                : conserved_arr(i, j, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, vapor_component) / dry_density;</div>
 <div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;            <span class="keyword">const</span> Real height_lowest_level =</div>
@@ -478,7 +484,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;            destination_arr(i, j, k, destination_component) =</div>
 <div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;                <a class="code" href="namespacesea__level__pressure__diagnostics.html#af58b20b1a6675aed4a5d01200e3eeb7e">compute_from_erf_lowest_level_state</a>(</div>
 <div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;                    dry_density, dry_density_times_potential_temperature,</div>
-<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;                    <a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a>, height_lowest_level, height_surface);</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;                    <a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a>, height_lowest_level, height_surface);</div>
 <div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        });</div>
 <div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    }</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;}</div>
@@ -501,7 +507,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" title=" " alt="" coords="5,475,163,531"/>
 <area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="227,217,409,244"/>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#af58b20b1a6675aed4a5d01200e3eeb7e" title=" " alt="" coords="211,268,425,324"/>
-<area shape="rect" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983" title=" " alt="" coords="764,406,937,447"/>
+<area shape="rect" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1" title=" " alt="" coords="764,406,937,447"/>
 <area shape="rect" href="ERF__TerrainMetrics_8H.html#a5592160d4fcea8fa203b4028037ad739" title=" " alt="" coords="225,515,411,541"/>
 <area shape="rect" href="ERF__TerrainMetrics_8H.html#aabdc11508a2b9970dfad77991c48feae" title=" " alt="" coords="238,565,398,592"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="273,616,363,643"/>
@@ -512,12 +518,18 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a658c60a9d9f3913c0391139a728558a2" title=" " alt="" coords="774,268,927,324"/>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a7182f3ca49cd8040b55b84ad03de57c3" title=" " alt="" coords="473,333,716,389"/>
 <area shape="rect" href="namespacesea__level__pressure__diagnostics.html#a1f28d2771d140c2ac73836695eee9ed0" title=" " alt="" coords="777,188,924,244"/>
-<area shape="rect" href="namespaceHSEutils.html#a2fb7000d65654e1bd6a9e4d31f9b8ead" title=" " alt="" coords="985,377,1200,418"/>
+<area shape="rect" href="namespaceHSEutils.html#af85108bc6714e3a31854cc44760b1779" title=" " alt="" coords="985,377,1200,418"/>
 <area shape="rect" href="ERF__EOS_8H.html#a380a4683a461f710517afc27bc29d46f" title=" " alt="" coords="999,443,1186,469"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#af412f38784e2b8072356234b0474c6f5" title=" " alt="" coords="1248,384,1335,411"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#afac5e7caca80647972b208a0248b2ed8" title=" " alt="" coords="1435,333,1541,360"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="1641,409,1807,436"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a167b40a4456327e814191f02f472dfb6" title=" " alt="" coords="1383,435,1593,461"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#ad86fa01ee241e5322c5241ccf26db6a9" title=" " alt="" coords="1248,384,1335,411"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a77f923c1c1788f3ed1b03b61f4a695bf" title=" " alt="" coords="1383,384,1520,411"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#addd03c89ffd07a735498e38a13c80853" title=" " alt="" coords="1806,257,1941,284"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4fcb1beb21d985d7090b7d759689af4e" title=" " alt="" coords="1586,333,1717,360"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a2e7fb05f672a0c869c0cb2cc0bcf683d" title=" " alt="" coords="1783,409,1964,436"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a1840d0481016699004db28745c19766a" title=" " alt="" coords="1568,435,1735,461"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a0661c0fcf9a85062dc203a9dc91e19b7" title=" " alt="" coords="1585,485,1718,512"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4a77fa91e0b719d43336b4afea42c586" title=" " alt="" coords="1784,308,1963,335"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="1791,359,1956,385"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a603a956e11b3261bd3447e29aab9f9a4" title=" " alt="" coords="1812,485,1935,512"/>
 </map>
 </div>
 <div class="dynheader">
@@ -602,7 +614,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    <span class="keywordflow">return</span> pressure_lowest_level * std::exp(</div>
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;        (height_lowest_level - height_surface) / mean_tau);</div>
 <div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;}</div>
-<div class="ttc" id="aERF__Constants_8H_html_ac2d0c304ab1117368778efcda612de43"><div class="ttname"><a href="ERF__Constants_8H.html#ac2d0c304ab1117368778efcda612de43">CONST_GRAV</a></div><div class="ttdeci">constexpr amrex::Real CONST_GRAV</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:72</div></div>
+<div class="ttc" id="aERF__Constants_8H_html_ac2d0c304ab1117368778efcda612de43"><div class="ttname"><a href="ERF__Constants_8H.html#ac2d0c304ab1117368778efcda612de43">CONST_GRAV</a></div><div class="ttdeci">constexpr amrex::Real CONST_GRAV</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:67</div></div>
 <div class="ttc" id="aERF__Constants_8H_html_aeb133d0ac46d639050313ce36187e870"><div class="ttname"><a href="ERF__Constants_8H.html#aeb133d0ac46d639050313ce36187e870">R_d</a></div><div class="ttdeci">constexpr amrex::Real R_d</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:49</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespacesea__level__pressure__diagnostics.html#af58b20b1a6675aed4a5d01200e3eeb7e">compute_from_erf_lowest_level_state()</a>.</p>
@@ -769,7 +781,7 @@ Here is the caller graph for this function:</div>
 <dl class="section return"><dt>Returns</dt><dd>Specific humidity used by the NMC/NGM reduction [kg/kg]. </dd></dl>
 <dl class="section pre"><dt>Precondition</dt><dd>The mixing ratio is finite and nonnegative. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;{</div>
-<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a> / (amrex::Real(1.0) + <a class="code" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983">vapor_mixing_ratio</a>);</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a> / (amrex::Real(1.0) + <a class="code" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1">vapor_mixing_ratio</a>);</div>
 <div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespacesea__level__pressure__diagnostics.html#af58b20b1a6675aed4a5d01200e3eeb7e">compute_from_erf_lowest_level_state()</a>.</p>
@@ -778,14 +790,20 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespacesea__level__pressure__diagnostics_a7182f3ca49cd8040b55b84ad03de57c3_cgraph.png" border="0" usemap="#anamespacesea__level__pressure__diagnostics_a7182f3ca49cd8040b55b84ad03de57c3_cgraph" alt=""/></div>
 <map name="anamespacesea__level__pressure__diagnostics_a7182f3ca49cd8040b55b84ad03de57c3_cgraph" id="anamespacesea__level__pressure__diagnostics_a7182f3ca49cd8040b55b84ad03de57c3_cgraph">
-<area shape="rect" title=" " alt="" coords="5,71,248,127"/>
-<area shape="rect" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983" title=" " alt="" coords="296,78,469,119"/>
-<area shape="rect" href="namespaceHSEutils.html#a2fb7000d65654e1bd6a9e4d31f9b8ead" title=" " alt="" coords="517,49,732,90"/>
-<area shape="rect" href="ERF__EOS_8H.html#a380a4683a461f710517afc27bc29d46f" title=" " alt="" coords="531,115,718,141"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#af412f38784e2b8072356234b0474c6f5" title=" " alt="" coords="780,56,867,83"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#afac5e7caca80647972b208a0248b2ed8" title=" " alt="" coords="967,5,1073,32"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="1173,81,1339,108"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a167b40a4456327e814191f02f472dfb6" title=" " alt="" coords="915,107,1125,133"/>
+<area shape="rect" title=" " alt="" coords="5,147,248,203"/>
+<area shape="rect" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1" title=" " alt="" coords="296,154,469,195"/>
+<area shape="rect" href="namespaceHSEutils.html#af85108bc6714e3a31854cc44760b1779" title=" " alt="" coords="517,125,732,166"/>
+<area shape="rect" href="ERF__EOS_8H.html#a380a4683a461f710517afc27bc29d46f" title=" " alt="" coords="531,191,718,217"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#ad86fa01ee241e5322c5241ccf26db6a9" title=" " alt="" coords="780,132,867,159"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a77f923c1c1788f3ed1b03b61f4a695bf" title=" " alt="" coords="915,132,1052,159"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#addd03c89ffd07a735498e38a13c80853" title=" " alt="" coords="1338,5,1473,32"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4fcb1beb21d985d7090b7d759689af4e" title=" " alt="" coords="1118,81,1249,108"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a2e7fb05f672a0c869c0cb2cc0bcf683d" title=" " alt="" coords="1315,157,1496,184"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a1840d0481016699004db28745c19766a" title=" " alt="" coords="1100,183,1267,209"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a0661c0fcf9a85062dc203a9dc91e19b7" title=" " alt="" coords="1117,233,1250,260"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4a77fa91e0b719d43336b4afea42c586" title=" " alt="" coords="1316,56,1495,83"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="1323,107,1488,133"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a603a956e11b3261bd3447e29aab9f9a4" title=" " alt="" coords="1344,233,1467,260"/>
 </map>
 </div>
 <div class="dynheader">

@@ -45,6 +45,5 @@ var ERF__MicrophysicsConstants_8H =
     [ "therco", "ERF__MicrophysicsConstants_8H.html#a583248545708b1481d513f2c9621f0ba", null ],
     [ "tmelt", "ERF__MicrophysicsConstants_8H.html#a764526b482e006cd52004d3f53467b57", null ],
     [ "tprmax", "ERF__MicrophysicsConstants_8H.html#a06a70c05086650ead098e2994ad1bd43", null ],
-    [ "tprmin", "ERF__MicrophysicsConstants_8H.html#a9180d622aa39d89312941eba03fa1347", null ],
-    [ "ttrice", "ERF__MicrophysicsConstants_8H.html#a9b3da60e1e65429fe546d18c9c926105", null ]
+    [ "tprmin", "ERF__MicrophysicsConstants_8H.html#a9180d622aa39d89312941eba03fa1347", null ]
 ];

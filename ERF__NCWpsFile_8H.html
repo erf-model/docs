@@ -339,34 +339,34 @@ template&lt;class FAB , typename DType &gt; </div>
 <div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> iv = 0; iv &lt; nc_var_names.size(); iv++)</div>
 <div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;    {</div>
 <div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;        <span class="keywordflow">if</span> (success[iv] == 1) {</div>
-<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;            FAB <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>;</div>
+<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;            FAB <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>;</div>
 <div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;            <span class="keywordflow">if</span> (amrex::ParallelDescriptor::IOProcessor()) {</div>
-<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;                fill_fab_from_arrays&lt;FAB,DType&gt;(iv, domain, nc_arrays, nc_var_names[iv], NC_dim_types[iv], <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>);</div>
+<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;                fill_fab_from_arrays&lt;FAB,DType&gt;(iv, domain, nc_arrays, nc_var_names[iv], NC_dim_types[iv], <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>);</div>
 <div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;            }</div>
 <div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160; </div>
-<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;            <span class="keywordtype">int</span> ncomp = <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.nComp();</div>
-<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;            amrex::Box box = <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.box();</div>
+<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;            <span class="keywordtype">int</span> ncomp = <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.nComp();</div>
+<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;            amrex::Box box = <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.box();</div>
 <div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160; </div>
 <div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;            amrex::ParallelDescriptor::Bcast(&amp;box,   1, ioproc);</div>
 <div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;            amrex::ParallelDescriptor::Bcast(&amp;ncomp, 1, ioproc);</div>
 <div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160; </div>
 <div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;            <span class="keywordflow">if</span> (!amrex::ParallelDescriptor::IOProcessor()) {</div>
 <div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_GPU</span></div>
-<div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;                <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.resize(box,ncomp,amrex::The_Pinned_Arena());</div>
+<div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;                <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.resize(box,ncomp,amrex::The_Pinned_Arena());</div>
 <div class="line"><a name="l00398"></a><span class="lineno">  398</span>&#160;<span class="preprocessor">#else</span></div>
-<div class="line"><a name="l00399"></a><span class="lineno">  399</span>&#160;                <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.resize(box,ncomp);</div>
+<div class="line"><a name="l00399"></a><span class="lineno">  399</span>&#160;                <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.resize(box,ncomp);</div>
 <div class="line"><a name="l00400"></a><span class="lineno">  400</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00401"></a><span class="lineno">  401</span>&#160;            }</div>
 <div class="line"><a name="l00402"></a><span class="lineno">  402</span>&#160; </div>
-<div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;            amrex::ParallelDescriptor::Bcast(<a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.dataPtr(), <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.size(), ioproc);</div>
+<div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;            amrex::ParallelDescriptor::Bcast(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.dataPtr(), <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.size(), ioproc);</div>
 <div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160; </div>
 <div class="line"><a name="l00405"></a><span class="lineno">  405</span>&#160;            <span class="comment">// Shift box by the domain lower corner</span></div>
-<div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;            amrex::Box  fab_bx = <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.box();</div>
+<div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;            amrex::Box  fab_bx = <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.box();</div>
 <div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160;            amrex::Dim3 dom_lb = lbound(domain);</div>
 <div class="line"><a name="l00408"></a><span class="lineno">  408</span>&#160;            fab_bx += amrex::IntVect(dom_lb.x,dom_lb.y,dom_lb.z);</div>
 <div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160;            <span class="keywordflow">if</span> (keep_on_host) {</div>
 <div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;                <span class="comment">// Hand over the host buffer rather than copying it</span></div>
-<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;                *fab_vars[iv] = std::move(<a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>);</div>
+<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;                *fab_vars[iv] = std::move(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>);</div>
 <div class="line"><a name="l00412"></a><span class="lineno">  412</span>&#160;                fab_vars[iv]-&gt;shift(amrex::IntVect(dom_lb.x,dom_lb.y,dom_lb.z));</div>
 <div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;                <span class="keywordflow">continue</span>;</div>
 <div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;            }</div>
@@ -374,17 +374,17 @@ template&lt;class FAB , typename DType &gt; </div>
 <div class="line"><a name="l00416"></a><span class="lineno">  416</span>&#160;            fab_vars[iv]-&gt;resize(fab_bx,1);</div>
 <div class="line"><a name="l00417"></a><span class="lineno">  417</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_GPU</span></div>
 <div class="line"><a name="l00418"></a><span class="lineno">  418</span>&#160;            amrex::Gpu::copy(amrex::Gpu::hostToDevice,</div>
-<div class="line"><a name="l00419"></a><span class="lineno">  419</span>&#160;                             <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.dataPtr(), <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.dataPtr() + <a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.size(),</div>
+<div class="line"><a name="l00419"></a><span class="lineno">  419</span>&#160;                             <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.dataPtr(), <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.dataPtr() + <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.size(),</div>
 <div class="line"><a name="l00420"></a><span class="lineno">  420</span>&#160;                             fab_vars[iv]-&gt;dataPtr());</div>
 <div class="line"><a name="l00421"></a><span class="lineno">  421</span>&#160;<span class="preprocessor">#else</span></div>
 <div class="line"><a name="l00422"></a><span class="lineno">  422</span>&#160;            <span class="comment">// Provided by BaseFab inheritance through FArrayBox</span></div>
-<div class="line"><a name="l00423"></a><span class="lineno">  423</span>&#160;            fab_vars[iv]-&gt;copy(<a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>,<a class="code" href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">tmp</a>.box(),0,fab_bx,0,1);</div>
+<div class="line"><a name="l00423"></a><span class="lineno">  423</span>&#160;            fab_vars[iv]-&gt;copy(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>,<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.box(),0,fab_bx,0,1);</div>
 <div class="line"><a name="l00424"></a><span class="lineno">  424</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00425"></a><span class="lineno">  425</span>&#160;        } <span class="comment">// success</span></div>
 <div class="line"><a name="l00426"></a><span class="lineno">  426</span>&#160;    } <span class="comment">// iv</span></div>
 <div class="line"><a name="l00427"></a><span class="lineno">  427</span>&#160;}</div>
 <div class="ttc" id="aERF__NCWpsFile_8H_html_a053a882ba4b357447131554d5ca64848"><div class="ttname"><a href="ERF__NCWpsFile_8H.html#a053a882ba4b357447131554d5ca64848">ReadNetCDFFile</a></div><div class="ttdeci">void ReadNetCDFFile(const std::string &amp;fname, amrex::Vector&lt; std::string &gt; names, amrex::Vector&lt; NDArray&lt; DType &gt; &gt; &amp;arrays, amrex::Vector&lt; int &gt; &amp;success)</div><div class="ttdef"><b>Definition:</b> ERF_NCWpsFile.H:156</div></div>
-<div class="ttc" id="anamespaceWSM6SedCellScratch_html_a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1"><div class="ttname"><a href="namespaceWSM6SedCellScratch.html#a9da5f6928c0b96be40439bc0d2384d8aa381cd8133166e8909183cb00eaec8da1">WSM6SedCellScratch::tmp</a></div><div class="ttdeci">@ tmp</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWSM6.cpp:116</div></div>
+<div class="ttc" id="anamespaceWSM6SedCellScratch_html_a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1"><div class="ttname"><a href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">WSM6SedCellScratch::tmp</a></div><div class="ttdeci">@ tmp</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWSM6.cpp:116</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -589,16 +589,17 @@ template&lt;class FAB , typename DType &gt; </div>
 <div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160; </div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;    <span class="keyword">auto</span> num_pts = in_box.numPts();</div>
 <div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160; </div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> n(0); n &lt; num_pts; ++n) {</div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;        <span class="keywordtype">int</span> k  = n / (ns2*ns3);</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>(0); <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; num_pts; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;        <span class="keywordtype">int</span> k  = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> / (ns2*ns3);</div>
 <div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;        <span class="keywordflow">if</span> (k &gt; kmax) <span class="keywordflow">continue</span>;</div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;        <span class="keywordtype">int</span> j  = (n - k*(ns2*ns3)) / ns3 + joff;</div>
-<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;        <span class="keywordtype">int</span> i  = n - k*(ns2*ns3) - (j-joff) * ns3 + ioff;</div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;        fab_arr(i,j,k,0) = <span class="keyword">static_cast&lt;</span>DType<span class="keyword">&gt;</span>(*(nc_arrays[iv].get_data()+n));</div>
+<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;        <span class="keywordtype">int</span> j  = (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> - k*(ns2*ns3)) / ns3 + joff;</div>
+<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;        <span class="keywordtype">int</span> i  = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> - k*(ns2*ns3) - (j-joff) * ns3 + ioff;</div>
+<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;        fab_arr(i,j,k,0) = <span class="keyword">static_cast&lt;</span>DType<span class="keyword">&gt;</span>(*(nc_arrays[iv].get_data()+<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>));</div>
 <div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;    }</div>
 <div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a0e309d9162590f5d8287ae33be5c24ff"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a></div><div class="ttdeci">const int khi</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_Bubble.H:25</div></div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a5236f5ee5fee3d7229a6a45d22525600"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a5236f5ee5fee3d7229a6a45d22525600">Arena_Used</a></div><div class="ttdeci">Arena * Arena_Used</div><div class="ttdef"><b>Definition:</b> ERF_Morrison_Advance_F.H:23</div></div>
+<div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -665,35 +666,35 @@ template&lt;typename DType &gt; </div>
 <div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160; </div>
 <div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;        <span class="comment">// amrex::Print() &lt;&lt; &quot;Reading the dimensions from the netcdf file &quot; &lt;&lt; &quot;\n&quot;;</span></div>
 <div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160; </div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> n=0; n&lt;arrays.size(); ++n)</div>
+<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>=0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>&lt;arrays.size(); ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>)</div>
 <div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;        {</div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            std::string vname_to_write = names[n];</div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            std::string vname_to_read  = names[n];</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            std::string vname_to_write = names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            std::string vname_to_read  = names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
 <div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160; </div>
 <div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;            <span class="keywordflow">if</span> (vname_to_read.substr(0,2) == <span class="stringliteral">&quot;R_&quot;</span>) {</div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;                vname_to_read  = names[n+4]; <span class="comment">// This allows us to read &quot;T&quot; instead -- we will over-write this later</span></div>
+<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;                vname_to_read  = names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>+4]; <span class="comment">// This allows us to read &quot;T&quot; instead -- we will over-write this later</span></div>
 <div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;            }</div>
 <div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160; </div>
-<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;            success[n] = ncf.has_var(vname_to_read);</div>
-<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;            <span class="keywordflow">if</span> (success[n] == 0) {</div>
+<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;            success[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] = ncf.has_var(vname_to_read);</div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;            <span class="keywordflow">if</span> (success[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] == 0) {</div>
 <div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot; Skipping &quot;</span> &lt;&lt; vname_to_read &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;            } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot; Reading  &quot;</span> &lt;&lt; vname_to_read &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;            }</div>
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160; </div>
-<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;            <span class="keywordflow">if</span> (success[n] == 1) {</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;            <span class="keywordflow">if</span> (success[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] == 1) {</div>
 <div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160; </div>
 <div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;                std::vector&lt;std::string&gt; dimnames = ncf.var(vname_to_read).dimnames();</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dimnames[0] == <span class="stringliteral">&quot;Time&quot;</span> || dimnames[0] == <span class="stringliteral">&quot;time&quot;</span>);</div>
 <div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160; </div>
 <div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;                std::vector&lt;size_t&gt; shape = ncf.var(vname_to_read).shape();</div>
-<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;                arrays[n]                 = <a class="code" href="structNDArray.html">NDArray&lt;DType&gt;</a>(vname_to_read,shape);</div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;                DType* dataPtr            = arrays[n].get_data();</div>
+<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;                arrays[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>]                 = <a class="code" href="structNDArray.html">NDArray&lt;DType&gt;</a>(vname_to_read,shape);</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;                DType* dataPtr            = arrays[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].get_data();</div>
 <div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160; </div>
 <div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;                std::vector&lt;size_t&gt; <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a>(shape.size(), 0);</div>
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160; </div>
 <div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;<span class="preprocessor">#if 0</span></div>
-<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;                <span class="keyword">auto</span> numPts               = arrays[n].ndim();</div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;                <span class="keyword">auto</span> numPts               = arrays[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].ndim();</div>
 <div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;NetCDF Variable name = &quot;</span> &lt;&lt; vname_to_read &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;numPts read from NetCDF file/var = &quot;</span> &lt;&lt; numPts &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;Dims in var = &quot;</span> &lt;&lt; ncf.var(vname_to_read).ndim() &lt;&lt; std::endl;</div>
@@ -799,17 +800,17 @@ template&lt;typename DType &gt; </div>
 <div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;        <span class="keywordtype">int</span> ntimes = ncf.dim(<span class="stringliteral">&quot;Time&quot;</span>).len();</div>
 <div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>((tidx &gt;= 0) &amp;&amp; (tidx &lt; ntimes));</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160; </div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> n=0; n&lt;arrays.size(); ++n)</div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>=0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>&lt;arrays.size(); ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>)</div>
 <div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;        {</div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;            std::string vname_to_write = names[n];</div>
-<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;            std::string vname_to_read  = names[n];</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;            std::string vname_to_write = names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;            std::string vname_to_read  = names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
 <div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;            <span class="keywordflow">if</span> (vname_to_read.substr(0,2) == <span class="stringliteral">&quot;R_&quot;</span>) {</div>
-<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;                vname_to_read  = names[n+4]; <span class="comment">// This allows us to read &quot;T&quot; instead -- we will over-write this later</span></div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;                vname_to_read  = names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>+4]; <span class="comment">// This allows us to read &quot;T&quot; instead -- we will over-write this later</span></div>
 <div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;            }</div>
 <div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160; </div>
-<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;            success[n] = ncf.has_var(vname_to_read);</div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;            success[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] = ncf.has_var(vname_to_read);</div>
 <div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160; </div>
-<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;            <span class="keywordflow">if</span> (success[n] == 1)</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;            <span class="keywordflow">if</span> (success[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] == 1)</div>
 <div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;            {</div>
 <div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;                std::vector&lt;std::string&gt; dimnames = ncf.var(vname_to_read).dimnames();</div>
 <div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dimnames[0] == <span class="stringliteral">&quot;Time&quot;</span>);</div>
@@ -819,8 +820,8 @@ template&lt;typename DType &gt; </div>
 <div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;                <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a>[0] = tidx;</div>
 <div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;                <a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>[0] = 1;</div>
 <div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160; </div>
-<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;                arrays[n] = <a class="code" href="structNDArray.html">NDArray&lt;DType&gt;</a>(vname_to_read, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>);</div>
-<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;                DType* dataPtr = arrays[n].get_data();</div>
+<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;                arrays[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] = <a class="code" href="structNDArray.html">NDArray&lt;DType&gt;</a>(vname_to_read, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>);</div>
+<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;                DType* dataPtr = arrays[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].get_data();</div>
 <div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160; </div>
 <div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;                ncf.var(vname_to_read).get(dataPtr, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a>, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>);</div>
 <div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;            } <span class="comment">// has_var</span></div>

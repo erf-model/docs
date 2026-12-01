@@ -415,11 +415,11 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;{</div>
-<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a> = mf.nGrowVect();</div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> = mf.nGrowVect();</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;    <span class="keyword">const</span> BoxArray&amp; pba = mf.boxArray();</div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    <span class="keyword">const</span> DistributionMapping&amp; pdm = mf.DistributionMap();</div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; s : <a class="code" href="classPlanarBoundary.html#a49942589bc9b5bedddd9eff4637d8641">m_strips</a>) {</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        <span class="keywordflow">if</span> (s.ngrow == <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a> &amp;&amp; s.planar_ba == pba &amp;&amp; s.planar_dm == pdm) { <span class="keywordflow">return</span> s; }</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        <span class="keywordflow">if</span> (s.ngrow == <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> &amp;&amp; s.planar_ba == pba &amp;&amp; s.planar_dm == pdm) { <span class="keywordflow">return</span> s; }</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    }</div>
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160; </div>
 <div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;    <span class="keyword">const</span> Box&amp; dom = geom.Domain();</div>
@@ -433,9 +433,9 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;        <span class="keyword">const</span> Box vbx = pba[ib];</div>
 <div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;        Box grown = vbx;</div>
 <div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> d = 0; d &lt; 2; ++d) {</div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;            <span class="keywordflow">if</span> (geom.isPeriodic(d) || <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a>[d] == 0) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;            <span class="keywordflow">if</span> (vbx.smallEnd(d) == dom.smallEnd(d)) { grown.growLo(d, <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a>[d]); }</div>
-<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;            <span class="keywordflow">if</span> (vbx.bigEnd(d)   == dom.bigEnd(d))   { grown.growHi(d, <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a>[d]); }</div>
+<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;            <span class="keywordflow">if</span> (geom.isPeriodic(d) || <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[d] == 0) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;            <span class="keywordflow">if</span> (vbx.smallEnd(d) == dom.smallEnd(d)) { grown.growLo(d, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[d]); }</div>
+<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;            <span class="keywordflow">if</span> (vbx.bigEnd(d)   == dom.bigEnd(d))   { grown.growHi(d, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[d]); }</div>
 <div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;        }</div>
 <div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;        <span class="keywordflow">if</span> (grown == vbx) { <span class="keywordflow">continue</span>; }</div>
 <div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> Box&amp; b : boxDiff(grown, vbx)) {</div>
@@ -454,8 +454,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        Box ghost = vbx;</div>
 <div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        Box inside = vbx;</div>
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> d = 0; d &lt; 2; ++d) {</div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;            ghost.grow(d, <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a>[d]);</div>
-<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;            inside.grow(d, <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a>[d]);</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;            ghost.grow(d, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[d]);</div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;            inside.grow(d, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[d]);</div>
 <div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;            <span class="keywordflow">if</span> (!geom.isPeriodic(d)) {</div>
 <div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;                inside.setSmall(d, std::max(inside.smallEnd(d), dom.smallEnd(d)));</div>
 <div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;                inside.setBig  (d, std::min(inside.bigEnd(d),   dom.bigEnd(d)));</div>
@@ -487,11 +487,11 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160; </div>
 <div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;            <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; [b, sh] : pieces) {</div>
 <div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;                BoxList rest(b);</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                <span class="keywordflow">for</span> (<span class="keyword">const</span> Box&amp; <a class="code" href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8acd9c9ab9115542c95cb81d1fccb59419">t</a> : taken) {</div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;                    <span class="keywordflow">if</span> (!<a class="code" href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8acd9c9ab9115542c95cb81d1fccb59419">t</a>.intersects(b)) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                <span class="keywordflow">for</span> (<span class="keyword">const</span> Box&amp; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a> : taken) {</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;                    <span class="keywordflow">if</span> (!<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.intersects(b)) { <span class="keywordflow">continue</span>; }</div>
 <div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;                    BoxList next;</div>
 <div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;                    <span class="keywordflow">for</span> (<span class="keyword">const</span> Box&amp; r : rest) {</div>
-<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;                        <span class="keywordflow">if</span> (r.intersects(<a class="code" href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8acd9c9ab9115542c95cb81d1fccb59419">t</a>)) { next.join(boxDiff(r, <a class="code" href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8acd9c9ab9115542c95cb81d1fccb59419">t</a>)); }</div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;                        <span class="keywordflow">if</span> (r.intersects(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>)) { next.join(boxDiff(r, <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>)); }</div>
 <div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;                        <span class="keywordflow">else</span>                 { next.push_back(r); }</div>
 <div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;                    }</div>
 <div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;                    rest = std::move(next);</div>
@@ -511,7 +511,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;    EdgeStrips s;</div>
 <div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;    s.planar_ba = pba;</div>
 <div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    s.planar_dm = pdm;</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    s.ngrow = <a class="code" href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">ng</a>;</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    s.ngrow = <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>;</div>
 <div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    <span class="keywordflow">if</span> (!bl.isEmpty()) {</div>
 <div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;        s.ba = BoxArray(std::move(bl));</div>
 <div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;        s.dm = DistributionMapping(std::move(pmap));</div>
@@ -523,8 +523,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;}</div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
-<div class="ttc" id="anamespaceMicVar__Morr_html_ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821"><div class="ttname"><a href="namespaceMicVar__Morr.html#ad185f34e02252e291d260e44fa3f94eda281c2ff050bdb2a9349d3408926af821">MicVar_Morr::ng</a></div><div class="ttdeci">@ ng</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:51</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_a93329be948dcf39b320f2beb5ad33ef8acd9c9ab9115542c95cb81d1fccb59419"><div class="ttname"><a href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8acd9c9ab9115542c95cb81d1fccb59419">WSM6Ind::t</a></div><div class="ttdeci">@ t</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:295</div></div>
+<div class="ttc" id="anamespaceMicVar__Morr_html_a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821"><div class="ttname"><a href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">MicVar_Morr::ng</a></div><div class="ttdeci">@ ng</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:51</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">WSM6Ind::t</a></div><div class="ttdeci">@ t</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:295</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -849,9 +849,9 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> dst = buf.array(mfi);</div>
 <div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> si = strips.shift[mfi.index()][0];</div>
 <div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> sj = strips.shift[mfi.index()][1];</div>
-<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, ncomp, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k, <span class="keywordtype">int</span> n) noexcept</div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, ncomp, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) noexcept</div>
 <div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;        {</div>
-<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;            dst(i,j,k,n) = src(i+si,j+sj,k,n);</div>
+<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;            dst(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = src(i+si,j+sj,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
 <div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;        });</div>
 <div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;    }</div>
 <div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160; </div>
@@ -859,6 +859,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;    mf.ParallelCopy(buf, 0, 0, ncomp, IntVect(0), mf.nGrowVect(), geom.periodicity());</div>
 <div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;}</div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
+<div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
 <div class="ttc" id="aclassPlanarBoundary_html_a936dabad5c4cdfc35833fdb1d28a848c"><div class="ttname"><a href="classPlanarBoundary.html#a936dabad5c4cdfc35833fdb1d28a848c">PlanarBoundary::edge_strips</a></div><div class="ttdeci">EdgeStrips &amp; edge_strips(const amrex::MultiFab &amp;mf, const amrex::Geometry &amp;geom)</div><div class="ttdef"><b>Definition:</b> ERF_PlanarBoundary.cpp:168</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>

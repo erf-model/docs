@@ -13,5 +13,6 @@ var structSAMPrecipConfig =
     [ "pows1", "structSAMPrecipConfig.html#aa2851e72745ad492fa394505f69db981", null ],
     [ "pows2", "structSAMPrecipConfig.html#aa1a176f43406b298901be680d9e45bfb", null ],
     [ "rdOcp", "structSAMPrecipConfig.html#a1ee84bedd0f7cdb3356eec931b60a195", null ],
-    [ "sam_moisture_type", "structSAMPrecipConfig.html#ad884b983cda6f35c2a56d1d9f0858c07", null ]
+    [ "sam_moisture_type", "structSAMPrecipConfig.html#ad884b983cda6f35c2a56d1d9f0858c07", null ],
+    [ "sat_method", "structSAMPrecipConfig.html#ac15d90a6266d182a8153995ac2214e66", null ]
 ];

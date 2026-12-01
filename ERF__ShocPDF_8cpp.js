@@ -2,7 +2,7 @@ var ERF__ShocPDF_8cpp =
 [
     [ "clamp01", "ERF__ShocPDF_8cpp.html#a9cf5d0fcf62a2ce43028520320489c51", null ],
     [ "compute_buoyancy_flux", "ERF__ShocPDF_8cpp.html#a6aa20054dd3654a631ed644dcd8606f8", null ],
-    [ "compute_qs_beta", "ERF__ShocPDF_8cpp.html#a56fd560aa860deb631c0e87db6aa14cb", null ],
+    [ "compute_qs_beta", "ERF__ShocPDF_8cpp.html#a5bda6300f1d30309f2550fa1a99b2c6a", null ],
     [ "compute_s_terms", "ERF__ShocPDF_8cpp.html#a1c96f51490775581085b88e8abc58f0e", null ],
     [ "compute_temperature", "ERF__ShocPDF_8cpp.html#aadaa5cdb5e60d76942eb71d5b615ce53", null ],
     [ "eps", "ERF__ShocPDF_8cpp.html#a3d58cc9c75a4bc13568f834686976b38", null ],

@@ -124,9 +124,9 @@ $(document).ready(function(){initNavTree('ERF__ParticleData_8H_source.html','');
 <div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;        {</div>
 <div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;            BL_PROFILE(<span class="stringliteral">&quot;ParticleData::ParticleData()&quot;</span>);</div>
 <div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160; </div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;            amrex::ParmParse <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(<span class="stringliteral">&quot;particles&quot;</span>);</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;            amrex::ParmParse <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(<span class="stringliteral">&quot;particles&quot;</span>);</div>
 <div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;            m_disable_particle_op = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;disable_plt&quot;</span>, m_disable_particle_op);</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;            <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;disable_plt&quot;</span>, m_disable_particle_op);</div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160; </div>
 <div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;            m_particle_species.clear();</div>
 <div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;            m_namelist.clear();</div>
@@ -185,8 +185,8 @@ $(document).ready(function(){initNavTree('ERF__ParticleData_8H_source.html','');
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;                <span class="keyword">auto</span> particles( m_particle_species.at(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>) );</div>
 <div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160; </div>
 <div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;                <span class="keyword">auto</span> var_names = particles-&gt;meshPlotVarNames();</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> n = 0; n &lt; var_names.size(); n++) {</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;                    a_names.push_back( std::string(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>+<span class="stringliteral">&quot;_&quot;</span>+var_names[n]) );</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; var_names.size(); <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>++) {</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;                    a_names.push_back( std::string(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>+<span class="stringliteral">&quot;_&quot;</span>+var_names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>]) );</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;                }</div>
 <div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;            }</div>
 <div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;        }</div>
@@ -210,11 +210,11 @@ $(document).ready(function(){initNavTree('ERF__ParticleData_8H_source.html','');
 <div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160; </div>
 <div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;                <span class="keyword">auto</span> particle_var_names = particles-&gt;meshPlotVarNames();</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160; </div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> n = 0; n &lt; particle_var_names.size(); n++) {</div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; particle_var_names.size(); <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>++) {</div>
 <div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160; </div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;                    std::string var_name = particle_name+<span class="stringliteral">&quot;_&quot;</span>+particle_var_names[n];</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;                    std::string var_name = particle_name+<span class="stringliteral">&quot;_&quot;</span>+particle_var_names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
 <div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;                    <span class="keywordflow">if</span> ( var_name == a_var_name ) {</div>
-<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;                        particles-&gt;computeMeshVar(particle_var_names[n], a_mf, a_z_phys_nd, a_lev);</div>
+<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;                        particles-&gt;computeMeshVar(particle_var_names[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>], a_mf, a_z_phys_nd, a_lev);</div>
 <div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;                        <span class="keywordflow">return</span>;</div>
 <div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;                    }</div>
 <div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;                }</div>
@@ -376,8 +376,9 @@ $(document).ready(function(){initNavTree('ERF__ParticleData_8H_source.html','');
 <div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aERFPC_8H_html"><div class="ttname"><a href="ERFPC_8H.html">ERFPC.H</a></div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bomex_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
-<div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:141</div></div>
+<div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
+<div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:147</div></div>
+<div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
 <div class="ttc" id="anamespaceerf__provenance_html_af940da8918ee091cd1a564fd2ebf4fadaef41311079c448d0beb06ec07db0bf8c"><div class="ttname"><a href="namespaceerf__provenance.html#af940da8918ee091cd1a564fd2ebf4fadaef41311079c448d0beb06ec07db0bf8c">erf_provenance::ArtifactType::Checkpoint</a></div><div class="ttdeci">@ Checkpoint</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

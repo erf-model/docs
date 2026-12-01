@@ -1218,7 +1218,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="classeb__cut__cell__.html#ad7ab269e2aeb35becf84e7a782f4ad3f" title="Return true if the reconstructed cell is covered." alt="" coords="528,273,703,299"/>
 <area shape="rect" href="classeb__cut__cell__.html#a264bea343a9a2c8552fb8873e8e7e6c8" title="Return true if the reconstructed cell is regular." alt="" coords="530,323,701,350"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="570,627,661,654"/>
-<area shape="rect" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="596,374,635,401"/>
+<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="596,374,635,401"/>
 <area shape="rect" href="classpolygon__.html#a63823b326fd4b97b2622be664dedb6d4" title="Return the polygon area." alt="" coords="1003,475,1122,502"/>
 <area shape="rect" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f" title="Return whether the polygon has been defined with a valid area state." alt="" coords="1221,551,1327,578"/>
 <area shape="rect" href="classpolygon__.html#a085dc307c51e6dca9b4bb9d5b0db54ac" title="Return the polygon centroid from its sub&#45;triangulation." alt="" coords="771,475,942,502"/>
@@ -1416,10 +1416,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;        Array4&lt;EBCellFlag const&gt; <span class="keyword">const</span>&amp; cc_flag = cc_cellflag.const_array(mfi);</div>
 <div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160; </div>
 <div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;        <span class="keywordflow">if</span> (cover_zero_area_faces &amp;&amp; cc_cellflag[mfi].getType() == FabType::singlevalued) {</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;            Array4&lt;Real const&gt; <span class="keyword">const</span>&amp; ap = cc_afrac[idim]-&gt;const_array(mfi);</div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;            Array4&lt;Real const&gt; <span class="keyword">const</span>&amp; <a class="code" href="namespacerrtmgp_1_1amrex__port.html">ap</a> = cc_afrac[idim]-&gt;const_array(mfi);</div>
 <div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;            <span class="keyword">const</span> Box abx = gbx &amp; (*cc_afrac[idim])[mfi].box();</div>
 <div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(abx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;                <span class="keywordflow">if</span> (ap(i,j,k) == Real(0.0)) {</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp_1_1amrex__port.html">ap</a>(i,j,k) == Real(0.0)) {</div>
 <div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;                    fc_vfrac(i,j,k) = Real(0.0);</div>
 <div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;                    fc_flag(i,j,k).setCovered();</div>
 <div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;                }</div>
@@ -1453,6 +1453,7 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
 <div class="ttc" id="aclasseb___html_a113a041eb564cdc3f50b7957b8c030c5"><div class="ttname"><a href="classeb__.html#a113a041eb564cdc3f50b7957b8c030c5">eb_::getNonConstEBCellFlags</a></div><div class="ttdeci">amrex::FabArray&lt; amrex::EBCellFlagFab &gt; &amp; getNonConstEBCellFlags(const amrex::EBFArrayBoxFactory &amp;ebfact)</div><div class="ttdoc">Return mutable EB cell flags from an AMReX factory.</div><div class="ttdef"><b>Definition:</b> ERF_EB.H:210</div></div>
 <div class="ttc" id="aclasseb___html_a7d2bf2fbda20ea8bc2514c200093fa65"><div class="ttname"><a href="classeb__.html#a7d2bf2fbda20ea8bc2514c200093fa65">eb_::getNonConstVolFrac</a></div><div class="ttdeci">amrex::MultiFab &amp; getNonConstVolFrac(const amrex::EBFArrayBoxFactory &amp;ebfact)</div><div class="ttdoc">Return mutable volume fractions from an AMReX factory.</div><div class="ttdef"><b>Definition:</b> ERF_EB.H:218</div></div>
+<div class="ttc" id="anamespacerrtmgp_1_1amrex__port_html"><div class="ttname"><a href="namespacerrtmgp_1_1amrex__port.html">rrtmgp::amrex_port</a></div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXArray.H:21</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classeb__.html#aaf0ed96e099fb4725f0be0b1987f4dff">make_all_factories()</a>.</p>
 <div class="dynheader">

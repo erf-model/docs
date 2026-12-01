@@ -30,6 +30,7 @@ var dir_528efc400cc48bc5f175d9531879efeb =
     [ "ERF_PhysBCFunct.H", "ERF__PhysBCFunct_8H.html", [
       [ "BelowGroundGhostSync", "structBelowGroundGhostSync.html", "structBelowGroundGhostSync" ],
       [ "ERFPhysBCFunct_cons", "classERFPhysBCFunct__cons.html", "classERFPhysBCFunct__cons" ],
+      [ "PertExtrapFaces", "structERFPhysBCFunct__cons_1_1PertExtrapFaces.html", "structERFPhysBCFunct__cons_1_1PertExtrapFaces" ],
       [ "ERFPhysBCFunct_u", "classERFPhysBCFunct__u.html", "classERFPhysBCFunct__u" ],
       [ "ERFPhysBCFunct_v", "classERFPhysBCFunct__v.html", "classERFPhysBCFunct__v" ],
       [ "ERFPhysBCFunct_w", "classERFPhysBCFunct__w.html", "classERFPhysBCFunct__w" ],

@@ -19,7 +19,7 @@ var ERF__SAMUtils_8H =
     [ "sam_check_sedimentation_substeps", "ERF__SAMUtils_8H.html#ac9f3fbf33b45d19d827c70af68b5d6cf", null ],
     [ "sam_cloud_ice_terminal_velocity", "ERF__SAMUtils_8H.html#aae2d5e226d3a2e1e8a29cd81232a9fca", null ],
     [ "sam_cloud_liquid_fraction", "ERF__SAMUtils_8H.html#aea441120e2a4dc4c5c34f05042b0246c", null ],
-    [ "sam_compute_coefficient_row", "ERF__SAMUtils_8H.html#a8e3446b31eba495084de9d9982ebd669", null ],
+    [ "sam_compute_coefficient_row", "ERF__SAMUtils_8H.html#a1a0e473dbcccb3998ccc7c1c99e05b93", null ],
     [ "sam_cons_to_primitive", "ERF__SAMUtils_8H.html#acd480ad96ed08bfba623065a293938cb", null ],
     [ "sam_cons_to_primitive_with_base_state", "ERF__SAMUtils_8H.html#a7cc497d20e5199ca9c6cc99cc369ed2e", null ],
     [ "sam_cons_to_primitive_with_thermo", "ERF__SAMUtils_8H.html#aa13de173be476c1665e2a9ffefd5b045", null ],

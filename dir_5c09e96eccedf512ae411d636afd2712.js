@@ -64,9 +64,7 @@ var dir_5c09e96eccedf512ae411d636afd2712 =
     ] ],
     [ "ERF_ReadCustomBinaryIC.H", "ERF__ReadCustomBinaryIC_8H.html", "ERF__ReadCustomBinaryIC_8H" ],
     [ "ERF_Rebalance.cpp", "ERF__Rebalance_8cpp.html", "ERF__Rebalance_8cpp" ],
-    [ "ERF_SatMethods.H", "ERF__SatMethods_8H.html", [
-      [ "SatMethods", "classSatMethods.html", "classSatMethods" ]
-    ] ],
+    [ "ERF_SaturationUtils.H", "ERF__SaturationUtils_8H.html", "ERF__SaturationUtils_8H" ],
     [ "ERF_SolveTridiag.H", "ERF__SolveTridiag_8H.html", "ERF__SolveTridiag_8H" ],
     [ "ERF_StormDiagnostics.H", "ERF__StormDiagnostics_8H.html", "ERF__StormDiagnostics_8H" ],
     [ "ERF_SurfaceDataInterpolation.cpp", "ERF__SurfaceDataInterpolation_8cpp.html", "ERF__SurfaceDataInterpolation_8cpp" ],

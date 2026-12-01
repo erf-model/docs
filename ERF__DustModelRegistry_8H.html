@@ -140,7 +140,7 @@ Macros</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a637b2bcb906e4475b14bb329db438209"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__DustModelRegistry_8H.html#a637b2bcb906e4475b14bb329db438209">DustModelCreator</a> = std::function&lt; std::unique_ptr&lt; <a class="el" href="classDustModel.html">DustModel</a> &gt;()&gt;</td></tr>
-<tr class="memdesc:a637b2bcb906e4475b14bb329db438209"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a model; the model reads its inputs in initialize().  <a href="ERF__DustModelRegistry_8H.html#a637b2bcb906e4475b14bb329db438209">More...</a><br /></td></tr>
+<tr class="memdesc:a637b2bcb906e4475b14bb329db438209"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a model; the model reads its inputs in <a class="el" href="namespacerrtmgp_1_1amrex__backend.html#ab74f739fee003047020dd0b9a074bea8">initialize()</a>.  <a href="ERF__DustModelRegistry_8H.html#a637b2bcb906e4475b14bb329db438209">More...</a><br /></td></tr>
 <tr class="separator:a637b2bcb906e4475b14bb329db438209"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
@@ -252,7 +252,7 @@ Functions</h2></td></tr>
 <div class="line">        });                                                                                   \</div>
 <div class="line">    }</div>
 <div class="ttc" id="aERF__DustModelRegistry_8H_html_ae0123d1b3a08526b6ade673eed92c06e"><div class="ttname"><a href="ERF__DustModelRegistry_8H.html#ae0123d1b3a08526b6ade673eed92c06e">ERF_DUST_MODEL_CONCAT</a></div><div class="ttdeci">#define ERF_DUST_MODEL_CONCAT(a, b)</div><div class="ttdef"><b>Definition:</b> ERF_DustModelRegistry.H:57</div></div>
-<div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:141</div></div>
+<div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:147</div></div>
 </div><!-- fragment -->
 <p>Register model class Class under name: erf.dust.model = name selects it. Class is default-constructed. </p>
 
@@ -271,7 +271,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates a model; the model reads its inputs in initialize(). </p>
+<p>Creates a model; the model reads its inputs in <a class="el" href="namespacerrtmgp_1_1amrex__backend.html#ab74f739fee003047020dd0b9a074bea8">initialize()</a>. </p>
 
 </div>
 </div>
@@ -366,13 +366,13 @@ Here is the caller graph for this function:</div>
 <p>The model the inputs select, or nullptr when erf.dust.enable is not true. </p>
 <p>erf.dust.model names the model; with one model compiled in it may be left out. Aborts when dust is enabled and no model, or no model of that name, is compiled in, listing the names this executable accepts, and when the model fills more dust scalars than the build has (NSCALARS_DUST). </p>
 <div class="fragment"><div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;{</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(<span class="stringliteral">&quot;erf.dust&quot;</span>);</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(<span class="stringliteral">&quot;erf.dust&quot;</span>);</div>
 <div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;    <span class="keywordtype">bool</span> enable = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;enable&quot;</span>, enable);</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;enable&quot;</span>, enable);</div>
 <div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    <span class="keywordflow">if</span> (!enable) { <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
 <div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160; </div>
 <div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>;</div>
-<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;model&quot;</span>, <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>)) {</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;model&quot;</span>, <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>)) {</div>
 <div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;        <span class="keyword">const</span> std::vector&lt;std::string&gt; names = <a class="code" href="ERF__DustModelRegistry_8cpp.html#a1c046591c9dd3d75c170962799a1ff8d">dust_model_names</a>();</div>
 <div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;        <span class="keywordflow">if</span> (names.size() != 1) {</div>
 <div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;erf.dust.enable = true needs erf.dust.model to name one of the dust models compiled in (&quot;</span></div>
@@ -397,7 +397,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aERF__DustModelRegistry_8cpp_html_a1c046591c9dd3d75c170962799a1ff8d"><div class="ttname"><a href="ERF__DustModelRegistry_8cpp.html#a1c046591c9dd3d75c170962799a1ff8d">dust_model_names</a></div><div class="ttdeci">std::vector&lt; std::string &gt; dust_model_names()</div><div class="ttdoc">Names erf.dust.model accepts, sorted; empty when no model is compiled in.</div><div class="ttdef"><b>Definition:</b> ERF_DustModelRegistry.cpp:46</div></div>
 <div class="ttc" id="aERF__DustModelRegistry_8cpp_html_a4ca5c4433c8d9bbee209e5e5f5d97aff"><div class="ttname"><a href="ERF__DustModelRegistry_8cpp.html#a4ca5c4433c8d9bbee209e5e5f5d97aff">make_dust_model</a></div><div class="ttdeci">std::unique_ptr&lt; DustModel &gt; make_dust_model(const std::string &amp;name)</div><div class="ttdoc">The model registered as name, or nullptr when no model has that name.</div><div class="ttdef"><b>Definition:</b> ERF_DustModelRegistry.cpp:54</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_afe652c9255014a6a625e75d2b654aebb"><div class="ttname"><a href="ERF__IndexDefines_8H.html#afe652c9255014a6a625e75d2b654aebb">NSCALARS_DUST</a></div><div class="ttdeci">#define NSCALARS_DUST</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:30</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bomex_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -406,7 +406,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" title="The model the inputs select, or nullptr when erf.dust.enable is not true." alt="" coords="5,49,184,90"/>
 <area shape="rect" href="ERF__DustModelRegistry_8cpp.html#a1c046591c9dd3d75c170962799a1ff8d" title="Names erf.dust.model accepts, sorted; empty when no model is compiled in." alt="" coords="232,5,381,32"/>
 <area shape="rect" href="ERF__DustModelRegistry_8cpp.html#a4ca5c4433c8d9bbee209e5e5f5d97aff" title="The model registered as name, or nullptr when no model has that name." alt="" coords="236,56,377,83"/>
-<area shape="rect" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="287,107,326,133"/>
+<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="287,107,326,133"/>
 </map>
 </div>
 

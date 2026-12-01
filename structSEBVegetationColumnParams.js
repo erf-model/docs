@@ -1,0 +1,10 @@
+var structSEBVegetationColumnParams =
+[
+    [ "hs", "structSEBVegetationColumnParams.html#a66dd9ec2a0b72528c055f04db25a71f8", null ],
+    [ "rgl", "structSEBVegetationColumnParams.html#abcf503ceb6c0492a6751782d8c01d305", null ],
+    [ "rs_max", "structSEBVegetationColumnParams.html#af2d5c4a5c486f019be17db22b7eafe22", null ],
+    [ "rs_min", "structSEBVegetationColumnParams.html#a89a6e11b5c5eeb4ed7bfe44d583dd46d", null ],
+    [ "t_opt", "structSEBVegetationColumnParams.html#a0ce53e5349bf36dd175f5520f8dca3e5", null ],
+    [ "valid", "structSEBVegetationColumnParams.html#a06f8a4e25f62b1b543e04569abc92076", null ],
+    [ "vegetated", "structSEBVegetationColumnParams.html#af71410b6d04159aa684ae6d3d10c6944", null ]
+];

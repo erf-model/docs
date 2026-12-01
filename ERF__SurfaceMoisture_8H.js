@@ -6,6 +6,7 @@ var ERF__SurfaceMoisture_8H =
       [ "CanopyResistanceWithoutVPD", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c", null ],
       [ "SoilResistance", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708", null ],
       [ "GroundRelativeHumidity", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1", null ],
+      [ "VapourDeficitParameter", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa837ac74454065fcf9b20b4b292f4563f", null ],
       [ "NumComponents", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
     ] ],
     [ "aerodynamic_resistance", "ERF__SurfaceMoisture_8H.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],

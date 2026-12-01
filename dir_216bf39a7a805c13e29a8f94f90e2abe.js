@@ -37,6 +37,8 @@ var dir_216bf39a7a805c13e29a8f94f90e2abe =
     [ "ERF_SEBSurfaceMaps.H", "ERF__SEBSurfaceMaps_8H.html", "ERF__SEBSurfaceMaps_8H" ],
     [ "ERF_SEBTurbulentFlux.cpp", "ERF__SEBTurbulentFlux_8cpp.html", "ERF__SEBTurbulentFlux_8cpp" ],
     [ "ERF_SEBTurbulentFlux.H", "ERF__SEBTurbulentFlux_8H.html", "ERF__SEBTurbulentFlux_8H" ],
+    [ "ERF_SEBTypeMaps.cpp", "ERF__SEBTypeMaps_8cpp.html", "ERF__SEBTypeMaps_8cpp" ],
+    [ "ERF_SEBTypeMaps.H", "ERF__SEBTypeMaps_8H.html", "ERF__SEBTypeMaps_8H" ],
     [ "ERF_SimplifiedSEB.H", "ERF__SimplifiedSEB_8H.html", "ERF__SimplifiedSEB_8H" ],
     [ "ERF_TwoStreamCanopyForcing.H", "ERF__TwoStreamCanopyForcing_8H.html", "ERF__TwoStreamCanopyForcing_8H" ],
     [ "ERF_TwoStreamColumn.H", "ERF__TwoStreamColumn_8H.html", "ERF__TwoStreamColumn_8H" ],

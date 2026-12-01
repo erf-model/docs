@@ -206,8 +206,15 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 <li>sand0
 : <a class="el" href="classSLM.html#a0376268f05ce97a0123fb4d78eceef09">SLM</a>
 </li>
+<li>sat_method
+: <a class="el" href="structerf__wall__thermodynamics_1_1FaceWall.html#adf610f747b0268129b09c2bc0db2f2df">erf_wall_thermodynamics::FaceWall</a>
+, <a class="el" href="structSAMPrecipConfig.html#ac15d90a6266d182a8153995ac2214e66">SAMPrecipConfig</a>
+</li>
 <li>satmax
 : <a class="el" href="classWDM6.html#af5910a3b2513958e8c20285e6e06fa81">WDM6</a>
+</li>
+<li>saturation_method
+: <a class="el" href="structSolverChoice.html#ac31ab037881eda3ff4d7eeb8dd90eb80">SolverChoice</a>
 </li>
 <li>sba
 : <a class="el" href="structERF_1_1CFFluxHistory.html#a72b639ddeb8ff5792984773a8e86f57e">ERF::CFFluxHistory</a>
@@ -339,6 +346,10 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 <li>scale
 : <a class="el" href="structForceRestorePrecipInput.html#a440638b08ad4307e96ab0584ec24e899">ForceRestorePrecipInput</a>
 </li>
+<li>scale_by_complement
+: <a class="el" href="structrrtmgp_1_1amrex__port_1_1MinorSpecies.html#a5af2bedfdcce8318a32b92d0ffcae571">rrtmgp::amrex_port::MinorSpecies&lt; RealT &gt;</a>
+, <a class="el" href="structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#abc022c801fbbd478803278014f7feb39">rrtmgp::amrex_port::RadTables&lt; RealT &gt;::Minor</a>
+</li>
 <li>scale_raw_vertical_flux
 : <a class="el" href="structNativeScalarDiffusionPolicy.html#a04c65080bda9315aab6ad0f77eaf9e20">NativeScalarDiffusionPolicy</a>
 </li>
@@ -469,6 +480,9 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 <li>seb_soil_type
 : <a class="el" href="structRadChoice.html#aaff932f713d4d3de436c63d18f8b7367">RadChoice</a>
 </li>
+<li>seb_soil_type_from_file
+: <a class="el" href="structRadChoice.html#ae3ef2ee8533d165310298cfc8c527062">RadChoice</a>
+</li>
 <li>seb_surface_heat_capacity
 : <a class="el" href="structRadChoice.html#afaedbd1b01f4cfc036a567d29a2b339b">RadChoice</a>
 </li>
@@ -495,6 +509,9 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 </li>
 <li>seb_vegetation_type
 : <a class="el" href="structRadChoice.html#a24a6d2ed329f31170b140654c56e5034">RadChoice</a>
+</li>
+<li>seb_vegetation_type_from_file
+: <a class="el" href="structRadChoice.html#abbe5347a2fb03ee1f8d785cd239d807a">RadChoice</a>
 </li>
 <li>secondary_ghost_probe
 : <a class="el" href="structerf__sbm_1_1SBMAMRStageParent.html#a6e749a938503004c11cb8c43439a11ab">erf_sbm::SBMAMRStageParent</a>
@@ -526,37 +543,48 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 : <a class="el" href="classSurfaceLayer.html#a6c223cd6bd3bd4cdcb95f6cedd68870f">SurfaceLayer</a>
 </li>
 <li>sfc_alb_dif
-: <a class="el" href="classRadiation.html#a5df21a8722c7d0462d764033af49072e">Radiation</a>
+: <a class="el" href="classRadiation.html#a4fd709cccbafc4197f1594ce204adc34">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1SWOutputs.html#ada17d1614b1970b3ccea99c5713fda82">rrtmgp::SWOutputs</a>
 </li>
 <li>sfc_alb_dif_nir
-: <a class="el" href="classRadiation.html#a6150e19943df330d8c21f5c388c05d8f">Radiation</a>
+: <a class="el" href="classRadiation.html#ae3540dc5d3b6a0a44969ba9610768c5f">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1Columns.html#af014d962efeac49baf6fc36f8811f039">rrtmgp::Columns</a>
 </li>
 <li>sfc_alb_dif_vis
-: <a class="el" href="classRadiation.html#a52588211239b06fe658d5b854c0af424">Radiation</a>
+: <a class="el" href="classRadiation.html#adca16194db143670cee55842e5db5c82">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1Columns.html#a73ebc6a143968d18dd2ce4569d9c7271">rrtmgp::Columns</a>
 </li>
 <li>sfc_alb_dir
-: <a class="el" href="classRadiation.html#acb6987db00890147ea5ac46174e17ea4">Radiation</a>
+: <a class="el" href="classRadiation.html#a284ba5a037a587eef85eca117b7a891b">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1SWOutputs.html#af132770e65b7e3bb9ae4e0e0c6956ee8">rrtmgp::SWOutputs</a>
 </li>
 <li>sfc_alb_dir_nir
-: <a class="el" href="classRadiation.html#ac20564e8671a1a9a0271d163bcdd7543">Radiation</a>
+: <a class="el" href="classRadiation.html#ac213de7f376f9787037b4525d4a07312">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1Columns.html#ac5c8173ec37332d51b8d407b675c52b2">rrtmgp::Columns</a>
 </li>
 <li>sfc_alb_dir_vis
-: <a class="el" href="classRadiation.html#adc9681cf2dd39851d78903b1770b7b57">Radiation</a>
+: <a class="el" href="classRadiation.html#ad169df23155a70ebb6a4fa35f49659d5">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1Columns.html#aea0f7394b99a5474c8784a60b5747eb0">rrtmgp::Columns</a>
 </li>
 <li>sfc_emis
-: <a class="el" href="classRadiation.html#ad15cb10e87873c6c70e28780971ae118">Radiation</a>
+: <a class="el" href="classRadiation.html#a0d35313909c6a48859b8a2f82e2e50ca">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1Columns.html#a547278866b8b1482cf89073e69093334">rrtmgp::Columns</a>
 </li>
 <li>sfc_flux_dif_nir
-: <a class="el" href="classRadiation.html#abfded8ea737c1d15eec0ad0742db7785">Radiation</a>
+: <a class="el" href="classRadiation.html#aa79e5a8fa63044178f2c7919dab0e985">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1SWOutputs.html#a7f9557d820e97a8dc8e2f14859f79ed9">rrtmgp::SWOutputs</a>
 </li>
 <li>sfc_flux_dif_vis
-: <a class="el" href="classRadiation.html#a40a11a72581bc51941bf4ba12db5affc">Radiation</a>
+: <a class="el" href="classRadiation.html#ac50b5ce9d963dab47dbc3a852b055b14">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1SWOutputs.html#a495f936143316b1ad4d2e2b5e3c5559c">rrtmgp::SWOutputs</a>
 </li>
 <li>sfc_flux_dir_nir
-: <a class="el" href="classRadiation.html#a5390abdc452cd3af2829e8040bfe2553">Radiation</a>
+: <a class="el" href="classRadiation.html#a0e7ea3d7d5014ec2c5abaf35d1fc15b3">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1SWOutputs.html#a4ecb8ef7faafdefb7167680533662558">rrtmgp::SWOutputs</a>
 </li>
 <li>sfc_flux_dir_vis
-: <a class="el" href="classRadiation.html#ae22af050e7bd8377b0985e3034a0c0d4">Radiation</a>
+: <a class="el" href="classRadiation.html#affb1ae6f9a1ab0bebf3b60eb81592666">Radiation</a>
+, <a class="el" href="structrrtmgp_1_1SWOutputs.html#a45f1f8141fc54514b0a64e338b3d8f19">rrtmgp::SWOutputs</a>
 </li>
 <li>sfc_qflux
 : <a class="el" href="classSurfaceLayer.html#a295989b7f0f979c5f74856e7f0cd82ee">SurfaceLayer</a>
@@ -776,6 +804,7 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 </li>
 <li>smc_max
 : <a class="el" href="structNoahMPSoilParams.html#aee90c86ba73819408b08fd6d9fa781e5">NoahMPSoilParams</a>
+, <a class="el" href="structSEBSoilColumnParams.html#a04201b1fae3d55af1b6a7c2389132d5d">SEBSoilColumnParams</a>
 </li>
 <li>smc_ref
 : <a class="el" href="structNoahMPSoilParams.html#a009874c969447f4cf8424293a07778a2">NoahMPSoilParams</a>
@@ -818,6 +847,9 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 </li>
 <li>soil
 : <a class="el" href="structDustStep.html#a92e6ca481578de8d3e669c3a8d72af1c">DustStep</a>
+, <a class="el" href="structSEBTypeCounts.html#a29082d939fca42017aa7008dfae5640f">SEBTypeCounts</a>
+, <a class="el" href="structSEBTypeMaps.html#af8495ba68dcc12247c16ee1c459b5a5b">SEBTypeMaps</a>
+, <a class="el" href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">SEBTypeTables</a>
 </li>
 <li>soil_dataset
 : <a class="el" href="classSLM.html#af9ccd51579b05d7cff799ae530d68261">SLM</a>
@@ -845,6 +877,9 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 </li>
 <li>solar_dynamic
 : <a class="el" href="structTwoStreamParams.html#adf9a6374a86372d18f71794ea1fc774a">TwoStreamParams</a>
+</li>
+<li>solar_src
+: <a class="el" href="structrrtmgp_1_1amrex__port_1_1RadTables.html#a79b317082a24242389534727f872f6fb">rrtmgp::amrex_port::RadTables&lt; RealT &gt;</a>
 </li>
 <li>solverChoice
 : <a class="el" href="classERF.html#a32dd48049e8acbe95decdd4b01b782c4">ERF</a>
@@ -1018,6 +1053,7 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 </li>
 <li>state
 : <a class="el" href="structerf__auxiliary_1_1AuxiliaryInertTracer_1_1LevelStorage.html#aca813330d79d70b4c4e6f7bff84bb81b">erf_auxiliary::AuxiliaryInertTracer::LevelStorage</a>
+, <a class="el" href="classrrtmgp_1_1amrex__port_1_1Random.html#a34a931863cf83a9159c34f12d7bb152a">rrtmgp::amrex_port::Random</a>
 </li>
 <li>state_anchor
 : <a class="el" href="structerf__auxiliary_1_1AuxiliaryStageContext.html#ad0a65a5cc73524df4bbe6a41ab367fe5">erf_auxiliary::AuxiliaryStageContext</a>
@@ -1257,34 +1293,34 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 : <a class="el" href="classSLM.html#a314941eda4a3322b9916e0549689e5fa">SLM</a>
 </li>
 <li>sw_bnd_flux_dif
-: <a class="el" href="classRadiation.html#a5c0a4f8d4462347230b31ff37eed16cb">Radiation</a>
+: <a class="el" href="classRadiation.html#a540c4c050775a93d0e2838c2e42d09d4">Radiation</a>
 </li>
 <li>sw_bnd_flux_dir
-: <a class="el" href="classRadiation.html#a060079c8031efb5daed6cdcba4b34878">Radiation</a>
+: <a class="el" href="classRadiation.html#a821da62143a02e48b719e2f761402c5f">Radiation</a>
 </li>
 <li>sw_bnd_flux_dn
-: <a class="el" href="classRadiation.html#a005b0ae6d7456cdf5a6a022c6b6c1e08">Radiation</a>
+: <a class="el" href="classRadiation.html#a6eb857a0b8e8b022fe3c9b81cb79a9e6">Radiation</a>
 </li>
 <li>sw_bnd_flux_up
-: <a class="el" href="classRadiation.html#a32417d0b62ad61e4ededb5eeb3c3f4e0">Radiation</a>
+: <a class="el" href="classRadiation.html#aa976e94e27d98b1000dacdcc5dc4c923">Radiation</a>
 </li>
 <li>sw_clnclrsky_flux_dn
-: <a class="el" href="classRadiation.html#afadb0b6d5d8a110bb27d0e8cf315d14f">Radiation</a>
+: <a class="el" href="classRadiation.html#a65053d520039bc6c0d550525d35706ab">Radiation</a>
 </li>
 <li>sw_clnclrsky_flux_dn_dir
-: <a class="el" href="classRadiation.html#a3eb9bfe5e98a3c1c433d98caa681cd0b">Radiation</a>
+: <a class="el" href="classRadiation.html#a062b9ccd717a407a5ccc15e6af8f13ac">Radiation</a>
 </li>
 <li>sw_clnclrsky_flux_up
-: <a class="el" href="classRadiation.html#a5594e359d34fdea8fe7c6aa8a655c9fd">Radiation</a>
+: <a class="el" href="classRadiation.html#a1e4a9ce9377c5dbfbf9bb6eb822e7abc">Radiation</a>
 </li>
 <li>sw_clnsky_flux_dn
-: <a class="el" href="classRadiation.html#a0986fdb1ed803add892ae1fe6af5f029">Radiation</a>
+: <a class="el" href="classRadiation.html#ac08e4404fe09fc3e938267d829aff72c">Radiation</a>
 </li>
 <li>sw_clnsky_flux_dn_dir
-: <a class="el" href="classRadiation.html#a85660baa46a0ead3c1efefd03ed0db7e">Radiation</a>
+: <a class="el" href="classRadiation.html#ae757fa93adfd0758e779106e1f04b25d">Radiation</a>
 </li>
 <li>sw_clnsky_flux_up
-: <a class="el" href="classRadiation.html#ad6e5c2908b340c80b67ddeff0e9f9350">Radiation</a>
+: <a class="el" href="classRadiation.html#a1de9c25ee320e3b0e3e3681cdee2e621">Radiation</a>
 </li>
 <li>sw_cloud_g
 : <a class="el" href="structRadChoice.html#ad47e086452e363dd9d315720e39ae815">RadChoice</a>
@@ -1295,16 +1331,16 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 , <a class="el" href="structTwoStreamParams.html#a1d46f89bb25afb2a8a0d22d0c7c882cf">TwoStreamParams</a>
 </li>
 <li>sw_clrsky_flux_dn
-: <a class="el" href="classRadiation.html#a76be019269475cc2240f653e9b8120f2">Radiation</a>
+: <a class="el" href="classRadiation.html#a5483d6b34182cc30b0763c4c6816e27e">Radiation</a>
 </li>
 <li>sw_clrsky_flux_dn_dir
-: <a class="el" href="classRadiation.html#ab9fd0b0aa064d74182e162a7fe894e05">Radiation</a>
+: <a class="el" href="classRadiation.html#a5350de3691d034421627ecd0ab801d55">Radiation</a>
 </li>
 <li>sw_clrsky_flux_up
-: <a class="el" href="classRadiation.html#a484bac17fa0f529dfb149072715e8d9a">Radiation</a>
+: <a class="el" href="classRadiation.html#aad3253f587b0984e00cf3d33428c83ed">Radiation</a>
 </li>
 <li>sw_clrsky_heating
-: <a class="el" href="classRadiation.html#adda367abee956d44920708b30c26e31a">Radiation</a>
+: <a class="el" href="classRadiation.html#a086a590c8b47dfc36d218205da32bd61">Radiation</a>
 </li>
 <li>sw_diffuse
 : <a class="el" href="structIBSEBParams.html#adb75c680a0ce666a7ef10b1f3e0e302e">IBSEBParams</a>
@@ -1320,16 +1356,16 @@ $(document).ready(function(){initNavTree('functions_vars_s.html',''); initResiza
 , <a class="el" href="structTwoStreamParams.html#a54c424618fc34bd5eff90d9f94ba1e08">TwoStreamParams</a>
 </li>
 <li>sw_flux_dn
-: <a class="el" href="classRadiation.html#a9b5af7dbdca5cdfc11c280c0cda52917">Radiation</a>
+: <a class="el" href="classRadiation.html#a780bfce31b369d84820012c69f39120f">Radiation</a>
 </li>
 <li>sw_flux_dn_dir
-: <a class="el" href="classRadiation.html#a6c08c3d5466272dde15a6a9ca845a84c">Radiation</a>
+: <a class="el" href="classRadiation.html#aacbeb0c9c6da0451222f43aa718318fe">Radiation</a>
 </li>
 <li>sw_flux_up
-: <a class="el" href="classRadiation.html#a589d55a479d7d9db5490c496deb886ce">Radiation</a>
+: <a class="el" href="classRadiation.html#a3e935b770358a2332be565ce43768140">Radiation</a>
 </li>
 <li>sw_heating
-: <a class="el" href="classRadiation.html#a26973f5d302ce2bc4cab77de8ea14bda">Radiation</a>
+: <a class="el" href="classRadiation.html#add3be0390774eb9a3966287bd257a0d2">Radiation</a>
 </li>
 <li>sw_kabs_dry
 : <a class="el" href="structRadChoice.html#a9a16a95db8bef368fa0ed69e193adaea">RadChoice</a>

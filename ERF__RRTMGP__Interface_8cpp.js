@@ -15,7 +15,7 @@ var ERF__RRTMGP__Interface_8cpp =
     [ "rrtmgp_finalize", "ERF__RRTMGP__Interface_8cpp.html#a009ddf7de8b3d47a8732243e945e431c", null ],
     [ "rrtmgp_initialize", "ERF__RRTMGP__Interface_8cpp.html#a71b108ea480a6f323cedec4c27ab4944", null ],
     [ "rrtmgp_lw", "ERF__RRTMGP__Interface_8cpp.html#aa56c9f2cd795f809ec423ae88e0e2cc1", null ],
-    [ "rrtmgp_main", "ERF__RRTMGP__Interface_8cpp.html#a4b776a73ec477528f729fe91c5ab159c", null ],
+    [ "rrtmgp_resize_pool", "ERF__RRTMGP__Interface_8cpp.html#a4a1c548e48caefc03cf332988e0acdc0", null ],
     [ "rrtmgp_sw", "ERF__RRTMGP__Interface_8cpp.html#a83b2e0892e5b475f2f464b4285edfe47", null ],
     [ "cloud_optics_lw_k", "ERF__RRTMGP__Interface_8cpp.html#abdc3f481e2737031e19284d105197d74", null ],
     [ "cloud_optics_sw_k", "ERF__RRTMGP__Interface_8cpp.html#aa5ad83af0786838007f2c35361146f8e", null ],

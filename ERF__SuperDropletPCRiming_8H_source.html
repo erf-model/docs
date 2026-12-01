@@ -98,7 +98,7 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCRiming_8H_source.ht
 <div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160; </div>
 <div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__NumericalConstants_8H.html">ERF_NumericalConstants.H</a>&quot;</span></div>
 <div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__MicrophysicsConstants_8H.html">ERF_MicrophysicsConstants.H</a>&quot;</span></div>
-<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__MicrophysicsUtils_8H.html">ERF_MicrophysicsUtils.H</a>&quot;</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__SaturationUtils_8H.html">ERF_SaturationUtils.H</a>&quot;</span></div>
 <div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__SuperDropletPCMassChange_8H.html">ERF_SuperDropletPCMassChange.H</a>&quot;</span></div>
 <div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160; </div>
 <div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#ifdef ERF_USE_PARTICLES</span></div>
@@ -195,87 +195,90 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCRiming_8H_source.ht
 <div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;                                        <span class="keyword">const</span> ParticleReal a_P, <span class="comment">/*!&lt; pressure */</span></div>
 <div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;                                        <span class="keyword">const</span> ParticleReal a_qv, <span class="comment">/*!&lt; vapor fraction */</span></div>
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;                                        <span class="keyword">const</span> ParticleReal a_D, <span class="comment">/*!&lt; diffusivity coeff */</span></div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;                                        <span class="keyword">const</span> SDMassChangeUtils_SV::dMdt&lt;ParticleReal&gt;&amp; a_dmdt <span class="comment">/*!&lt; mass change utilities */</span>)</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    {</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        <span class="comment">// erf_qsati takes pressure in mbar and erf_esati returns mbar; a_P arrives in Pa</span></div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;        Real qsat_r = Real(<a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>); <a class="code" href="ERF__MicrophysicsUtils_8H.html#ac39ef2a869ef543f708d5ed7da4754d3">erf_qsati</a>(a_T, a_P/Real(100.0), qsat_r);</div>
-<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;        ParticleReal qsat = ParticleReal(qsat_r);</div>
-<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        <span class="keyword">auto</span> sup_sat  = a_qv/qsat - ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>);</div>
-<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;        <span class="keyword">auto</span> drho  = sup_sat / (a_D * a_dmdt.Fk_plus_Fd(a_T, ParticleReal(<a class="code" href="ERF__MicrophysicsUtils_8H.html#a4ea516e89f4e87b4ffc305504e8f0bf1">erf_esati</a>(a_T)*Real(100.0)), a_D));</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;        <span class="keyword">auto</span> dT = (a_dmdt.L * a_D / a_dmdt.K) * drho;</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;        <span class="keywordflow">return</span> a_T + dT;</div>
-<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    }</div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;<span class="comment"></span> </div>
-<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;<span class="comment">    /*! \brief Rime density parameterization from Heymsfield and Pflaum (1985)</span></div>
-<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;<span class="comment">     *</span></div>
-<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;<span class="comment">     *  Computes the density of rime accreted onto ice particles based on the</span></div>
-<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;<span class="comment">     *  dimensionless impact parameter Y = -r[um] * v_impact / T_surf[degC].</span></div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;<span class="comment">     *</span></div>
-<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;<span class="comment">     *  Reference: Heymsfield, A. J., and J. C. Pflaum, 1985: A quantitative</span></div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;<span class="comment">     *  assessment of the accuracy of techniques for calculating graupel growth.</span></div>
-<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;<span class="comment">     *  J. Atmos. Sci., 42, 2264-2274.</span></div>
-<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;<span class="comment">     *</span></div>
-<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;<span class="comment">     *  Two regimes based on surface temperature and Y parameter:</span></div>
-<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;<span class="comment">     *  - Low-density (T_surf &lt;= -5 degC or Y &lt; 1.6): rho = 0.30*Y^0.44  [Eq. 8]</span></div>
-<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;<span class="comment">     *  - High-density (otherwise): rho = exp(-0.03115 - 1.703*Y + 0.9116*Y^2 - 0.1224*Y^3) [Eq. 9]</span></div>
-<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;<span class="comment">     *</span></div>
-<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;<span class="comment">     *  Output bounded to 0.1 &lt;= rho_rime &lt;= 0.91 g/cm^3 (100-910 kg/m^3)</span></div>
-<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;<span class="comment">     */</span></div>
-<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    <span class="keyword">auto</span> rimeDensity_HeymsfieldPflaum1985 ( <span class="keyword">const</span> ParticleReal a_radius,      <span class="comment">/*!&lt; droplet radius [m] */</span></div>
-<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_a,           <span class="comment">/*!&lt; ice particle equatorial radius [m] */</span></div>
-<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_c,           <span class="comment">/*!&lt; ice particle polar radius [m] */</span></div>
-<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_vz_w,        <span class="comment">/*!&lt; vertical velocity of water droplet [m/s] */</span></div>
-<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_vz_i,        <span class="comment">/*!&lt; vertical velocity of ice particle [m/s] */</span></div>
-<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_rho_w,       <span class="comment">/*!&lt; water density [kg/m^3] */</span></div>
-<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_D,           <span class="comment">/*!&lt; diffusivity coefficient [m^2/s] */</span></div>
-<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;                                           <span class="keyword">const</span> SDMassChangeUtils_SV::dMdt&lt;ParticleReal&gt;&amp; a_dmdt, <span class="comment">/*!&lt; mass change utilities */</span></div>
-<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_T,           <span class="comment">/*!&lt; temperature [K] */</span></div>
-<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_rhom,        <span class="comment">/*!&lt; moist air density [kg/m^3] */</span></div>
-<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_P,           <span class="comment">/*!&lt; pressure [Pa] */</span></div>
-<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_qv           <span class="comment">/*!&lt; water vapor mixing ratio [kg/kg] */</span>)</div>
-<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;    {</div>
-<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;        <span class="keyword">auto</span> r_um = a_radius * ParticleReal(1.0e6);</div>
-<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;        <span class="keyword">auto</span> <a class="code" href="namespaceMORRInd.html#a5203b29054dbc5558f9dcd22c37793a3ae158f4ca57d44065b6af0bcc671f3807">mu</a> = viscCoeff(a_T);</div>
-<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160; </div>
-<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;        <span class="keyword">auto</span> maxD = ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>) * std::max(a_a,a_c);</div>
-<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;        <span class="keyword">auto</span> Re = a_rhom * maxD * std::abs(a_vz_i) / <a class="code" href="namespaceMORRInd.html#a5203b29054dbc5558f9dcd22c37793a3ae158f4ca57d44065b6af0bcc671f3807">mu</a>;</div>
-<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;        <span class="keyword">auto</span> eqr_i = std::cbrt(a_a*a_a*a_c);</div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;        <span class="keyword">auto</span> St = ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>)*std::abs(a_vz_i)*a_radius*a_radius*a_rho_w/(ParticleReal(9.0)*<a class="code" href="namespaceMORRInd.html#a5203b29054dbc5558f9dcd22c37793a3ae158f4ca57d44065b6af0bcc671f3807">mu</a>*eqr_i);</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160; </div>
-<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;        <span class="keyword">auto</span> v_impact_ratio = impactVelocity_RasmussenHeymsfield1985(Re,St);</div>
-<div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;        <span class="keyword">auto</span> v_impact = std::abs(a_vz_i - a_vz_w) * v_impact_ratio;</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;                                        <span class="keyword">const</span> SDMassChangeUtils_SV::dMdt&lt;ParticleReal&gt;&amp; a_dmdt, <span class="comment">/*!&lt; mass change utilities */</span></div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;                                        <span class="keyword">const</span> SatMethod a_sat_method = SatMethod::Flatau <span class="comment">/*!&lt; saturation correlation */</span>)</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    {</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;        <span class="comment">// erf_qsati takes pressure in mbar and erf_esati returns mbar; a_P arrives in Pa</span></div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;        <span class="keyword">const</span> Real esi = <a class="code" href="ERF__SaturationUtils_8H.html#aedfc5e82df93ff1e96d16df5ca490e22">erf_esati</a>(a_T, a_sat_method);</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        Real qsat_r = <a class="code" href="ERF__SaturationUtils_8H.html#a6d191b122d8b5541ef4b8515ce55d570">erf_qsat_from_esat</a>(esi, a_P/Real(100.0));</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;        ParticleReal qsat = ParticleReal(qsat_r);</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;        <span class="keyword">auto</span> sup_sat  = a_qv/qsat - ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>);</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;        <span class="keyword">auto</span> drho  = sup_sat / (a_D * a_dmdt.Fk_plus_Fd(a_T, ParticleReal(esi*Real(100.0)), a_D));</div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;        <span class="keyword">auto</span> dT = (a_dmdt.L * a_D / a_dmdt.K) * drho;</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;        <span class="keywordflow">return</span> a_T + dT;</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    }</div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;<span class="comment"></span> </div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;<span class="comment">    /*! \brief Rime density parameterization from Heymsfield and Pflaum (1985)</span></div>
+<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;<span class="comment">     *</span></div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;<span class="comment">     *  Computes the density of rime accreted onto ice particles based on the</span></div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;<span class="comment">     *  dimensionless impact parameter Y = -r[um] * v_impact / T_surf[degC].</span></div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;<span class="comment">     *</span></div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;<span class="comment">     *  Reference: Heymsfield, A. J., and J. C. Pflaum, 1985: A quantitative</span></div>
+<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;<span class="comment">     *  assessment of the accuracy of techniques for calculating graupel growth.</span></div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;<span class="comment">     *  J. Atmos. Sci., 42, 2264-2274.</span></div>
+<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;<span class="comment">     *</span></div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;<span class="comment">     *  Two regimes based on surface temperature and Y parameter:</span></div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;<span class="comment">     *  - Low-density (T_surf &lt;= -5 degC or Y &lt; 1.6): rho = 0.30*Y^0.44  [Eq. 8]</span></div>
+<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;<span class="comment">     *  - High-density (otherwise): rho = exp(-0.03115 - 1.703*Y + 0.9116*Y^2 - 0.1224*Y^3) [Eq. 9]</span></div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;<span class="comment">     *</span></div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;<span class="comment">     *  Output bounded to 0.1 &lt;= rho_rime &lt;= 0.91 g/cm^3 (100-910 kg/m^3)</span></div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;<span class="comment">     */</span></div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;    <span class="keyword">auto</span> rimeDensity_HeymsfieldPflaum1985 ( <span class="keyword">const</span> ParticleReal a_radius,      <span class="comment">/*!&lt; droplet radius [m] */</span></div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_a,           <span class="comment">/*!&lt; ice particle equatorial radius [m] */</span></div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_c,           <span class="comment">/*!&lt; ice particle polar radius [m] */</span></div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_vz_w,        <span class="comment">/*!&lt; vertical velocity of water droplet [m/s] */</span></div>
+<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_vz_i,        <span class="comment">/*!&lt; vertical velocity of ice particle [m/s] */</span></div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_rho_w,       <span class="comment">/*!&lt; water density [kg/m^3] */</span></div>
+<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_D,           <span class="comment">/*!&lt; diffusivity coefficient [m^2/s] */</span></div>
+<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;                                           <span class="keyword">const</span> SDMassChangeUtils_SV::dMdt&lt;ParticleReal&gt;&amp; a_dmdt, <span class="comment">/*!&lt; mass change utilities */</span></div>
+<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_T,           <span class="comment">/*!&lt; temperature [K] */</span></div>
+<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_rhom,        <span class="comment">/*!&lt; moist air density [kg/m^3] */</span></div>
+<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_P,           <span class="comment">/*!&lt; pressure [Pa] */</span></div>
+<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;                                           <span class="keyword">const</span> ParticleReal a_qv,          <span class="comment">/*!&lt; water vapor mixing ratio [kg/kg] */</span></div>
+<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;                                           <span class="keyword">const</span> SatMethod a_sat_method = SatMethod::Flatau <span class="comment">/*!&lt; saturation correlation */</span>)</div>
+<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;    {</div>
+<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;        <span class="keyword">auto</span> r_um = a_radius * ParticleReal(1.0e6);</div>
+<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;        <span class="keyword">auto</span> <a class="code" href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4cae158f4ca57d44065b6af0bcc671f3807">mu</a> = viscCoeff(a_T);</div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160; </div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;        <span class="keyword">auto</span> maxD = ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>) * std::max(a_a,a_c);</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;        <span class="keyword">auto</span> Re = a_rhom * maxD * std::abs(a_vz_i) / <a class="code" href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4cae158f4ca57d44065b6af0bcc671f3807">mu</a>;</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;        <span class="keyword">auto</span> eqr_i = std::cbrt(a_a*a_a*a_c);</div>
+<div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;        <span class="keyword">auto</span> St = ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>)*std::abs(a_vz_i)*a_radius*a_radius*a_rho_w/(ParticleReal(9.0)*<a class="code" href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4cae158f4ca57d44065b6af0bcc671f3807">mu</a>*eqr_i);</div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160; </div>
-<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;        <span class="keyword">auto</span> T_surf = std::min(ParticleReal(-0.01), iceSurfaceTemperature(a_T,a_P,a_qv,a_D,a_dmdt) - ParticleReal(<a class="code" href="ERF__MicrophysicsConstants_8H.html#a764526b482e006cd52004d3f53467b57">tmelt</a>));</div>
-<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;        <span class="keyword">auto</span> var_Y = -r_um * v_impact/T_surf;</div>
+<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;        <span class="keyword">auto</span> v_impact_ratio = impactVelocity_RasmussenHeymsfield1985(Re,St);</div>
+<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;        <span class="keyword">auto</span> v_impact = std::abs(a_vz_i - a_vz_w) * v_impact_ratio;</div>
 <div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160; </div>
-<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;        ParticleReal rho_rime = ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>);</div>
-<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        <span class="keywordflow">if</span> ((T_surf &lt;= ParticleReal(-5.0)) || (var_Y &lt; ParticleReal(1.6))) {</div>
-<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;            rho_rime = ParticleReal(0.30) * std::pow(var_Y, ParticleReal(0.44));</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;            var_Y = std::min(var_Y,ParticleReal(3.5));</div>
-<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;            rho_rime = std::exp(ParticleReal(-0.03115) - ParticleReal(1.7030)*var_Y + ParticleReal(0.9116)*var_Y*var_Y - ParticleReal(0.1224)*var_Y*var_Y*var_Y);</div>
-<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;        }</div>
-<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;        rho_rime = std::min(ParticleReal(0.91),std::max(rho_rime,ParticleReal(0.1))) * ParticleReal(1000.0);</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;        <span class="keywordflow">return</span> rho_rime;</div>
-<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;    }</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160; </div>
-<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;} <span class="comment">// namespace SDRiming</span></div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160; </div>
-<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;        <span class="keyword">auto</span> T_surf = std::min(ParticleReal(-0.01), iceSurfaceTemperature(a_T,a_P,a_qv,a_D,a_dmdt,a_sat_method) - ParticleReal(<a class="code" href="ERF__MicrophysicsConstants_8H.html#a764526b482e006cd52004d3f53467b57">tmelt</a>));</div>
+<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        <span class="keyword">auto</span> var_Y = -r_um * v_impact/T_surf;</div>
+<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160; </div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;        ParticleReal rho_rime = ParticleReal(<a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>);</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        <span class="keywordflow">if</span> ((T_surf &lt;= ParticleReal(-5.0)) || (var_Y &lt; ParticleReal(1.6))) {</div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;            rho_rime = ParticleReal(0.30) * std::pow(var_Y, ParticleReal(0.44));</div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;            var_Y = std::min(var_Y,ParticleReal(3.5));</div>
+<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;            rho_rime = std::exp(ParticleReal(-0.03115) - ParticleReal(1.7030)*var_Y + ParticleReal(0.9116)*var_Y*var_Y - ParticleReal(0.1224)*var_Y*var_Y*var_Y);</div>
+<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;        }</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        rho_rime = std::min(ParticleReal(0.91),std::max(rho_rime,ParticleReal(0.1))) * ParticleReal(1000.0);</div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;        <span class="keywordflow">return</span> rho_rime;</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    }</div>
+<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160; </div>
+<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;} <span class="comment">// namespace SDRiming</span></div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160; </div>
+<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aERF__MicrophysicsConstants_8H_html"><div class="ttname"><a href="ERF__MicrophysicsConstants_8H.html">ERF_MicrophysicsConstants.H</a></div><div class="ttdoc">Physical constants and tuning parameters used only by the moisture and cloud-physics code.</div></div>
-<div class="ttc" id="aERF__MicrophysicsConstants_8H_html_a764526b482e006cd52004d3f53467b57"><div class="ttname"><a href="ERF__MicrophysicsConstants_8H.html#a764526b482e006cd52004d3f53467b57">tmelt</a></div><div class="ttdeci">constexpr amrex::Real tmelt</div><div class="ttdef"><b>Definition:</b> ERF_MicrophysicsConstants.H:122</div></div>
-<div class="ttc" id="aERF__MicrophysicsUtils_8H_html"><div class="ttname"><a href="ERF__MicrophysicsUtils_8H.html">ERF_MicrophysicsUtils.H</a></div></div>
-<div class="ttc" id="aERF__MicrophysicsUtils_8H_html_a4ea516e89f4e87b4ffc305504e8f0bf1"><div class="ttname"><a href="ERF__MicrophysicsUtils_8H.html#a4ea516e89f4e87b4ffc305504e8f0bf1">erf_esati</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real erf_esati(amrex::Real t)</div><div class="ttdef"><b>Definition:</b> ERF_MicrophysicsUtils.H:68</div></div>
-<div class="ttc" id="aERF__MicrophysicsUtils_8H_html_ac39ef2a869ef543f708d5ed7da4754d3"><div class="ttname"><a href="ERF__MicrophysicsUtils_8H.html#ac39ef2a869ef543f708d5ed7da4754d3">erf_qsati</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void erf_qsati(amrex::Real t, amrex::Real p, amrex::Real &amp;qsati)</div><div class="ttdef"><b>Definition:</b> ERF_MicrophysicsUtils.H:255</div></div>
+<div class="ttc" id="aERF__MicrophysicsConstants_8H_html_a764526b482e006cd52004d3f53467b57"><div class="ttname"><a href="ERF__MicrophysicsConstants_8H.html#a764526b482e006cd52004d3f53467b57">tmelt</a></div><div class="ttdeci">constexpr amrex::Real tmelt</div><div class="ttdef"><b>Definition:</b> ERF_MicrophysicsConstants.H:119</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html"><div class="ttname"><a href="ERF__NumericalConstants_8H.html">ERF_NumericalConstants.H</a></div><div class="ttdoc">Dimensionless numeric literals and pure mathematical constants.</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a2d515b2cda500f9935528386cf6c707a"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a></div><div class="ttdeci">constexpr amrex::Real two</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:38</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a6b7c73c34b8e65d792a04602474f08b5"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a></div><div class="ttdeci">constexpr amrex::Real zero</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:36</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a85c9f06fb84cd004c8d9e084b72855dd"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a></div><div class="ttdeci">constexpr amrex::Real myhalf</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:41</div></div>
+<div class="ttc" id="aERF__SaturationUtils_8H_html"><div class="ttname"><a href="ERF__SaturationUtils_8H.html">ERF_SaturationUtils.H</a></div></div>
+<div class="ttc" id="aERF__SaturationUtils_8H_html_a6d191b122d8b5541ef4b8515ce55d570"><div class="ttname"><a href="ERF__SaturationUtils_8H.html#a6d191b122d8b5541ef4b8515ce55d570">erf_qsat_from_esat</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real erf_qsat_from_esat(amrex::Real esat, amrex::Real p)</div><div class="ttdef"><b>Definition:</b> ERF_SaturationUtils.H:359</div></div>
+<div class="ttc" id="aERF__SaturationUtils_8H_html_aedfc5e82df93ff1e96d16df5ca490e22"><div class="ttname"><a href="ERF__SaturationUtils_8H.html#aedfc5e82df93ff1e96d16df5ca490e22">erf_esati</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real erf_esati(amrex::Real t, SatMethod method=SatMethod::Flatau)</div><div class="ttdef"><b>Definition:</b> ERF_SaturationUtils.H:328</div></div>
 <div class="ttc" id="aERF__SuperDropletPCMassChange_8H_html"><div class="ttname"><a href="ERF__SuperDropletPCMassChange_8H.html">ERF_SuperDropletPCMassChange.H</a></div></div>
-<div class="ttc" id="anamespaceMORRInd_html_a5203b29054dbc5558f9dcd22c37793a3ae158f4ca57d44065b6af0bcc671f3807"><div class="ttname"><a href="namespaceMORRInd.html#a5203b29054dbc5558f9dcd22c37793a3ae158f4ca57d44065b6af0bcc671f3807">MORRInd::mu</a></div><div class="ttdeci">@ mu</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceMorrison.cpp:94</div></div>
+<div class="ttc" id="anamespaceMORRInd_html_a1d46070273a447bedf18c1af94d69a4cae158f4ca57d44065b6af0bcc671f3807"><div class="ttname"><a href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4cae158f4ca57d44065b6af0bcc671f3807">MORRInd::mu</a></div><div class="ttdeci">@ mu</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceMorrison.cpp:94</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

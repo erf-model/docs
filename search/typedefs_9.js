@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['optical_5fprops1_5ft_20478',['optical_props1_t',['../ERF__RRTMGP__Interface_8H.html#a2335228956f5a705f37b6a0ebe7d772b',1,'ERF_RRTMGP_Interface.H']]],
-  ['optical_5fprops2_5ft_20479',['optical_props2_t',['../ERF__RRTMGP__Interface_8H.html#a59f6ccba18ab45608124b945cdbd585e',1,'ERF_RRTMGP_Interface.H']]],
-  ['optical_5fprops_5ft_20480',['optical_props_t',['../ERF__RRTMGP__Interface_8H.html#a699710d3987934ca5306477d2134e6c2',1,'ERF_RRTMGP_Interface.H']]]
+  ['non_5fconst_5fvalue_5ftype_21105',['non_const_value_type',['../structrrtmgp_1_1amrex__port_1_1Array.html#a573e375cad8790bf2e4915bd0541fe1e',1,'rrtmgp::amrex_port::Array']]]
 ];

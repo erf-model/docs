@@ -94,23 +94,22 @@ Include dependency graph for ERF_InitDensityHSE.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__InitDensityHSE_8H__incl.png" border="0" usemap="#aSource_2Prob_2ERF__InitDensityHSE_8H" alt=""/></div>
 <map name="aSource_2Prob_2ERF__InitDensityHSE_8H" id="aSource_2Prob_2ERF__InitDensityHSE_8H">
-<area shape="rect" title=" " alt="" coords="519,5,726,47"/>
-<area shape="rect" href="ERF__HSEUtils_8H.html" title=" " alt="" coords="561,95,685,121"/>
-<area shape="rect" title=" " alt="" coords="5,393,128,420"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html" title=" " alt="" coords="597,169,779,196"/>
-<area shape="rect" href="ERF__Constants_8H.html" title=" " alt="" coords="725,319,859,345"/>
-<area shape="rect" href="ERF__EOS_8H.html" title=" " alt="" coords="446,244,541,271"/>
-<area shape="rect" title=" " alt="" coords="565,244,651,271"/>
-<area shape="rect" title=" " alt="" coords="554,393,617,420"/>
-<area shape="rect" title=" " alt="" coords="1103,468,1161,495"/>
-<area shape="rect" title=" " alt="" coords="777,244,839,271"/>
-<area shape="rect" title=" " alt="" coords="593,468,716,495"/>
-<area shape="rect" title=" " alt="" coords="864,244,987,271"/>
-<area shape="rect" title=" " alt="" coords="916,393,1095,420"/>
-<area shape="rect" href="ERF__NumericalConstants_8H.html" title="Dimensionless numeric literals and pure mathematical constants." alt="" coords="692,393,892,420"/>
-<area shape="rect" title=" " alt="" coords="203,319,285,345"/>
-<area shape="rect" title=" " alt="" coords="310,319,445,345"/>
-<area shape="rect" title=" " alt="" coords="469,319,600,345"/>
+<area shape="rect" title=" " alt="" coords="307,5,513,47"/>
+<area shape="rect" href="ERF__HSEUtils_8H.html" title=" " alt="" coords="348,95,472,121"/>
+<area shape="rect" title=" " alt="" coords="113,319,235,345"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html" title=" " alt="" coords="267,169,433,196"/>
+<area shape="rect" href="ERF__Constants_8H.html" title=" " alt="" coords="407,244,541,271"/>
+<area shape="rect" href="ERF__EOS_8H.html" title=" " alt="" coords="620,169,715,196"/>
+<area shape="rect" title=" " alt="" coords="177,244,262,271"/>
+<area shape="rect" title=" " alt="" coords="788,319,851,345"/>
+<area shape="rect" title=" " alt="" coords="414,393,537,420"/>
+<area shape="rect" title=" " alt="" coords="25,244,152,271"/>
+<area shape="rect" title=" " alt="" coords="259,319,438,345"/>
+<area shape="rect" title=" " alt="" coords="651,393,710,420"/>
+<area shape="rect" href="ERF__NumericalConstants_8H.html" title="Dimensionless numeric literals and pure mathematical constants." alt="" coords="513,319,713,345"/>
+<area shape="rect" title=" " alt="" coords="666,244,749,271"/>
+<area shape="rect" title=" " alt="" coords="773,244,908,271"/>
+<area shape="rect" title=" " alt="" coords="933,244,1063,271"/>
 </map>
 </div>
 </div>
@@ -216,33 +215,33 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;{</div>
-<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> = base_parms.rho_0;</div>
-<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;    amrex::Real   <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a> = base_parms.T_0;</div>
-<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160; </div>
-<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>(<span class="stringliteral">&quot;prob&quot;</span>);</div>
-<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;    amrex::Real dtheta_dz = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>; <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>.query(<span class="stringliteral">&quot;dtheta_dz&quot;</span>,dtheta_dz);</div>
-<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160; </div>
-<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;    rho_hse.setVal(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>);</div>
+<div class="fragment"><div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;{</div>
+<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> = base_parms.rho_0;</div>
+<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;    amrex::Real   <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a> = base_parms.T_0;</div>
+<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160; </div>
+<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>(<span class="stringliteral">&quot;prob&quot;</span>);</div>
+<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;    amrex::Real dtheta_dz = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>; <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>.query(<span class="stringliteral">&quot;dtheta_dz&quot;</span>,dtheta_dz);</div>
 <div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160; </div>
-<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(th_hse, amrex::TilingIfNotGPU()); mfi.isValid(); ++mfi )</div>
-<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;    {</div>
-<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;        amrex::Array4&lt;amrex::Real&gt; th_hse_arr  = th_hse.array(mfi);</div>
-<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;        amrex::Array4&lt;amrex::Real&gt;  p_hse_arr  = p_hse.array(mfi);</div>
-<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;        amrex::Array4&lt;amrex::Real&gt; pi_hse_arr  = pi_hse.array(mfi);</div>
-<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;        amrex::Array4&lt;amrex::Real const&gt; z_arr = z_phys_cc-&gt;array(mfi);</div>
-<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; gbx = mfi.growntilebox(1);</div>
-<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(gbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;        {</div>
-<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;            th_hse_arr(i,j,k) = <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a> + dtheta_dz * (z_arr(i,j,k)- z_arr(i,j,0));</div>
-<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;             p_hse_arr(i,j,k) = <a class="code" href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a>(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>*th_hse_arr(i,j,k));</div>
-<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;            pi_hse_arr(i,j,k) = <a class="code" href="ERF__EOS_8H.html#a7ca234654aa49d086905b8550878ae7d">getExnergivenRTh</a>(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>*th_hse_arr(i,j,k), l_rdOcp);</div>
-<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;        });</div>
-<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;    } <span class="comment">// mfi</span></div>
-<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160; </div>
-<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;    <span class="comment">// Default to zero background moisture</span></div>
-<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;    qv_hse.setVal(0.0);</div>
-<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;}</div>
+<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;    rho_hse.setVal(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>);</div>
+<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160; </div>
+<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(th_hse, amrex::TilingIfNotGPU()); mfi.isValid(); ++mfi )</div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    {</div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;        amrex::Array4&lt;amrex::Real&gt; th_hse_arr  = th_hse.array(mfi);</div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;        amrex::Array4&lt;amrex::Real&gt;  p_hse_arr  = p_hse.array(mfi);</div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;        amrex::Array4&lt;amrex::Real&gt; pi_hse_arr  = pi_hse.array(mfi);</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;        amrex::Array4&lt;amrex::Real const&gt; z_arr = z_phys_cc-&gt;array(mfi);</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; gbx = mfi.growntilebox(1);</div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(gbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;        {</div>
+<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;            th_hse_arr(i,j,k) = <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a> + dtheta_dz * (z_arr(i,j,k)- z_arr(i,j,0));</div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;             p_hse_arr(i,j,k) = <a class="code" href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a>(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>*th_hse_arr(i,j,k));</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;            pi_hse_arr(i,j,k) = <a class="code" href="ERF__EOS_8H.html#a7ca234654aa49d086905b8550878ae7d">getExnergivenRTh</a>(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>*th_hse_arr(i,j,k), l_rdOcp);</div>
+<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;        });</div>
+<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;    } <span class="comment">// mfi</span></div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160; </div>
+<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;    <span class="comment">// Default to zero background moisture</span></div>
+<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;    qv_hse.setVal(0.0);</div>
+<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;}</div>
 <div class="ttc" id="aERF__EOS_8H_html_a7ca234654aa49d086905b8550878ae7d"><div class="ttname"><a href="ERF__EOS_8H.html#a7ca234654aa49d086905b8550878ae7d">getExnergivenRTh</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real getExnergivenRTh(const amrex::Real rhotheta, const amrex::Real rdOcp, const amrex::Real qv=amrex::Real(0))</div><div class="ttdef"><b>Definition:</b> ERF_EOS.H:156</div></div>
 <div class="ttc" id="aERF__EOS_8H_html_ad01b9a993767756c8e6498b986650be9"><div class="ttname"><a href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real getPgivenRTh(const amrex::Real rhotheta, const amrex::Real qv=amrex::Real(0))</div><div class="ttdef"><b>Definition:</b> ERF_EOS.H:81</div></div>
 <div class="ttc" id="aERF__InitCustomPert__ABL_8H_html_a3e766fc466013ff394d51a37dc2c2549"><div class="ttname"><a href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a></div><div class="ttdeci">Real rho_0</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_ABL.H:18</div></div>
@@ -335,28 +334,28 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;{</div>
-<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> = base_parms.rho_0;</div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    amrex::Real   <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a> = base_parms.T_0;</div>
-<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160; </div>
-<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>(<span class="stringliteral">&quot;prob&quot;</span>);</div>
-<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    amrex::Real dtheta_dz = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>; <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>.query(<span class="stringliteral">&quot;dtheta_dz&quot;</span>,dtheta_dz);</div>
-<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160; </div>
-<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;    rho_hse.setVal(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>);</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    th_hse.setVal(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a>);</div>
-<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160; </div>
-<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;    amrex::Real rt0 = <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> * <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a>;</div>
+<div class="fragment"><div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;{</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> = base_parms.rho_0;</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    amrex::Real   <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a> = base_parms.T_0;</div>
+<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160; </div>
+<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>(<span class="stringliteral">&quot;prob&quot;</span>);</div>
+<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;    amrex::Real dtheta_dz = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>; <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb">pp_prob</a>.query(<span class="stringliteral">&quot;dtheta_dz&quot;</span>,dtheta_dz);</div>
+<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160; </div>
+<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;    rho_hse.setVal(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>);</div>
+<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;    th_hse.setVal(<a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a>);</div>
 <div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160; </div>
-<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;    amrex::Real <a class="code" href="namespacemodule__model__constants.html#a2dcccd992b668c86eecdd9a825970d4a">p0</a>  = <a class="code" href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a>(rt0);</div>
-<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;    p_hse.setVal(<a class="code" href="namespacemodule__model__constants.html#a2dcccd992b668c86eecdd9a825970d4a">p0</a>);</div>
-<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160; </div>
-<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;    amrex::Real pi0 = <a class="code" href="ERF__EOS_8H.html#a7ca234654aa49d086905b8550878ae7d">getExnergivenRTh</a>(rt0, l_rdOcp);</div>
+<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;    amrex::Real rt0 = <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> * <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a7665ea1952f5b48f7602b61a2888baf2">T_0</a>;</div>
+<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160; </div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    amrex::Real <a class="code" href="namespacemodule__model__constants.html#a2dcccd992b668c86eecdd9a825970d4a">p0</a>  = <a class="code" href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9">getPgivenRTh</a>(rt0);</div>
+<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;    p_hse.setVal(<a class="code" href="namespacemodule__model__constants.html#a2dcccd992b668c86eecdd9a825970d4a">p0</a>);</div>
 <div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160; </div>
-<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    pi_hse.setVal(pi0);</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    amrex::Real pi0 = <a class="code" href="ERF__EOS_8H.html#a7ca234654aa49d086905b8550878ae7d">getExnergivenRTh</a>(rt0, l_rdOcp);</div>
 <div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160; </div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;    <span class="comment">// Default to zero background moisture</span></div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;    qv_hse.setVal(0.0);</div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;}</div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;    pi_hse.setVal(pi0);</div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160; </div>
+<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;    <span class="comment">// Default to zero background moisture</span></div>
+<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;    qv_hse.setVal(0.0);</div>
+<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;}</div>
 <div class="ttc" id="anamespacemodule__model__constants_html_a2dcccd992b668c86eecdd9a825970d4a"><div class="ttname"><a href="namespacemodule__model__constants.html#a2dcccd992b668c86eecdd9a825970d4a">module_model_constants::p0</a></div><div class="ttdeci">real(c_double), parameter p0</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:40</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -403,18 +402,18 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;{</div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> = base_parms.rho_0;</div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(rho_hse, amrex::TilingIfNotGPU()); mfi.isValid(); ++mfi )</div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;    {</div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;       amrex::Array4&lt;amrex::Real&gt; rho_hse_arr = rho_hse.array(mfi);</div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;       <span class="keyword">const</span> amrex::Box&amp; gbx = mfi.growntilebox(1);</div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;       <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(gbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;       {</div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;           rho_hse_arr(i,j,k) = <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>;</div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;       });</div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;    }</div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;{</div>
+<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a> = base_parms.rho_0;</div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(rho_hse, amrex::TilingIfNotGPU()); mfi.isValid(); ++mfi )</div>
+<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;    {</div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;       amrex::Array4&lt;amrex::Real&gt; rho_hse_arr = rho_hse.array(mfi);</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;       <span class="keyword">const</span> amrex::Box&amp; gbx = mfi.growntilebox(1);</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;       <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(gbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;       {</div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;           rho_hse_arr(i,j,k) = <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a3e766fc466013ff394d51a37dc2c2549">rho_0</a>;</div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;       });</div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    }</div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -536,8 +535,8 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;        amrex::Gpu::DeviceVector&lt;amrex::Real&gt; <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a8a368a962d9fb28ad66bfe5e7069c35f">d_p</a>(<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>+2);</div>
 <div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160; </div>
 <div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;        <span class="keywordflow">if</span> (is_constant_dz) {</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceWDM6SedCellScratch.html#acaae474f64eabd1c679ab9871bfff6b7aeaf93dae2185f9a45d471709664f2de7">dz</a> = geom.CellSize()[2];</div>
-<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;            <a class="code" href="namespaceHSEutils.html#a42945880529b25892b8bac3c26e00dcd">HSEutils::init_isentropic_hse_constant_dz</a>(rho_sfc,Thetabar,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(),<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),<a class="code" href="namespaceWDM6SedCellScratch.html#acaae474f64eabd1c679ab9871bfff6b7aeaf93dae2185f9a45d471709664f2de7">dz</a>,geom.ProbLo(2),<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>,<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>);</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> = geom.CellSize()[2];</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;            <a class="code" href="namespaceHSEutils.html#a42945880529b25892b8bac3c26e00dcd">HSEutils::init_isentropic_hse_constant_dz</a>(rho_sfc,Thetabar,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(),<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),<a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>,geom.ProbLo(2),<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>,<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>);</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;        } <span class="keywordflow">else</span> { <span class="comment">// stretched_dz</span></div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;            <a class="code" href="namespaceHSEutils.html#a8130e78848531ae6668c651be0be010f">HSEutils::init_isentropic_hse_stretched_dz</a>(rho_sfc,Thetabar,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(),<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),stretched_dz_h.data(),geom.ProbLo(2),<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>,<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>);</div>
 <div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;        }</div>
@@ -565,7 +564,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;        amrex::Gpu::streamSynchronize();</div>
 <div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;    }</div>
 <div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;}</div>
-<div class="ttc" id="aERF__Constants_8H_html_a994fea25f28c33c2e8f1e9c63d5b8b56"><div class="ttname"><a href="ERF__Constants_8H.html#a994fea25f28c33c2e8f1e9c63d5b8b56">p_0</a></div><div class="ttdeci">constexpr amrex::Real p_0</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:69</div></div>
+<div class="ttc" id="aERF__Constants_8H_html_a994fea25f28c33c2e8f1e9c63d5b8b56"><div class="ttname"><a href="ERF__Constants_8H.html#a994fea25f28c33c2e8f1e9c63d5b8b56">p_0</a></div><div class="ttdeci">constexpr amrex::Real p_0</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:64</div></div>
 <div class="ttc" id="aERF__Constants_8H_html_aeb133d0ac46d639050313ce36187e870"><div class="ttname"><a href="ERF__Constants_8H.html#aeb133d0ac46d639050313ce36187e870">R_d</a></div><div class="ttdeci">constexpr amrex::Real R_d</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:49</div></div>
 <div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a0e309d9162590f5d8287ae33be5c24ff"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a></div><div class="ttdeci">const int khi</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_Bubble.H:25</div></div>
 <div class="ttc" id="aERF__InitCustomPert__KE_8H_html_a0bf09411f9d81d1b592910222600fb45"><div class="ttname"><a href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a></div><div class="ttdeci">const int klo</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_KE.H:9</div></div>
@@ -575,7 +574,7 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_aca0b2a87a0ed97d95103809c92a0d3e9"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a></div><div class="ttdeci">Gpu::DeviceVector&lt; Real &gt; d_r(khi+2)</div></div>
 <div class="ttc" id="anamespaceHSEutils_html_a42945880529b25892b8bac3c26e00dcd"><div class="ttname"><a href="namespaceHSEutils.html#a42945880529b25892b8bac3c26e00dcd">HSEutils::init_isentropic_hse_constant_dz</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void init_isentropic_hse_constant_dz(const amrex::Real &amp;r_sfc, const amrex::Real &amp;theta, amrex::Real *r, amrex::Real *p, const amrex::Real &amp;dz, const amrex::Real &amp;z_bot, const int klo, const int khi)</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:112</div></div>
 <div class="ttc" id="anamespaceHSEutils_html_a8130e78848531ae6668c651be0be010f"><div class="ttname"><a href="namespaceHSEutils.html#a8130e78848531ae6668c651be0be010f">HSEutils::init_isentropic_hse_stretched_dz</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void init_isentropic_hse_stretched_dz(const amrex::Real &amp;r_sfc, const amrex::Real &amp;theta, amrex::Real *r, amrex::Real *p, const amrex::Real *stretched_dz, const amrex::Real &amp;z_bot, const int klo, const int khi)</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:226</div></div>
-<div class="ttc" id="anamespaceWDM6SedCellScratch_html_acaae474f64eabd1c679ab9871bfff6b7aeaf93dae2185f9a45d471709664f2de7"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#acaae474f64eabd1c679ab9871bfff6b7aeaf93dae2185f9a45d471709664f2de7">WDM6SedCellScratch::dz</a></div><div class="ttdeci">@ dz</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:273</div></div>
+<div class="ttc" id="anamespaceWDM6SedCellScratch_html_a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">WDM6SedCellScratch::dz</a></div><div class="ttdeci">@ dz</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:273</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -653,7 +652,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;{</div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceWDM6SedCellScratch.html#acaae474f64eabd1c679ab9871bfff6b7aeaf93dae2185f9a45d471709664f2de7">dz</a>        = geom.CellSize()[2];</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>        = geom.CellSize()[2];</div>
 <div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>        = geom.Domain().bigEnd()[2];</div>
 <div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160; </div>
 <div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;    <span class="comment">// These are at cell centers (unstaggered)</span></div>
@@ -662,77 +661,81 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;    amrex::Vector&lt;amrex::Real&gt; <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc">h_t</a>(<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>+2);</div>
 <div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;    amrex::Vector&lt;amrex::Real&gt; <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde">h_q_v</a>(<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>+2);</div>
 <div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160; </div>
-<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(<span class="stringliteral">&quot;prob&quot;</span>);</div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    amrex::ParmParse <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(<span class="stringliteral">&quot;prob&quot;</span>);</div>
 <div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a> = amrex::Real(0.02);</div>
-<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;qt_init&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a>);</div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;qt_init&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a>);</div>
 <div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160; </div>
 <div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a> = amrex::Real(320.0);</div>
-<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;eq_pot_temp&quot;</span>,<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a>);</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;eq_pot_temp&quot;</span>,<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a>);</div>
 <div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160; </div>
 <div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;use_empirical_psat&quot;</span>,<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a>);</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160; </div>
-<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;    amrex::Real z_tr_1 = -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;    amrex::Real z_tr_2 = -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;height&quot;</span>, z_tr_1);</div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;z_tr&quot;</span>, z_tr_2);</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160; </div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    <span class="comment">// Used only with T_from_theta_in_moist_init, but kept at physical values:</span></div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;    <span class="comment">// zeros raise an FPE in the speculatively evaluated compute_theta arm.</span></div>
-<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a> = amrex::Real(300), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a> = amrex::Real(300), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a> = amrex::Real(300);</div>
-<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160; </div>
-<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;    <span class="keywordtype">bool</span> T_from_theta = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;T_from_theta_in_moist_init&quot;</span>, T_from_theta);</div>
-<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160; </div>
-<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;    <span class="keywordflow">if</span> (T_from_theta) {</div>
-<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.get(<span class="stringliteral">&quot;theta_tr&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a>); <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.get(<span class="stringliteral">&quot;theta_0&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a>);</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.get(<span class="stringliteral">&quot;T_tr&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a>);</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    }</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160; </div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;    <span class="keywordflow">if</span> (use_physical_z()) {</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;        <a class="code" href="namespaceHSEutils.html#afdbe0b1edca9e8a2b8e3121884c85c0a">HSEutils::init_isentropic_hse_no_terrain</a>( <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc">h_t</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde">h_q_v</a>.data(), zlevels_stag.data(), <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a>, <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a>,</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a>, T_from_theta, z_tr_1, z_tr_2,</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a>);</div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;        <a class="code" href="namespaceHSEutils.html#afdbe0b1edca9e8a2b8e3121884c85c0a">HSEutils::init_isentropic_hse_no_terrain</a>( <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc">h_t</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),</div>
-<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde">h_q_v</a>.data(), <a class="code" href="namespaceWDM6SedCellScratch.html#acaae474f64eabd1c679ab9871bfff6b7aeaf93dae2185f9a45d471709664f2de7">dz</a>, geom.ProbLo(2), <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a>, <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a>, <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a>,</div>
-<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;                                                  T_from_theta, z_tr_1, z_tr_2,</div>
-<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a>);</div>
-<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;    }</div>
-<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160; </div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;    amrex::Gpu::DeviceVector&lt;amrex::Real&gt; <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a>(<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>+2);</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;    amrex::Gpu::copy(amrex::Gpu::hostToDevice, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.begin(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.end(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a>.begin());</div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;    amrex::Real* r = <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a>.data();</div>
-<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160; </div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
-<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;<span class="preprocessor">#pragma omp parallel if (amrex::Gpu::notInLaunchRegion())</span></div>
-<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(rho_hse,amrex::TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;    {</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; bx = mfi.growntilebox(1);</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; rho_hse_arr   = rho_hse[mfi].array();</div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;        {</div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;            <span class="keywordtype">int</span> kk = std::max(k,0);</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;            rho_hse_arr(i,j,k) = r[kk];</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;        });</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    } <span class="comment">// mfi</span></div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160; </div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;    <span class="comment">// The kernels above read d_r; wait for them before d_r is freed</span></div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;    amrex::Gpu::streamSynchronize();</div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bomex_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;use_empirical_psat&quot;</span>,<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a>);</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    <span class="comment">// The legacy empirical fit is Huang (2018); otherwise use erf.saturation_method</span></div>
+<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;    <span class="keyword">const</span> SatMethod <a class="code" href="ERF__InitCustomPert__CloudChamber_8H.html#a1ca59e8f8ebd85d171b3a304b7023258">sat_method</a> = <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a> ? SatMethod::Huang : <a class="code" href="structSolverChoice.html#ac31ab037881eda3ff4d7eeb8dd90eb80">SolverChoice::saturation_method</a>;</div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160; </div>
+<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;    amrex::Real z_tr_1 = -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
+<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;    amrex::Real z_tr_2 = -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;height&quot;</span>, z_tr_1);</div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;z_tr&quot;</span>, z_tr_2);</div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160; </div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    <span class="comment">// Used only with T_from_theta_in_moist_init, but kept at physical values:</span></div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;    <span class="comment">// zeros raise an FPE in the speculatively evaluated compute_theta arm.</span></div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a> = amrex::Real(300), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a> = amrex::Real(300), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a> = amrex::Real(300);</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160; </div>
+<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;    <span class="keywordtype">bool</span> T_from_theta = <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;T_from_theta_in_moist_init&quot;</span>, T_from_theta);</div>
+<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160; </div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    <span class="keywordflow">if</span> (T_from_theta) {</div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.get(<span class="stringliteral">&quot;theta_tr&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a>); <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.get(<span class="stringliteral">&quot;theta_0&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a>);</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;        <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.get(<span class="stringliteral">&quot;T_tr&quot;</span>,<a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a>);</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;    }</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160; </div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    <span class="keywordflow">if</span> (use_physical_z()) {</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;        <a class="code" href="namespaceHSEutils.html#a3b309f5243e9a8856e07e4ce6af51c61">HSEutils::init_isentropic_hse_no_terrain</a>( <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc">h_t</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde">h_q_v</a>.data(), zlevels_stag.data(), <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a>, <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a>,</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__CloudChamber_8H.html#a1ca59e8f8ebd85d171b3a304b7023258">sat_method</a>, T_from_theta, z_tr_1, z_tr_2,</div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a>);</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;        <a class="code" href="namespaceHSEutils.html#a3b309f5243e9a8856e07e4ce6af51c61">HSEutils::init_isentropic_hse_no_terrain</a>( <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc">h_t</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.data(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#ac9c916349f160827a18fce33cae6fe94">h_p</a>.data(),</div>
+<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde">h_q_v</a>.data(), <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, geom.ProbLo(2), <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a>, <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a>, <a class="code" href="ERF__InitCustomPert__CloudChamber_8H.html#a1ca59e8f8ebd85d171b3a304b7023258">sat_method</a>,</div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;                                                  T_from_theta, z_tr_1, z_tr_2,</div>
+<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;                                                  <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a>, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a>);</div>
+<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;    }</div>
+<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160; </div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;    amrex::Gpu::DeviceVector&lt;amrex::Real&gt; <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a>(<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>+2);</div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;    amrex::Gpu::copy(amrex::Gpu::hostToDevice, <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.begin(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb">h_r</a>.end(), <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a>.begin());</div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    amrex::Real* r = <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#aca0b2a87a0ed97d95103809c92a0d3e9">d_r</a>.data();</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;<span class="preprocessor">#pragma omp parallel if (amrex::Gpu::notInLaunchRegion())</span></div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(rho_hse,amrex::TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    {</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; bx = mfi.growntilebox(1);</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; rho_hse_arr   = rho_hse[mfi].array();</div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;        {</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;            <span class="keywordtype">int</span> kk = std::max(k,0);</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;            rho_hse_arr(i,j,k) = r[kk];</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;        });</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;    } <span class="comment">// mfi</span></div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160; </div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;    <span class="comment">// The kernels above read d_r; wait for them before d_r is freed</span></div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;    amrex::Gpu::streamSynchronize();</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;}</div>
+<div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__CloudChamber_8H_html_a1ca59e8f8ebd85d171b3a304b7023258"><div class="ttname"><a href="ERF__InitCustomPert__CloudChamber_8H.html#a1ca59e8f8ebd85d171b3a304b7023258">sat_method</a></div><div class="ttdeci">const SatMethod sat_method</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_CloudChamber.H:40</div></div>
 <div class="ttc" id="aERF__InitCustomPert__MultiSpeciesBubble_8H_html_a90ac495e0a01273196da003523dc5fa3"><div class="ttname"><a href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3">eq_pot_temp</a></div><div class="ttdeci">Real eq_pot_temp</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_MultiSpeciesBubble.H:27</div></div>
 <div class="ttc" id="aERF__InitCustomPert__MultiSpeciesBubble_8H_html_a92b9670f4a05eec7de9776e8c21a8248"><div class="ttname"><a href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a92b9670f4a05eec7de9776e8c21a8248">use_empirical</a></div><div class="ttdeci">bool use_empirical</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_MultiSpeciesBubble.H:29</div></div>
 <div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a09320560d536f3ee9362dd62fc8ae6bc"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc">h_t</a></div><div class="ttdeci">Vector&lt; Real &gt; h_t(khi+2)</div></div>
-<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a156a2f05796f36d50ce05cc423f05c15"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a></div><div class="ttdeci">Real T_tr</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:47</div></div>
+<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a156a2f05796f36d50ce05cc423f05c15"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a156a2f05796f36d50ce05cc423f05c15">T_tr</a></div><div class="ttdeci">Real T_tr</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:49</div></div>
 <div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a53f503b12f901c51930a7e802ae58f12"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a53f503b12f901c51930a7e802ae58f12">q_t</a></div><div class="ttdeci">Real q_t</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:28</div></div>
 <div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a782ef3e40f05835967872c9661539bde"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde">h_q_v</a></div><div class="ttdeci">Vector&lt; Real &gt; h_q_v(khi+2)</div></div>
-<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_abaeaeabd3ca11aaa5ecb8f972342e402"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a></div><div class="ttdeci">Real theta_tr</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:51</div></div>
-<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_acdfe0f2210f14b2aa8008de71d4121c8"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a></div><div class="ttdeci">Real theta_0</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:50</div></div>
+<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_abaeaeabd3ca11aaa5ecb8f972342e402"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#abaeaeabd3ca11aaa5ecb8f972342e402">theta_tr</a></div><div class="ttdeci">Real theta_tr</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:53</div></div>
+<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_acdfe0f2210f14b2aa8008de71d4121c8"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#acdfe0f2210f14b2aa8008de71d4121c8">theta_0</a></div><div class="ttdeci">Real theta_0</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:52</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
-<div class="ttc" id="anamespaceHSEutils_html_afdbe0b1edca9e8a2b8e3121884c85c0a"><div class="ttname"><a href="namespaceHSEutils.html#afdbe0b1edca9e8a2b8e3121884c85c0a">HSEutils::init_isentropic_hse_no_terrain</a></div><div class="ttdeci">AMREX_FORCE_INLINE AMREX_GPU_HOST_DEVICE void init_isentropic_hse_no_terrain(Real *theta, Real *r, Real *p, Real *q_v, const Real &amp;dz, const Real &amp;z_bot, const int &amp;khi, const Real q_t, const Real eq_pot_temp, const bool use_empirical, const bool T_from_theta=false, const Real z_tr_1=-one, const Real z_tr_2=-one, const Real theta_0=amrex::Real(300), const Real theta_tr=amrex::Real(300), const Real T_tr=amrex::Real(300))</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:769</div></div>
+<div class="ttc" id="anamespaceHSEutils_html_a3b309f5243e9a8856e07e4ce6af51c61"><div class="ttname"><a href="namespaceHSEutils.html#a3b309f5243e9a8856e07e4ce6af51c61">HSEutils::init_isentropic_hse_no_terrain</a></div><div class="ttdeci">AMREX_FORCE_INLINE AMREX_GPU_HOST_DEVICE void init_isentropic_hse_no_terrain(Real *theta, Real *r, Real *p, Real *q_v, const Real &amp;dz, const Real &amp;z_bot, const int &amp;khi, const Real q_t, const Real eq_pot_temp, const SatMethod sat_method, const bool T_from_theta=false, const Real z_tr_1=-one, const Real z_tr_2=-one, const Real theta_0=amrex::Real(300), const Real theta_tr=amrex::Real(300), const Real T_tr=amrex::Real(300))</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:769</div></div>
+<div class="ttc" id="astructSolverChoice_html_ac31ab037881eda3ff4d7eeb8dd90eb80"><div class="ttname"><a href="structSolverChoice.html#ac31ab037881eda3ff4d7eeb8dd90eb80">SolverChoice::saturation_method</a></div><div class="ttdeci">static SatMethod saturation_method</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3036</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -744,28 +747,34 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="ERF__InitCustomPert__SquallLine_8H.html#a782ef3e40f05835967872c9661539bde" title=" " alt="" coords="291,275,351,301"/>
 <area shape="rect" href="ERF__InitCustomPert__SquallLine_8H.html#aa847d3d611cf9683995798bc941f9bdb" title=" " alt="" coords="300,325,343,352"/>
 <area shape="rect" href="ERF__InitCustomPert__SquallLine_8H.html#a09320560d536f3ee9362dd62fc8ae6bc" title=" " alt="" coords="300,376,343,403"/>
-<area shape="rect" href="namespaceHSEutils.html#afdbe0b1edca9e8a2b8e3121884c85c0a" title=" " alt="" coords="233,427,409,469"/>
+<area shape="rect" href="namespaceHSEutils.html#a3b309f5243e9a8856e07e4ce6af51c61" title=" " alt="" coords="233,427,409,469"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="276,493,367,520"/>
-<area shape="rect" href="ERF__InitCustomPert__Bomex_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="302,544,341,571"/>
-<area shape="rect" href="namespaceHSEutils.html#a25fa3eac422edce93049aaaed68785fc" title=" " alt="" coords="457,427,637,469"/>
-<area shape="rect" href="namespaceHSEutils.html#a38c34dda470e8efb00e34dfc56a5d3cc" title=" " alt="" coords="685,427,841,469"/>
-<area shape="rect" href="namespaceHSEutils.html#a9cf272333e0b571135d1f8ccf5307656" title=" " alt="" coords="889,304,1045,331"/>
+<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="302,544,341,571"/>
+<area shape="rect" href="namespaceHSEutils.html#a730b5d81b91b0d2d87a4b2fb64812bbb" title=" " alt="" coords="457,427,637,469"/>
+<area shape="rect" href="namespaceHSEutils.html#a187aeac5476b47463625239cf2a42225" title=" " alt="" coords="685,427,841,469"/>
+<area shape="rect" href="namespaceHSEutils.html#a916d31cb876fa3532d854763840edddc" title=" " alt="" coords="889,304,1045,331"/>
 <area shape="rect" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d" title=" " alt="" coords="1588,337,1803,364"/>
-<area shape="rect" href="namespaceHSEutils.html#a0a8957703dba2ef55e8d1639f82ad3b4" title=" " alt="" coords="1093,224,1263,251"/>
+<area shape="rect" href="namespaceHSEutils.html#a4bfde419ba2eedd8395751fa37ed614a" title=" " alt="" coords="1093,224,1263,251"/>
 <area shape="rect" href="namespaceHSEutils.html#a110bf2ce123041ca2a045531c2d65f6d" title=" " alt="" coords="1321,158,1529,199"/>
-<area shape="rect" href="namespaceHSEutils.html#a9a2b96b3435039d14223cafb5415ef58" title=" " alt="" coords="1851,213,2049,254"/>
-<area shape="rect" href="namespaceHSEutils.html#a93a5cf59ff6896ff699626bd7b605bd0" title=" " alt="" coords="1311,279,1540,305"/>
-<area shape="rect" href="namespaceHSEutils.html#a1e8b5caf26be0ab8a97c021bd4f1a983" title=" " alt="" coords="1863,381,2037,422"/>
+<area shape="rect" href="namespaceHSEutils.html#a55153787402d793be9dfc06e24f26754" title=" " alt="" coords="1851,213,2049,254"/>
+<area shape="rect" href="namespaceHSEutils.html#a3d67a210568ee517609e7efc2b07723b" title=" " alt="" coords="1311,279,1540,305"/>
+<area shape="rect" href="namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1" title=" " alt="" coords="1863,381,2037,422"/>
 <area shape="rect" href="namespaceHSEutils.html#af0aef5232439f743e9d149d64ba1018b" title=" " alt="" coords="1334,409,1517,436"/>
 <area shape="rect" href="ERF__EOS_8H.html#a7668916ec63c2868ff5879714ad2401e" title=" " alt="" coords="1341,5,1510,32"/>
 <area shape="rect" href="ERF__EOS_8H.html#ae76d3ce3486d0e450849c56159f2dbd4" title=" " alt="" coords="1358,56,1493,83"/>
 <area shape="rect" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2" title=" " alt="" coords="1359,107,1492,133"/>
-<area shape="rect" href="namespaceHSEutils.html#a2fb7000d65654e1bd6a9e4d31f9b8ead" title=" " alt="" coords="2097,271,2312,313"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#af412f38784e2b8072356234b0474c6f5" title=" " alt="" coords="2360,279,2447,305"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#afac5e7caca80647972b208a0248b2ed8" title=" " alt="" coords="2547,228,2653,255"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="2753,304,2919,331"/>
-<area shape="rect" href="ERF__MicrophysicsUtils_8H.html#a167b40a4456327e814191f02f472dfb6" title=" " alt="" coords="2495,279,2705,305"/>
-<area shape="rect" href="namespaceHSEutils.html#a881776b214b9d819cea9a32ab97384e7" title=" " alt="" coords="1617,271,1773,313"/>
+<area shape="rect" href="namespaceHSEutils.html#af85108bc6714e3a31854cc44760b1779" title=" " alt="" coords="2097,271,2312,313"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#ad86fa01ee241e5322c5241ccf26db6a9" title=" " alt="" coords="2360,279,2447,305"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a77f923c1c1788f3ed1b03b61f4a695bf" title=" " alt="" coords="2495,279,2632,305"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#addd03c89ffd07a735498e38a13c80853" title=" " alt="" coords="2918,152,3053,179"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4fcb1beb21d985d7090b7d759689af4e" title=" " alt="" coords="2698,228,2829,255"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a2e7fb05f672a0c869c0cb2cc0bcf683d" title=" " alt="" coords="2895,304,3076,331"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a1840d0481016699004db28745c19766a" title=" " alt="" coords="2680,329,2847,356"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a0661c0fcf9a85062dc203a9dc91e19b7" title=" " alt="" coords="2697,380,2830,407"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a4a77fa91e0b719d43336b4afea42c586" title=" " alt="" coords="2896,253,3075,280"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a49d1f6280ff381290a926b6954775608" title=" " alt="" coords="2903,203,3068,229"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html#a603a956e11b3261bd3447e29aab9f9a4" title=" " alt="" coords="2924,380,3047,407"/>
+<area shape="rect" href="namespaceHSEutils.html#ad868f8cab31d06d9f7c7c2b39a52eb8f" title=" " alt="" coords="1617,271,1773,313"/>
 <area shape="rect" href="ERF__EOS_8H.html#a380a4683a461f710517afc27bc29d46f" title=" " alt="" coords="2111,363,2298,389"/>
 </map>
 </div>
@@ -897,8 +906,8 @@ template&lt;int NZMAX&gt; </div>
 <div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;                <span class="keyword">const</span> amrex::Real rho_local_sfc = (<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a> == 0) ? rho_sfc : <a class="code" href="ERF__UpdateWSubsidence__SineMassFlux_8H.html#a250b5b8817230db7d56e064212449a23">rho_arr</a>(i,j,<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>-1);</div>
 <div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160; </div>
 <div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;                amrex::Array1D&lt;amrex::Real,0,NZMAX-1&gt; r;</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;                amrex::Array1D&lt;amrex::Real,0,NZMAX-1&gt; <a class="code" href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8ad6cb403596ec7a348234a3a3bf0221bc">p</a>;</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;                <a class="code" href="namespaceHSEutils.html#ab38b424f8934564898ddc0e0ee852b07">HSEutils::init_isentropic_hse_terrain</a>(i,j,rho_local_sfc,Thetabar,&amp;(r(0)),&amp;(<a class="code" href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8ad6cb403596ec7a348234a3a3bf0221bc">p</a>(0)),z_cc_arr,<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>,<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>);</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;                amrex::Array1D&lt;amrex::Real,0,NZMAX-1&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;                <a class="code" href="namespaceHSEutils.html#ab38b424f8934564898ddc0e0ee852b07">HSEutils::init_isentropic_hse_terrain</a>(i,j,rho_local_sfc,Thetabar,&amp;(r(0)),&amp;(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>(0)),z_cc_arr,<a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>,<a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>);</div>
 <div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160; </div>
 <div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>; k &lt;= <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>; k++) {</div>
 <div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;                   <a class="code" href="ERF__UpdateWSubsidence__SineMassFlux_8H.html#a250b5b8817230db7d56e064212449a23">rho_arr</a>(i,j,k) = r(k);</div>
@@ -920,7 +929,7 @@ template&lt;int NZMAX&gt; </div>
 <div class="ttc" id="aERF__TileNoZ_8H_html_a8da113f1d5603f7297fe1d03e5013f00"><div class="ttname"><a href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00">TileNoZ</a></div><div class="ttdeci">AMREX_FORCE_INLINE amrex::IntVect TileNoZ()</div><div class="ttdef"><b>Definition:</b> ERF_TileNoZ.H:11</div></div>
 <div class="ttc" id="aERF__UpdateWSubsidence__SineMassFlux_8H_html_a250b5b8817230db7d56e064212449a23"><div class="ttname"><a href="ERF__UpdateWSubsidence__SineMassFlux_8H.html#a250b5b8817230db7d56e064212449a23">rho_arr</a></div><div class="ttdeci">auto rho_arr</div><div class="ttdef"><b>Definition:</b> ERF_UpdateWSubsidence_SineMassFlux.H:3</div></div>
 <div class="ttc" id="anamespaceHSEutils_html_ab38b424f8934564898ddc0e0ee852b07"><div class="ttname"><a href="namespaceHSEutils.html#ab38b424f8934564898ddc0e0ee852b07">HSEutils::init_isentropic_hse_terrain</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void init_isentropic_hse_terrain(int i, int j, const amrex::Real &amp;r_sfc, const amrex::Real &amp;theta, amrex::Real *r, amrex::Real *p, const amrex::Array4&lt; amrex::Real const &gt; z_cc, const int &amp;klo, const int &amp;khi)</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:342</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_a93329be948dcf39b320f2beb5ad33ef8ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#a93329be948dcf39b320f2beb5ad33ef8ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

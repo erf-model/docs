@@ -239,6 +239,23 @@ var annotated_dup =
       [ "WaterPathDescriptor", "structplotfile2d_1_1WaterPathDescriptor.html", "structplotfile2d_1_1WaterPathDescriptor" ],
       [ "SelectedWaterPathComponents", "structplotfile2d_1_1SelectedWaterPathComponents.html", "structplotfile2d_1_1SelectedWaterPathComponents" ]
     ] ],
+    [ "rrtmgp", "namespacerrtmgp.html", [
+      [ "amrex_port", "namespacerrtmgp_1_1amrex__port.html", [
+        [ "Array", "structrrtmgp_1_1amrex__port_1_1Array.html", "structrrtmgp_1_1amrex__port_1_1Array" ],
+        [ "ScratchArray", "classrrtmgp_1_1amrex__port_1_1ScratchArray.html", "classrrtmgp_1_1amrex__port_1_1ScratchArray" ],
+        [ "LastIndexSlice", "structrrtmgp_1_1amrex__port_1_1LastIndexSlice.html", "structrrtmgp_1_1amrex__port_1_1LastIndexSlice" ],
+        [ "MinorSpecies", "structrrtmgp_1_1amrex__port_1_1MinorSpecies.html", "structrrtmgp_1_1amrex__port_1_1MinorSpecies" ],
+        [ "DeviceArray", "classrrtmgp_1_1amrex__port_1_1DeviceArray.html", "classrrtmgp_1_1amrex__port_1_1DeviceArray" ],
+        [ "RadTables", "structrrtmgp_1_1amrex__port_1_1RadTables.html", "structrrtmgp_1_1amrex__port_1_1RadTables" ],
+        [ "LWFluxes", "structrrtmgp_1_1amrex__port_1_1LWFluxes.html", "structrrtmgp_1_1amrex__port_1_1LWFluxes" ],
+        [ "Random", "classrrtmgp_1_1amrex__port_1_1Random.html", "classrrtmgp_1_1amrex__port_1_1Random" ],
+        [ "SWFluxes", "structrrtmgp_1_1amrex__port_1_1SWFluxes.html", "structrrtmgp_1_1amrex__port_1_1SWFluxes" ]
+      ] ],
+      [ "Setup", "structrrtmgp_1_1Setup.html", "structrrtmgp_1_1Setup" ],
+      [ "Columns", "structrrtmgp_1_1Columns.html", "structrrtmgp_1_1Columns" ],
+      [ "SWOutputs", "structrrtmgp_1_1SWOutputs.html", "structrrtmgp_1_1SWOutputs" ],
+      [ "LWOutputs", "structrrtmgp_1_1LWOutputs.html", "structrrtmgp_1_1LWOutputs" ]
+    ] ],
     [ "shoc", "namespaceshoc.html", [
       [ "ShocEnergyFixerView", "structshoc_1_1ShocEnergyFixerView.html", "structshoc_1_1ShocEnergyFixerView" ]
     ] ],
@@ -405,7 +422,7 @@ var annotated_dup =
     [ "SAMPrimitiveCell", "structSAMPrimitiveCell.html", "structSAMPrimitiveCell" ],
     [ "SAMSurfaceAccumulation", "structSAMSurfaceAccumulation.html", "structSAMSurfaceAccumulation" ],
     [ "SatAdj", "classSatAdj.html", "classSatAdj" ],
-    [ "SatMethods", "classSatMethods.html", "classSatMethods" ],
+    [ "SatVaporPressure", "structSatVaporPressure.html", "structSatVaporPressure" ],
     [ "SBMNullMoist", "classSBMNullMoist.html", "classSBMNullMoist" ],
     [ "ScalarDiffusionCoefficientMode", "structScalarDiffusionCoefficientMode.html", "structScalarDiffusionCoefficientMode" ],
     [ "ScalarDiffusionCoefficients", "structScalarDiffusionCoefficients.html", "structScalarDiffusionCoefficients" ],
@@ -421,11 +438,18 @@ var annotated_dup =
     [ "SDInjection", "classSDInjection.html", "classSDInjection" ],
     [ "SDInputs", "structSDInputs.html", "structSDInputs" ],
     [ "SDSampledWeight", "structSDSampledWeight.html", "structSDSampledWeight" ],
+    [ "SEBAbovePorosity", "structSEBAbovePorosity.html", "structSEBAbovePorosity" ],
     [ "SEBLandMaskView", "structSEBLandMaskView.html", "structSEBLandMaskView" ],
     [ "SEBSkinInitReport", "structSEBSkinInitReport.html", "structSEBSkinInitReport" ],
+    [ "SEBSoilColumnParams", "structSEBSoilColumnParams.html", "structSEBSoilColumnParams" ],
     [ "SEBSoilInitReport", "structSEBSoilInitReport.html", "structSEBSoilInitReport" ],
     [ "SEBSurfaceMapRange", "structSEBSurfaceMapRange.html", "structSEBSurfaceMapRange" ],
     [ "SEBSurfaceMaps", "structSEBSurfaceMaps.html", "structSEBSurfaceMaps" ],
+    [ "SEBTypeCounts", "structSEBTypeCounts.html", "structSEBTypeCounts" ],
+    [ "SEBTypeMaps", "structSEBTypeMaps.html", "structSEBTypeMaps" ],
+    [ "SEBTypeTables", "structSEBTypeTables.html", "structSEBTypeTables" ],
+    [ "SEBTypeTablesOnDevice", "classSEBTypeTablesOnDevice.html", "classSEBTypeTablesOnDevice" ],
+    [ "SEBVegetationColumnParams", "structSEBVegetationColumnParams.html", "structSEBVegetationColumnParams" ],
     [ "SedimentationFlux", "structSedimentationFlux.html", "structSedimentationFlux" ],
     [ "ShocColumnData", "structShocColumnData.html", "structShocColumnData" ],
     [ "ShocColumnLayout", "structShocColumnLayout.html", "structShocColumnLayout" ],
