@@ -1,5 +1,8 @@
 var NAVTREEINDEX57 =
 {
+"structInputSpongeData.html#aff9684faaf6b3a26494766819e4ba6dd":[2,0,111,2],
+"structKesslerFaceState.html":[2,0,114],
+"structKesslerFaceState.html#a9b9499caf941ad8c0ef421cde29ae6aa":[2,0,114,1],
 "structKesslerFaceState.html#afe4b5bb8d6246db0cea10f7b585a7417":[2,0,114,0],
 "structKesslerSaturationAdjustment.html":[2,0,115],
 "structKesslerSaturationAdjustment.html#a6ef830287cc7cdecac7692c8a1f070ba":[2,0,115,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX57 =
 "structMoistureComponentIndices.html#a765528c2fb96133b3f272016b27e0401":[2,0,131,10],
 "structMoistureComponentIndices.html#a84c699dba83201a89f5c1436b4f6e539":[2,0,131,9],
 "structMoistureComponentIndices.html#a89425afaefe4d43bb52bc9ee50ef8f3e":[2,0,131,34],
-"structMoistureComponentIndices.html#a932837208ef848f4360a81230ab635fa":[2,0,131,14],
-"structMoistureComponentIndices.html#aa25b671327f117990f3bbf94bc5b868f":[2,0,131,23],
-"structMoistureComponentIndices.html#ab99846e54aa46d95389fd611836723e3":[2,0,131,26],
-"structMoistureComponentIndices.html#ab999dbbc73321a48d2f5fe98eb4ee86b":[2,0,131,20]
+"structMoistureComponentIndices.html#a932837208ef848f4360a81230ab635fa":[2,0,131,14]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX48 =
 {
+"namespaceerf__detail__to__REMORA.html":[1,0,38],
+"namespaceerf__detail__to__REMORA.html#a03acb2fccdfaf7759d03a0a42ae9eb54":[1,0,38,16],
+"namespaceerf__detail__to__REMORA.html#a053549a1c1702967a402218a341db250":[1,0,38,8],
 "namespaceerf__detail__to__REMORA.html#a08bc5e98079061edd17fe4157ee38f82":[1,0,38,6],
 "namespaceerf__detail__to__REMORA.html#a1900e11f835df7597f298770d59fcec8":[1,0,38,3],
 "namespaceerf__detail__to__REMORA.html#a215788ee1f13288431606eb2eeda8798":[1,0,38,19],
@@ -246,8 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__sbm.html#ac71d1d4ca7caacbb3b5a7c8184af22ab":[1,0,56,104],
 "namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313":[1,0,56,54],
 "namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313ad1106ccca74e98877ed6d7890c70bb2c":[1,0,56,54,1],
-"namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313aff2864d6f652ee0ac254814f1ae4f4a8":[1,0,56,54,0],
-"namespaceerf__sbm.html#ac7ab1e3124a0b2b4d43c1b97e848b894":[1,0,56,53],
-"namespaceerf__sbm.html#ac7ab1e3124a0b2b4d43c1b97e848b894a16b96d4b4c0d2f9e8dae5948b8703fca":[1,0,56,53,2],
-"namespaceerf__sbm.html#ac7ab1e3124a0b2b4d43c1b97e848b894acdcc32a064503184053bd2018d1c0e7e":[1,0,56,53,0]
+"namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313aff2864d6f652ee0ac254814f1ae4f4a8":[1,0,56,54,0]
 };

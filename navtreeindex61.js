@@ -1,5 +1,8 @@
 var NAVTREEINDEX61 =
 {
+"structSolverChoice.html#a450dbf6eeac6ffcb72bfc1728c5a6b7e":[2,0,238,17],
+"structSolverChoice.html#a469bf10a5fa645b1ddff677c12f03212":[2,0,238,194],
+"structSolverChoice.html#a47d61ed6bea0d2547e619fd8c94c590e":[2,0,238,128],
 "structSolverChoice.html#a490ffeacd19a9db485f7d4193a4054aa":[2,0,238,134],
 "structSolverChoice.html#a4abdda72b8fccef36eaad930040768b7":[2,0,238,0],
 "structSolverChoice.html#a4d0d22b66d9fbc2feffdf9d209d595d0":[2,0,238,125],
@@ -246,8 +249,5 @@ var NAVTREEINDEX61 =
 "structStationVar.html#a6d7d834bc5c930c4f44e2c88f7e4fc37":[2,0,244,1],
 "structStationVar.html#a7eb50d0164ad71aeeb8343bc40a42c75":[2,0,244,7],
 "structStationVar.html#a9e2bc0eab645698b59ae4edfd49fe798":[2,0,244,2],
-"structStationVar.html#aba9d81965b62ef79f7ea9dbe12ce611d":[2,0,244,5],
-"structStationVar.html#acccb454a13045b32b2af0405310a3dab":[2,0,244,3],
-"structStationVar.html#ad4e0ce68ef31c000a80e17990bcf8a2d":[2,0,244,4],
-"structStrainArrays.html":[2,0,245]
+"structStationVar.html#aba9d81965b62ef79f7ea9dbe12ce611d":[2,0,244,5]
 };

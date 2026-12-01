@@ -1,5 +1,8 @@
 var NAVTREEINDEX56 =
 {
+"structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62":[2,0,78,10],
+"structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30":[2,0,78,3],
+"structFireFluxes.html":[2,0,81],
 "structFireFluxes.html#a290bcdd1df2dfd521e72ffcf625c68be":[2,0,81,1],
 "structFireFluxes.html#a9a970a12f870154c00a7c4526b228c22":[2,0,81,0],
 "structFireFluxes.html#af289cd3e2d0c67a5ec21d53da83daacb":[2,0,81,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX56 =
 "structInputSpongeData.html#a52184446760122d0f35b4ee41d67245b":[2,0,111,3],
 "structInputSpongeData.html#a75a39e770aef38396af5f31cda9879fc":[2,0,111,1],
 "structInputSpongeData.html#adb9626fdd98db2059e18dbec65c6bd56":[2,0,111,5],
-"structInputSpongeData.html#ae7cb97196bf5a1efd417f41490526f12":[2,0,111,4],
-"structInputSpongeData.html#aff9684faaf6b3a26494766819e4ba6dd":[2,0,111,2],
-"structKesslerFaceState.html":[2,0,114],
-"structKesslerFaceState.html#a9b9499caf941ad8c0ef421cde29ae6aa":[2,0,114,1]
+"structInputSpongeData.html#ae7cb97196bf5a1efd417f41490526f12":[2,0,111,4]
 };

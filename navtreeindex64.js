@@ -1,5 +1,8 @@
 var NAVTREEINDEX64 =
 {
+"structWENO7.html#a42198ea771144460fff2f08857fa52ee":[2,0,297,1],
+"structWENO7.html#a4e973458a5b3cfab8acf5b22b7617194":[2,0,297,4],
+"structWENO7.html#a51bb3b4aafa54396917073e91d53140b":[2,0,297,5],
 "structWENO7.html#a5bc057e9b0e1f937a32733802539acff":[2,0,297,9],
 "structWENO7.html#a6da9486392dffd024784b275584612b1":[2,0,297,8],
 "structWENO7.html#a6fd89490f6c6a0c209bf34e7fee67d6b":[2,0,297,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX64 =
 "structerf__auxiliary_1_1HostCarrierFluxView.html#a31e9322194b8f96026dd3324e496d88a":[2,0,1,13,0],
 "structerf__auxiliary_1_1HostCarrierFluxView.html#a8f8d471f837058048e93ab2fd9f711dd":[2,0,1,13,2],
 "structerf__auxiliary_1_1IntegratedMappedFaceFluxTag.html":[2,0,1,6],
-"structerf__auxiliary_1_1MappedDiffusionBoundary.html":[2,0,1,3],
-"structerf__auxiliary_1_1MappedDiffusionBoundary.html#a771871b0a0449f4f3ecd55c91b355551":[2,0,1,3,1],
-"structerf__auxiliary_1_1MappedDiffusionBoundary.html#a8ac58793d3f4276ab17003b0be790c1a":[2,0,1,3,0],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html":[2,0,1,2]
+"structerf__auxiliary_1_1MappedDiffusionBoundary.html":[2,0,1,3]
 };

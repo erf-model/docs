@@ -1,5 +1,8 @@
 var NAVTREEINDEX39 =
 {
+"classSurfaceLayer.html#a6c223cd6bd3bd4cdcb95f6cedd68870f":[2,0,267,196],
+"classSurfaceLayer.html#a6d1d8dd1294ddf7cae65124490eaf45c":[2,0,267,91],
+"classSurfaceLayer.html#a6d9a5d774162242d94bc6ee3d4cc8a76":[2,0,267,52],
 "classSurfaceLayer.html#a6e12726ec0c20286ea0002b2426db30d":[2,0,267,145],
 "classSurfaceLayer.html#a6e7adb9ffd397023dadae37c90682248":[2,0,267,124],
 "classSurfaceLayer.html#a6ee0da1333dac68a566b3164a3e5f4ec":[2,0,267,180],
@@ -246,8 +249,5 @@ var NAVTREEINDEX39 =
 "classTerrainIF.html#a58aac826f646fa38e8b2087ac871813e":[2,0,274,12],
 "classTerrainIF.html#a5a2b6c58e209754e0c53b237af85b6a2":[2,0,274,9],
 "classTerrainIF.html#a61ba7f6df699e91cb09f22254ce15756":[2,0,274,15],
-"classTerrainIF.html#a737713ea9ad59cb13fd2e1763a36c7f6":[2,0,274,6],
-"classTerrainIF.html#a9ef300b60a513a54e515d7230c9fa6b6":[2,0,274,3],
-"classTerrainIF.html#aac642e338bc723b2634616e0bf394332":[2,0,274,16],
-"classTerrainIF.html#ab4cd1fad98e4360ccdc55688eafbb1e2":[2,0,274,8]
+"classTerrainIF.html#a737713ea9ad59cb13fd2e1763a36c7f6":[2,0,274,6]
 };

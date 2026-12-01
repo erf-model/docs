@@ -1,5 +1,8 @@
 var NAVTREEINDEX45 =
 {
+"functions_vars_i.html":[2,3,2,8],
+"functions_vars_j.html":[2,3,2,9],
+"functions_vars_k.html":[2,3,2,10],
 "functions_vars_l.html":[2,3,2,11],
 "functions_vars_m.html":[2,3,2,12],
 "functions_vars_n.html":[2,3,2,13],
@@ -20,8 +23,8 @@ var NAVTREEINDEX45 =
 "functions_y.html":[2,3,0,24],
 "functions_z.html":[2,3,0,25],
 "functions_~.html":[2,3,0,26],
-"globals.html":[3,1,0,0],
 "globals.html":[3,1,0],
+"globals.html":[3,1,0,0],
 "globals_b.html":[3,1,0,1],
 "globals_c.html":[3,1,0,2],
 "globals_d.html":[3,1,0,3],
@@ -71,8 +74,8 @@ var NAVTREEINDEX45 =
 "globals_type.html":[3,1,3],
 "globals_u.html":[3,1,0,20],
 "globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2],
 "globals_vars.html":[3,1,2,0],
+"globals_vars.html":[3,1,2],
 "globals_vars_b.html":[3,1,2,1],
 "globals_vars_c.html":[3,1,2,2],
 "globals_vars_d.html":[3,1,2,3],
@@ -118,8 +121,8 @@ var NAVTREEINDEX45 =
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,23,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
-"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
 "interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,1,46,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX45 =
 "namespaceTwoStreamScratch.html#a366db0ef785e2dedaa5a07732e50ecc4":[1,0,125,5],
 "namespaceTwoStreamScratch.html#a679fdb0a931c3a259925ab07a53cc405":[1,0,125,7],
 "namespaceTwoStreamScratch.html#a7d2679c05281b8149db4adf79574f690":[1,0,125,4],
-"namespaceTwoStreamScratch.html#a8941894e92ddfd442caaa9a369584d24":[1,0,125,3],
-"namespaceTwoStreamScratch.html#aaff7967bc69075022d51be6bef8bac6b":[1,0,125,6],
-"namespaceTwoStreamScratch.html#ad014e0a9a386f2c277500c9e084e59c4":[1,0,125,1],
-"namespaceTwoStreamScratch.html#af08cd6e627d1548023067bb27bbeb062":[1,0,125,8]
+"namespaceTwoStreamScratch.html#a8941894e92ddfd442caaa9a369584d24":[1,0,125,3]
 };
