@@ -437,7 +437,7 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;                <span class="comment">// Location of nodes</span></div>
 <div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;                Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = (ProbLoArr[0] + ii * <a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>[0]) / mf_m - ridge_xc;</div>
 <div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160; </div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;                z_arr(i,j,k0) = z_offset + slope * amrex::max(half_width - std::abs(x), <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>);</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;                z_arr(i,j,k0) = z_offset + slope * amrex::max(half_width - std::abs(x), Real(0.));</div>
 <div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;            });</div>
 <div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160; </div>
 <div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (custom_terrain_type == <span class="stringliteral">&quot;None&quot;</span>) {</div>
