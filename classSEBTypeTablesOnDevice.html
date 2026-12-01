@@ -134,14 +134,14 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    : <a class="code" href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">m_tables</a>(1)</div>
-<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;{</div>
-<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keyword">const</span> <a class="code" href="structSEBTypeTables.html">SEBTypeTables</a> host = <a class="code" href="ERF__SEBTypeMaps_8cpp.html#a0adea35109132b2bea2c89ac92d37945">make_seb_type_tables</a>();</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    Gpu::copy(Gpu::hostToDevice, &amp;host, &amp;host + 1, <a class="code" href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">m_tables</a>.begin());</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    : <a class="code" href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">m_tables</a>(1)</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;{</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> <a class="code" href="structSEBTypeTables.html">SEBTypeTables</a> host = <a class="code" href="ERF__SEBTypeMaps_8cpp.html#a0adea35109132b2bea2c89ac92d37945">make_seb_type_tables</a>();</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    Gpu::copy(Gpu::hostToDevice, &amp;host, &amp;host + 1, <a class="code" href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">m_tables</a>.begin());</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;}</div>
 <div class="ttc" id="aERF__SEBTypeMaps_8cpp_html_a0adea35109132b2bea2c89ac92d37945"><div class="ttname"><a href="ERF__SEBTypeMaps_8cpp.html#a0adea35109132b2bea2c89ac92d37945">make_seb_type_tables</a></div><div class="ttdeci">SEBTypeTables make_seb_type_tables()</div><div class="ttdoc">The tables of ERF_NoahMPSoilTable.H and ERF_NoahMPVegetationTable.H, by category.</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.cpp:12</div></div>
-<div class="ttc" id="aclassSEBTypeTablesOnDevice_html_a8fcb5af0f63edccdc4bdb23892d22c24"><div class="ttname"><a href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">SEBTypeTablesOnDevice::m_tables</a></div><div class="ttdeci">amrex::Gpu::DeviceVector&lt; SEBTypeTables &gt; m_tables</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:100</div></div>
-<div class="ttc" id="astructSEBTypeTables_html"><div class="ttname"><a href="structSEBTypeTables.html">SEBTypeTables</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:66</div></div>
+<div class="ttc" id="aclassSEBTypeTablesOnDevice_html_a8fcb5af0f63edccdc4bdb23892d22c24"><div class="ttname"><a href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">SEBTypeTablesOnDevice::m_tables</a></div><div class="ttdeci">amrex::Gpu::DeviceVector&lt; SEBTypeTables &gt; m_tables</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:122</div></div>
+<div class="ttc" id="astructSEBTypeTables_html"><div class="ttname"><a href="structSEBTypeTables.html">SEBTypeTables</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:69</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -180,17 +180,19 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">m_tables</a>.data(); }</div>
+<div class="fragment"><div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classSEBTypeTablesOnDevice.html#a8fcb5af0f63edccdc4bdb23892d22c24">m_tables</a>.data(); }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211">seb_above_porosity()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211">seb_above_porosity()</a>, and <a class="el" href="ERF__SEBTypeMaps_8cpp.html#a609c95891bd3b49dc7ffe2bc16b7651f">seb_roughness_map()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSEBTypeTablesOnDevice_a4be8422006dc1ac81e54171d1bf5eb44_icgraph.png" border="0" usemap="#aclassSEBTypeTablesOnDevice_a4be8422006dc1ac81e54171d1bf5eb44_icgraph" alt=""/></div>
 <map name="aclassSEBTypeTablesOnDevice_a4be8422006dc1ac81e54171d1bf5eb44_icgraph" id="aclassSEBTypeTablesOnDevice_a4be8422006dc1ac81e54171d1bf5eb44_icgraph">
-<area shape="rect" title=" " alt="" coords="405,5,587,47"/>
-<area shape="rect" href="ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211" title=" " alt="" coords="205,13,357,39"/>
-<area shape="rect" href="classERF.html#a8688c2e3359c5c11f978692c04dfa325" title=" " alt="" coords="5,5,157,47"/>
+<area shape="rect" title=" " alt="" coords="487,35,668,76"/>
+<area shape="rect" href="ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211" title=" " alt="" coords="285,15,437,42"/>
+<area shape="rect" href="ERF__SEBTypeMaps_8cpp.html#a609c95891bd3b49dc7ffe2bc16b7651f" title=" " alt="" coords="284,67,439,94"/>
+<area shape="rect" href="classERF.html#a8688c2e3359c5c11f978692c04dfa325" title=" " alt="" coords="45,5,197,47"/>
+<area shape="rect" href="classERF.html#aa2008178004f780a37c178d1efc76e90" title=" " alt="" coords="5,71,236,98"/>
 </map>
 </div>
 

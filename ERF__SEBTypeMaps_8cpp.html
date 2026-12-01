@@ -128,6 +128,8 @@ Functions</h2></td></tr>
 <tr class="separator:aaf7b2ea7a244872b3d714e3f5411fb4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a98c798ea335f925ec718997d6284b211"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structSEBAbovePorosity.html">SEBAbovePorosity</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211">seb_above_porosity</a> (const MultiFab &amp;q, const iMultiFab &amp;soil, const iMultiFab *land_mask)</td></tr>
 <tr class="separator:a98c798ea335f925ec718997d6284b211"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a609c95891bd3b49dc7ffe2bc16b7651f"><td class="memItemLeft" align="right" valign="top">MultiFab&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SEBTypeMaps_8cpp.html#a609c95891bd3b49dc7ffe2bc16b7651f">seb_roughness_map</a> (const iMultiFab &amp;vegetation, const iMultiFab &amp;land_mask, Real f_veg)</td></tr>
+<tr class="separator:a609c95891bd3b49dc7ffe2bc16b7651f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a0adea35109132b2bea2c89ac92d37945"></a>
@@ -168,13 +170,14 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.rgl = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>-&gt;rgl;</div>
 <div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.t_opt = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>-&gt;t_opt;</div>
 <div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.hs = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>-&gt;hs;</div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.valid = 1;</div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;        <span class="comment">// The rule of erf.radiation.seb_vegetation_type: urban (13), snow and ice (15),</span></div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;        <span class="comment">// barren (16), water (17) and barren tundra (20) have LAI 0 all year in the table.</span></div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.vegetated = <a class="code" href="ERF__NoahMPVegetationTable_8H.html#ad058a3a515756e679cf85256ba8b74f1">noahmp_has_vegetation</a>(*<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>) ? 1 : 0;</div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    }</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>;</div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;}</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.z0 = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>-&gt;z0;</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.valid = 1;</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;        <span class="comment">// The rule of erf.radiation.seb_vegetation_type: urban (13), snow and ice (15),</span></div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;        <span class="comment">// barren (16), water (17) and barren tundra (20) have LAI 0 all year in the table.</span></div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;        <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.vegetated = <a class="code" href="ERF__NoahMPVegetationTable_8H.html#ad058a3a515756e679cf85256ba8b74f1">noahmp_has_vegetation</a>(*<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>) ? 1 : 0;</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;    }</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>;</div>
+<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;}</div>
 <div class="ttc" id="aERF__NoahMPSoilTable_8H_html_aa236fb2123e6bbc874e8e281c16bd607"><div class="ttname"><a href="ERF__NoahMPSoilTable_8H.html#aa236fb2123e6bbc874e8e281c16bd607">noahmp_soil_params</a></div><div class="ttdeci">const NoahMPSoilParams * noahmp_soil_params(int category) noexcept</div><div class="ttdoc">The parameters of STAS soil category category (1-19), as Noah-MP reads them.</div><div class="ttdef"><b>Definition:</b> ERF_NoahMPSoilTable.H:49</div></div>
 <div class="ttc" id="aERF__NoahMPVegetationTable_8H_html_a74afee7188e39249e8ca154804150afc"><div class="ttname"><a href="ERF__NoahMPVegetationTable_8H.html#a74afee7188e39249e8ca154804150afc">noahmp_vegetation_params</a></div><div class="ttdeci">const NoahMPVegetationParams * noahmp_vegetation_params(int category) noexcept</div><div class="ttdoc">The parameters of MODIS land-use category category (1-20), as Noah-MP reads them.</div><div class="ttdef"><b>Definition:</b> ERF_NoahMPVegetationTable.H:41</div></div>
 <div class="ttc" id="aERF__NoahMPVegetationTable_8H_html_ad058a3a515756e679cf85256ba8b74f1"><div class="ttname"><a href="ERF__NoahMPVegetationTable_8H.html#ad058a3a515756e679cf85256ba8b74f1">noahmp_has_vegetation</a></div><div class="ttdeci">bool noahmp_has_vegetation(const NoahMPVegetationParams &amp;params) noexcept</div><div class="ttdoc">Whether category params has vegetation: a leaf area index above zero in some month of the table....</div><div class="ttdef"><b>Definition:</b> ERF_NoahMPVegetationTable.H:98</div></div>
@@ -183,17 +186,17 @@ Functions</h2></td></tr>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
 <div class="ttc" id="astructNoahMPSoilParams_html"><div class="ttname"><a href="structNoahMPSoilParams.html">NoahMPSoilParams</a></div><div class="ttdef"><b>Definition:</b> ERF_NoahMPSoilTable.H:20</div></div>
 <div class="ttc" id="astructNoahMPVegetationParams_html"><div class="ttname"><a href="structNoahMPVegetationParams.html">NoahMPVegetationParams</a></div><div class="ttdef"><b>Definition:</b> ERF_NoahMPVegetationTable.H:23</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html"><div class="ttname"><a href="structSEBSoilColumnParams.html">SEBSoilColumnParams</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:38</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html_a04201b1fae3d55af1b6a7c2389132d5d"><div class="ttname"><a href="structSEBSoilColumnParams.html#a04201b1fae3d55af1b6a7c2389132d5d">SEBSoilColumnParams::smc_max</a></div><div class="ttdeci">amrex::Real smc_max</div><div class="ttdoc">MAXSMC porosity [m^3/m^3].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:41</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html_a616707a6e0fb42022c9142ac3cd8c545"><div class="ttname"><a href="structSEBSoilColumnParams.html#a616707a6e0fb42022c9142ac3cd8c545">SEBSoilColumnParams::usable</a></div><div class="ttdeci">int usable</div><div class="ttdoc">1 when the category exists and REFSMC &gt; WLTSMC (not 14, water)</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:44</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html_a639f06e0b23a8e9c56916672b84d5c10"><div class="ttname"><a href="structSEBSoilColumnParams.html#a639f06e0b23a8e9c56916672b84d5c10">SEBSoilColumnParams::bb</a></div><div class="ttdeci">amrex::Real bb</div><div class="ttdoc">BB Clapp-Hornberger b [1].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:42</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html_a87796b838121c1099e8fd2ad34b2e7ca"><div class="ttname"><a href="structSEBSoilColumnParams.html#a87796b838121c1099e8fd2ad34b2e7ca">SEBSoilColumnParams::fc</a></div><div class="ttdeci">amrex::Real fc</div><div class="ttdoc">REFSMC field capacity [m^3/m^3].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:40</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html_a94825c47f0ebf69536c5490b962022df"><div class="ttname"><a href="structSEBSoilColumnParams.html#a94825c47f0ebf69536c5490b962022df">SEBSoilColumnParams::wilt</a></div><div class="ttdeci">amrex::Real wilt</div><div class="ttdoc">WLTSMC wilting point [m^3/m^3].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:39</div></div>
-<div class="ttc" id="astructSEBSoilColumnParams_html_ab81da05b3194b0068da140c2ebb82d07"><div class="ttname"><a href="structSEBSoilColumnParams.html#ab81da05b3194b0068da140c2ebb82d07">SEBSoilColumnParams::psi_sat</a></div><div class="ttdeci">amrex::Real psi_sat</div><div class="ttdoc">SATPSI saturated matric potential [m].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:43</div></div>
-<div class="ttc" id="astructSEBTypeTables_html"><div class="ttname"><a href="structSEBTypeTables.html">SEBTypeTables</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:66</div></div>
-<div class="ttc" id="astructSEBTypeTables_html_a46d19c603618b8ddc2011e2ba420688e"><div class="ttname"><a href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">SEBTypeTables::n_soil</a></div><div class="ttdeci">static constexpr int n_soil</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:67</div></div>
-<div class="ttc" id="astructSEBTypeTables_html_aff0cffb0402b05f42e0365afe424c720"><div class="ttname"><a href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">SEBTypeTables::n_veg</a></div><div class="ttdeci">static constexpr int n_veg</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:68</div></div>
-<div class="ttc" id="astructSEBVegetationColumnParams_html"><div class="ttname"><a href="structSEBVegetationColumnParams.html">SEBVegetationColumnParams</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:49</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html"><div class="ttname"><a href="structSEBSoilColumnParams.html">SEBSoilColumnParams</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:40</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html_a04201b1fae3d55af1b6a7c2389132d5d"><div class="ttname"><a href="structSEBSoilColumnParams.html#a04201b1fae3d55af1b6a7c2389132d5d">SEBSoilColumnParams::smc_max</a></div><div class="ttdeci">amrex::Real smc_max</div><div class="ttdoc">MAXSMC porosity [m^3/m^3].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:43</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html_a616707a6e0fb42022c9142ac3cd8c545"><div class="ttname"><a href="structSEBSoilColumnParams.html#a616707a6e0fb42022c9142ac3cd8c545">SEBSoilColumnParams::usable</a></div><div class="ttdeci">int usable</div><div class="ttdoc">1 when the category exists and REFSMC &gt; WLTSMC (not 14, water)</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:46</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html_a639f06e0b23a8e9c56916672b84d5c10"><div class="ttname"><a href="structSEBSoilColumnParams.html#a639f06e0b23a8e9c56916672b84d5c10">SEBSoilColumnParams::bb</a></div><div class="ttdeci">amrex::Real bb</div><div class="ttdoc">BB Clapp-Hornberger b [1].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:44</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html_a87796b838121c1099e8fd2ad34b2e7ca"><div class="ttname"><a href="structSEBSoilColumnParams.html#a87796b838121c1099e8fd2ad34b2e7ca">SEBSoilColumnParams::fc</a></div><div class="ttdeci">amrex::Real fc</div><div class="ttdoc">REFSMC field capacity [m^3/m^3].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:42</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html_a94825c47f0ebf69536c5490b962022df"><div class="ttname"><a href="structSEBSoilColumnParams.html#a94825c47f0ebf69536c5490b962022df">SEBSoilColumnParams::wilt</a></div><div class="ttdeci">amrex::Real wilt</div><div class="ttdoc">WLTSMC wilting point [m^3/m^3].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:41</div></div>
+<div class="ttc" id="astructSEBSoilColumnParams_html_ab81da05b3194b0068da140c2ebb82d07"><div class="ttname"><a href="structSEBSoilColumnParams.html#ab81da05b3194b0068da140c2ebb82d07">SEBSoilColumnParams::psi_sat</a></div><div class="ttdeci">amrex::Real psi_sat</div><div class="ttdoc">SATPSI saturated matric potential [m].</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:45</div></div>
+<div class="ttc" id="astructSEBTypeTables_html"><div class="ttname"><a href="structSEBTypeTables.html">SEBTypeTables</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:69</div></div>
+<div class="ttc" id="astructSEBTypeTables_html_a46d19c603618b8ddc2011e2ba420688e"><div class="ttname"><a href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">SEBTypeTables::n_soil</a></div><div class="ttdeci">static constexpr int n_soil</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:70</div></div>
+<div class="ttc" id="astructSEBTypeTables_html_aff0cffb0402b05f42e0365afe424c720"><div class="ttname"><a href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">SEBTypeTables::n_veg</a></div><div class="ttdeci">static constexpr int n_veg</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:71</div></div>
+<div class="ttc" id="astructSEBVegetationColumnParams_html"><div class="ttname"><a href="structSEBVegetationColumnParams.html">SEBVegetationColumnParams</a></div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:51</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#aad67034ffb5a5139d9d0d05f25746015">ERF::init_seb_type_maps()</a>, and <a class="el" href="classSEBTypeTablesOnDevice.html#acb96938eb07ddc6c78651bb12dad12c7">SEBTypeTablesOnDevice::SEBTypeTablesOnDevice()</a>.</p>
 <div class="dynheader">
@@ -251,47 +254,47 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;{</div>
-<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    <span class="comment">// The kernel reads the tables through a pointer; reduce_data.value() below waits for</span></div>
-<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    <span class="comment">// it before the tables go.</span></div>
-<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="keyword">const</span> <a class="code" href="classSEBTypeTablesOnDevice.html">SEBTypeTablesOnDevice</a> device_tables;</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    <span class="keyword">const</span> <a class="code" href="structSEBTypeTables.html">SEBTypeTables</a>* <span class="keyword">const</span> <a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">tables</a> = device_tables.<a class="code" href="classSEBTypeTablesOnDevice.html#a4be8422006dc1ac81e54171d1bf5eb44">data</a>();</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    ReduceOps&lt;ReduceOpSum, ReduceOpMax&gt; reduce_op;</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    ReduceData&lt;Long, Real&gt; reduce_data(reduce_op);</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <span class="keyword">using</span> ReduceTuple = <span class="keyword">typename</span> decltype(reduce_data)::Type;</div>
-<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160; </div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(soil.boxArray() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.boxArray() &amp;&amp; soil.DistributionMap() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.DistributionMap());</div>
-<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!land_mask || (land_mask-&gt;boxArray() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.boxArray() &amp;&amp;</div>
-<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;                                       land_mask-&gt;DistributionMap() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.DistributionMap()));</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.tilebox();</div>
-<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> q_arr = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.const_array(mfi);</div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> s_arr = soil.const_array(mfi);</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> m_arr = land_mask ? land_mask-&gt;const_array(mfi) : Array4&lt;const int&gt;{};</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        reduce_op.eval(bx, reduce_data,</div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;        [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept -&gt; ReduceTuple</div>
-<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;        {</div>
-<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;            <span class="keywordflow">if</span> (m_arr &amp;&amp; m_arr(i, j, k) &lt; 1) { <span class="keywordflow">return</span> {Long(0), Real(0.0)}; }</div>
-<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;            <span class="keyword">const</span> <a class="code" href="structSEBSoilColumnParams.html">SEBSoilColumnParams</a>&amp; sp = <a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">tables</a>-&gt;soil_of(s_arr(i, j, k));</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;            <span class="keyword">const</span> Real excess = q_arr(i, j, k) - sp.<a class="code" href="structSEBSoilColumnParams.html#a04201b1fae3d55af1b6a7c2389132d5d">smc_max</a>;</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;            <span class="keywordflow">if</span> (!sp.<a class="code" href="structSEBSoilColumnParams.html#a616707a6e0fb42022c9142ac3cd8c545">usable</a> || !(excess &gt; Real(0.0))) { <span class="keywordflow">return</span> {Long(0), Real(0.0)}; }</div>
-<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;            <span class="keywordflow">return</span> {Long(1), excess};</div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;        });</div>
-<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    }</div>
-<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;    <span class="keyword">const</span> ReduceTuple result = reduce_data.value(reduce_op);</div>
-<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    <a class="code" href="structSEBAbovePorosity.html">SEBAbovePorosity</a> out;</div>
-<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;    out.<a class="code" href="structSEBAbovePorosity.html#a91d922332060f7177c65477e33300189">n_columns</a> = amrex::get&lt;0&gt;(result);</div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    out.<a class="code" href="structSEBAbovePorosity.html#a2cbd174560e7258a88c6f8630d65afbc">max_excess</a> = amrex::get&lt;1&gt;(result);</div>
-<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    <span class="keywordflow">return</span> out;</div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;{</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    <span class="comment">// The kernel reads the tables through a pointer; reduce_data.value() below waits for</span></div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="comment">// it before the tables go.</span></div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    <span class="keyword">const</span> <a class="code" href="classSEBTypeTablesOnDevice.html">SEBTypeTablesOnDevice</a> device_tables;</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    <span class="keyword">const</span> <a class="code" href="structSEBTypeTables.html">SEBTypeTables</a>* <span class="keyword">const</span> <a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">tables</a> = device_tables.<a class="code" href="classSEBTypeTablesOnDevice.html#a4be8422006dc1ac81e54171d1bf5eb44">data</a>();</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    ReduceOps&lt;ReduceOpSum, ReduceOpMax&gt; reduce_op;</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    ReduceData&lt;Long, Real&gt; reduce_data(reduce_op);</div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;    <span class="keyword">using</span> ReduceTuple = <span class="keyword">typename</span> decltype(reduce_data)::Type;</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160; </div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(soil.boxArray() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.boxArray() &amp;&amp; soil.DistributionMap() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.DistributionMap());</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!land_mask || (land_mask-&gt;boxArray() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;                                       land_mask-&gt;DistributionMap() == <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.DistributionMap()));</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.tilebox();</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> q_arr = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.const_array(mfi);</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> s_arr = soil.const_array(mfi);</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> m_arr = land_mask ? land_mask-&gt;const_array(mfi) : Array4&lt;const int&gt;{};</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;        reduce_op.eval(bx, reduce_data,</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;        [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept -&gt; ReduceTuple</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        {</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;            <span class="keywordflow">if</span> (m_arr &amp;&amp; m_arr(i, j, k) &lt; 1) { <span class="keywordflow">return</span> {Long(0), Real(0.0)}; }</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;            <span class="keyword">const</span> <a class="code" href="structSEBSoilColumnParams.html">SEBSoilColumnParams</a>&amp; sp = <a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">tables</a>-&gt;soil_of(s_arr(i, j, k));</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;            <span class="keyword">const</span> Real excess = q_arr(i, j, k) - sp.<a class="code" href="structSEBSoilColumnParams.html#a04201b1fae3d55af1b6a7c2389132d5d">smc_max</a>;</div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;            <span class="keywordflow">if</span> (!sp.<a class="code" href="structSEBSoilColumnParams.html#a616707a6e0fb42022c9142ac3cd8c545">usable</a> || !(excess &gt; Real(0.0))) { <span class="keywordflow">return</span> {Long(0), Real(0.0)}; }</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;            <span class="keywordflow">return</span> {Long(1), excess};</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;        });</div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;    }</div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    <span class="keyword">const</span> ReduceTuple result = reduce_data.value(reduce_op);</div>
+<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;    <a class="code" href="structSEBAbovePorosity.html">SEBAbovePorosity</a> out;</div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    out.<a class="code" href="structSEBAbovePorosity.html#a91d922332060f7177c65477e33300189">n_columns</a> = amrex::get&lt;0&gt;(result);</div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    out.<a class="code" href="structSEBAbovePorosity.html#a2cbd174560e7258a88c6f8630d65afbc">max_excess</a> = amrex::get&lt;1&gt;(result);</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    <span class="keywordflow">return</span> out;</div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
-<div class="ttc" id="aclassSEBTypeTablesOnDevice_html"><div class="ttname"><a href="classSEBTypeTablesOnDevice.html">SEBTypeTablesOnDevice</a></div><div class="ttdoc">One copy of make_seb_type_tables() in device memory (host memory in a CPU build), for kernels to read...</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:95</div></div>
-<div class="ttc" id="aclassSEBTypeTablesOnDevice_html_a4be8422006dc1ac81e54171d1bf5eb44"><div class="ttname"><a href="classSEBTypeTablesOnDevice.html#a4be8422006dc1ac81e54171d1bf5eb44">SEBTypeTablesOnDevice::data</a></div><div class="ttdeci">const SEBTypeTables * data() const noexcept</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:98</div></div>
+<div class="ttc" id="aclassSEBTypeTablesOnDevice_html"><div class="ttname"><a href="classSEBTypeTablesOnDevice.html">SEBTypeTablesOnDevice</a></div><div class="ttdoc">One copy of make_seb_type_tables() in device memory (host memory in a CPU build), for kernels to read...</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:117</div></div>
+<div class="ttc" id="aclassSEBTypeTablesOnDevice_html_a4be8422006dc1ac81e54171d1bf5eb44"><div class="ttname"><a href="classSEBTypeTablesOnDevice.html#a4be8422006dc1ac81e54171d1bf5eb44">SEBTypeTablesOnDevice::data</a></div><div class="ttdeci">const SEBTypeTables * data() const noexcept</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:120</div></div>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">WSM6Ind::q</a></div><div class="ttdeci">@ q</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:296</div></div>
 <div class="ttc" id="anamespacerrtmgp_1_1amrex__backend_html_ae835296f7418cdd5228a8d2ca1eea777"><div class="ttname"><a href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">rrtmgp::amrex_backend::tables</a></div><div class="ttdeci">ap::RadTables&lt; Real &gt; const  &amp; tables(bool lw)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXBackend.cpp:65</div></div>
-<div class="ttc" id="astructSEBAbovePorosity_html"><div class="ttname"><a href="structSEBAbovePorosity.html">SEBAbovePorosity</a></div><div class="ttdoc">Count the land columns (land_mask &gt;= 1, or every column without a mask) of this rank whose soil water...</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:149</div></div>
-<div class="ttc" id="astructSEBAbovePorosity_html_a2cbd174560e7258a88c6f8630d65afbc"><div class="ttname"><a href="structSEBAbovePorosity.html#a2cbd174560e7258a88c6f8630d65afbc">SEBAbovePorosity::max_excess</a></div><div class="ttdeci">amrex::Real max_excess</div><div class="ttdoc">largest q - MAXSMC among them [m^3/m^3]</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:151</div></div>
-<div class="ttc" id="astructSEBAbovePorosity_html_a91d922332060f7177c65477e33300189"><div class="ttname"><a href="structSEBAbovePorosity.html#a91d922332060f7177c65477e33300189">SEBAbovePorosity::n_columns</a></div><div class="ttdeci">amrex::Long n_columns</div><div class="ttdoc">columns above their porosity</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:150</div></div>
+<div class="ttc" id="astructSEBAbovePorosity_html"><div class="ttname"><a href="structSEBAbovePorosity.html">SEBAbovePorosity</a></div><div class="ttdoc">Count the land columns (land_mask &gt;= 1, or every column without a mask) of this rank whose soil water...</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:171</div></div>
+<div class="ttc" id="astructSEBAbovePorosity_html_a2cbd174560e7258a88c6f8630d65afbc"><div class="ttname"><a href="structSEBAbovePorosity.html#a2cbd174560e7258a88c6f8630d65afbc">SEBAbovePorosity::max_excess</a></div><div class="ttdeci">amrex::Real max_excess</div><div class="ttdoc">largest q - MAXSMC among them [m^3/m^3]</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:173</div></div>
+<div class="ttc" id="astructSEBAbovePorosity_html_a91d922332060f7177c65477e33300189"><div class="ttname"><a href="structSEBAbovePorosity.html#a91d922332060f7177c65477e33300189">SEBAbovePorosity::n_columns</a></div><div class="ttdeci">amrex::Long n_columns</div><div class="ttdoc">columns above their porosity</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:172</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8688c2e3359c5c11f978692c04dfa325">ERF::init_seb_soil_moisture_from_file()</a>.</p>
 <div class="dynheader">
@@ -313,6 +316,97 @@ Here is the caller graph for this function:</div>
 <map name="aERF__SEBTypeMaps_8cpp_a98c798ea335f925ec718997d6284b211_icgraph" id="aERF__SEBTypeMaps_8cpp_a98c798ea335f925ec718997d6284b211_icgraph">
 <area shape="rect" title=" " alt="" coords="205,13,357,39"/>
 <area shape="rect" href="classERF.html#a8688c2e3359c5c11f978692c04dfa325" title=" " alt="" coords="5,5,157,47"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a609c95891bd3b49dc7ffe2bc16b7651f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a609c95891bd3b49dc7ffe2bc16b7651f">&#9670;&nbsp;</a></span>seb_roughness_map()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MultiFab seb_roughness_map </td>
+          <td>(</td>
+          <td class="paramtype">const iMultiFab &amp;&#160;</td>
+          <td class="paramname"><em>vegetation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const iMultiFab &amp;&#160;</td>
+          <td class="paramname"><em>land_mask</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Real&#160;</td>
+          <td class="paramname"><em>f_veg</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;{</div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(vegetation.boxArray() == land_mask.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;                        vegetation.DistributionMap() == land_mask.DistributionMap());</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;    <span class="comment">// The ghost columns too, where both maps hold them (coarse/fine and periodic ghosts</span></div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    <span class="comment">// of a level&#39;s land maps are filled): the surface layer iterates on its grown boxes.</span></div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> = amrex::min(vegetation.nGrowVect(), land_mask.nGrowVect());</div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    MultiFab <a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>(vegetation.boxArray(), vegetation.DistributionMap(), 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;    <span class="comment">// The kernels read the tables through a pointer: the synchronize below waits for them</span></div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;    <span class="comment">// before the tables go.</span></div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    <span class="keyword">const</span> <a class="code" href="classSEBTypeTablesOnDevice.html">SEBTypeTablesOnDevice</a> device_tables;</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;    <span class="keyword">const</span> <a class="code" href="structSEBTypeTables.html">SEBTypeTables</a>* <span class="keyword">const</span> <a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">tables</a> = device_tables.<a class="code" href="classSEBTypeTablesOnDevice.html#a4be8422006dc1ac81e54171d1bf5eb44">data</a>();</div>
+<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;    <span class="keyword">const</span> Real z0_soil = <a class="code" href="ERF__NoahMPSoilTable_8H.html#a0d0722705b5e759d3f3f4209e7d4bd57">noahmp_soil_roughness</a>;</div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.growntilebox(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
+<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = vegetation.const_array(mfi);</div>
+<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> m = land_mask.const_array(mfi);</div>
+<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> out = <a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>.array(mfi);</div>
+<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;        {</div>
+<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;            out(i, j, k) = (m(i, j, k) &lt; 1)</div>
+<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;                ? Real(-1.0)</div>
+<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;                : <a class="code" href="ERF__SEBTypeMaps_8H.html#a6093f34abc7a0be99b282f86fa76cb4f">seb_column_roughness</a>(<a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">tables</a>-&gt;veg_of(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i, j, k)), f_veg, z0_soil);</div>
+<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;        });</div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;    }</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    Gpu::streamSynchronize();</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>;</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;}</div>
+<div class="ttc" id="aERF__InitCustomPertVels__ScalarAdvDiff_8H_html_a3686b9abefe6dda622283bf7109e68fe"><div class="ttname"><a href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a></div><div class="ttdeci">Real z0</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPertVels_ScalarAdvDiff.H:12</div></div>
+<div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
+<div class="ttc" id="aERF__NoahMPSoilTable_8H_html_a0d0722705b5e759d3f3f4209e7d4bd57"><div class="ttname"><a href="ERF__NoahMPSoilTable_8H.html#a0d0722705b5e759d3f3f4209e7d4bd57">noahmp_soil_roughness</a></div><div class="ttdeci">constexpr amrex::Real noahmp_soil_roughness</div><div class="ttdef"><b>Definition:</b> ERF_NoahMPSoilTable.H:42</div></div>
+<div class="ttc" id="aERF__SEBTypeMaps_8H_html_a6093f34abc7a0be99b282f86fa76cb4f"><div class="ttname"><a href="ERF__SEBTypeMaps_8H.html#a6093f34abc7a0be99b282f86fa76cb4f">seb_column_roughness</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real seb_column_roughness(const SEBVegetationColumnParams &amp;v, amrex::Real f_veg, amrex::Real z0_soil) noexcept</div><div class="ttdoc">The land roughness length [m] of one land-use category, with the vegetated fraction f_veg (erf....</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:101</div></div>
+<div class="ttc" id="anamespaceMicVar__Morr_html_a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821"><div class="ttname"><a href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">MicVar_Morr::ng</a></div><div class="ttdeci">@ ng</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:51</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classERF.html#aa2008178004f780a37c178d1efc76e90">ERF::apply_seb_roughness_map()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_cgraph.png" border="0" usemap="#aERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_cgraph" alt=""/></div>
+<map name="aERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_cgraph" id="aERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_cgraph">
+<area shape="rect" title=" " alt="" coords="5,123,160,149"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="208,5,391,32"/>
+<area shape="rect" href="classSEBTypeTablesOnDevice.html#a4be8422006dc1ac81e54171d1bf5eb44" title=" " alt="" coords="209,57,390,98"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="254,123,345,149"/>
+<area shape="rect" href="ERF__SEBTypeMaps_8H.html#a6093f34abc7a0be99b282f86fa76cb4f" title="The land roughness length [m] of one land&#45;use category, with the vegetated fraction f_veg (erf...." alt="" coords="212,173,387,200"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777" title=" " alt="" coords="211,225,388,266"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__backend.html#a99f9e7e156a7c51cc7cb50b23fe8edce" title=" " alt="" coords="439,232,639,259"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_icgraph.png" border="0" usemap="#aERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_icgraph" alt=""/></div>
+<map name="aERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_icgraph" id="aERF__SEBTypeMaps_8cpp_a609c95891bd3b49dc7ffe2bc16b7651f_icgraph">
+<area shape="rect" title=" " alt="" coords="284,5,439,32"/>
+<area shape="rect" href="classERF.html#aa2008178004f780a37c178d1efc76e90" title=" " alt="" coords="5,5,236,32"/>
 </map>
 </div>
 
@@ -349,51 +443,50 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;{</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    constexpr <span class="keywordtype">int</span> <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> = <a class="code" href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">SEBTypeTables::n_soil</a>;</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    constexpr <span class="keywordtype">int</span> nv = <a class="code" href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">SEBTypeTables::n_veg</a>;</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <span class="comment">// One array for both: soil categories first, then the land-use ones.</span></div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    Gpu::DeviceVector&lt;Long&gt; counts(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + nv, Long(0));</div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    Long* <span class="keyword">const</span> <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = counts.data();</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">const</span> iMultiFab* m : {soil, vegetation}) {</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!m || (m-&gt;boxArray() == land_mask.boxArray() &amp;&amp;</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;                                   m-&gt;DistributionMap() == land_mask.DistributionMap()));</div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    }</div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160; </div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(land_mask); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.validbox();</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> mask = land_mask.const_array(mfi);</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> s = soil ? soil-&gt;const_array(mfi) : Array4&lt;const int&gt;{};</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = vegetation ? vegetation-&gt;const_array(mfi) : Array4&lt;const int&gt;{};</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_s = (soil != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_v = (vegetation != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;        {</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;            <span class="keywordflow">if</span> (mask(i, j, k) &lt; 1) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;            <span class="keywordflow">if</span> (has_s) {</div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> c = s(i, j, k);</div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;                HostDevice::Atomic::Add(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> + ((c &gt;= 1 &amp;&amp; c &lt; <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a>) ? c : 0), Long(1));</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;            }</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;            <span class="keywordflow">if</span> (has_v) {</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> c = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i, j, k);</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;                HostDevice::Atomic::Add(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> + <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + ((c &gt;= 1 &amp;&amp; c &lt; nv) ? c : 0), Long(1));</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;            }</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        });</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    }</div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160; </div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    Vector&lt;Long&gt; host(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + nv);</div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    Gpu::copyAsync(Gpu::deviceToHost, counts.begin(), counts.end(), host.begin());</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    Gpu::streamSynchronize();</div>
-<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    <a class="code" href="structSEBTypeCounts.html">SEBTypeCounts</a> out;</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a>; ++c) { out.<a class="code" href="structSEBTypeCounts.html#a29082d939fca42017aa7008dfae5640f">soil</a>[c] = host[c]; }</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; nv; ++c) { out.<a class="code" href="structSEBTypeCounts.html#a786212e33d783b8a7a2173eb7a4bc84c">veg</a>[c] = host[<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + c]; }</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    <span class="keywordflow">return</span> out;</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;}</div>
-<div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
+<div class="fragment"><div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;{</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    constexpr <span class="keywordtype">int</span> <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> = <a class="code" href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">SEBTypeTables::n_soil</a>;</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    constexpr <span class="keywordtype">int</span> nv = <a class="code" href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">SEBTypeTables::n_veg</a>;</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="comment">// One array for both: soil categories first, then the land-use ones.</span></div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    Gpu::DeviceVector&lt;Long&gt; counts(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + nv, Long(0));</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    Long* <span class="keyword">const</span> <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = counts.data();</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">const</span> iMultiFab* m : {soil, vegetation}) {</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!m || (m-&gt;boxArray() == land_mask.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;                                   m-&gt;DistributionMap() == land_mask.DistributionMap()));</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    }</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160; </div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(land_mask); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.validbox();</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> mask = land_mask.const_array(mfi);</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> s = soil ? soil-&gt;const_array(mfi) : Array4&lt;const int&gt;{};</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = vegetation ? vegetation-&gt;const_array(mfi) : Array4&lt;const int&gt;{};</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_s = (soil != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_v = (vegetation != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;        {</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;            <span class="keywordflow">if</span> (mask(i, j, k) &lt; 1) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;            <span class="keywordflow">if</span> (has_s) {</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> c = s(i, j, k);</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;                HostDevice::Atomic::Add(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> + ((c &gt;= 1 &amp;&amp; c &lt; <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a>) ? c : 0), Long(1));</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;            }</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <span class="keywordflow">if</span> (has_v) {</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> c = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i, j, k);</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;                HostDevice::Atomic::Add(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> + <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + ((c &gt;= 1 &amp;&amp; c &lt; nv) ? c : 0), Long(1));</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;            }</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;        });</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;    }</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160; </div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    Vector&lt;Long&gt; host(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + nv);</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    Gpu::copyAsync(Gpu::deviceToHost, counts.begin(), counts.end(), host.begin());</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    Gpu::streamSynchronize();</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    <a class="code" href="structSEBTypeCounts.html">SEBTypeCounts</a> out;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a>; ++c) { out.<a class="code" href="structSEBTypeCounts.html#a29082d939fca42017aa7008dfae5640f">soil</a>[c] = host[c]; }</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; nv; ++c) { out.<a class="code" href="structSEBTypeCounts.html#a786212e33d783b8a7a2173eb7a4bc84c">veg</a>[c] = host[<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">ns</a> + c]; }</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;    <span class="keywordflow">return</span> out;</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;}</div>
 <div class="ttc" id="anamespaceMicVar__Morr_html_a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea"><div class="ttname"><a href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda92a76bfaaf4385e0d2051d0124f254ea">MicVar_Morr::ns</a></div><div class="ttdeci">@ ns</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:50</div></div>
-<div class="ttc" id="astructSEBTypeCounts_html"><div class="ttname"><a href="structSEBTypeCounts.html">SEBTypeCounts</a></div><div class="ttdoc">How many land columns of this rank hold each category. Index c counts category c; index 0 counts the ...</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:125</div></div>
-<div class="ttc" id="astructSEBTypeCounts_html_a29082d939fca42017aa7008dfae5640f"><div class="ttname"><a href="structSEBTypeCounts.html#a29082d939fca42017aa7008dfae5640f">SEBTypeCounts::soil</a></div><div class="ttdeci">std::array&lt; amrex::Long, SEBTypeTables::n_soil &gt; soil</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:126</div></div>
-<div class="ttc" id="astructSEBTypeCounts_html_a786212e33d783b8a7a2173eb7a4bc84c"><div class="ttname"><a href="structSEBTypeCounts.html#a786212e33d783b8a7a2173eb7a4bc84c">SEBTypeCounts::veg</a></div><div class="ttdeci">std::array&lt; amrex::Long, SEBTypeTables::n_veg &gt; veg</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:127</div></div>
+<div class="ttc" id="astructSEBTypeCounts_html"><div class="ttname"><a href="structSEBTypeCounts.html">SEBTypeCounts</a></div><div class="ttdoc">How many land columns of this rank hold each category. Index c counts category c; index 0 counts the ...</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:147</div></div>
+<div class="ttc" id="astructSEBTypeCounts_html_a29082d939fca42017aa7008dfae5640f"><div class="ttname"><a href="structSEBTypeCounts.html#a29082d939fca42017aa7008dfae5640f">SEBTypeCounts::soil</a></div><div class="ttdeci">std::array&lt; amrex::Long, SEBTypeTables::n_soil &gt; soil</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:148</div></div>
+<div class="ttc" id="astructSEBTypeCounts_html_a786212e33d783b8a7a2173eb7a4bc84c"><div class="ttname"><a href="structSEBTypeCounts.html#a786212e33d783b8a7a2173eb7a4bc84c">SEBTypeCounts::veg</a></div><div class="ttdeci">std::array&lt; amrex::Long, SEBTypeTables::n_veg &gt; veg</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:149</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#aad67034ffb5a5139d9d0d05f25746015">ERF::init_seb_type_maps()</a>.</p>
 <div class="dynheader">
