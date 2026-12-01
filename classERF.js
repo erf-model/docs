@@ -78,6 +78,7 @@ var classERF =
     [ "configure_sbm_physical_boundaries", "classERF.html#a9fde938a0f67f4f1802efb04209da360", null ],
     [ "ConfigureDriverAtmosToOceanCoupling", "classERF.html#a02ac7c5474e3ff00efc5513eebcde726", null ],
     [ "Construct_ERFFillPatchers", "classERF.html#adc284f421c5fd9dd15c0e5cbe4ff5fc8", null ],
+    [ "continue_base_state_hse_vertical", "classERF.html#a30ca2e716344ed9e5a796ba24dc711d0", null ],
     [ "convert_legacy_precip_accumulations", "classERF.html#a727b81b3050ded341da8002e8b02e6f4", null ],
     [ "convert_legacy_surface_temperature", "classERF.html#a8362985fe54eee8aad1a4d11c04c3453", null ],
     [ "copy_base_state_from_grown_boxes", "classERF.html#a2119fb6fd3757d9130749e219ec0371a", null ],

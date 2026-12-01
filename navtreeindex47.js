@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"namespaceerf__cloud__chamber.html#a59b82461884fda26246c32843afea37a":[1,0,15,28],
 "namespaceerf__cloud__chamber.html#a5a4bf1cede6729d13f1b4d0f1f459ca1":[1,0,15,21],
 "namespaceerf__cloud__chamber.html#a67fcb81762b86cfdf22570f0254e97a5":[1,0,15,8],
 "namespaceerf__cloud__chamber.html#a96147d4ef218cefa261bd3118e09418c":[1,0,15,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "namespaceerf__detail__to__REMORA.html#a9d3c7de4b37d8dfb73cc2627ad0cfb12":[1,0,38,18],
 "namespaceerf__detail__to__REMORA.html#aab3ca5a4200ee20126f280e15acd3bf4":[1,0,38,2],
 "namespaceerf__detail__to__REMORA.html#aafeb9816a1a92b0ba9bbb884d19114ec":[1,0,38,14],
-"namespaceerf__detail__to__REMORA.html#abbf3818a6f0b4bcbbde9b06d82c2e534":[1,0,38,17],
-"namespaceerf__detail__to__REMORA.html#ac1f7c54c1ae7f6604b87a70318c2227a":[1,0,38,11]
+"namespaceerf__detail__to__REMORA.html#abbf3818a6f0b4bcbbde9b06d82c2e534":[1,0,38,17]
 };

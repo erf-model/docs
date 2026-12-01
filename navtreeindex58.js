@@ -1,5 +1,6 @@
 var NAVTREEINDEX58 =
 {
+"structMoistureComponentIndices_1_1VarAvailability.html#ad778dba336f2bb70948c4e0ab9e3805e":[2,0,131,1,1],
 "structNDArray.html":[2,0,142],
 "structNDArray.html#a0d3be2b45f3fb008d12ec17dfd6abf09":[2,0,142,9],
 "structNDArray.html#a197526556d3850037e560585740b9074":[2,0,142,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX58 =
 "structRealBdyConsMaps.html#a76ecee182bb53d3723b84b1a6a513841":[2,0,172,2],
 "structRefinementCriterion.html":[2,0,173],
 "structRefinementCriterion.html#a0906319fd89cd936c001a54f52dbed6f":[2,0,173,9],
-"structRefinementCriterion.html#a0e98bd5b30997d2c5bba332830817c75":[2,0,173,1],
-"structRefinementCriterion.html#a1247eb956d4a41a562eb60be07d41cf2":[2,0,173,4]
+"structRefinementCriterion.html#a0e98bd5b30997d2c5bba332830817c75":[2,0,173,1]
 };

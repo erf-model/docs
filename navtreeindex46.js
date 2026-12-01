@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"namespacederived.html":[1,0,6],
 "namespacederived.html#a047b18c7cb8f69e3ffbaa31c1e211382":[1,0,6,11],
 "namespacederived.html#a08daea4ea9f5a994fabf82dfb74f7b23":[1,0,6,3],
 "namespacederived.html#a0c8980ef5394dfec6fe6b2fc5a147c09":[1,0,6,36],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "namespaceerf__cloud__chamber.html#a331e1f3a185d6320511a2b48f1e81760":[1,0,15,34],
 "namespaceerf__cloud__chamber.html#a351d1b3b0e1974d66be40f53d0c72d36":[1,0,15,27],
 "namespaceerf__cloud__chamber.html#a37ae5aba9b1e0114aaf21fa4a41457b9":[1,0,15,30],
-"namespaceerf__cloud__chamber.html#a3ee29df557868eceffcd126e75f2baba":[1,0,15,33],
-"namespaceerf__cloud__chamber.html#a59b82461884fda26246c32843afea37a":[1,0,15,28]
+"namespaceerf__cloud__chamber.html#a3ee29df557868eceffcd126e75f2baba":[1,0,15,33]
 };

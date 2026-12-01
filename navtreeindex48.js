@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"namespaceerf__detail__to__REMORA.html#ac1f7c54c1ae7f6604b87a70318c2227a":[1,0,38,11],
 "namespaceerf__detail__to__REMORA.html#ad58017440a5b02aab1dbd5c03e06247a":[1,0,38,20],
 "namespaceerf__detail__to__REMORA.html#adf8ebe20686f51a4f3c5fda091f816e4":[1,0,38,5],
 "namespaceerf__detail__to__REMORA.html#ae3d5b38497040d5a55ac10992e007d9d":[1,0,38,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__sbm.html#ae85aaa6f83c160e3645b180fd06e3a9c":[1,0,56,138],
 "namespaceerf__sbm.html#aeddcc5278eba11c9ce52b025952fffa8":[1,0,56,72],
 "namespaceerf__sbm.html#af117c17bed3f9647fd9df4c41a94f848":[1,0,56,119],
-"namespaceerf__sbm.html#af294a71e91c3421c1003db0adfbf01cd":[1,0,56,68],
-"namespaceerf__sbm.html#af5ab2a9e5b4afdfccd4a6771a641815b":[1,0,56,96]
+"namespaceerf__sbm.html#af294a71e91c3421c1003db0adfbf01cd":[1,0,56,68]
 };

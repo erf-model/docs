@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structplotfile2d_1_1DiagnosticDescriptor.html#a69376d332df5b24da74792ea3c51ddd6":[2,0,28,1,5],
 "structplotfile2d_1_1DiagnosticDescriptor.html#a721843e2d0fd5176d40123236e89f481":[2,0,28,1,0],
 "structplotfile2d_1_1DiagnosticDescriptor.html#ac674ab50d4fab578561259756ddf96c7":[2,0,28,1,2],
 "structplotfile2d_1_1PlotVariableSelection.html":[2,0,28,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#a6337bf1df93f2b25e79c7eeaec46e277":[2,0,29,0,8,1],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#a8c124825953ed456e2f69faaefcd5d39":[2,0,29,0,8,14],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#a94679064c71e587935d8cdadd08bda1c":[2,0,29,0,8,5],
-"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#a9df892be37314e25c0be113bd123eba2":[2,0,29,0,8,4],
-"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#aac5f2cd97dd5e7be9497947edc260e0c":[2,0,29,0,8,3]
+"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#a9df892be37314e25c0be113bd123eba2":[2,0,29,0,8,4]
 };
