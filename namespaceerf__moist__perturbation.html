@@ -91,15 +91,15 @@ $(document).ready(function(){initNavTree('namespaceerf__moist__perturbation.html
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a6cbcd6b4f9f8da24575a33044849934f"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__moist__perturbation.html#a6cbcd6b4f9f8da24575a33044849934f">perturb_temperature_and_vapour</a> (const amrex::Real rho, const amrex::Real rhotheta, const amrex::Real rhoqv, const amrex::Real dT, const amrex::Real dqv, const bool perturb_T, const bool moist, const amrex::Real <a class="el" href="ERF__InitCustomPert__SLM_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, amrex::Real &amp;drho, amrex::Real &amp;drhoqv) noexcept</td></tr>
-<tr class="separator:a6cbcd6b4f9f8da24575a33044849934f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87bee09a0df258449b2ccdf125949f75"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__moist__perturbation.html#a87bee09a0df258449b2ccdf125949f75">perturb_temperature_and_vapor</a> (const amrex::Real rho, const amrex::Real rhotheta, const amrex::Real rhoqv, const amrex::Real dT, const amrex::Real dqv, const bool perturb_T, const bool moist, const amrex::Real <a class="el" href="ERF__InitCustomPert__SLM_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, amrex::Real &amp;drho, amrex::Real &amp;drhoqv) noexcept</td></tr>
+<tr class="separator:a87bee09a0df258449b2ccdf125949f75"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Initial temperature and vapor perturbations of a moist column, applied together.</p>
 <p>Shared by the BOMEX, GATE and RICO setups (and DYCOMS, which uses the RICO one). rho*theta is held, so the temperature perturbation is stored as a density change; the vapor mixing ratio after the perturbation is qv + dqv, whatever the density. </p>
 </div><h2 class="groupheader">Function Documentation</h2>
-<a id="a6cbcd6b4f9f8da24575a33044849934f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6cbcd6b4f9f8da24575a33044849934f">&#9670;&nbsp;</a></span>perturb_temperature_and_vapour()</h2>
+<a id="a87bee09a0df258449b2ccdf125949f75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87bee09a0df258449b2ccdf125949f75">&#9670;&nbsp;</a></span>perturb_temperature_and_vapor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -108,7 +108,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void erf_moist_perturbation::perturb_temperature_and_vapour </td>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void erf_moist_perturbation::perturb_temperature_and_vapor </td>
           <td>(</td>
           <td class="paramtype">const amrex::Real&#160;</td>
           <td class="paramname"><em>rho</em>, </td>
@@ -220,12 +220,12 @@ Functions</h2></td></tr>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">MicVar_Kess::rho</a></div><div class="ttdeci">@ rho</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:25</div></div>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1af099273d19f4b8cdca199c5177231e35"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1af099273d19f4b8cdca199c5177231e35">MicVar_Kess::qv</a></div><div class="ttdeci">@ qv</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:31</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__InitCustomPert__Bomex_8H.html#a9799ef3347df3cbf15fcd98727a62f56">ParallelForRNG()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__InitCustomPert__Bomex_8H.html#ae6b6b1b2aeaa396998d8a730678006a5">ParallelForRNG()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="namespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_cgraph.png" border="0" usemap="#anamespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_cgraph" alt=""/></div>
-<map name="anamespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_cgraph" id="anamespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_cgraph">
+<div class="center"><img src="namespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_cgraph.png" border="0" usemap="#anamespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_cgraph" alt=""/></div>
+<map name="anamespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_cgraph" id="anamespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_cgraph">
 <area shape="rect" title=" " alt="" coords="5,67,176,123"/>
 <area shape="rect" href="ERF__EOS_8H.html#ad01b9a993767756c8e6498b986650be9" title=" " alt="" coords="257,5,367,32"/>
 <area shape="rect" href="ERF__EOS_8H.html#a379090cc33ef1f049644b05e94fd35c8" title=" " alt="" coords="224,56,400,83"/>
@@ -236,10 +236,10 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="namespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_icgraph.png" border="0" usemap="#anamespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_icgraph" alt=""/></div>
-<map name="anamespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_icgraph" id="anamespaceerf__moist__perturbation_a6cbcd6b4f9f8da24575a33044849934f_icgraph">
+<div class="center"><img src="namespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_icgraph.png" border="0" usemap="#anamespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_icgraph" alt=""/></div>
+<map name="anamespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_icgraph" id="anamespaceerf__moist__perturbation_a87bee09a0df258449b2ccdf125949f75_icgraph">
 <area shape="rect" title=" " alt="" coords="172,5,343,61"/>
-<area shape="rect" href="ERF__InitCustomPert__Bomex_8H.html#a9799ef3347df3cbf15fcd98727a62f56" title=" " alt="" coords="5,20,124,47"/>
+<area shape="rect" href="ERF__InitCustomPert__Bomex_8H.html#ae6b6b1b2aeaa396998d8a730678006a5" title=" " alt="" coords="5,20,124,47"/>
 </map>
 </div>
 

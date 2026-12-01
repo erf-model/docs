@@ -398,12 +398,12 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Exchange the ghost cells of a cell-centred MultiFab on a surface grid (or on the atmospheric columns it covers) and fill the ones outside a non-periodic face of the domain by copying the nearest interior value.</p>
+<p>Exchange the ghost cells of a cell-centered MultiFab on a surface grid (or on the atmospheric columns it covers) and fill the ones outside a non-periodic face of the domain by copying the nearest interior value.</p>
 <p>FillBoundary alone leaves those cells untouched, so with an inflow-outflow atmosphere (the surface grid inherits its periodicity) a stencil that reads past the region's edge would read whatever the allocator had left there. </p>
 <div class="fragment"><div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;{</div>
 <div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(mf.ixType().cellCentered(),</div>
 <div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;        (names.<a class="code" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb">tag</a>() + <span class="stringliteral">&quot; Filling the ghost cells of the &quot;</span> + names.<a class="code" href="structSurfaceCouplingNames.html#a740704feffd8816138265e4558956a6b">grid</a>()</div>
-<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;         + <span class="stringliteral">&quot;: the MultiFab must be cell-centred&quot;</span>).c_str());</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;         + <span class="stringliteral">&quot;: the MultiFab must be cell-centered&quot;</span>).c_str());</div>
 <div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    mf.FillBoundary(geom.periodicity());</div>
 <div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> = mf.nGrowVect();</div>
 <div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> px = geom.isPeriodic(0) || <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[0] == 0;</div>
@@ -604,7 +604,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>True when box n of the surface grid refines the columns of box n of the atmospheric level (shifted by -atm_lo, refined by {C, C, 1}) for every n, the two have the same owners, and both are cell-centred (the maps loop over the valid cells, so a nodal box would reach one column past its pair). </p>
+<p>True when box n of the surface grid refines the columns of box n of the atmospheric level (shifted by -atm_lo, refined by {C, C, 1}) for every n, the two have the same owners, and both are cell-centered (the maps loop over the valid cells, so a nodal box would reach one column past its pair). </p>
 <div class="fragment"><div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;{</div>
 <div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    <span class="keyword">const</span> amrex::BoxArray&amp; sba = surf_mf.boxArray();</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <span class="keyword">const</span> amrex::BoxArray&amp; aba = atm_mf.boxArray();</div>

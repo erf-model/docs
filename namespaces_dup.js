@@ -293,7 +293,7 @@ var namespaces_dup =
       [ "periodic_lengths", "namespaceerf__mass__source.html#a7e58718205d0727c77c13b63507b1b18", null ]
     ] ],
     [ "erf_moist_perturbation", "namespaceerf__moist__perturbation.html", [
-      [ "perturb_temperature_and_vapour", "namespaceerf__moist__perturbation.html#a6cbcd6b4f9f8da24575a33044849934f", null ]
+      [ "perturb_temperature_and_vapor", "namespaceerf__moist__perturbation.html#a87bee09a0df258449b2ccdf125949f75", null ]
     ] ],
     [ "erf_noahmp", "namespaceerf__noahmp.html", "namespaceerf__noahmp" ],
     [ "erf_plotfile", "namespaceerf__plotfile.html", "namespaceerf__plotfile" ],
@@ -339,7 +339,7 @@ var namespaces_dup =
         [ "CanopyResistanceWithoutVPD", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c", null ],
         [ "SoilResistance", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708", null ],
         [ "GroundRelativeHumidity", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1", null ],
-        [ "VapourDeficitParameter", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa837ac74454065fcf9b20b4b292f4563f", null ],
+        [ "VaporDeficitParameter", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc", null ],
         [ "NumComponents", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
       ] ],
       [ "aerodynamic_resistance", "namespaceerf__surface__moisture.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],
@@ -347,7 +347,7 @@ var namespaces_dup =
       [ "surface_layer_aerodynamic_resistance", "namespaceerf__surface__moisture.html#a805a562b6c9271bf51a9b75252174d4d", null ],
       [ "surface_mixing_ratio", "namespaceerf__surface__moisture.html#a08aa991026634aa9c133cb8c4988805a", null ],
       [ "two_source_surface_mixing_ratio", "namespaceerf__surface__moisture.html#a9cb78ab1242bbb7cd3f1f07b96c21626", null ],
-      [ "vapour_deficit_factor", "namespaceerf__surface__moisture.html#ae18e92b1c5ae6ca8233cf8ccd2e8498c", null ],
+      [ "vapor_deficit_factor", "namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31", null ],
       [ "no_flux_resistance", "namespaceerf__surface__moisture.html#aa07504dfbf19402354c996f1b486de45", null ]
     ] ],
     [ "erf_surface_temperature", "namespaceerf__surface__temperature.html", "namespaceerf__surface__temperature" ],

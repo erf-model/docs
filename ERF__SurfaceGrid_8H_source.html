@@ -180,7 +180,7 @@ $(document).ready(function(){initNavTree('ERF__SurfaceGrid_8H_source.html',''); 
 <div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;<span class="comment">/**</span></div>
 <div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;<span class="comment"> * True when box n of the surface grid refines the columns of box n of the</span></div>
 <div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;<span class="comment"> * atmospheric level (shifted by -atm_lo, refined by {C, C, 1}) for every n,</span></div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;<span class="comment"> * the two have the same owners, and both are cell-centred (the maps loop over</span></div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;<span class="comment"> * the two have the same owners, and both are cell-centered (the maps loop over</span></div>
 <div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;<span class="comment"> * the valid cells, so a nodal box would reach one column past its pair).</span></div>
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00098"></a><span class="lineno"><a class="line" href="ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d">   98</a></span>&#160;<span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code" href="ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d">surface_pairs_with_atm</a> (<span class="keyword">const</span> amrex::MultiFab&amp; surf_mf, <span class="keyword">const</span> amrex::MultiFab&amp; atm_mf,</div>
@@ -207,7 +207,7 @@ $(document).ready(function(){initNavTree('ERF__SurfaceGrid_8H_source.html',''); 
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;}</div>
 <div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;<span class="comment"></span> </div>
 <div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;<span class="comment">/**</span></div>
-<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;<span class="comment"> * Exchange the ghost cells of a cell-centred MultiFab on a surface grid (or</span></div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;<span class="comment"> * Exchange the ghost cells of a cell-centered MultiFab on a surface grid (or</span></div>
 <div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;<span class="comment"> * on the atmospheric columns it covers) and fill the ones outside a</span></div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;<span class="comment"> * non-periodic face of the domain by copying the nearest interior value.</span></div>
 <div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;<span class="comment"> *</span></div>
@@ -220,7 +220,7 @@ $(document).ready(function(){initNavTree('ERF__SurfaceGrid_8H_source.html',''); 
 <div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;{</div>
 <div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(mf.ixType().cellCentered(),</div>
 <div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;        (names.<a class="code" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb">tag</a>() + <span class="stringliteral">&quot; Filling the ghost cells of the &quot;</span> + names.<a class="code" href="structSurfaceCouplingNames.html#a740704feffd8816138265e4558956a6b">grid</a>()</div>
-<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;         + <span class="stringliteral">&quot;: the MultiFab must be cell-centred&quot;</span>).c_str());</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;         + <span class="stringliteral">&quot;: the MultiFab must be cell-centered&quot;</span>).c_str());</div>
 <div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    mf.FillBoundary(geom.periodicity());</div>
 <div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> = mf.nGrowVect();</div>
 <div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> px = geom.isPeriodic(0) || <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[0] == 0;</div>

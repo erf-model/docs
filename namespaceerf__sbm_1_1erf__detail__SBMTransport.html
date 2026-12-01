@@ -1236,7 +1236,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00557"></a><span class="lineno">  557</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> bad_columns = <a class="code" href="namespaceerf__sbm_1_1erf__detail__SBMTransport.html#ac3d20f418b7e0b92a50f62b634967ba1">extend_wall_ghosts</a>(scalar, ncomp, *inputs.z_cc, geometry);</div>
 <div class="line"><a name="l00558"></a><span class="lineno">  558</span>&#160;    <span class="keywordflow">if</span> (bad_columns != 0) {</div>
 <div class="line"><a name="l00559"></a><span class="lineno">  559</span>&#160;        amrex::Abort(<span class="stringliteral">&quot;SBM terrain particle mixing cannot extend the stage input past a wall in &quot;</span> +</div>
-<div class="line"><a name="l00560"></a><span class="lineno">  560</span>&#160;                     std::to_string(bad_columns) + <span class="stringliteral">&quot; columns: the three cell-centre heights &quot;</span></div>
+<div class="line"><a name="l00560"></a><span class="lineno">  560</span>&#160;                     std::to_string(bad_columns) + <span class="stringliteral">&quot; columns: the three cell-center heights &quot;</span></div>
 <div class="line"><a name="l00561"></a><span class="lineno">  561</span>&#160;                     <span class="stringliteral">&quot;nearest each wall must be finite, increase away from it, and have gaps &quot;</span></div>
 <div class="line"><a name="l00562"></a><span class="lineno">  562</span>&#160;                     <span class="stringliteral">&quot;within a factor of 4 of the ghost cell&#39;s&quot;</span>);</div>
 <div class="line"><a name="l00563"></a><span class="lineno">  563</span>&#160;    }</div>

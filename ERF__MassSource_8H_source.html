@@ -242,7 +242,7 @@ $(document).ready(function(){initNavTree('ERF__MassSource_8H_source.html',''); i
 <div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;            ms-&gt;read_rate_file(fname);</div>
 <div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;        }</div>
 <div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160; </div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;Mass source: centre (&quot;</span> &lt;&lt; ms-&gt;m_x0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; ms-&gt;m_y0 &lt;&lt; <span class="stringliteral">&quot;) m, radius &quot;</span></div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;Mass source: center (&quot;</span> &lt;&lt; ms-&gt;m_x0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; ms-&gt;m_y0 &lt;&lt; <span class="stringliteral">&quot;) m, radius &quot;</span></div>
 <div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;                       &lt;&lt; ms-&gt;m_radius &lt;&lt; <span class="stringliteral">&quot; m, up to &quot;</span> &lt;&lt; ms-&gt;m_height &lt;&lt; <span class="stringliteral">&quot; m above the ground; &quot;</span>;</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;        <span class="keywordflow">if</span> (ms-&gt;m_constant) {</div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;            amrex::Print() &lt;&lt; <span class="stringliteral">&quot;constant rate &quot;</span> &lt;&lt; ms-&gt;m_mdot[0] &lt;&lt; <span class="stringliteral">&quot; kg/s&quot;</span>;</div>
@@ -375,7 +375,7 @@ $(document).ready(function(){initNavTree('ERF__MassSource_8H_source.html',''); i
 <div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;        }</div>
 <div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160; </div>
 <div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;        <span class="keywordflow">if</span> (!(<a class="code" href="classMassSource.html#a345f5292eff04f16c0341ac8d8c4adc6">m_volume</a> &gt; 0)) {</div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;erf.mass_source: no cell centre lies inside the source region on any level; &quot;</span></div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;erf.mass_source: no cell center lies inside the source region on any level; &quot;</span></div>
 <div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;                         <span class="stringliteral">&quot;make radius or height larger, or check that center is inside the domain&quot;</span>);</div>
 <div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;        }</div>
 <div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;Mass source: region volume &quot;</span> &lt;&lt; <a class="code" href="classMassSource.html#a345f5292eff04f16c0341ac8d8c4adc6">m_volume</a> &lt;&lt; <span class="stringliteral">&quot; m^3 on the composite grid&quot;</span>;</div>
