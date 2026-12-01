@@ -1,5 +1,10 @@
 var NAVTREEINDEX65 =
 {
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a4ea9450b0a03cb6e30e50d2e882d6247":[2,0,1,2,2],
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a7b1f1d786b8d5c80126cd6999d96f594":[2,0,1,2,1],
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a9615d75d4db43ae03cb9a2a5e920a250":[2,0,1,2,0],
+"structerf__auxiliary_1_1MappedDiffusionMetrics.html":[2,0,1,1],
+"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a301c02eb534e330c61e0bd5b0bda736a":[2,0,1,1,6],
 "structerf__auxiliary_1_1MappedDiffusionMetrics.html#a5ddbc6a666f19cee099eedb496727467":[2,0,1,1,0],
 "structerf__auxiliary_1_1MappedDiffusionMetrics.html#a7dbb985f5a72d4ecf656dfb4da8c2434":[2,0,1,1,5],
 "structerf__auxiliary_1_1MappedDiffusionMetrics.html#a8f06027f91401409d102f364c33ff4fe":[2,0,1,1,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX65 =
 "structerf__noahmp_1_1NoahmpBlockViews.html#a2abf6fc1e253e3b32fa5d2b1a87005ac":[2,0,11,3,0],
 "structerf__noahmp_1_1PrecipSlots.html":[2,0,11,0],
 "structerf__noahmp_1_1PrecipSlots.html#a253399809c9bd6e238b4a848c1d24b5b":[2,0,11,0,3],
-"structerf__noahmp_1_1PrecipSlots.html#a3fe3211fc25b9a4c4ba4943b5d88f24e":[2,0,11,0,2],
-"structerf__noahmp_1_1PrecipSlots.html#a514f75d450b73efa24b6ed1b295f7199":[2,0,11,0,0],
-"structerf__noahmp_1_1PrecipSlots.html#a7e9c727f0e85ee557684aa27a2c8d0fc":[2,0,11,0,1],
-"structerf__plotfile_1_1Plot3DSelectionCapabilities.html":[2,0,12,0],
-"structerf__plotfile_1_1Plot3DSelectionCapabilities.html#a1ded273cdc40a37ce41790dca4a835af":[2,0,12,0,2],
-"structerf__plotfile_1_1Plot3DSelectionCapabilities.html#a6694a4986cad986f1e8f4ae6cadaeda3":[2,0,12,0,5]
+"structerf__noahmp_1_1PrecipSlots.html#a3fe3211fc25b9a4c4ba4943b5d88f24e":[2,0,11,0,2]
 };

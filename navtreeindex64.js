@@ -1,5 +1,10 @@
 var NAVTREEINDEX64 =
 {
+"structWENO7.html#a5bc057e9b0e1f937a32733802539acff":[2,0,297,9],
+"structWENO7.html#a6da9486392dffd024784b275584612b1":[2,0,297,8],
+"structWENO7.html#a6fd89490f6c6a0c209bf34e7fee67d6b":[2,0,297,7],
+"structWENO7.html#a7d4fbd627c2cf088cde83639058b631c":[2,0,297,2],
+"structWENO7.html#a847542024dd131b3455ac46c10969f57":[2,0,297,6],
 "structWENO7.html#a98752679e3240438cc4455aafd9f0aaa":[2,0,297,3],
 "structWENO7.html#aacefd0bc2d7db63fa68026e0d041c637":[2,0,297,10],
 "structWENO__MZQ3.html":[2,0,298],
@@ -244,10 +249,5 @@ var NAVTREEINDEX64 =
 "structerf__auxiliary_1_1MappedDiffusionBoundary.html":[2,0,1,3],
 "structerf__auxiliary_1_1MappedDiffusionBoundary.html#a771871b0a0449f4f3ecd55c91b355551":[2,0,1,3,1],
 "structerf__auxiliary_1_1MappedDiffusionBoundary.html#a8ac58793d3f4276ab17003b0be790c1a":[2,0,1,3,0],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html":[2,0,1,2],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a4ea9450b0a03cb6e30e50d2e882d6247":[2,0,1,2,2],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a7b1f1d786b8d5c80126cd6999d96f594":[2,0,1,2,1],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a9615d75d4db43ae03cb9a2a5e920a250":[2,0,1,2,0],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html":[2,0,1,1],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a301c02eb534e330c61e0bd5b0bda736a":[2,0,1,1,6]
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html":[2,0,1,2]
 };

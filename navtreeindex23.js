@@ -1,6 +1,5 @@
 var NAVTREEINDEX23 =
 {
-"ERF__WallScalarBC_8H.html#a1f1163d39a8a7203c4f60b38f2984eb4":[3,0,1,2,30,4],
 "ERF__WallScalarBC_8H.html#a1f1163d39a8a7203c4f60b38f2984eb4a3861083c281e55611347c9b2d31c533b":[3,0,1,2,30,4,1],
 "ERF__WallScalarBC_8H.html#a1f1163d39a8a7203c4f60b38f2984eb4a6fcdc090caeade09d0efd6253932b6f5":[3,0,1,2,30,4,0],
 "ERF__WallScalarBC_8H.html#a1f1163d39a8a7203c4f60b38f2984eb4a91c4946415b6aff661e2fc9a3c96874e":[3,0,1,2,30,4,2],
@@ -41,6 +40,7 @@ var NAVTREEINDEX23 =
 "ERF__WallThermodynamics_8H.html#aaf06043ce86732c214aaea9bc322d4eaafe3330a98ba654913f5153ebf68d016e":[3,0,1,2,31,12,0],
 "ERF__WallThermodynamics_8H.html#acf6e111fffb75ec5ef33e70f3be7d82f":[3,0,1,2,31,6],
 "ERF__WallThermodynamics_8H_source.html":[3,0,1,2,31],
+"ERF__WaveCoupling_8cpp.html":[3,0,1,3,1],
 "ERF__WeatherDataInterpolation_8cpp.html":[3,0,1,31,66],
 "ERF__WeatherDataInterpolation_8cpp.html#a20f086438a161a34a8fa999186d71963":[3,0,1,31,66,0],
 "ERF__WeatherDataInterpolation_8cpp.html#a3c58ea88105508395e38860322da2d0f":[3,0,1,31,66,1],

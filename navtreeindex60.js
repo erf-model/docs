@@ -1,5 +1,10 @@
 var NAVTREEINDEX60 =
 {
+"structScalarDiffusionCoefficientMode.html#a93932587ad0d28ee9eee88545a8a5321":[2,0,194,0],
+"structScalarDiffusionCoefficients.html":[2,0,195],
+"structScalarDiffusionCoefficients.html#a68d807422cceeca31984a89b987c5966":[2,0,195,1],
+"structScalarDiffusionCoefficients.html#a7336dfa9b52f3e1f4b9072910491036f":[2,0,195,0],
+"structScalarDiffusionCoefficients.html#af6ab185c488d6e9f41562df57498a81b":[2,0,195,2],
 "structScalarDiffusionFieldViews.html":[2,0,196],
 "structScalarDiffusionFieldViews.html#a0ec87b55520b731f64ce5db5cb0acdaa":[2,0,196,3],
 "structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6":[2,0,196,8],
@@ -244,10 +249,5 @@ var NAVTREEINDEX60 =
 "structSolverChoice.html#a43af4b60934600989482424dcc8b400c":[2,0,238,170],
 "structSolverChoice.html#a450dbf6eeac6ffcb72bfc1728c5a6b7e":[2,0,238,17],
 "structSolverChoice.html#a469bf10a5fa645b1ddff677c12f03212":[2,0,238,194],
-"structSolverChoice.html#a47d61ed6bea0d2547e619fd8c94c590e":[2,0,238,128],
-"structSolverChoice.html#a490ffeacd19a9db485f7d4193a4054aa":[2,0,238,134],
-"structSolverChoice.html#a4abdda72b8fccef36eaad930040768b7":[2,0,238,0],
-"structSolverChoice.html#a4d0d22b66d9fbc2feffdf9d209d595d0":[2,0,238,125],
-"structSolverChoice.html#a4debf5afcc5ec0916137ae18da73d1a5":[2,0,238,81],
-"structSolverChoice.html#a4f62f449a246afbf129b4caed7af7e6d":[2,0,238,235]
+"structSolverChoice.html#a47d61ed6bea0d2547e619fd8c94c590e":[2,0,238,128]
 };

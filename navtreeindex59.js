@@ -1,5 +1,10 @@
 var NAVTREEINDEX59 =
 {
+"structRadChoice.html#ae8f8ae4005701f5444df43dded1f7e2a":[2,0,167,27],
+"structRadChoice.html#aecf4a87c9294c67baeb533ba76e9dcbf":[2,0,167,69],
+"structRadChoice.html#aefa1cf57b04965274185d53d4dd66493":[2,0,167,20],
+"structRadChoice.html#af22531e904581c0fa752a7746862f0f4":[2,0,167,54],
+"structRadChoice.html#af532d5d9b99c2030cef098883d7ea442":[2,0,167,30],
 "structRadChoice.html#af7cfdab9d571b8153fe7c76961f5676f":[2,0,167,32],
 "structRadChoice.html#af9f51fb0950e07e74c3253266a42bc88":[2,0,167,115],
 "structRadChoice.html#afaedbd1b01f4cfc036a567d29a2b339b":[2,0,167,84],
@@ -244,10 +249,5 @@ var NAVTREEINDEX59 =
 "structSatVaporPressure.html#a183efa92b3882c5b92254644ba10d898":[2,0,192,0],
 "structSatVaporPressure.html#a2d0075598ad0eac50a9d0bfc496a5b62":[2,0,192,1],
 "structScalarDiffusionCoefficientMode.html":[2,0,194],
-"structScalarDiffusionCoefficientMode.html#a7f58e9514fa3e45100f7a0004f7f8f98":[2,0,194,1],
-"structScalarDiffusionCoefficientMode.html#a93932587ad0d28ee9eee88545a8a5321":[2,0,194,0],
-"structScalarDiffusionCoefficients.html":[2,0,195],
-"structScalarDiffusionCoefficients.html#a68d807422cceeca31984a89b987c5966":[2,0,195,1],
-"structScalarDiffusionCoefficients.html#a7336dfa9b52f3e1f4b9072910491036f":[2,0,195,0],
-"structScalarDiffusionCoefficients.html#af6ab185c488d6e9f41562df57498a81b":[2,0,195,2]
+"structScalarDiffusionCoefficientMode.html#a7f58e9514fa3e45100f7a0004f7f8f98":[2,0,194,1]
 };

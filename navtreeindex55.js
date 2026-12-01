@@ -1,5 +1,10 @@
 var NAVTREEINDEX55 =
 {
+"structAdvChoice.html#a6e956c243fb34025ce7338cbbd4ac082":[2,0,38,4],
+"structAdvChoice.html#a6ea39262ca1fd0f211969de7db4fe099":[2,0,38,14],
+"structAdvChoice.html#a7257c70ee5a110b419d0ac1b39e708b5":[2,0,38,20],
+"structAdvChoice.html#a727029a030770c81583d498f301f8f9f":[2,0,38,17],
+"structAdvChoice.html#a7b1edb54221ab8599b9bce193a76374f":[2,0,38,18],
 "structAdvChoice.html#a906096cae8b87c1bfc8c27112ac71b7d":[2,0,38,8],
 "structAdvChoice.html#ab1906f126a4575aec2c03352ad64eee9":[2,0,38,13],
 "structAdvChoice.html#ab666364649a3228e6b5f9b41e0ca7a51":[2,0,38,11],
@@ -244,10 +249,5 @@ var NAVTREEINDEX55 =
 "structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641":[2,0,78,13],
 "structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62":[2,0,78,10],
 "structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30":[2,0,78,3],
-"structFireFluxes.html":[2,0,81],
-"structFireFluxes.html#a290bcdd1df2dfd521e72ffcf625c68be":[2,0,81,1],
-"structFireFluxes.html#a9a970a12f870154c00a7c4526b228c22":[2,0,81,0],
-"structFireFluxes.html#af289cd3e2d0c67a5ec21d53da83daacb":[2,0,81,2],
-"structFireForcing.html":[2,0,82],
-"structFireForcing.html#a13e04b9ea9a8f4a5c8d72311c0364213":[2,0,82,3]
+"structFireFluxes.html":[2,0,81]
 };
