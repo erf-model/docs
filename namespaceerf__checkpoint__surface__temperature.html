@@ -464,43 +464,43 @@ Variables</h2></td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00719"></a><span class="lineno">  719</span>&#160;{</div>
-<div class="line"><a name="l00720"></a><span class="lineno">  720</span>&#160;    <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a7e0b35fe00e354e47a4614e9a6531c4c">surface_field_name</a>(source);</div>
-<div class="line"><a name="l00721"></a><span class="lineno">  721</span>&#160;    <span class="keywordtype">int</span> counts[3] = {fail.count, fail.preserved, fail.ghost_count};</div>
-<div class="line"><a name="l00722"></a><span class="lineno">  722</span>&#160;    amrex::ParallelDescriptor::ReduceIntSum(counts, 3);</div>
-<div class="line"><a name="l00723"></a><span class="lineno">  723</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = counts[0];</div>
-<div class="line"><a name="l00724"></a><span class="lineno">  724</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> preserved = counts[1];</div>
-<div class="line"><a name="l00725"></a><span class="lineno">  725</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ghosts = counts[2];</div>
-<div class="line"><a name="l00726"></a><span class="lineno">  726</span>&#160;    <span class="keywordflow">if</span> (preserved &gt; 0) {</div>
-<div class="line"><a name="l00727"></a><span class="lineno">  727</span>&#160;        amrex::Print() &lt;&lt; what &lt;&lt; <span class="stringliteral">&quot;: kept &quot;</span> &lt;&lt; preserved &lt;&lt; <span class="stringliteral">&quot; cells where the surface layer &quot;</span></div>
-<div class="line"><a name="l00728"></a><span class="lineno">  728</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot;does not take the &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; as they are, placeholders without &quot;</span></div>
-<div class="line"><a name="l00729"></a><span class="lineno">  729</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot;a finite, positive temperature\n&quot;</span>;</div>
-<div class="line"><a name="l00730"></a><span class="lineno">  730</span>&#160;    }</div>
-<div class="line"><a name="l00731"></a><span class="lineno">  731</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> == 0) {</div>
-<div class="line"><a name="l00732"></a><span class="lineno">  732</span>&#160;        <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00733"></a><span class="lineno">  733</span>&#160;    }</div>
-<div class="line"><a name="l00734"></a><span class="lineno">  734</span>&#160;    <span class="keywordflow">if</span> (fail.count &gt; 0) {</div>
-<div class="line"><a name="l00735"></a><span class="lineno">  735</span>&#160;        <span class="comment">// Assemble the whole report before writing it, so that the ranks do not interleave</span></div>
-<div class="line"><a name="l00736"></a><span class="lineno">  736</span>&#160;        std::ostringstream msg;</div>
-<div class="line"><a name="l00737"></a><span class="lineno">  737</span>&#160;        msg &lt;&lt; std::setprecision(10) &lt;&lt; what &lt;&lt; <span class="stringliteral">&quot; [rank &quot;</span> &lt;&lt; amrex::ParallelDescriptor::MyProc()</div>
-<div class="line"><a name="l00738"></a><span class="lineno">  738</span>&#160;            &lt;&lt; <span class="stringliteral">&quot;]: &quot;</span> &lt;&lt; fail.count &lt;&lt; <span class="stringliteral">&quot; cells cannot be converted; the first, (&quot;</span> &lt;&lt; fail.i</div>
-<div class="line"><a name="l00739"></a><span class="lineno">  739</span>&#160;            &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; fail.j &lt;&lt; <span class="stringliteral">&quot;), a &quot;</span> &lt;&lt; ((fail.ghost != 0) ? <span class="stringliteral">&quot;ghost &quot;</span> : <span class="stringliteral">&quot;&quot;</span>)</div>
-<div class="line"><a name="l00740"></a><span class="lineno">  740</span>&#160;            &lt;&lt; ((fail.land != 0) ? <span class="stringliteral">&quot;land&quot;</span> : <span class="stringliteral">&quot;water&quot;</span>) &lt;&lt; <span class="stringliteral">&quot; cell &quot;</span></div>
-<div class="line"><a name="l00741"></a><span class="lineno">  741</span>&#160;            &lt;&lt; <span class="stringliteral">&quot;where the surface layer &quot;</span> &lt;&lt; ((fail.used != 0) ? <span class="stringliteral">&quot;takes&quot;</span> : <span class="stringliteral">&quot;does not take&quot;</span>)</div>
-<div class="line"><a name="l00742"></a><span class="lineno">  742</span>&#160;            &lt;&lt; <span class="stringliteral">&quot; the &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot;, has theta = &quot;</span> &lt;&lt; fail.theta &lt;&lt; <span class="stringliteral">&quot;, surface pressure = &quot;</span></div>
-<div class="line"><a name="l00743"></a><span class="lineno">  743</span>&#160;            &lt;&lt; fail.pressure &lt;&lt; <span class="stringliteral">&quot; Pa\n&quot;</span>;</div>
-<div class="line"><a name="l00744"></a><span class="lineno">  744</span>&#160;        amrex::AllPrint() &lt;&lt; msg.str() &lt;&lt; std::flush;</div>
-<div class="line"><a name="l00745"></a><span class="lineno">  745</span>&#160;    }</div>
-<div class="line"><a name="l00746"></a><span class="lineno">  746</span>&#160;    amrex::ParallelDescriptor::Barrier();</div>
-<div class="line"><a name="l00747"></a><span class="lineno">  747</span>&#160;    amrex::Abort(what + <span class="stringliteral">&quot;: &quot;</span> + std::to_string(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>) + <span class="stringliteral">&quot; cells (&quot;</span> +</div>
-<div class="line"><a name="l00748"></a><span class="lineno">  748</span>&#160;                 std::to_string(ghosts) + <span class="stringliteral">&quot; ghosts) could not be converted to &quot;</span></div>
-<div class="line"><a name="l00749"></a><span class="lineno">  749</span>&#160;                 <span class="stringliteral">&quot;absolute temperature (see above). A cell where the surface layer takes the &quot;</span> +</div>
-<div class="line"><a name="l00750"></a><span class="lineno">  750</span>&#160;                 <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> + <span class="stringliteral">&quot; needs a finite, positive potential temperature, and any cell that &quot;</span></div>
-<div class="line"><a name="l00751"></a><span class="lineno">  751</span>&#160;                 <span class="stringliteral">&quot;holds one a finite, positive surface pressure to convert it with&quot;</span>);</div>
-<div class="line"><a name="l00752"></a><span class="lineno">  752</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00721"></a><span class="lineno">  721</span>&#160;{</div>
+<div class="line"><a name="l00722"></a><span class="lineno">  722</span>&#160;    <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a7e0b35fe00e354e47a4614e9a6531c4c">surface_field_name</a>(source);</div>
+<div class="line"><a name="l00723"></a><span class="lineno">  723</span>&#160;    <span class="keywordtype">int</span> counts[3] = {fail.count, fail.preserved, fail.ghost_count};</div>
+<div class="line"><a name="l00724"></a><span class="lineno">  724</span>&#160;    amrex::ParallelDescriptor::ReduceIntSum(counts, 3);</div>
+<div class="line"><a name="l00725"></a><span class="lineno">  725</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> = counts[0];</div>
+<div class="line"><a name="l00726"></a><span class="lineno">  726</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> preserved = counts[1];</div>
+<div class="line"><a name="l00727"></a><span class="lineno">  727</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ghosts = counts[2];</div>
+<div class="line"><a name="l00728"></a><span class="lineno">  728</span>&#160;    <span class="keywordflow">if</span> (preserved &gt; 0) {</div>
+<div class="line"><a name="l00729"></a><span class="lineno">  729</span>&#160;        amrex::Print() &lt;&lt; what &lt;&lt; <span class="stringliteral">&quot;: kept &quot;</span> &lt;&lt; preserved &lt;&lt; <span class="stringliteral">&quot; cells where the surface layer &quot;</span></div>
+<div class="line"><a name="l00730"></a><span class="lineno">  730</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot;does not take the &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; as they are, placeholders without &quot;</span></div>
+<div class="line"><a name="l00731"></a><span class="lineno">  731</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot;a finite, positive temperature\n&quot;</span>;</div>
+<div class="line"><a name="l00732"></a><span class="lineno">  732</span>&#160;    }</div>
+<div class="line"><a name="l00733"></a><span class="lineno">  733</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a> == 0) {</div>
+<div class="line"><a name="l00734"></a><span class="lineno">  734</span>&#160;        <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00735"></a><span class="lineno">  735</span>&#160;    }</div>
+<div class="line"><a name="l00736"></a><span class="lineno">  736</span>&#160;    <span class="keywordflow">if</span> (fail.count &gt; 0) {</div>
+<div class="line"><a name="l00737"></a><span class="lineno">  737</span>&#160;        <span class="comment">// Assemble the whole report before writing it, so that the ranks do not interleave</span></div>
+<div class="line"><a name="l00738"></a><span class="lineno">  738</span>&#160;        std::ostringstream msg;</div>
+<div class="line"><a name="l00739"></a><span class="lineno">  739</span>&#160;        msg &lt;&lt; std::setprecision(10) &lt;&lt; what &lt;&lt; <span class="stringliteral">&quot; [rank &quot;</span> &lt;&lt; amrex::ParallelDescriptor::MyProc()</div>
+<div class="line"><a name="l00740"></a><span class="lineno">  740</span>&#160;            &lt;&lt; <span class="stringliteral">&quot;]: &quot;</span> &lt;&lt; fail.count &lt;&lt; <span class="stringliteral">&quot; cells cannot be converted; the first, (&quot;</span> &lt;&lt; fail.i</div>
+<div class="line"><a name="l00741"></a><span class="lineno">  741</span>&#160;            &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; fail.j &lt;&lt; <span class="stringliteral">&quot;), a &quot;</span> &lt;&lt; ((fail.ghost != 0) ? <span class="stringliteral">&quot;ghost &quot;</span> : <span class="stringliteral">&quot;&quot;</span>)</div>
+<div class="line"><a name="l00742"></a><span class="lineno">  742</span>&#160;            &lt;&lt; ((fail.land != 0) ? <span class="stringliteral">&quot;land&quot;</span> : <span class="stringliteral">&quot;water&quot;</span>) &lt;&lt; <span class="stringliteral">&quot; cell &quot;</span></div>
+<div class="line"><a name="l00743"></a><span class="lineno">  743</span>&#160;            &lt;&lt; <span class="stringliteral">&quot;where the surface layer &quot;</span> &lt;&lt; ((fail.used != 0) ? <span class="stringliteral">&quot;takes&quot;</span> : <span class="stringliteral">&quot;does not take&quot;</span>)</div>
+<div class="line"><a name="l00744"></a><span class="lineno">  744</span>&#160;            &lt;&lt; <span class="stringliteral">&quot; the &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot;, has theta = &quot;</span> &lt;&lt; fail.theta &lt;&lt; <span class="stringliteral">&quot;, surface pressure = &quot;</span></div>
+<div class="line"><a name="l00745"></a><span class="lineno">  745</span>&#160;            &lt;&lt; fail.pressure &lt;&lt; <span class="stringliteral">&quot; Pa\n&quot;</span>;</div>
+<div class="line"><a name="l00746"></a><span class="lineno">  746</span>&#160;        amrex::AllPrint() &lt;&lt; msg.str() &lt;&lt; std::flush;</div>
+<div class="line"><a name="l00747"></a><span class="lineno">  747</span>&#160;    }</div>
+<div class="line"><a name="l00748"></a><span class="lineno">  748</span>&#160;    amrex::ParallelDescriptor::Barrier();</div>
+<div class="line"><a name="l00749"></a><span class="lineno">  749</span>&#160;    amrex::Abort(what + <span class="stringliteral">&quot;: &quot;</span> + std::to_string(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a>) + <span class="stringliteral">&quot; cells (&quot;</span> +</div>
+<div class="line"><a name="l00750"></a><span class="lineno">  750</span>&#160;                 std::to_string(ghosts) + <span class="stringliteral">&quot; ghosts) could not be converted to &quot;</span></div>
+<div class="line"><a name="l00751"></a><span class="lineno">  751</span>&#160;                 <span class="stringliteral">&quot;absolute temperature (see above). A cell where the surface layer takes the &quot;</span> +</div>
+<div class="line"><a name="l00752"></a><span class="lineno">  752</span>&#160;                 <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> + <span class="stringliteral">&quot; needs a finite, positive potential temperature, and any cell that &quot;</span></div>
+<div class="line"><a name="l00753"></a><span class="lineno">  753</span>&#160;                 <span class="stringliteral">&quot;holds one a finite, positive surface pressure to convert it with&quot;</span>);</div>
+<div class="line"><a name="l00754"></a><span class="lineno">  754</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:264</div></div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:147</div></div>
-<div class="ttc" id="anamespaceerf__checkpoint__surface__temperature_html_a7e0b35fe00e354e47a4614e9a6531c4c"><div class="ttname"><a href="namespaceerf__checkpoint__surface__temperature.html#a7e0b35fe00e354e47a4614e9a6531c4c">erf_checkpoint_surface_temperature::surface_field_name</a></div><div class="ttdeci">const char * surface_field_name(const erf_surface_temperature::SurfaceTemperatureSource source)</div><div class="ttdef"><b>Definition:</b> ERF_CheckpointSurfaceTemperature.H:514</div></div>
+<div class="ttc" id="anamespaceerf__checkpoint__surface__temperature_html_a7e0b35fe00e354e47a4614e9a6531c4c"><div class="ttname"><a href="namespaceerf__checkpoint__surface__temperature.html#a7e0b35fe00e354e47a4614e9a6531c4c">erf_checkpoint_surface_temperature::surface_field_name</a></div><div class="ttdeci">const char * surface_field_name(const erf_surface_temperature::SurfaceTemperatureSource source)</div><div class="ttdef"><b>Definition:</b> ERF_CheckpointSurfaceTemperature.H:516</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>
 <div class="dynheader">
@@ -633,27 +633,27 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00764"></a><span class="lineno">  764</span>&#160;{</div>
-<div class="line"><a name="l00765"></a><span class="lineno">  765</span>&#160;    <span class="keyword">const</span> amrex::Box&amp; domain = geom.Domain();</div>
-<div class="line"><a name="l00766"></a><span class="lineno">  766</span>&#160;    <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a> = domain.smallEnd();</div>
-<div class="line"><a name="l00767"></a><span class="lineno">  767</span>&#160;    <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a> = domain.bigEnd();</div>
-<div class="line"><a name="l00768"></a><span class="lineno">  768</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> periodic_x = geom.isPeriodic(0);</div>
-<div class="line"><a name="l00769"></a><span class="lineno">  769</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> periodic_y = geom.isPeriodic(1);</div>
-<div class="line"><a name="l00770"></a><span class="lineno">  770</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ncomp = mf.nComp();</div>
-<div class="line"><a name="l00771"></a><span class="lineno">  771</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(mf); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00772"></a><span class="lineno">  772</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; a = mf.array(mfi);</div>
-<div class="line"><a name="l00773"></a><span class="lineno">  773</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(mfi.fabbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00774"></a><span class="lineno">  774</span>&#160;        {</div>
-<div class="line"><a name="l00775"></a><span class="lineno">  775</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda9021df498ba0043b1ac9ecf05f45c584">ni</a> = periodic_x ? i : amrex::min(amrex::max(i, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a>[0]), <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a>[0]);</div>
-<div class="line"><a name="l00776"></a><span class="lineno">  776</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> nj = periodic_y ? j : amrex::min(amrex::max(j, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a>[1]), <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a>[1]);</div>
-<div class="line"><a name="l00777"></a><span class="lineno">  777</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda9021df498ba0043b1ac9ecf05f45c584">ni</a> != i || nj != j) {</div>
-<div class="line"><a name="l00778"></a><span class="lineno">  778</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; ncomp; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00779"></a><span class="lineno">  779</span>&#160;                    a(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = a(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda9021df498ba0043b1ac9ecf05f45c584">ni</a>,nj,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
-<div class="line"><a name="l00780"></a><span class="lineno">  780</span>&#160;                }</div>
-<div class="line"><a name="l00781"></a><span class="lineno">  781</span>&#160;            }</div>
-<div class="line"><a name="l00782"></a><span class="lineno">  782</span>&#160;        });</div>
-<div class="line"><a name="l00783"></a><span class="lineno">  783</span>&#160;    }</div>
-<div class="line"><a name="l00784"></a><span class="lineno">  784</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00766"></a><span class="lineno">  766</span>&#160;{</div>
+<div class="line"><a name="l00767"></a><span class="lineno">  767</span>&#160;    <span class="keyword">const</span> amrex::Box&amp; domain = geom.Domain();</div>
+<div class="line"><a name="l00768"></a><span class="lineno">  768</span>&#160;    <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a> = domain.smallEnd();</div>
+<div class="line"><a name="l00769"></a><span class="lineno">  769</span>&#160;    <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a> = domain.bigEnd();</div>
+<div class="line"><a name="l00770"></a><span class="lineno">  770</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> periodic_x = geom.isPeriodic(0);</div>
+<div class="line"><a name="l00771"></a><span class="lineno">  771</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> periodic_y = geom.isPeriodic(1);</div>
+<div class="line"><a name="l00772"></a><span class="lineno">  772</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ncomp = mf.nComp();</div>
+<div class="line"><a name="l00773"></a><span class="lineno">  773</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(mf); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00774"></a><span class="lineno">  774</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; a = mf.array(mfi);</div>
+<div class="line"><a name="l00775"></a><span class="lineno">  775</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(mfi.fabbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00776"></a><span class="lineno">  776</span>&#160;        {</div>
+<div class="line"><a name="l00777"></a><span class="lineno">  777</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda9021df498ba0043b1ac9ecf05f45c584">ni</a> = periodic_x ? i : amrex::min(amrex::max(i, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a>[0]), <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a>[0]);</div>
+<div class="line"><a name="l00778"></a><span class="lineno">  778</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> nj = periodic_y ? j : amrex::min(amrex::max(j, <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a>[1]), <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a>[1]);</div>
+<div class="line"><a name="l00779"></a><span class="lineno">  779</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda9021df498ba0043b1ac9ecf05f45c584">ni</a> != i || nj != j) {</div>
+<div class="line"><a name="l00780"></a><span class="lineno">  780</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; ncomp; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00781"></a><span class="lineno">  781</span>&#160;                    a(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = a(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda9021df498ba0043b1ac9ecf05f45c584">ni</a>,nj,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
+<div class="line"><a name="l00782"></a><span class="lineno">  782</span>&#160;                }</div>
+<div class="line"><a name="l00783"></a><span class="lineno">  783</span>&#160;            }</div>
+<div class="line"><a name="l00784"></a><span class="lineno">  784</span>&#160;        });</div>
+<div class="line"><a name="l00785"></a><span class="lineno">  785</span>&#160;    }</div>
+<div class="line"><a name="l00786"></a><span class="lineno">  786</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a4d615ed5bea4451ee31584e47d99429c"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a4d615ed5bea4451ee31584e47d99429c">dhi</a></div><div class="ttdeci">GpuArray&lt; int, AMREX_SPACEDIM &gt; dhi</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:132</div></div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a74e685c09f4db0503f3140696dee41b0"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a74e685c09f4db0503f3140696dee41b0">dlo</a></div><div class="ttdeci">GpuArray&lt; int, AMREX_SPACEDIM &gt; dlo</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:132</div></div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
@@ -783,21 +783,21 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Of the init files of a finer level, the first after its first that had started by the time of a checkpoint, or -1 if none had. The run reads a later init file only once its start time comes, when the coarser level's start time and elapsed time reach it (<a class="el" href="classERF.html#a18e6dbbf968b4492e78aa427791620f4">ERF::ErrorEst</a>, with the same comparison), and only then tags the level for it. Until then the level is made and kept as if it listed its first file alone.</p>
+<p>Of the init files of a finer level, the first after its first that had started by the time of a checkpoint, or -1 if none had. The binary that wrote a legacy checkpoint read a later init file only once its start time came, when the coarser level's start time and elapsed time reached it, and only then tagged the level for it. Until then the level was made and kept as if it listed its first file alone. (<a class="el" href="classERF.html#a18e6dbbf968b4492e78aa427791620f4">ERF::ErrorEst</a> now measures every start from level 0; this keeps the comparison of the binary that wrote the checkpoint.)</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">start_times</td><td>the start time of each init file of the level, in their order </td></tr>
-    <tr><td class="paramname">coarser_start</td><td>the start time of the first init file of the coarser level </td></tr>
+    <tr><td class="paramname">coarser_start</td><td>the start time of the first init file of the coarser level, on the same clock as start_times </td></tr>
     <tr><td class="paramname">checkpoint_time</td><td>the elapsed time of the coarser level at the checkpoint </td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;{</div>
-<div class="line"><a name="l00412"></a><span class="lineno">  412</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; static_cast&lt;int&gt;(start_times.size()); ++i) {</div>
-<div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;        <span class="keywordflow">if</span> (start_times[i] &lt;= coarser_start + checkpoint_time) { <span class="keywordflow">return</span> i; }</div>
-<div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;    }</div>
-<div class="line"><a name="l00415"></a><span class="lineno">  415</span>&#160;    <span class="keywordflow">return</span> -1;</div>
-<div class="line"><a name="l00416"></a><span class="lineno">  416</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;{</div>
+<div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; static_cast&lt;int&gt;(start_times.size()); ++i) {</div>
+<div class="line"><a name="l00415"></a><span class="lineno">  415</span>&#160;        <span class="keywordflow">if</span> (start_times[i] &lt;= coarser_start + checkpoint_time) { <span class="keywordflow">return</span> i; }</div>
+<div class="line"><a name="l00416"></a><span class="lineno">  416</span>&#160;    }</div>
+<div class="line"><a name="l00417"></a><span class="lineno">  417</span>&#160;    <span class="keywordflow">return</span> -1;</div>
+<div class="line"><a name="l00418"></a><span class="lineno">  418</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>
 <div class="dynheader">
@@ -934,21 +934,21 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00449"></a><span class="lineno">  449</span>&#160;{</div>
-<div class="line"><a name="l00450"></a><span class="lineno">  450</span>&#160;    <span class="keywordflow">if</span> (lev == 0) {</div>
-<div class="line"><a name="l00451"></a><span class="lineno">  451</span>&#160;        <span class="keywordflow">return</span> (num_own_init_files &gt; 0) ? LegacySurfacePressureSource::OwnInitFile</div>
-<div class="line"><a name="l00452"></a><span class="lineno">  452</span>&#160;                                        : LegacySurfacePressureSource::Unavailable;</div>
-<div class="line"><a name="l00453"></a><span class="lineno">  453</span>&#160;    }</div>
-<div class="line"><a name="l00454"></a><span class="lineno">  454</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> from_coarser_level = (num_own_init_files == 0) ||</div>
-<div class="line"><a name="l00455"></a><span class="lineno">  455</span>&#160;                                    (level0_reads_low_file &amp;&amp; !has_own_low_file);</div>
-<div class="line"><a name="l00456"></a><span class="lineno">  456</span>&#160;    <span class="keywordflow">if</span> (from_coarser_level) {</div>
-<div class="line"><a name="l00457"></a><span class="lineno">  457</span>&#160;        <span class="keywordflow">return</span> coarser_level_recovered ? LegacySurfacePressureSource::CoarserLevel</div>
-<div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;                                       : LegacySurfacePressureSource::Unavailable;</div>
-<div class="line"><a name="l00459"></a><span class="lineno">  459</span>&#160;    }</div>
-<div class="line"><a name="l00460"></a><span class="lineno">  460</span>&#160;    <span class="keywordflow">return</span> (num_own_init_files == 1 || !later_init_file_started)</div>
-<div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;               ? LegacySurfacePressureSource::OwnInitFile</div>
-<div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;               : LegacySurfacePressureSource::Unavailable;</div>
-<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00451"></a><span class="lineno">  451</span>&#160;{</div>
+<div class="line"><a name="l00452"></a><span class="lineno">  452</span>&#160;    <span class="keywordflow">if</span> (lev == 0) {</div>
+<div class="line"><a name="l00453"></a><span class="lineno">  453</span>&#160;        <span class="keywordflow">return</span> (num_own_init_files &gt; 0) ? LegacySurfacePressureSource::OwnInitFile</div>
+<div class="line"><a name="l00454"></a><span class="lineno">  454</span>&#160;                                        : LegacySurfacePressureSource::Unavailable;</div>
+<div class="line"><a name="l00455"></a><span class="lineno">  455</span>&#160;    }</div>
+<div class="line"><a name="l00456"></a><span class="lineno">  456</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> from_coarser_level = (num_own_init_files == 0) ||</div>
+<div class="line"><a name="l00457"></a><span class="lineno">  457</span>&#160;                                    (level0_reads_low_file &amp;&amp; !has_own_low_file);</div>
+<div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;    <span class="keywordflow">if</span> (from_coarser_level) {</div>
+<div class="line"><a name="l00459"></a><span class="lineno">  459</span>&#160;        <span class="keywordflow">return</span> coarser_level_recovered ? LegacySurfacePressureSource::CoarserLevel</div>
+<div class="line"><a name="l00460"></a><span class="lineno">  460</span>&#160;                                       : LegacySurfacePressureSource::Unavailable;</div>
+<div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;    }</div>
+<div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;    <span class="keywordflow">return</span> (num_own_init_files == 1 || !later_init_file_started)</div>
+<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;               ? LegacySurfacePressureSource::OwnInitFile</div>
+<div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;               : LegacySurfacePressureSource::Unavailable;</div>
+<div class="line"><a name="l00465"></a><span class="lineno">  465</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>
 <div class="dynheader">
@@ -1320,135 +1320,135 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the cells of this rank that were not converted or reconstructed </dd></dl>
-<div class="fragment"><div class="line"><a name="l00576"></a><span class="lineno">  576</span>&#160;{</div>
-<div class="line"><a name="l00577"></a><span class="lineno">  577</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(source != <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">erf_surface_temperature::SurfaceTemperatureSource::prescribed</a>);</div>
-<div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!use.lmask || (use.lmask-&gt;boxArray() == field.boxArray() &amp;&amp;</div>
-<div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;                                       use.lmask-&gt;DistributionMap() == field.DistributionMap()));</div>
-<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    amrex::Gpu::DeviceScalar&lt;LegacyConversionFailure&gt; d_fail(LegacyConversionFailure{});</div>
-<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;    LegacyConversionFailure* fail = d_fail.dataPtr();</div>
-<div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> have_sst = use.have_sst;</div>
-<div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> have_tsk = use.have_tsk;</div>
-<div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> ignore_sst = use.ignore_sst;</div>
-<div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;    amrex::iMultiFab converted(field.boxArray(), field.DistributionMap(), 1,</div>
-<div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160;                               field.nGrowVect());</div>
-<div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;    converted.setVal(0);</div>
-<div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160; </div>
-<div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;    <span class="comment">// Convert valid cells first.  A later ghost pass can then safely copy a converted</span></div>
-<div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;    <span class="comment">// neighbor, without racing a valid-cell thread that is still changing theta to kelvin.</span></div>
-<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; vbx = mfi.validbox();</div>
-<div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = field.array(mfi);</div>
-<div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const amrex::Real&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = pressure.const_array(mfi);</div>
-<div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const int&gt; mask = (use.lmask) ? use.lmask-&gt;const_array(mfi)</div>
-<div class="line"><a name="l00596"></a><span class="lineno">  596</span>&#160;                                                          : amrex::Array4&lt;const int&gt;{};</div>
-<div class="line"><a name="l00597"></a><span class="lineno">  597</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;int&gt; was_converted = converted.array(mfi);</div>
-<div class="line"><a name="l00598"></a><span class="lineno">  598</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(vbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00599"></a><span class="lineno">  599</span>&#160;        {</div>
-<div class="line"><a name="l00600"></a><span class="lineno">  600</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> = f(i,j,k);</div>
-<div class="line"><a name="l00601"></a><span class="lineno">  601</span>&#160;            <span class="keyword">const</span> amrex::Real p_s = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>(i,j,k);</div>
-<div class="line"><a name="l00602"></a><span class="lineno">  602</span>&#160;            amrex::Real temperature = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
-<div class="line"><a name="l00603"></a><span class="lineno">  603</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b">erf_surface_temperature::theta_to_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>, p_s, <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, temperature)) {</div>
-<div class="line"><a name="l00604"></a><span class="lineno">  604</span>&#160;                f(i,j,k) = temperature;</div>
-<div class="line"><a name="l00605"></a><span class="lineno">  605</span>&#160;                was_converted(i,j,k) = 1;</div>
-<div class="line"><a name="l00606"></a><span class="lineno">  606</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00607"></a><span class="lineno">  607</span>&#160;            }</div>
-<div class="line"><a name="l00608"></a><span class="lineno">  608</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> land = (mask) ? mask(i,j,k) : 1;</div>
-<div class="line"><a name="l00609"></a><span class="lineno">  609</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> used = have_sst &amp;&amp;</div>
-<div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;                              <a class="code" href="namespaceerf__surface__temperature.html#a8419ff5f306a14099d25de417d70de75">erf_surface_temperature::surface_temperature_source</a>(</div>
-<div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;                                  land != 0, have_tsk, ignore_sst) == source;</div>
-<div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;            <span class="keywordflow">if</span> (!used &amp;&amp; !<a class="code" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>)) {</div>
-<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;                amrex::Gpu::Atomic::Add(&amp;fail-&gt;preserved, 1);</div>
-<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;            }</div>
-<div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;            amrex::Gpu::Atomic::Add(&amp;fail-&gt;count, 1);</div>
-<div class="line"><a name="l00617"></a><span class="lineno">  617</span>&#160;            <span class="keywordflow">if</span> (amrex::Gpu::Atomic::CAS(&amp;fail-&gt;claimed, 0, 1) == 0) {</div>
-<div class="line"><a name="l00618"></a><span class="lineno">  618</span>&#160;                fail-&gt;i = i;</div>
-<div class="line"><a name="l00619"></a><span class="lineno">  619</span>&#160;                fail-&gt;j = j;</div>
-<div class="line"><a name="l00620"></a><span class="lineno">  620</span>&#160;                fail-&gt;land = land;</div>
-<div class="line"><a name="l00621"></a><span class="lineno">  621</span>&#160;                fail-&gt;used = used ? 1 : 0;</div>
-<div class="line"><a name="l00622"></a><span class="lineno">  622</span>&#160;                fail-&gt;ghost = 0;</div>
-<div class="line"><a name="l00623"></a><span class="lineno">  623</span>&#160;                fail-&gt;theta = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
-<div class="line"><a name="l00624"></a><span class="lineno">  624</span>&#160;                fail-&gt;pressure = p_s;</div>
-<div class="line"><a name="l00625"></a><span class="lineno">  625</span>&#160;            }</div>
-<div class="line"><a name="l00626"></a><span class="lineno">  626</span>&#160;        });</div>
-<div class="line"><a name="l00627"></a><span class="lineno">  627</span>&#160;    }</div>
-<div class="line"><a name="l00628"></a><span class="lineno">  628</span>&#160; </div>
-<div class="line"><a name="l00629"></a><span class="lineno">  629</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00630"></a><span class="lineno">  630</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; vbx = mfi.validbox();</div>
-<div class="line"><a name="l00631"></a><span class="lineno">  631</span>&#160;        <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = vbx.smallEnd();</div>
-<div class="line"><a name="l00632"></a><span class="lineno">  632</span>&#160;        <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = vbx.bigEnd();</div>
-<div class="line"><a name="l00633"></a><span class="lineno">  633</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = field.array(mfi);</div>
-<div class="line"><a name="l00634"></a><span class="lineno">  634</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const amrex::Real&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = pressure.const_array(mfi);</div>
-<div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const int&gt; mask = (use.lmask) ? use.lmask-&gt;const_array(mfi)</div>
-<div class="line"><a name="l00636"></a><span class="lineno">  636</span>&#160;                                                          : amrex::Array4&lt;const int&gt;{};</div>
-<div class="line"><a name="l00637"></a><span class="lineno">  637</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;int&gt; was_converted = converted.array(mfi);</div>
-<div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(mfi.fabbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00639"></a><span class="lineno">  639</span>&#160;        {</div>
-<div class="line"><a name="l00640"></a><span class="lineno">  640</span>&#160;            <span class="keywordflow">if</span> (i &gt;= lo[0] &amp;&amp; i &lt;= hi[0] &amp;&amp; j &gt;= lo[1] &amp;&amp; j &lt;= hi[1] &amp;&amp;</div>
-<div class="line"><a name="l00641"></a><span class="lineno">  641</span>&#160;                k &gt;= lo[2] &amp;&amp; k &lt;= hi[2]) {</div>
-<div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;            }</div>
-<div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> li = amrex::min(amrex::max(i, lo[0]), hi[0]);</div>
-<div class="line"><a name="l00645"></a><span class="lineno">  645</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> lj = amrex::min(amrex::max(j, lo[1]), hi[1]);</div>
-<div class="line"><a name="l00646"></a><span class="lineno">  646</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> lk = amrex::min(amrex::max(k, lo[2]), hi[2]);</div>
-<div class="line"><a name="l00647"></a><span class="lineno">  647</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> = f(i,j,k);</div>
-<div class="line"><a name="l00648"></a><span class="lineno">  648</span>&#160;            <span class="keyword">const</span> amrex::Real p_s = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>(li,lj,lk);</div>
-<div class="line"><a name="l00649"></a><span class="lineno">  649</span>&#160;            amrex::Real temperature = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
-<div class="line"><a name="l00650"></a><span class="lineno">  650</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b">erf_surface_temperature::theta_to_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>, p_s, <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, temperature)) {</div>
-<div class="line"><a name="l00651"></a><span class="lineno">  651</span>&#160;                f(i,j,k) = temperature;</div>
-<div class="line"><a name="l00652"></a><span class="lineno">  652</span>&#160;                was_converted(i,j,k) = 1;</div>
-<div class="line"><a name="l00653"></a><span class="lineno">  653</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00654"></a><span class="lineno">  654</span>&#160;            }</div>
-<div class="line"><a name="l00655"></a><span class="lineno">  655</span>&#160; </div>
-<div class="line"><a name="l00656"></a><span class="lineno">  656</span>&#160;            <span class="comment">// An invalid temperature is not a positive potential temperature.  If an</span></div>
-<div class="line"><a name="l00657"></a><span class="lineno">  657</span>&#160;            <span class="comment">// authoritative neighbor was converted, copy its kelvin value into this</span></div>
-<div class="line"><a name="l00658"></a><span class="lineno">  658</span>&#160;            <span class="comment">// physical-boundary/nest-edge ghost; otherwise preserve the invalid sentinel.</span></div>
-<div class="line"><a name="l00659"></a><span class="lineno">  659</span>&#160;            <span class="comment">// Active invalid valid cells are reported by the valid-cell pass below/above.</span></div>
-<div class="line"><a name="l00660"></a><span class="lineno">  660</span>&#160;            <span class="keywordflow">if</span> (!<a class="code" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>)) {</div>
-<div class="line"><a name="l00661"></a><span class="lineno">  661</span>&#160;                <span class="keywordflow">if</span> (was_converted(li,lj,lk) != 0) {</div>
-<div class="line"><a name="l00662"></a><span class="lineno">  662</span>&#160;                    f(i,j,k) = f(li,lj,lk);</div>
-<div class="line"><a name="l00663"></a><span class="lineno">  663</span>&#160;                    was_converted(i,j,k) = 1;</div>
-<div class="line"><a name="l00664"></a><span class="lineno">  664</span>&#160;                }</div>
-<div class="line"><a name="l00665"></a><span class="lineno">  665</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00666"></a><span class="lineno">  666</span>&#160;            }</div>
-<div class="line"><a name="l00667"></a><span class="lineno">  667</span>&#160; </div>
-<div class="line"><a name="l00668"></a><span class="lineno">  668</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> land = (mask) ? mask(li,lj,lk) : 1;</div>
-<div class="line"><a name="l00669"></a><span class="lineno">  669</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> used = have_sst &amp;&amp;</div>
-<div class="line"><a name="l00670"></a><span class="lineno">  670</span>&#160;                              <a class="code" href="namespaceerf__surface__temperature.html#a8419ff5f306a14099d25de417d70de75">erf_surface_temperature::surface_temperature_source</a>(</div>
-<div class="line"><a name="l00671"></a><span class="lineno">  671</span>&#160;                                  land != 0, have_tsk, ignore_sst) == source;</div>
-<div class="line"><a name="l00672"></a><span class="lineno">  672</span>&#160;            <span class="keywordflow">if</span> (was_converted(li,lj,lk) != 0) {</div>
-<div class="line"><a name="l00673"></a><span class="lineno">  673</span>&#160;                f(i,j,k) = f(li,lj,lk);</div>
-<div class="line"><a name="l00674"></a><span class="lineno">  674</span>&#160;                was_converted(i,j,k) = 1;</div>
-<div class="line"><a name="l00675"></a><span class="lineno">  675</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00676"></a><span class="lineno">  676</span>&#160;            }</div>
-<div class="line"><a name="l00677"></a><span class="lineno">  677</span>&#160; </div>
-<div class="line"><a name="l00678"></a><span class="lineno">  678</span>&#160;            <span class="comment">// A ghost that merely repeats a positive potential temperature from an</span></div>
-<div class="line"><a name="l00679"></a><span class="lineno">  679</span>&#160;            <span class="comment">// unconvertible valid cell is covered by that valid-cell failure.  Counting</span></div>
-<div class="line"><a name="l00680"></a><span class="lineno">  680</span>&#160;            <span class="comment">// each duplicate physical-boundary ghost separately obscures the actionable</span></div>
-<div class="line"><a name="l00681"></a><span class="lineno">  681</span>&#160;            <span class="comment">// owner location and cannot let a mixed-unit field proceed past the abort.</span></div>
-<div class="line"><a name="l00682"></a><span class="lineno">  682</span>&#160;            <span class="keyword">const</span> amrex::Real owner_theta = f(li,lj,lk);</div>
-<div class="line"><a name="l00683"></a><span class="lineno">  683</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a>(owner_theta) &amp;&amp;</div>
-<div class="line"><a name="l00684"></a><span class="lineno">  684</span>&#160;                <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> == owner_theta) {</div>
-<div class="line"><a name="l00685"></a><span class="lineno">  685</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00686"></a><span class="lineno">  686</span>&#160;            }</div>
-<div class="line"><a name="l00687"></a><span class="lineno">  687</span>&#160; </div>
-<div class="line"><a name="l00688"></a><span class="lineno">  688</span>&#160;            amrex::Gpu::Atomic::Add(&amp;fail-&gt;count, 1);</div>
-<div class="line"><a name="l00689"></a><span class="lineno">  689</span>&#160;            amrex::Gpu::Atomic::Add(&amp;fail-&gt;ghost_count, 1);</div>
-<div class="line"><a name="l00690"></a><span class="lineno">  690</span>&#160;            <span class="keywordflow">if</span> (amrex::Gpu::Atomic::CAS(&amp;fail-&gt;claimed, 0, 1) == 0) {</div>
-<div class="line"><a name="l00691"></a><span class="lineno">  691</span>&#160;                fail-&gt;i = i;</div>
-<div class="line"><a name="l00692"></a><span class="lineno">  692</span>&#160;                fail-&gt;j = j;</div>
-<div class="line"><a name="l00693"></a><span class="lineno">  693</span>&#160;                fail-&gt;land = land;</div>
-<div class="line"><a name="l00694"></a><span class="lineno">  694</span>&#160;                fail-&gt;used = used ? 1 : 0;</div>
-<div class="line"><a name="l00695"></a><span class="lineno">  695</span>&#160;                fail-&gt;ghost = 1;</div>
-<div class="line"><a name="l00696"></a><span class="lineno">  696</span>&#160;                fail-&gt;theta = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
-<div class="line"><a name="l00697"></a><span class="lineno">  697</span>&#160;                fail-&gt;pressure = p_s;</div>
-<div class="line"><a name="l00698"></a><span class="lineno">  698</span>&#160;            }</div>
-<div class="line"><a name="l00699"></a><span class="lineno">  699</span>&#160;        });</div>
-<div class="line"><a name="l00700"></a><span class="lineno">  700</span>&#160;    }</div>
-<div class="line"><a name="l00701"></a><span class="lineno">  701</span>&#160;    amrex::Gpu::streamSynchronize();</div>
-<div class="line"><a name="l00702"></a><span class="lineno">  702</span>&#160;    field.FillBoundary(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a>);</div>
-<div class="line"><a name="l00703"></a><span class="lineno">  703</span>&#160;    <span class="keywordflow">return</span> d_fail.dataValue();</div>
-<div class="line"><a name="l00704"></a><span class="lineno">  704</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;{</div>
+<div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(source != <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">erf_surface_temperature::SurfaceTemperatureSource::prescribed</a>);</div>
+<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!use.lmask || (use.lmask-&gt;boxArray() == field.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;                                       use.lmask-&gt;DistributionMap() == field.DistributionMap()));</div>
+<div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;    amrex::Gpu::DeviceScalar&lt;LegacyConversionFailure&gt; d_fail(LegacyConversionFailure{});</div>
+<div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;    LegacyConversionFailure* fail = d_fail.dataPtr();</div>
+<div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> have_sst = use.have_sst;</div>
+<div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> have_tsk = use.have_tsk;</div>
+<div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> ignore_sst = use.ignore_sst;</div>
+<div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;    amrex::iMultiFab converted(field.boxArray(), field.DistributionMap(), 1,</div>
+<div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;                               field.nGrowVect());</div>
+<div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;    converted.setVal(0);</div>
+<div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160; </div>
+<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;    <span class="comment">// Convert valid cells first.  A later ghost pass can then safely copy a converted</span></div>
+<div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;    <span class="comment">// neighbor, without racing a valid-cell thread that is still changing theta to kelvin.</span></div>
+<div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; vbx = mfi.validbox();</div>
+<div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = field.array(mfi);</div>
+<div class="line"><a name="l00596"></a><span class="lineno">  596</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const amrex::Real&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = pressure.const_array(mfi);</div>
+<div class="line"><a name="l00597"></a><span class="lineno">  597</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const int&gt; mask = (use.lmask) ? use.lmask-&gt;const_array(mfi)</div>
+<div class="line"><a name="l00598"></a><span class="lineno">  598</span>&#160;                                                          : amrex::Array4&lt;const int&gt;{};</div>
+<div class="line"><a name="l00599"></a><span class="lineno">  599</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;int&gt; was_converted = converted.array(mfi);</div>
+<div class="line"><a name="l00600"></a><span class="lineno">  600</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(vbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00601"></a><span class="lineno">  601</span>&#160;        {</div>
+<div class="line"><a name="l00602"></a><span class="lineno">  602</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> = f(i,j,k);</div>
+<div class="line"><a name="l00603"></a><span class="lineno">  603</span>&#160;            <span class="keyword">const</span> amrex::Real p_s = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>(i,j,k);</div>
+<div class="line"><a name="l00604"></a><span class="lineno">  604</span>&#160;            amrex::Real temperature = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
+<div class="line"><a name="l00605"></a><span class="lineno">  605</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b">erf_surface_temperature::theta_to_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>, p_s, <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, temperature)) {</div>
+<div class="line"><a name="l00606"></a><span class="lineno">  606</span>&#160;                f(i,j,k) = temperature;</div>
+<div class="line"><a name="l00607"></a><span class="lineno">  607</span>&#160;                was_converted(i,j,k) = 1;</div>
+<div class="line"><a name="l00608"></a><span class="lineno">  608</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00609"></a><span class="lineno">  609</span>&#160;            }</div>
+<div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> land = (mask) ? mask(i,j,k) : 1;</div>
+<div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> used = have_sst &amp;&amp;</div>
+<div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;                              <a class="code" href="namespaceerf__surface__temperature.html#a8419ff5f306a14099d25de417d70de75">erf_surface_temperature::surface_temperature_source</a>(</div>
+<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;                                  land != 0, have_tsk, ignore_sst) == source;</div>
+<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;            <span class="keywordflow">if</span> (!used &amp;&amp; !<a class="code" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>)) {</div>
+<div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;                amrex::Gpu::Atomic::Add(&amp;fail-&gt;preserved, 1);</div>
+<div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00617"></a><span class="lineno">  617</span>&#160;            }</div>
+<div class="line"><a name="l00618"></a><span class="lineno">  618</span>&#160;            amrex::Gpu::Atomic::Add(&amp;fail-&gt;count, 1);</div>
+<div class="line"><a name="l00619"></a><span class="lineno">  619</span>&#160;            <span class="keywordflow">if</span> (amrex::Gpu::Atomic::CAS(&amp;fail-&gt;claimed, 0, 1) == 0) {</div>
+<div class="line"><a name="l00620"></a><span class="lineno">  620</span>&#160;                fail-&gt;i = i;</div>
+<div class="line"><a name="l00621"></a><span class="lineno">  621</span>&#160;                fail-&gt;j = j;</div>
+<div class="line"><a name="l00622"></a><span class="lineno">  622</span>&#160;                fail-&gt;land = land;</div>
+<div class="line"><a name="l00623"></a><span class="lineno">  623</span>&#160;                fail-&gt;used = used ? 1 : 0;</div>
+<div class="line"><a name="l00624"></a><span class="lineno">  624</span>&#160;                fail-&gt;ghost = 0;</div>
+<div class="line"><a name="l00625"></a><span class="lineno">  625</span>&#160;                fail-&gt;theta = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
+<div class="line"><a name="l00626"></a><span class="lineno">  626</span>&#160;                fail-&gt;pressure = p_s;</div>
+<div class="line"><a name="l00627"></a><span class="lineno">  627</span>&#160;            }</div>
+<div class="line"><a name="l00628"></a><span class="lineno">  628</span>&#160;        });</div>
+<div class="line"><a name="l00629"></a><span class="lineno">  629</span>&#160;    }</div>
+<div class="line"><a name="l00630"></a><span class="lineno">  630</span>&#160; </div>
+<div class="line"><a name="l00631"></a><span class="lineno">  631</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00632"></a><span class="lineno">  632</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; vbx = mfi.validbox();</div>
+<div class="line"><a name="l00633"></a><span class="lineno">  633</span>&#160;        <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = vbx.smallEnd();</div>
+<div class="line"><a name="l00634"></a><span class="lineno">  634</span>&#160;        <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = vbx.bigEnd();</div>
+<div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = field.array(mfi);</div>
+<div class="line"><a name="l00636"></a><span class="lineno">  636</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const amrex::Real&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = pressure.const_array(mfi);</div>
+<div class="line"><a name="l00637"></a><span class="lineno">  637</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const int&gt; mask = (use.lmask) ? use.lmask-&gt;const_array(mfi)</div>
+<div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;                                                          : amrex::Array4&lt;const int&gt;{};</div>
+<div class="line"><a name="l00639"></a><span class="lineno">  639</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;int&gt; was_converted = converted.array(mfi);</div>
+<div class="line"><a name="l00640"></a><span class="lineno">  640</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(mfi.fabbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00641"></a><span class="lineno">  641</span>&#160;        {</div>
+<div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;            <span class="keywordflow">if</span> (i &gt;= lo[0] &amp;&amp; i &lt;= hi[0] &amp;&amp; j &gt;= lo[1] &amp;&amp; j &lt;= hi[1] &amp;&amp;</div>
+<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;                k &gt;= lo[2] &amp;&amp; k &lt;= hi[2]) {</div>
+<div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00645"></a><span class="lineno">  645</span>&#160;            }</div>
+<div class="line"><a name="l00646"></a><span class="lineno">  646</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> li = amrex::min(amrex::max(i, lo[0]), hi[0]);</div>
+<div class="line"><a name="l00647"></a><span class="lineno">  647</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> lj = amrex::min(amrex::max(j, lo[1]), hi[1]);</div>
+<div class="line"><a name="l00648"></a><span class="lineno">  648</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> lk = amrex::min(amrex::max(k, lo[2]), hi[2]);</div>
+<div class="line"><a name="l00649"></a><span class="lineno">  649</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> = f(i,j,k);</div>
+<div class="line"><a name="l00650"></a><span class="lineno">  650</span>&#160;            <span class="keyword">const</span> amrex::Real p_s = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>(li,lj,lk);</div>
+<div class="line"><a name="l00651"></a><span class="lineno">  651</span>&#160;            amrex::Real temperature = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
+<div class="line"><a name="l00652"></a><span class="lineno">  652</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b">erf_surface_temperature::theta_to_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>, p_s, <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, temperature)) {</div>
+<div class="line"><a name="l00653"></a><span class="lineno">  653</span>&#160;                f(i,j,k) = temperature;</div>
+<div class="line"><a name="l00654"></a><span class="lineno">  654</span>&#160;                was_converted(i,j,k) = 1;</div>
+<div class="line"><a name="l00655"></a><span class="lineno">  655</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00656"></a><span class="lineno">  656</span>&#160;            }</div>
+<div class="line"><a name="l00657"></a><span class="lineno">  657</span>&#160; </div>
+<div class="line"><a name="l00658"></a><span class="lineno">  658</span>&#160;            <span class="comment">// An invalid temperature is not a positive potential temperature.  If an</span></div>
+<div class="line"><a name="l00659"></a><span class="lineno">  659</span>&#160;            <span class="comment">// authoritative neighbor was converted, copy its kelvin value into this</span></div>
+<div class="line"><a name="l00660"></a><span class="lineno">  660</span>&#160;            <span class="comment">// physical-boundary/nest-edge ghost; otherwise preserve the invalid sentinel.</span></div>
+<div class="line"><a name="l00661"></a><span class="lineno">  661</span>&#160;            <span class="comment">// Active invalid valid cells are reported by the valid-cell pass below/above.</span></div>
+<div class="line"><a name="l00662"></a><span class="lineno">  662</span>&#160;            <span class="keywordflow">if</span> (!<a class="code" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a>(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>)) {</div>
+<div class="line"><a name="l00663"></a><span class="lineno">  663</span>&#160;                <span class="keywordflow">if</span> (was_converted(li,lj,lk) != 0) {</div>
+<div class="line"><a name="l00664"></a><span class="lineno">  664</span>&#160;                    f(i,j,k) = f(li,lj,lk);</div>
+<div class="line"><a name="l00665"></a><span class="lineno">  665</span>&#160;                    was_converted(i,j,k) = 1;</div>
+<div class="line"><a name="l00666"></a><span class="lineno">  666</span>&#160;                }</div>
+<div class="line"><a name="l00667"></a><span class="lineno">  667</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00668"></a><span class="lineno">  668</span>&#160;            }</div>
+<div class="line"><a name="l00669"></a><span class="lineno">  669</span>&#160; </div>
+<div class="line"><a name="l00670"></a><span class="lineno">  670</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> land = (mask) ? mask(li,lj,lk) : 1;</div>
+<div class="line"><a name="l00671"></a><span class="lineno">  671</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> used = have_sst &amp;&amp;</div>
+<div class="line"><a name="l00672"></a><span class="lineno">  672</span>&#160;                              <a class="code" href="namespaceerf__surface__temperature.html#a8419ff5f306a14099d25de417d70de75">erf_surface_temperature::surface_temperature_source</a>(</div>
+<div class="line"><a name="l00673"></a><span class="lineno">  673</span>&#160;                                  land != 0, have_tsk, ignore_sst) == source;</div>
+<div class="line"><a name="l00674"></a><span class="lineno">  674</span>&#160;            <span class="keywordflow">if</span> (was_converted(li,lj,lk) != 0) {</div>
+<div class="line"><a name="l00675"></a><span class="lineno">  675</span>&#160;                f(i,j,k) = f(li,lj,lk);</div>
+<div class="line"><a name="l00676"></a><span class="lineno">  676</span>&#160;                was_converted(i,j,k) = 1;</div>
+<div class="line"><a name="l00677"></a><span class="lineno">  677</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00678"></a><span class="lineno">  678</span>&#160;            }</div>
+<div class="line"><a name="l00679"></a><span class="lineno">  679</span>&#160; </div>
+<div class="line"><a name="l00680"></a><span class="lineno">  680</span>&#160;            <span class="comment">// A ghost that merely repeats a positive potential temperature from an</span></div>
+<div class="line"><a name="l00681"></a><span class="lineno">  681</span>&#160;            <span class="comment">// unconvertible valid cell is covered by that valid-cell failure.  Counting</span></div>
+<div class="line"><a name="l00682"></a><span class="lineno">  682</span>&#160;            <span class="comment">// each duplicate physical-boundary ghost separately obscures the actionable</span></div>
+<div class="line"><a name="l00683"></a><span class="lineno">  683</span>&#160;            <span class="comment">// owner location and cannot let a mixed-unit field proceed past the abort.</span></div>
+<div class="line"><a name="l00684"></a><span class="lineno">  684</span>&#160;            <span class="keyword">const</span> amrex::Real owner_theta = f(li,lj,lk);</div>
+<div class="line"><a name="l00685"></a><span class="lineno">  685</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a>(owner_theta) &amp;&amp;</div>
+<div class="line"><a name="l00686"></a><span class="lineno">  686</span>&#160;                <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> == owner_theta) {</div>
+<div class="line"><a name="l00687"></a><span class="lineno">  687</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00688"></a><span class="lineno">  688</span>&#160;            }</div>
+<div class="line"><a name="l00689"></a><span class="lineno">  689</span>&#160; </div>
+<div class="line"><a name="l00690"></a><span class="lineno">  690</span>&#160;            amrex::Gpu::Atomic::Add(&amp;fail-&gt;count, 1);</div>
+<div class="line"><a name="l00691"></a><span class="lineno">  691</span>&#160;            amrex::Gpu::Atomic::Add(&amp;fail-&gt;ghost_count, 1);</div>
+<div class="line"><a name="l00692"></a><span class="lineno">  692</span>&#160;            <span class="keywordflow">if</span> (amrex::Gpu::Atomic::CAS(&amp;fail-&gt;claimed, 0, 1) == 0) {</div>
+<div class="line"><a name="l00693"></a><span class="lineno">  693</span>&#160;                fail-&gt;i = i;</div>
+<div class="line"><a name="l00694"></a><span class="lineno">  694</span>&#160;                fail-&gt;j = j;</div>
+<div class="line"><a name="l00695"></a><span class="lineno">  695</span>&#160;                fail-&gt;land = land;</div>
+<div class="line"><a name="l00696"></a><span class="lineno">  696</span>&#160;                fail-&gt;used = used ? 1 : 0;</div>
+<div class="line"><a name="l00697"></a><span class="lineno">  697</span>&#160;                fail-&gt;ghost = 1;</div>
+<div class="line"><a name="l00698"></a><span class="lineno">  698</span>&#160;                fail-&gt;theta = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>;</div>
+<div class="line"><a name="l00699"></a><span class="lineno">  699</span>&#160;                fail-&gt;pressure = p_s;</div>
+<div class="line"><a name="l00700"></a><span class="lineno">  700</span>&#160;            }</div>
+<div class="line"><a name="l00701"></a><span class="lineno">  701</span>&#160;        });</div>
+<div class="line"><a name="l00702"></a><span class="lineno">  702</span>&#160;    }</div>
+<div class="line"><a name="l00703"></a><span class="lineno">  703</span>&#160;    amrex::Gpu::streamSynchronize();</div>
+<div class="line"><a name="l00704"></a><span class="lineno">  704</span>&#160;    field.FillBoundary(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a>);</div>
+<div class="line"><a name="l00705"></a><span class="lineno">  705</span>&#160;    <span class="keywordflow">return</span> d_fail.dataValue();</div>
+<div class="line"><a name="l00706"></a><span class="lineno">  706</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a40f41e8dc5aa2c6b46cde59a015f4185"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; period</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
@@ -1594,69 +1594,69 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00801"></a><span class="lineno">  801</span>&#160;{</div>
-<div class="line"><a name="l00802"></a><span class="lineno">  802</span>&#160;    <span class="keywordtype">int</span> marker_version = 0;</div>
-<div class="line"><a name="l00803"></a><span class="lineno">  803</span>&#160;    <span class="keyword">const</span> std::string marker_name = checkpointname + <span class="stringliteral">&quot;/&quot;</span> + <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a46fd16f226d12411bfc7cc53cfa10cbd">contract_file_name</a>;</div>
-<div class="line"><a name="l00804"></a><span class="lineno">  804</span>&#160;    <span class="keywordflow">if</span> (amrex::FileExists(marker_name)) {</div>
-<div class="line"><a name="l00805"></a><span class="lineno">  805</span>&#160;        amrex::Vector&lt;char&gt; marker_chars;</div>
-<div class="line"><a name="l00806"></a><span class="lineno">  806</span>&#160;        amrex::ParallelDescriptor::ReadAndBcastFile(marker_name, marker_chars);</div>
-<div class="line"><a name="l00807"></a><span class="lineno">  807</span>&#160;        std::istringstream marker_stream(std::string(marker_chars.dataPtr()),</div>
-<div class="line"><a name="l00808"></a><span class="lineno">  808</span>&#160;                                         std::istringstream::in);</div>
-<div class="line"><a name="l00809"></a><span class="lineno">  809</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> status = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a04ef199886242e32ed4c9b84e002ae1f">read_contract_version</a>(marker_stream, marker_version);</div>
-<div class="line"><a name="l00810"></a><span class="lineno">  810</span>&#160;        <span class="keywordflow">if</span> (status == ContractReadStatus::Malformed) {</div>
-<div class="line"><a name="l00811"></a><span class="lineno">  811</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;Malformed surface-temperature contract marker in &#39;&quot;</span> + marker_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
-<div class="line"><a name="l00812"></a><span class="lineno">  812</span>&#160;        }</div>
-<div class="line"><a name="l00813"></a><span class="lineno">  813</span>&#160;        <span class="keywordflow">if</span> (status == ContractReadStatus::UnknownVersion) {</div>
-<div class="line"><a name="l00814"></a><span class="lineno">  814</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;Unsupported surface-temperature contract version &quot;</span> +</div>
-<div class="line"><a name="l00815"></a><span class="lineno">  815</span>&#160;                         std::to_string(marker_version) + <span class="stringliteral">&quot; in &#39;&quot;</span> + marker_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
-<div class="line"><a name="l00816"></a><span class="lineno">  816</span>&#160;        }</div>
-<div class="line"><a name="l00817"></a><span class="lineno">  817</span>&#160;    }</div>
-<div class="line"><a name="l00818"></a><span class="lineno">  818</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> first_level = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a4bd1bbd5b9f06eeb834c6f7bc8dbd6bf">first_legacy_surface_temperature_level</a>(checkpointname, finest_level);</div>
-<div class="line"><a name="l00819"></a><span class="lineno">  819</span>&#160; </div>
-<div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;    <span class="comment">// Which init type wrote the arrays matters only where they may hold potential temperature</span></div>
-<div class="line"><a name="l00821"></a><span class="lineno">  821</span>&#160;    <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5c99be1058301fec83ca1f2e9842aa7e">LegacyInitType</a> job_info_source = LegacyInitType::Unknown;</div>
-<div class="line"><a name="l00822"></a><span class="lineno">  822</span>&#160;    <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5c99be1058301fec83ca1f2e9842aa7e">LegacyInitType</a> asserted_source = LegacyInitType::Unknown;</div>
-<div class="line"><a name="l00823"></a><span class="lineno">  823</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a247a82248e21898f6a63ee7b90a37a10">classify_stored_surface_temperature</a>(marker_version, first_level &gt;= 0,</div>
-<div class="line"><a name="l00824"></a><span class="lineno">  824</span>&#160;                                            LegacyInitType::Unknown) !=</div>
-<div class="line"><a name="l00825"></a><span class="lineno">  825</span>&#160;        StoredSurfaceTemperature::Absolute)</div>
-<div class="line"><a name="l00826"></a><span class="lineno">  826</span>&#160;    {</div>
-<div class="line"><a name="l00827"></a><span class="lineno">  827</span>&#160;        <span class="keyword">const</span> std::string job_info_name = checkpointname + <span class="stringliteral">&quot;/job_info&quot;</span>;</div>
-<div class="line"><a name="l00828"></a><span class="lineno">  828</span>&#160;        <span class="keywordflow">if</span> (amrex::FileExists(job_info_name)) {</div>
-<div class="line"><a name="l00829"></a><span class="lineno">  829</span>&#160;            amrex::Vector&lt;char&gt; job_info_chars;</div>
-<div class="line"><a name="l00830"></a><span class="lineno">  830</span>&#160;            amrex::ParallelDescriptor::ReadAndBcastFile(job_info_name, job_info_chars);</div>
-<div class="line"><a name="l00831"></a><span class="lineno">  831</span>&#160;            std::istringstream job_info_stream(std::string(job_info_chars.dataPtr()),</div>
-<div class="line"><a name="l00832"></a><span class="lineno">  832</span>&#160;                                               std::istringstream::in);</div>
-<div class="line"><a name="l00833"></a><span class="lineno">  833</span>&#160;            job_info_source = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#aa82796f3196b271cb8bba2942abb8112">parse_legacy_init_type_from_job_info</a>(job_info_stream);</div>
-<div class="line"><a name="l00834"></a><span class="lineno">  834</span>&#160;        }</div>
-<div class="line"><a name="l00835"></a><span class="lineno">  835</span>&#160; </div>
-<div class="line"><a name="l00836"></a><span class="lineno">  836</span>&#160;        amrex::ParmParse pp_erf(<span class="stringliteral">&quot;erf&quot;</span>);</div>
-<div class="line"><a name="l00837"></a><span class="lineno">  837</span>&#160;        <span class="keywordflow">if</span> (pp_erf.countval(<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a>) &gt; 0) {</div>
-<div class="line"><a name="l00838"></a><span class="lineno">  838</span>&#160;            std::string value;</div>
-<div class="line"><a name="l00839"></a><span class="lineno">  839</span>&#160;            pp_erf.get(<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a>, value);</div>
-<div class="line"><a name="l00840"></a><span class="lineno">  840</span>&#160;            asserted_source = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a0f96e51e47eaa12021104e7376442b49">parse_legacy_init_type_value</a>(value);</div>
-<div class="line"><a name="l00841"></a><span class="lineno">  841</span>&#160;            <span class="keywordflow">if</span> (asserted_source == LegacyInitType::Unknown) {</div>
-<div class="line"><a name="l00842"></a><span class="lineno">  842</span>&#160;                amrex::Abort(<span class="stringliteral">&quot;Invalid erf.&quot;</span> + std::string(<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a>) + <span class="stringliteral">&quot; value &#39;&quot;</span> +</div>
-<div class="line"><a name="l00843"></a><span class="lineno">  843</span>&#160;                             value + <span class="stringliteral">&quot;&#39;; accepted values are WRFInput and Metgrid &quot;</span></div>
-<div class="line"><a name="l00844"></a><span class="lineno">  844</span>&#160;                             <span class="stringliteral">&quot;(case-insensitive).&quot;</span>);</div>
-<div class="line"><a name="l00845"></a><span class="lineno">  845</span>&#160;            }</div>
-<div class="line"><a name="l00846"></a><span class="lineno">  846</span>&#160;        }</div>
-<div class="line"><a name="l00847"></a><span class="lineno">  847</span>&#160;    }</div>
-<div class="line"><a name="l00848"></a><span class="lineno">  848</span>&#160; </div>
-<div class="line"><a name="l00849"></a><span class="lineno">  849</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> provenance = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#af95ceb64a0568b0efae9041627de2c2f">resolve_surface_temperature_provenance</a>(</div>
-<div class="line"><a name="l00850"></a><span class="lineno">  850</span>&#160;        marker_version, first_level, job_info_source, asserted_source);</div>
-<div class="line"><a name="l00851"></a><span class="lineno">  851</span>&#160;    <span class="keywordflow">if</span> (provenance.origin == ProvenanceOrigin::Assertion) {</div>
-<div class="line"><a name="l00852"></a><span class="lineno">  852</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;WARNING: checkpoint &#39;&quot;</span> &lt;&lt; checkpointname &lt;&lt; <span class="stringliteral">&quot;&#39; does not record the &quot;</span></div>
-<div class="line"><a name="l00853"></a><span class="lineno">  853</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot;erf.init_type that wrote its SST_0/TSK_0; trusting the explicit erf.&quot;</span></div>
-<div class="line"><a name="l00854"></a><span class="lineno">  854</span>&#160;                       &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a> &lt;&lt; <span class="stringliteral">&quot; = &quot;</span> &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">legacy_init_type_name</a>(asserted_source)</div>
-<div class="line"><a name="l00855"></a><span class="lineno">  855</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot; assertion.\n&quot;</span>;</div>
-<div class="line"><a name="l00856"></a><span class="lineno">  856</span>&#160;    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (asserted_source != LegacyInitType::Unknown &amp;&amp; asserted_source != job_info_source) {</div>
-<div class="line"><a name="l00857"></a><span class="lineno">  857</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;WARNING: ignoring erf.&quot;</span> &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a> &lt;&lt; <span class="stringliteral">&quot; = &quot;</span></div>
-<div class="line"><a name="l00858"></a><span class="lineno">  858</span>&#160;                       &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">legacy_init_type_name</a>(asserted_source) &lt;&lt; <span class="stringliteral">&quot;: checkpoint &#39;&quot;</span></div>
-<div class="line"><a name="l00859"></a><span class="lineno">  859</span>&#160;                       &lt;&lt; checkpointname &lt;&lt; <span class="stringliteral">&quot;&#39; records erf.init_type = &quot;</span></div>
-<div class="line"><a name="l00860"></a><span class="lineno">  860</span>&#160;                       &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">legacy_init_type_name</a>(job_info_source) &lt;&lt; <span class="stringliteral">&quot; in its job_info.\n&quot;</span>;</div>
-<div class="line"><a name="l00861"></a><span class="lineno">  861</span>&#160;    }</div>
-<div class="line"><a name="l00862"></a><span class="lineno">  862</span>&#160;    <span class="keywordflow">return</span> provenance;</div>
-<div class="line"><a name="l00863"></a><span class="lineno">  863</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00803"></a><span class="lineno">  803</span>&#160;{</div>
+<div class="line"><a name="l00804"></a><span class="lineno">  804</span>&#160;    <span class="keywordtype">int</span> marker_version = 0;</div>
+<div class="line"><a name="l00805"></a><span class="lineno">  805</span>&#160;    <span class="keyword">const</span> std::string marker_name = checkpointname + <span class="stringliteral">&quot;/&quot;</span> + <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a46fd16f226d12411bfc7cc53cfa10cbd">contract_file_name</a>;</div>
+<div class="line"><a name="l00806"></a><span class="lineno">  806</span>&#160;    <span class="keywordflow">if</span> (amrex::FileExists(marker_name)) {</div>
+<div class="line"><a name="l00807"></a><span class="lineno">  807</span>&#160;        amrex::Vector&lt;char&gt; marker_chars;</div>
+<div class="line"><a name="l00808"></a><span class="lineno">  808</span>&#160;        amrex::ParallelDescriptor::ReadAndBcastFile(marker_name, marker_chars);</div>
+<div class="line"><a name="l00809"></a><span class="lineno">  809</span>&#160;        std::istringstream marker_stream(std::string(marker_chars.dataPtr()),</div>
+<div class="line"><a name="l00810"></a><span class="lineno">  810</span>&#160;                                         std::istringstream::in);</div>
+<div class="line"><a name="l00811"></a><span class="lineno">  811</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> status = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a04ef199886242e32ed4c9b84e002ae1f">read_contract_version</a>(marker_stream, marker_version);</div>
+<div class="line"><a name="l00812"></a><span class="lineno">  812</span>&#160;        <span class="keywordflow">if</span> (status == ContractReadStatus::Malformed) {</div>
+<div class="line"><a name="l00813"></a><span class="lineno">  813</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;Malformed surface-temperature contract marker in &#39;&quot;</span> + marker_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
+<div class="line"><a name="l00814"></a><span class="lineno">  814</span>&#160;        }</div>
+<div class="line"><a name="l00815"></a><span class="lineno">  815</span>&#160;        <span class="keywordflow">if</span> (status == ContractReadStatus::UnknownVersion) {</div>
+<div class="line"><a name="l00816"></a><span class="lineno">  816</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;Unsupported surface-temperature contract version &quot;</span> +</div>
+<div class="line"><a name="l00817"></a><span class="lineno">  817</span>&#160;                         std::to_string(marker_version) + <span class="stringliteral">&quot; in &#39;&quot;</span> + marker_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
+<div class="line"><a name="l00818"></a><span class="lineno">  818</span>&#160;        }</div>
+<div class="line"><a name="l00819"></a><span class="lineno">  819</span>&#160;    }</div>
+<div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> first_level = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a4bd1bbd5b9f06eeb834c6f7bc8dbd6bf">first_legacy_surface_temperature_level</a>(checkpointname, finest_level);</div>
+<div class="line"><a name="l00821"></a><span class="lineno">  821</span>&#160; </div>
+<div class="line"><a name="l00822"></a><span class="lineno">  822</span>&#160;    <span class="comment">// Which init type wrote the arrays matters only where they may hold potential temperature</span></div>
+<div class="line"><a name="l00823"></a><span class="lineno">  823</span>&#160;    <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5c99be1058301fec83ca1f2e9842aa7e">LegacyInitType</a> job_info_source = LegacyInitType::Unknown;</div>
+<div class="line"><a name="l00824"></a><span class="lineno">  824</span>&#160;    <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5c99be1058301fec83ca1f2e9842aa7e">LegacyInitType</a> asserted_source = LegacyInitType::Unknown;</div>
+<div class="line"><a name="l00825"></a><span class="lineno">  825</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a247a82248e21898f6a63ee7b90a37a10">classify_stored_surface_temperature</a>(marker_version, first_level &gt;= 0,</div>
+<div class="line"><a name="l00826"></a><span class="lineno">  826</span>&#160;                                            LegacyInitType::Unknown) !=</div>
+<div class="line"><a name="l00827"></a><span class="lineno">  827</span>&#160;        StoredSurfaceTemperature::Absolute)</div>
+<div class="line"><a name="l00828"></a><span class="lineno">  828</span>&#160;    {</div>
+<div class="line"><a name="l00829"></a><span class="lineno">  829</span>&#160;        <span class="keyword">const</span> std::string job_info_name = checkpointname + <span class="stringliteral">&quot;/job_info&quot;</span>;</div>
+<div class="line"><a name="l00830"></a><span class="lineno">  830</span>&#160;        <span class="keywordflow">if</span> (amrex::FileExists(job_info_name)) {</div>
+<div class="line"><a name="l00831"></a><span class="lineno">  831</span>&#160;            amrex::Vector&lt;char&gt; job_info_chars;</div>
+<div class="line"><a name="l00832"></a><span class="lineno">  832</span>&#160;            amrex::ParallelDescriptor::ReadAndBcastFile(job_info_name, job_info_chars);</div>
+<div class="line"><a name="l00833"></a><span class="lineno">  833</span>&#160;            std::istringstream job_info_stream(std::string(job_info_chars.dataPtr()),</div>
+<div class="line"><a name="l00834"></a><span class="lineno">  834</span>&#160;                                               std::istringstream::in);</div>
+<div class="line"><a name="l00835"></a><span class="lineno">  835</span>&#160;            job_info_source = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#aa82796f3196b271cb8bba2942abb8112">parse_legacy_init_type_from_job_info</a>(job_info_stream);</div>
+<div class="line"><a name="l00836"></a><span class="lineno">  836</span>&#160;        }</div>
+<div class="line"><a name="l00837"></a><span class="lineno">  837</span>&#160; </div>
+<div class="line"><a name="l00838"></a><span class="lineno">  838</span>&#160;        amrex::ParmParse pp_erf(<span class="stringliteral">&quot;erf&quot;</span>);</div>
+<div class="line"><a name="l00839"></a><span class="lineno">  839</span>&#160;        <span class="keywordflow">if</span> (pp_erf.countval(<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a>) &gt; 0) {</div>
+<div class="line"><a name="l00840"></a><span class="lineno">  840</span>&#160;            std::string value;</div>
+<div class="line"><a name="l00841"></a><span class="lineno">  841</span>&#160;            pp_erf.get(<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a>, value);</div>
+<div class="line"><a name="l00842"></a><span class="lineno">  842</span>&#160;            asserted_source = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a0f96e51e47eaa12021104e7376442b49">parse_legacy_init_type_value</a>(value);</div>
+<div class="line"><a name="l00843"></a><span class="lineno">  843</span>&#160;            <span class="keywordflow">if</span> (asserted_source == LegacyInitType::Unknown) {</div>
+<div class="line"><a name="l00844"></a><span class="lineno">  844</span>&#160;                amrex::Abort(<span class="stringliteral">&quot;Invalid erf.&quot;</span> + std::string(<a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a>) + <span class="stringliteral">&quot; value &#39;&quot;</span> +</div>
+<div class="line"><a name="l00845"></a><span class="lineno">  845</span>&#160;                             value + <span class="stringliteral">&quot;&#39;; accepted values are WRFInput and Metgrid &quot;</span></div>
+<div class="line"><a name="l00846"></a><span class="lineno">  846</span>&#160;                             <span class="stringliteral">&quot;(case-insensitive).&quot;</span>);</div>
+<div class="line"><a name="l00847"></a><span class="lineno">  847</span>&#160;            }</div>
+<div class="line"><a name="l00848"></a><span class="lineno">  848</span>&#160;        }</div>
+<div class="line"><a name="l00849"></a><span class="lineno">  849</span>&#160;    }</div>
+<div class="line"><a name="l00850"></a><span class="lineno">  850</span>&#160; </div>
+<div class="line"><a name="l00851"></a><span class="lineno">  851</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> provenance = <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#af95ceb64a0568b0efae9041627de2c2f">resolve_surface_temperature_provenance</a>(</div>
+<div class="line"><a name="l00852"></a><span class="lineno">  852</span>&#160;        marker_version, first_level, job_info_source, asserted_source);</div>
+<div class="line"><a name="l00853"></a><span class="lineno">  853</span>&#160;    <span class="keywordflow">if</span> (provenance.origin == ProvenanceOrigin::Assertion) {</div>
+<div class="line"><a name="l00854"></a><span class="lineno">  854</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;WARNING: checkpoint &#39;&quot;</span> &lt;&lt; checkpointname &lt;&lt; <span class="stringliteral">&quot;&#39; does not record the &quot;</span></div>
+<div class="line"><a name="l00855"></a><span class="lineno">  855</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot;erf.init_type that wrote its SST_0/TSK_0; trusting the explicit erf.&quot;</span></div>
+<div class="line"><a name="l00856"></a><span class="lineno">  856</span>&#160;                       &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a> &lt;&lt; <span class="stringliteral">&quot; = &quot;</span> &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">legacy_init_type_name</a>(asserted_source)</div>
+<div class="line"><a name="l00857"></a><span class="lineno">  857</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot; assertion.\n&quot;</span>;</div>
+<div class="line"><a name="l00858"></a><span class="lineno">  858</span>&#160;    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (asserted_source != LegacyInitType::Unknown &amp;&amp; asserted_source != job_info_source) {</div>
+<div class="line"><a name="l00859"></a><span class="lineno">  859</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;WARNING: ignoring erf.&quot;</span> &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a5ca1524d22a445e177d513f4bc0ccb16">legacy_init_type_key</a> &lt;&lt; <span class="stringliteral">&quot; = &quot;</span></div>
+<div class="line"><a name="l00860"></a><span class="lineno">  860</span>&#160;                       &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">legacy_init_type_name</a>(asserted_source) &lt;&lt; <span class="stringliteral">&quot;: checkpoint &#39;&quot;</span></div>
+<div class="line"><a name="l00861"></a><span class="lineno">  861</span>&#160;                       &lt;&lt; checkpointname &lt;&lt; <span class="stringliteral">&quot;&#39; records erf.init_type = &quot;</span></div>
+<div class="line"><a name="l00862"></a><span class="lineno">  862</span>&#160;                       &lt;&lt; <a class="code" href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">legacy_init_type_name</a>(job_info_source) &lt;&lt; <span class="stringliteral">&quot; in its job_info.\n&quot;</span>;</div>
+<div class="line"><a name="l00863"></a><span class="lineno">  863</span>&#160;    }</div>
+<div class="line"><a name="l00864"></a><span class="lineno">  864</span>&#160;    <span class="keywordflow">return</span> provenance;</div>
+<div class="line"><a name="l00865"></a><span class="lineno">  865</span>&#160;}</div>
 <div class="ttc" id="anamespaceerf__checkpoint__surface__temperature_html_a04ef199886242e32ed4c9b84e002ae1f"><div class="ttname"><a href="namespaceerf__checkpoint__surface__temperature.html#a04ef199886242e32ed4c9b84e002ae1f">erf_checkpoint_surface_temperature::read_contract_version</a></div><div class="ttdeci">ContractReadStatus read_contract_version(std::istream &amp;input, int &amp;version)</div><div class="ttdef"><b>Definition:</b> ERF_CheckpointSurfaceTemperature.H:128</div></div>
 <div class="ttc" id="anamespaceerf__checkpoint__surface__temperature_html_a247a82248e21898f6a63ee7b90a37a10"><div class="ttname"><a href="namespaceerf__checkpoint__surface__temperature.html#a247a82248e21898f6a63ee7b90a37a10">erf_checkpoint_surface_temperature::classify_stored_surface_temperature</a></div><div class="ttdeci">StoredSurfaceTemperature classify_stored_surface_temperature(const int marker_version, const bool has_surface_arrays, const LegacyInitType legacy_init_type)</div><div class="ttdef"><b>Definition:</b> ERF_CheckpointSurfaceTemperature.H:227</div></div>
 <div class="ttc" id="anamespaceerf__checkpoint__surface__temperature_html_a40b8ceed972fb43a47c87a8a91f9cfac"><div class="ttname"><a href="namespaceerf__checkpoint__surface__temperature.html#a40b8ceed972fb43a47c87a8a91f9cfac">erf_checkpoint_surface_temperature::legacy_init_type_name</a></div><div class="ttdeci">const char * legacy_init_type_name(const LegacyInitType type)</div><div class="ttdef"><b>Definition:</b> ERF_CheckpointSurfaceTemperature.H:111</div></div>
@@ -1821,9 +1821,9 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Select pressure for migrating one level's legacy surface fields. <code>ground_pressure</code> is diagnosed only where that level's grid actually reaches the domain ground. Elsewhere the cell is a refined patch aloft and must use the coarser level's ground pressure, never the lowest elevated cell as a stand-in. </p>
-<div class="fragment"><div class="line"><a name="l00508"></a><span class="lineno">  508</span>&#160;{</div>
-<div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;    <span class="keywordflow">return</span> has_ground_coverage ? ground_pressure : parent_ground_pressure;</div>
-<div class="line"><a name="l00510"></a><span class="lineno">  510</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00510"></a><span class="lineno">  510</span>&#160;{</div>
+<div class="line"><a name="l00511"></a><span class="lineno">  511</span>&#160;    <span class="keywordflow">return</span> has_ground_coverage ? ground_pressure : parent_ground_pressure;</div>
+<div class="line"><a name="l00512"></a><span class="lineno">  512</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>
 <div class="dynheader">
@@ -1886,10 +1886,10 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00492"></a><span class="lineno">  492</span>&#160;{</div>
-<div class="line"><a name="l00493"></a><span class="lineno">  493</span>&#160;    <span class="keywordflow">return</span> SurfaceTemperatureUse{lmask, have_sst, have_tsk,</div>
-<div class="line"><a name="l00494"></a><span class="lineno">  494</span>&#160;                                 <a class="code" href="namespaceerf__surface__temperature.html#a3e4a288be81cd08d4a2eccb5ccb09586">erf_surface_temperature::sst_ignored</a>(<span class="keyword">false</span>, have_tsk)};</div>
-<div class="line"><a name="l00495"></a><span class="lineno">  495</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00494"></a><span class="lineno">  494</span>&#160;{</div>
+<div class="line"><a name="l00495"></a><span class="lineno">  495</span>&#160;    <span class="keywordflow">return</span> SurfaceTemperatureUse{lmask, have_sst, have_tsk,</div>
+<div class="line"><a name="l00496"></a><span class="lineno">  496</span>&#160;                                 <a class="code" href="namespaceerf__surface__temperature.html#a3e4a288be81cd08d4a2eccb5ccb09586">erf_surface_temperature::sst_ignored</a>(<span class="keyword">false</span>, have_tsk)};</div>
+<div class="line"><a name="l00497"></a><span class="lineno">  497</span>&#160;}</div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_a3e4a288be81cd08d4a2eccb5ccb09586"><div class="ttname"><a href="namespaceerf__surface__temperature.html#a3e4a288be81cd08d4a2eccb5ccb09586">erf_surface_temperature::sst_ignored</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool sst_ignored(const bool ignore_sst_requested, const bool have_tsk)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceTemperature.H:189</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>
@@ -1938,9 +1938,9 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>The name of a surface field: "SST" or "TSK" </p>
-<div class="fragment"><div class="line"><a name="l00515"></a><span class="lineno">  515</span>&#160;{</div>
-<div class="line"><a name="l00516"></a><span class="lineno">  516</span>&#160;    <span class="keywordflow">return</span> (source == <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715ac1e7c5cfd3d06ee8ef28b5c807d50f3b">erf_surface_temperature::SurfaceTemperatureSource::tsk</a>) ? <span class="stringliteral">&quot;TSK&quot;</span> : <span class="stringliteral">&quot;SST&quot;</span>;</div>
-<div class="line"><a name="l00517"></a><span class="lineno">  517</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00517"></a><span class="lineno">  517</span>&#160;{</div>
+<div class="line"><a name="l00518"></a><span class="lineno">  518</span>&#160;    <span class="keywordflow">return</span> (source == <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715ac1e7c5cfd3d06ee8ef28b5c807d50f3b">erf_surface_temperature::SurfaceTemperatureSource::tsk</a>) ? <span class="stringliteral">&quot;TSK&quot;</span> : <span class="stringliteral">&quot;SST&quot;</span>;</div>
+<div class="line"><a name="l00519"></a><span class="lineno">  519</span>&#160;}</div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_aafd9a55e6cc17f85025da0fb034cb715ac1e7c5cfd3d06ee8ef28b5c807d50f3b"><div class="ttname"><a href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715ac1e7c5cfd3d06ee8ef28b5c807d50f3b">erf_surface_temperature::SurfaceTemperatureSource::tsk</a></div><div class="ttdeci">@ tsk</div><div class="ttdoc">the skin temperature, TSK</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__checkpoint__surface__temperature.html#abae2d773ad6374ff2dc2e456d63e04de">abort_on_legacy_conversion_failure()</a>, and <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>

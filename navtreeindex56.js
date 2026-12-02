@@ -1,5 +1,14 @@
 var NAVTREEINDEX56 =
 {
+"structFireCouplingParams.html#a7b14d9562be977115f5237c243b3f494":[2,0,78,22],
+"structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2":[2,0,78,20],
+"structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e":[2,0,78,19],
+"structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5":[2,0,78,1],
+"structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953":[2,0,78,21],
+"structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e":[2,0,78,7],
+"structFireCouplingParams.html#a945afe91f9ff056f927558c317f64ef4":[2,0,78,8],
+"structFireCouplingParams.html#a98cbec720677c501c76016c882da1505":[2,0,78,4],
+"structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641":[2,0,78,13],
 "structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62":[2,0,78,10],
 "structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30":[2,0,78,3],
 "structFireFluxes.html":[2,0,81],
@@ -240,14 +249,5 @@ var NAVTREEINDEX56 =
 "structInputSoundingData.html#ac941463276d81b93df900c3f8b611c8c":[2,0,110,18],
 "structInputSoundingData.html#ad171bf373bc5a2e5b26a058fc9fb19f9":[2,0,110,24],
 "structInputSoundingData.html#ade438454b2da656ce7f98df041f25cc3":[2,0,110,0],
-"structInputSoundingData.html#ae30d85cdff3c4a0112e4e3f44bb88c14":[2,0,110,17],
-"structInputSoundingData.html#ae67ebe7a35af74165a1d2e7ee31a1bbc":[2,0,110,7],
-"structInputSoundingData.html#af6b4bf064a757c30c9e6c6d445386cdc":[2,0,110,12],
-"structInputSpongeData.html":[2,0,111],
-"structInputSpongeData.html#a1cf017339a236d02cc0c6f970398940a":[2,0,111,0],
-"structInputSpongeData.html#a4dc9a093d86d9aab34aeddac1def7059":[2,0,111,6],
-"structInputSpongeData.html#a52184446760122d0f35b4ee41d67245b":[2,0,111,3],
-"structInputSpongeData.html#a75a39e770aef38396af5f31cda9879fc":[2,0,111,1],
-"structInputSpongeData.html#adb9626fdd98db2059e18dbec65c6bd56":[2,0,111,5],
-"structInputSpongeData.html#ae7cb97196bf5a1efd417f41490526f12":[2,0,111,4]
+"structInputSoundingData.html#ae30d85cdff3c4a0112e4e3f44bb88c14":[2,0,110,17]
 };

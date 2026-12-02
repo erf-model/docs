@@ -357,7 +357,7 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <p>Checks performed (in order):</p><ol type="1">
-<li><a class="el" href="classSurfaceLayer.html">SurfaceLayer</a> pointer is not null (zlo.type = surface_layer), unless needs_surface_layer is false (<a class="el" href="classFireEngine.html#add8fa0dfb0dcf89ce6b2ddf05f4609c5" title="The engine needs a surface layer at the bottom boundary.">FireEngine::needs_surface_layer</a>) 2-7b, 11. verify_surface_grid_level: 0 &lt;= lev &lt;= finest level; on a level above 0 static refinement (erf.regrid_int &lt;= 0); every box of the level spans its full height (no z-decomposition); the level's boxes cover one rectangle in x and y; the domain starts at index 0</li>
+<li><a class="el" href="classSurfaceLayer.html">SurfaceLayer</a> pointer is not null (zlo.type = surface_layer), unless needs_surface_layer is false (<a class="el" href="classFireEngine.html#add8fa0dfb0dcf89ce6b2ddf05f4609c5" title="The engine needs a surface layer at the bottom boundary.">FireEngine::needs_surface_layer</a>) 2-7b, 11. verify_surface_grid_level: 0 &lt;= lev &lt;= finest level; on a level above 0 static refinement (erf.regrid_int &lt;= 0, and no init file at levels 1 to lev that starts after the run); with erf.fire.anchor_level unset, no init file above lev that starts after the run; every box of the level spans its full height (no z-decomposition); the level's boxes cover one rectangle in x and y; the domain starts at index 0</li>
 <li>grid_ratio &gt;= 1</li>
 <li>All boxes divisible by grid_ratio in x and y</li>
 <li>Distribution map size matches grid size </li>
@@ -419,11 +419,12 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="232,5,415,47"/>
 <area shape="rect" href="ERF__FireGrid_8H.html#ad94134891b101d4e6fba9e7e343d6013" title="The fire coupling&#39;s names: erf.fire.&lt;key&gt;, &quot;[FIRE]&quot;, &quot;fire grid&quot;." alt="" coords="245,71,401,98"/>
 <area shape="rect" href="ERF__SurfacePrerequisites_8cpp.html#ab7fdcce317233360606de3f3e4af8efe" title="The checks on the level the surface grid refines, each naming the inputs to change." alt="" coords="250,123,397,164"/>
-<area shape="rect" href="structSurfaceCouplingNames.html#a740704feffd8816138265e4558956a6b" title="&quot;fire grid&quot;" alt="" coords="683,43,858,84"/>
-<area shape="rect" href="structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136" title="&quot;erf.fire.&quot; followed by key" alt="" coords="668,109,873,135"/>
-<area shape="rect" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb" title="&quot;[FIRE]&quot;" alt="" coords="669,214,872,241"/>
-<area shape="rect" href="ERF__SurfacePrerequisites_8cpp.html#acdc7c4009b40de5eb23d2102d234db2e" title="Check 2 of verify_surface_grid_level: above level 0 the level must keep its boxes." alt="" coords="463,152,620,193"/>
-<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="751,159,790,186"/>
+<area shape="rect" href="classERF.html#a896c763a0f23cd0da39fb5334af28f02" title=" " alt="" coords="463,29,631,55"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#a740704feffd8816138265e4558956a6b" title="&quot;fire grid&quot;" alt="" coords="694,72,869,113"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136" title="&quot;erf.fire.&quot; followed by key" alt="" coords="679,138,884,165"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb" title="&quot;[FIRE]&quot;" alt="" coords="680,243,883,270"/>
+<area shape="rect" href="ERF__SurfacePrerequisites_8cpp.html#acdc7c4009b40de5eb23d2102d234db2e" title="Check 2 of verify_surface_grid_level: above level 0 the level must keep its boxes." alt="" coords="468,181,625,223"/>
+<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="762,189,801,215"/>
 </map>
 </div>
 <div class="dynheader">

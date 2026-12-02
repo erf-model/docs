@@ -1,5 +1,14 @@
 var NAVTREEINDEX61 =
 {
+"structSolverChoice.html#a39beb16581711ed2d988c797d5129b12":[2,0,238,233],
+"structSolverChoice.html#a3b225d85091cb99dcd756858850363a5":[2,0,238,21],
+"structSolverChoice.html#a3c34da4d9161113d49ec9a6f50d0b68b":[2,0,238,33],
+"structSolverChoice.html#a3d2db6e39390b8fb8565b3860dd89542":[2,0,238,148],
+"structSolverChoice.html#a40e0765572a73e445f54834232279fa1":[2,0,238,71],
+"structSolverChoice.html#a417c403dfe208caedf4fbc28cfa4265b":[2,0,238,50],
+"structSolverChoice.html#a435d811815d1f753979a57074d696c98":[2,0,238,215],
+"structSolverChoice.html#a437400cb65df4fca18cded67930bbc78":[2,0,238,40],
+"structSolverChoice.html#a43af4b60934600989482424dcc8b400c":[2,0,238,170],
 "structSolverChoice.html#a450dbf6eeac6ffcb72bfc1728c5a6b7e":[2,0,238,17],
 "structSolverChoice.html#a469bf10a5fa645b1ddff677c12f03212":[2,0,238,194],
 "structSolverChoice.html#a47d61ed6bea0d2547e619fd8c94c590e":[2,0,238,128],
@@ -240,14 +249,5 @@ var NAVTREEINDEX61 =
 "structStationLoc.html#abe1023e70802dc924b826b0e1ab85054":[2,0,242,16],
 "structStationLoc.html#acabf78466c3b0557112dd8623b1dd472":[2,0,242,20],
 "structStationLoc.html#acc12f7a192947dcf57bc8c9a7c8fa5a9":[2,0,242,4],
-"structStationLoc.html#ad2c861ba41ffa54b224fadc799c34a13":[2,0,242,8],
-"structStationLoc.html#af1dd5336a2c10eb55ba2195b6ed4a7ed":[2,0,242,12],
-"structStationVar.html":[2,0,244],
-"structStationVar.html#a37c1804a3af1526fc48f24015f251605":[2,0,244,8],
-"structStationVar.html#a4891b0ad63f9981b325528e8f709b0da":[2,0,244,6],
-"structStationVar.html#a569800ad9e626cb4e50394d26ac15b40":[2,0,244,0],
-"structStationVar.html#a6d7d834bc5c930c4f44e2c88f7e4fc37":[2,0,244,1],
-"structStationVar.html#a7eb50d0164ad71aeeb8343bc40a42c75":[2,0,244,7],
-"structStationVar.html#a9e2bc0eab645698b59ae4edfd49fe798":[2,0,244,2],
-"structStationVar.html#aba9d81965b62ef79f7ea9dbe12ce611d":[2,0,244,5]
+"structStationLoc.html#ad2c861ba41ffa54b224fadc799c34a13":[2,0,242,8]
 };

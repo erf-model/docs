@@ -1,5 +1,14 @@
 var NAVTREEINDEX42 =
 {
+"classWSM6.html#aa9a2af6e87e51135873f4562ce5eb084":[2,0,305,70],
+"classWSM6.html#aa9ce42d32b190ce3a9eca078f3e30367":[2,0,305,83],
+"classWSM6.html#aaa17fc499a271b3e8fc3ae041feef3b9":[2,0,305,88],
+"classWSM6.html#aaa9bc31d9054e371d845fe7122bfc04f":[2,0,305,30],
+"classWSM6.html#aac9719148479f6e0f0ceace7d4b11eb3":[2,0,305,62],
+"classWSM6.html#aade35559bd91bec7d7ee428e9eed6393":[2,0,305,33],
+"classWSM6.html#ab0d8f4c45206eb492c00c919317e49ca":[2,0,305,16],
+"classWSM6.html#ab4f5192f33ed09d9c1dbeb9d06fc35e9":[2,0,305,128],
+"classWSM6.html#ab78d81116c4ffa7a45ad339a7a8cc7aa":[2,0,305,25],
 "classWSM6.html#ab8d1a2bd6d8dfd92b61b9eb9c7afac7f":[2,0,305,109],
 "classWSM6.html#abea32c62c27936597b328d690207095c":[2,0,305,15],
 "classWSM6.html#ac0f100b74473d4b45a8c150f452316a4":[2,0,305,110],
@@ -240,14 +249,5 @@ var NAVTREEINDEX42 =
 "classerf__actuator_1_1RunningStats.html#ae3eb3939a5eda5559b14783f6ce33546":[2,0,0,7,18],
 "classerf__actuator_1_1RunningStats.html#ae4c492c3eaa4acd8019da3b07e39f3d6":[2,0,0,7,11],
 "classerf__actuator_1_1RunningStats.html#ae654eb31da17230fc6c5c8011916711d":[2,0,0,7,20],
-"classerf__actuator_1_1RunningStats.html#af704ca925da6493328a9339f634bc516":[2,0,0,7,2],
-"classerf__actuator_1_1WakeLines.html":[2,0,0,8],
-"classerf__actuator_1_1WakeLines.html#a13eecb3b97ead53931f4684521e4f823":[2,0,0,8,28],
-"classerf__actuator_1_1WakeLines.html#a1f0e4a9e793b5221616bf38dd9da44ee":[2,0,0,8,13],
-"classerf__actuator_1_1WakeLines.html#a24d68b0fe43537a5101b1670462ab10d":[2,0,0,8,22],
-"classerf__actuator_1_1WakeLines.html#a24f19992996d65559f03c200172fee5d":[2,0,0,8,1],
-"classerf__actuator_1_1WakeLines.html#a2514494094203e08c80d6c74b0b5f20e":[2,0,0,8,23],
-"classerf__actuator_1_1WakeLines.html#a2d1578fe76597279a121a6c562afb8cb":[2,0,0,8,26],
-"classerf__actuator_1_1WakeLines.html#a3a703e89ea1a155fcc1c09cd78786889":[2,0,0,8,0],
-"classerf__actuator_1_1WakeLines.html#a3cb1335e2ec700033e16adb5a4c3f6d0":[2,0,0,8,7]
+"classerf__actuator_1_1RunningStats.html#af704ca925da6493328a9339f634bc516":[2,0,0,7,2]
 };

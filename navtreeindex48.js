@@ -1,5 +1,14 @@
 var NAVTREEINDEX48 =
 {
+"namespaceerf__detail__TopographicShading.html":[1,0,39],
+"namespaceerf__detail__TopographicShading.html#a544c74e00f47f9045a5d8b2f993ce31e":[1,0,39,2],
+"namespaceerf__detail__TopographicShading.html#ab6847ef56327c4b0e9ee120f59494d72":[1,0,39,0],
+"namespaceerf__detail__TopographicShading.html#adc5d5fb332ed2f35b6e78915dcfb9188":[1,0,39,1],
+"namespaceerf__detail__WRFSurfaceFields.html":[1,0,40],
+"namespaceerf__detail__WRFSurfaceFields.html#a320626301bd9901c3652be7be76b6a6c":[1,0,40,3],
+"namespaceerf__detail__WRFSurfaceFields.html#a4fd6dc0d235fceb0835d57966f483cb3":[1,0,40,2],
+"namespaceerf__detail__WRFSurfaceFields.html#a8919dc5eb4b964f5eb3d6ee239c2d1ba":[1,0,40,0],
+"namespaceerf__detail__WRFSurfaceFields.html#a8a647c1b51a170669f321640bcddc41a":[1,0,40,1],
 "namespaceerf__detail__to__REMORA.html":[1,0,38],
 "namespaceerf__detail__to__REMORA.html#a03acb2fccdfaf7759d03a0a42ae9eb54":[1,0,38,16],
 "namespaceerf__detail__to__REMORA.html#a053549a1c1702967a402218a341db250":[1,0,38,8],
@@ -240,14 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__sbm.html#aa2c421a1b417efaabcacfd4460561baf":[1,0,56,136],
 "namespaceerf__sbm.html#aa5cf48e1e34963800943a3032dab09ef":[1,0,56,130],
 "namespaceerf__sbm.html#aacd9597e7a66a035141e54d6fbbc6a78":[1,0,56,132],
-"namespaceerf__sbm.html#ab2ac66871a920cc77a0fc483fef030c0":[1,0,56,122],
-"namespaceerf__sbm.html#ab840377a585b2accc04a4e65ff09d21a":[1,0,56,145],
-"namespaceerf__sbm.html#ab9eea6bfebcb3ad260b8ef6046e68467":[1,0,56,83],
-"namespaceerf__sbm.html#aba44d9b8f38cce33f1f176ef9934a8e0":[1,0,56,142],
-"namespaceerf__sbm.html#abaffdff25aa8fa6c3f7e855517d8c4a3":[1,0,56,139],
-"namespaceerf__sbm.html#abe9bbf56d9d1d449d3672972d4068eb5":[1,0,56,121],
-"namespaceerf__sbm.html#ac71d1d4ca7caacbb3b5a7c8184af22ab":[1,0,56,104],
-"namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313":[1,0,56,54],
-"namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313ad1106ccca74e98877ed6d7890c70bb2c":[1,0,56,54,1],
-"namespaceerf__sbm.html#ac748334cf2d172c571ea20ef82111313aff2864d6f652ee0ac254814f1ae4f4a8":[1,0,56,54,0]
+"namespaceerf__sbm.html#ab2ac66871a920cc77a0fc483fef030c0":[1,0,56,122]
 };
