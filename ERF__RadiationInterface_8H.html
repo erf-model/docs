@@ -178,8 +178,65 @@ Classes</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:a59e21e6676e733df18845bc7a0c945fc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadiationInterface_8H.html#a59e21e6676e733df18845bc7a0c945fc">rad_boxes_span_column</a> (const amrex::BoxArray &amp;ba, const amrex::Box &amp;dom)</td></tr>
 <tr class="separator:a59e21e6676e733df18845bc7a0c945fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a4c8c1efd5442dd4e52645cf64b04bc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadiationInterface_8H.html#a8a4c8c1efd5442dd4e52645cf64b04bc">rad_boxes_on_ground</a> (const amrex::BoxArray &amp;ba, const amrex::Box &amp;dom)</td></tr>
+<tr class="separator:a8a4c8c1efd5442dd4e52645cf64b04bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a8a4c8c1efd5442dd4e52645cf64b04bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a4c8c1efd5442dd4e52645cf64b04bc">&#9670;&nbsp;</a></span>rad_boxes_on_ground()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool rad_boxes_on_ground </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::BoxArray &amp;&#160;</td>
+          <td class="paramname"><em>ba</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>dom</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;{</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> ib = 0; ib &lt; ba.size(); ++ib) {</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;        <span class="keywordflow">if</span> (ba[ib].smallEnd(2) != dom.smallEnd(2)) {</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;        }</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    }</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classTwoStreamRadiation.html#a7e401674be0f62f9c3526af5d7f163ce">TwoStreamRadiation::balance_on_nest()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__RadiationInterface_8H_a8a4c8c1efd5442dd4e52645cf64b04bc_icgraph.png" border="0" usemap="#aERF__RadiationInterface_8H_a8a4c8c1efd5442dd4e52645cf64b04bc_icgraph" alt=""/></div>
+<map name="aERF__RadiationInterface_8H_a8a4c8c1efd5442dd4e52645cf64b04bc_icgraph" id="aERF__RadiationInterface_8H_a8a4c8c1efd5442dd4e52645cf64b04bc_icgraph">
+<area shape="rect" title=" " alt="" coords="209,13,372,39"/>
+<area shape="rect" href="classTwoStreamRadiation.html#a7e401674be0f62f9c3526af5d7f163ce" title="True when the ground balance of lev runs although the level takes its radiation from its parent: a le..." alt="" coords="5,5,161,47"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a59e21e6676e733df18845bc7a0c945fc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a59e21e6676e733df18845bc7a0c945fc">&#9670;&nbsp;</a></span>rad_boxes_span_column()</h2>
 
@@ -222,19 +279,20 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056">TwoStreamRadiation::advance()</a>, <a class="el" href="classERF.html#ae38217bdf130e7cc35688c5198256286">ERF::check_rad_level_grids()</a>, <a class="el" href="classTwoStreamRadiation.html#a330dd501c8d3d8a3803f700c5c0173d3">TwoStreamRadiation::define_level()</a>, <a class="el" href="classRadiation.html#a62fe26da6c5ccbda9b26521828438256">Radiation::Init()</a>, <a class="el" href="classRadiationSimple.html#a7236402f81fdbed48467a3c67b25f3e6">RadiationSimple::Init()</a>, and <a class="el" href="classERF.html#ae733fab980cccf9deb0ec15e3da5ae34">ERF::rad_level_needs_interpolation()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056">TwoStreamRadiation::advance()</a>, <a class="el" href="classTwoStreamRadiation.html#a7e401674be0f62f9c3526af5d7f163ce">TwoStreamRadiation::balance_on_nest()</a>, <a class="el" href="classERF.html#ae38217bdf130e7cc35688c5198256286">ERF::check_rad_level_grids()</a>, <a class="el" href="classTwoStreamRadiation.html#a330dd501c8d3d8a3803f700c5c0173d3">TwoStreamRadiation::define_level()</a>, <a class="el" href="classRadiation.html#a62fe26da6c5ccbda9b26521828438256">Radiation::Init()</a>, <a class="el" href="classRadiationSimple.html#a7236402f81fdbed48467a3c67b25f3e6">RadiationSimple::Init()</a>, and <a class="el" href="classERF.html#ae733fab980cccf9deb0ec15e3da5ae34">ERF::rad_level_needs_interpolation()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__RadiationInterface_8H_a59e21e6676e733df18845bc7a0c945fc_icgraph.png" border="0" usemap="#aERF__RadiationInterface_8H_a59e21e6676e733df18845bc7a0c945fc_icgraph" alt=""/></div>
 <map name="aERF__RadiationInterface_8H_a59e21e6676e733df18845bc7a0c945fc_icgraph" id="aERF__RadiationInterface_8H_a59e21e6676e733df18845bc7a0c945fc_icgraph">
-<area shape="rect" title=" " alt="" coords="213,173,395,199"/>
+<area shape="rect" title=" " alt="" coords="213,209,395,235"/>
 <area shape="rect" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056" title="One radiation call at one level." alt="" coords="7,5,163,47"/>
-<area shape="rect" href="classERF.html#ae38217bdf130e7cc35688c5198256286" title=" " alt="" coords="6,71,165,112"/>
-<area shape="rect" href="classTwoStreamRadiation.html#a330dd501c8d3d8a3803f700c5c0173d3" title="Allocate the 2D surface fields of one level on the given horizontal BoxArray and fill them with the s..." alt="" coords="7,136,163,177"/>
-<area shape="rect" href="classRadiation.html#a62fe26da6c5ccbda9b26521828438256" title=" " alt="" coords="29,202,142,229"/>
-<area shape="rect" href="classRadiationSimple.html#a7236402f81fdbed48467a3c67b25f3e6" title=" " alt="" coords="6,253,165,279"/>
-<area shape="rect" href="classERF.html#ae733fab980cccf9deb0ec15e3da5ae34" title=" " alt="" coords="5,304,165,345"/>
+<area shape="rect" href="classTwoStreamRadiation.html#a7e401674be0f62f9c3526af5d7f163ce" title="True when the ground balance of lev runs although the level takes its radiation from its parent: a le..." alt="" coords="7,71,163,112"/>
+<area shape="rect" href="classERF.html#ae38217bdf130e7cc35688c5198256286" title=" " alt="" coords="6,136,165,177"/>
+<area shape="rect" href="classTwoStreamRadiation.html#a330dd501c8d3d8a3803f700c5c0173d3" title="Allocate the 2D surface fields of one level on the given horizontal BoxArray and fill them with the s..." alt="" coords="7,201,163,243"/>
+<area shape="rect" href="classRadiation.html#a62fe26da6c5ccbda9b26521828438256" title=" " alt="" coords="29,267,142,294"/>
+<area shape="rect" href="classRadiationSimple.html#a7236402f81fdbed48467a3c67b25f3e6" title=" " alt="" coords="6,318,165,345"/>
+<area shape="rect" href="classERF.html#ae733fab980cccf9deb0ec15e3da5ae34" title=" " alt="" coords="5,369,165,411"/>
 </map>
 </div>
 
