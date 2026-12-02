@@ -7,7 +7,7 @@ var classERFPhysBCFunct__cons =
     [ "impose_inflow_profile_cons", "classERFPhysBCFunct__cons.html#afe3a8aa80d260ed9a7bddda3f06d6ac4", null ],
     [ "impose_lateral_cons_bcs", "classERFPhysBCFunct__cons.html#a8a208e8874c2a6ee75b935c3b82a655c", null ],
     [ "impose_lateral_cons_pert_extrap", "classERFPhysBCFunct__cons.html#a547b41a3e3aac3e06791ef0997fead3c", null ],
-    [ "impose_vertical_cons_bcs", "classERFPhysBCFunct__cons.html#a29c8a0f2b5a34848b06ac599386ce2a8", null ],
+    [ "impose_vertical_cons_bcs", "classERFPhysBCFunct__cons.html#ace672050d34924411450421a0adcafc6", null ],
     [ "operator()", "classERFPhysBCFunct__cons.html#a7a8e5d304bc06be5c8d77e2e407ee5b8", null ],
     [ "pert_extrap_faces", "classERFPhysBCFunct__cons.html#a3675f464f71cfc70f22ea8a8a8e4cf2a", null ],
     [ "set_base_state", "classERFPhysBCFunct__cons.html#a44a16d351b2cd840b5d700684bd802b6", null ],

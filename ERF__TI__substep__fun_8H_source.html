@@ -397,74 +397,77 @@ $(document).ready(function(){initNavTree('ERF__TI__substep__fun_8H_source.html',
 <div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;            amrex::Real w_damping_coeff = solverChoice.dampingChoice.w_damping_coeff;</div>
 <div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;            amrex::Real cflw_lim        = solverChoice.dampingChoice.w_damping_cfl;</div>
 <div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160; </div>
-<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;            <span class="keywordflow">for</span> ( MFIter mfi(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>]); mfi.isValid(); ++mfi)</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;            {</div>
-<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;                Box tbz = mfi.nodaltilebox(2);</div>
-<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160; </div>
-<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; z_nd_arr  = z_phys_nd[level]-&gt;const_array(mfi);</div>
-<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160; </div>
-<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; cell_data = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>].const_array(mfi);</div>
-<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;                <span class="keyword">const</span> Array4&lt;      Real&gt;&amp; rho_w     = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].array(mfi);</div>
+<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
+<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;<span class="preprocessor">#pragma omp parallel if (amrex::Gpu::notInLaunchRegion())</span></div>
+<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;            <span class="keywordflow">for</span> ( MFIter mfi(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>],TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
+<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;            {</div>
+<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;                Box tbz = mfi.nodaltilebox(2);</div>
+<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160; </div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; z_nd_arr  = z_phys_nd[level]-&gt;const_array(mfi);</div>
 <div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160; </div>
-<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;                <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(tbz, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k)</div>
-<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;                {</div>
-<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;                    Real dzInv;</div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;                    <span class="keywordflow">if</span> (z_nd_arr) {</div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;                        <span class="comment">// average z_nd to face then diff</span></div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;                        <span class="keywordflow">if</span> (k == domain.smallEnd(2)) {</div>
-<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k)</div>
-<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k)</div>
-<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k)</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k) );</div>
-<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;                        } <span class="keywordflow">else</span> <a class="code" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5">if</a> (k == domain.bigEnd(2)+1) {</div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
-<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;                                z_nd_arr(i  ,j  ,k) - z_nd_arr(i  ,j  ,k-1)</div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;                              + z_nd_arr(i+1,j  ,k) - z_nd_arr(i+1,j  ,k-1)</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;                              + z_nd_arr(i  ,j+1,k) - z_nd_arr(i  ,j+1,k-1)</div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;                              + z_nd_arr(i+1,j+1,k) - z_nd_arr(i+1,j+1,k-1) );</div>
-<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;                        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;                            <span class="comment">// dz = myhalf * (dz[i,j,k] + dz[i,j,k+1])</span></div>
-<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;                            <span class="comment">//    = myhalf * (z_nd_face[i,j,k+1] - z_nd_face[i,j,k-1])</span></div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;                            dzInv = amrex::Real(8.0) / (</div>
-<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k-1)</div>
-<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k-1)</div>
-<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k-1)</div>
-<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k-1) );</div>
-<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;                        }</div>
-<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;                    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;                        dzInv = <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>[2];</div>
-<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;                    }</div>
-<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160; </div>
-<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;                    Real dt_adv = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_advance);</div>
-<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160; </div>
-<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;                    Real dampcoef = (w_damping_const &gt; 0) ? w_damping_const</div>
-<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;                                  : w_damping_coeff / (dzInv * dt_adv * dt_adv);</div>
+<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; cell_data = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>].const_array(mfi);</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;                <span class="keyword">const</span> Array4&lt;      Real&gt;&amp; rho_w     = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].array(mfi);</div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160; </div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;                <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(tbz, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k)</div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;                {</div>
+<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;                    Real dzInv;</div>
+<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;                    <span class="keywordflow">if</span> (z_nd_arr) {</div>
+<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;                        <span class="comment">// average z_nd to face then diff</span></div>
+<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;                        <span class="keywordflow">if</span> (k == domain.smallEnd(2)) {</div>
+<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k)</div>
+<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k)</div>
+<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k)</div>
+<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k) );</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;                        } <span class="keywordflow">else</span> <a class="code" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5">if</a> (k == domain.bigEnd(2)+1) {</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;                                z_nd_arr(i  ,j  ,k) - z_nd_arr(i  ,j  ,k-1)</div>
+<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;                              + z_nd_arr(i+1,j  ,k) - z_nd_arr(i+1,j  ,k-1)</div>
+<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;                              + z_nd_arr(i  ,j+1,k) - z_nd_arr(i  ,j+1,k-1)</div>
+<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;                              + z_nd_arr(i+1,j+1,k) - z_nd_arr(i+1,j+1,k-1) );</div>
+<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;                            <span class="comment">// dz = myhalf * (dz[i,j,k] + dz[i,j,k+1])</span></div>
+<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;                            <span class="comment">//    = myhalf * (z_nd_face[i,j,k+1] - z_nd_face[i,j,k-1])</span></div>
+<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;                            dzInv = amrex::Real(8.0) / (</div>
+<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k-1)</div>
+<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k-1)</div>
+<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k-1)</div>
+<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k-1) );</div>
+<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;                        }</div>
+<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160;                    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;                        dzInv = <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>[2];</div>
+<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;                    }</div>
+<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160; </div>
+<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;                    Real dt_adv = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_advance);</div>
 <div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160; </div>
-<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;                    Real rho_on_w_face = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * ( cell_data(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) + cell_data(i,j,k-1,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) );</div>
-<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;                    Real wmag = std::abs(rho_w(i,j,k) / rho_on_w_face);</div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;                    Real dampcoef = (w_damping_const &gt; 0) ? w_damping_const</div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;                                  : w_damping_coeff / (dzInv * dt_adv * dt_adv);</div>
 <div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160; </div>
-<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;                    <span class="comment">// This is the dynamics timestep, not the slow or fast dt</span></div>
-<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;                    Real cflw = wmag * dt_adv * dzInv;</div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;                    Real rho_on_w_face = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * ( cell_data(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) + cell_data(i,j,k-1,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) );</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;                    Real wmag = std::abs(rho_w(i,j,k) / rho_on_w_face);</div>
 <div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160; </div>
-<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;                    <span class="keywordflow">if</span> (cflw &gt; cflw_lim) {</div>
-<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;                        Real sgn_w = (rho_w(i,j,k) &gt; 0) ? <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> : -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
-<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;                        rho_w(i, j, k) -= rho_on_w_face * sgn_w * dampcoef * (cflw - cflw_lim) * dt_adv;</div>
-<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;                        <span class="comment">// Note: These prints are not immediately flushed to screen</span></div>
-<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_GPU</span></div>
-<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;                        AMREX_DEVICE_PRINTF(<span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
-<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
-<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;<span class="preprocessor">#else</span></div>
-<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;                        printf(<span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;                    <span class="comment">// This is the dynamics timestep, not the slow or fast dt</span></div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;                    Real cflw = wmag * dt_adv * dzInv;</div>
+<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160; </div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;                    <span class="keywordflow">if</span> (cflw &gt; cflw_lim) {</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;                        Real sgn_w = (rho_w(i,j,k) &gt; 0) ? <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> : -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
+<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;                        rho_w(i, j, k) -= rho_on_w_face * sgn_w * dampcoef * (cflw - cflw_lim) * dt_adv;</div>
+<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;                        <span class="comment">// Note: These prints are not immediately flushed to screen</span></div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_GPU</span></div>
+<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;                        AMREX_DEVICE_PRINTF(<span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
 <div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
-<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;                    }</div>
-<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;                });</div>
-<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;            }</div>
-<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;        }</div>
-<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160; </div>
-<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;        <a class="code" href="ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f">apply_bcs</a>(S_data, new_substep_time, ng_cons, ng_vel, fast_only=<span class="keyword">true</span>, vel_and_mom_synced=<span class="keyword">false</span>);</div>
-<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;};</div>
+<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;<span class="preprocessor">#else</span></div>
+<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;                        printf(<span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
+<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
+<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;                    }</div>
+<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;                });</div>
+<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;            }</div>
+<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;        }</div>
+<div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160; </div>
+<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;        <a class="code" href="ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f">apply_bcs</a>(S_data, new_substep_time, ng_cons, ng_vel, fast_only=<span class="keyword">true</span>, vel_and_mom_synced=<span class="keyword">false</span>);</div>
+<div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;};</div>
 <div class="ttc" id="aERF__ImplicitPre_8H_html"><div class="ttname"><a href="ERF__ImplicitPre_8H.html">ERF_ImplicitPre.H</a></div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a27dcc910aeb002a0fd44727954dc0e49"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a></div><div class="ttdeci">#define Rho_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:61</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_adf340bf1893bad34b2bf452d987d86c9"><div class="ttname"><a href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9">ERF_BC</a></div><div class="ttdeci">ERF_BC</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:293</div></div>
