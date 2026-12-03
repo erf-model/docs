@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['boundary_21239',['Boundary',['../namespaceerf__wall__thermodynamics.html#acf6e111fffb75ec5ef33e70f3be7d82f',1,'erf_wall_thermodynamics']]],
-  ['buffer_21240',['Buffer',['../classRadiation.html#a91a5a07997234fbd9686dafad39c9c5c',1,'Radiation']]]
+  ['boundary_21236',['Boundary',['../namespaceerf__wall__thermodynamics.html#acf6e111fffb75ec5ef33e70f3be7d82f',1,'erf_wall_thermodynamics']]],
+  ['buffer_21237',['Buffer',['../classRadiation.html#a91a5a07997234fbd9686dafad39c9c5c',1,'Radiation']]]
 ];

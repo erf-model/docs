@@ -1,5 +1,9 @@
 var NAVTREEINDEX56 =
 {
+"structEBChoice.html#a27a604a24adb3c767c187fed54865d58":[2,0,66,0],
+"structEBChoice.html#a6d6d3723ced4f16e9515f108170b4e8d":[2,0,66,3],
+"structEBChoice.html#aac92c1256485157c821f8dc3625ad640":[2,0,66,1],
+"structEBChoice.html#ad8630487546ba19d7c2e38fd228305e4":[2,0,66,2],
 "structERFHostFabView.html":[2,0,69],
 "structERFHostFabView.html#a54d69ce1fa68d5cee820bd03985ad616":[2,0,69,0],
 "structERFHostFabView.html#a7102aff300f65a83b7d76585c5251478":[2,0,69,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX56 =
 "structIBSEBParams.html#aadaa16e12a822c964249d18076d368bf":[2,0,108,46],
 "structIBSEBParams.html#ab56060672ce3f9510de73ae64f1426fd":[2,0,108,10],
 "structIBSEBParams.html#ab875de8918022489de5e5e7fd076ba2f":[2,0,108,1],
-"structIBSEBParams.html#ac2c4ee670930d22778eba6c1bbe315d4":[2,0,108,15],
-"structIBSEBParams.html#ac3777dd7ebe5d949ab7b270b553fd97c":[2,0,108,52],
-"structIBSEBParams.html#acc2e249dd1d118dcbe5a510bd3cd9ac2":[2,0,108,54],
-"structIBSEBParams.html#ace13ad6660f447c586788e80c5d64156":[2,0,108,43],
-"structIBSEBParams.html#acf5277ffb6dc0a9391f612e2692f30b0":[2,0,108,20]
+"structIBSEBParams.html#ac2c4ee670930d22778eba6c1bbe315d4":[2,0,108,15]
 };

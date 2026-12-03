@@ -1,5 +1,9 @@
 var NAVTREEINDEX60 =
 {
+"structSDDistributionParams.html#a2eb41d8a5cb040ff7bb10c3cd5ebd240":[2,0,203,0],
+"structSDDistributionParams.html#a30f795ff59e60be911a58f7e221b2d8d":[2,0,203,14],
+"structSDDistributionParams.html#a74aac0deae03501ce01385b10cf26b76":[2,0,203,8],
+"structSDDistributionParams.html#a7a2c4ef77090087f1fafd17f5629313f":[2,0,203,6],
 "structSDDistributionParams.html#a8124eb98953f5c134a1f07888cf3b2f2":[2,0,203,2],
 "structSDDistributionParams.html#ab296debfe675ca76787d8e1f4b4df977":[2,0,203,7],
 "structSDDistributionParams.html#ab34e047b461c9518665a8f5c61b41b12":[2,0,203,12],
@@ -245,9 +249,5 @@ var NAVTREEINDEX60 =
 "structShocRuntimeOptions.html#aa43466a5db207df1c16b00b8f768367a":[2,0,232,20],
 "structShocRuntimeOptions.html#aa6ccf5e94d3ea569ca2c8be7a01d1ed2":[2,0,232,5],
 "structShocRuntimeOptions.html#aadb41c81ff36895ff438a4e821222a7a":[2,0,232,28],
-"structShocRuntimeOptions.html#ac2d87d0be5ab63922d84cd57bc17d361":[2,0,232,7],
-"structShocRuntimeOptions.html#ac78db85f6c234f7c22460262909ddc14":[2,0,232,16],
-"structShocRuntimeOptions.html#acef509981f4ee990eeb60482c4f70e1f":[2,0,232,6],
-"structShocRuntimeOptions.html#ad6675ebb3165480fb7c7644989af546b":[2,0,232,0],
-"structShocRuntimeOptions.html#ae7c15318573d6615219d818e92d44c75":[2,0,232,23]
+"structShocRuntimeOptions.html#ac2d87d0be5ab63922d84cd57bc17d361":[2,0,232,7]
 };

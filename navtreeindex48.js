@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"namespaceerf__detail__ShocMoments.html#a32c0d559f5ac5d94eec4b7a57ad6feac":[1,0,33,6],
+"namespaceerf__detail__ShocMoments.html#a3a7f4075a701063a20774c56ef0fe411":[1,0,33,1],
+"namespaceerf__detail__ShocMoments.html#a88bbe82786a88457c890e5d2e1c014bb":[1,0,33,15],
+"namespaceerf__detail__ShocMoments.html#a8b69e27c2b3f250ccca3500fc9cc0461":[1,0,33,2],
 "namespaceerf__detail__ShocMoments.html#a8e805cea1d738fe1510d88affebcb7d7":[1,0,33,11],
 "namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d":[1,0,33,4],
 "namespaceerf__detail__ShocMoments.html#ad621f50a74127c7956f0e1d3c89cb4d6":[1,0,33,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__sbm.html#a374c79fbf0661234b40046f4262b660c":[1,0,56,73],
 "namespaceerf__sbm.html#a383d8236d62809b17143c5efc40dfc83":[1,0,56,108],
 "namespaceerf__sbm.html#a388fe4f454414bf039615a06266f5d21":[1,0,56,70],
-"namespaceerf__sbm.html#a3af6f41861b910b00dc1ad8e60351792":[1,0,56,71],
-"namespaceerf__sbm.html#a3caad06b5d0d72b7fd6756497435592a":[1,0,56,149],
-"namespaceerf__sbm.html#a412defb51ed8c4dfcc0f516f6a6c7df1":[1,0,56,134],
-"namespaceerf__sbm.html#a41f7e8b047c7a78fa88cea916c9483f1":[1,0,56,88],
-"namespaceerf__sbm.html#a49173488b9243370c5491c335a02b257":[1,0,56,128]
+"namespaceerf__sbm.html#a3af6f41861b910b00dc1ad8e60351792":[1,0,56,71]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX67 =
 {
+"structerf__sbm_1_1PacketRoutingPlan.html#a0fc777a9d191296cc8bfcff7c21d7880":[2,0,14,31,7],
+"structerf__sbm_1_1PacketRoutingPlan.html#a13f165fe78ef99801ff08b0eec446b2d":[2,0,14,31,4],
+"structerf__sbm_1_1PacketRoutingPlan.html#a269d4710eaea5257bc3885bcbf824259":[2,0,14,31,1],
+"structerf__sbm_1_1PacketRoutingPlan.html#a3b363194a60684fe85c6f3b0b4af9552":[2,0,14,31,2],
 "structerf__sbm_1_1PacketRoutingPlan.html#a946c1e835d14fcf2528daf30f408dc8b":[2,0,14,31,6],
 "structerf__sbm_1_1PacketRoutingPlan.html#a97e8743df21e372aabbabd36ba5259f7":[2,0,14,31,0],
 "structerf__sbm_1_1PacketRoutingPlan.html#aacadb8305fc2864dee3b9a0601644180":[2,0,14,31,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX67 =
 "structerf__sbm_1_1SpectralGridSpec.html":[2,0,14,46],
 "structerf__sbm_1_1SpectralGridSpec.html#a92ff789ceab304008f703930e5af09dc":[2,0,14,46,1],
 "structerf__sbm_1_1SpectralGridSpec.html#ab1c38eeb1e3ecf666400b1934978422d":[2,0,14,46,3],
-"structerf__sbm_1_1SpectralGridSpec.html#ac45794dd5289baa3e52da51fe29affac":[2,0,14,46,2],
-"structerf__sbm_1_1SpectralGridSpec.html#ad0804b6874aa3c801df5c086dbdff521":[2,0,14,46,0],
-"structerf__sbm_1_1SpectralPopulationSpec.html":[2,0,14,19],
-"structerf__sbm_1_1SpectralPopulationSpec.html#a300d061d6b6aac2fcf9cd8d11ae57635":[2,0,14,19,1],
-"structerf__sbm_1_1SpectralPopulationSpec.html#a5b2ddaae548d9765ce836ddc185bec06":[2,0,14,19,2]
+"structerf__sbm_1_1SpectralGridSpec.html#ac45794dd5289baa3e52da51fe29affac":[2,0,14,46,2]
 };

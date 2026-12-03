@@ -1,5 +1,9 @@
 var NAVTREEINDEX55 =
 {
+"namespacesaturation__funcs.html#a9bb07940e7d0b53e0f608dc4a5c9921a":[1,0,112,4],
+"namespacesaturation__funcs.html#a9bd43c8bbe5f9fe965027489b52e6441":[1,0,112,10],
+"namespacesaturation__funcs.html#aa675e7b5c5296bdfa641923e202f3372":[1,0,112,1],
+"namespacesaturation__funcs.html#aab3649a423971059794f41d2a34c234a":[1,0,112,0],
 "namespacesaturation__funcs.html#ab60ab340659e270ccf6fff1085eaac64":[1,0,112,6],
 "namespacesaturation__funcs.html#aba5559eb44895b9b07bded4d5e18578a":[1,0,112,3],
 "namespacesaturation__funcs.html#aea709a084013fba6b646d59efb3cb3c5":[1,0,112,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX55 =
 "structDustStep.html#adf1496d1000f68a297e2fdb745302b0a":[2,0,62,0],
 "structDustStep.html#ae45e736a884d73e68fb23c69ede60ba2":[2,0,62,1],
 "structDustStep.html#aec1171be91efe6fa08e6bd731b2d9024":[2,0,62,10],
-"structEBChoice.html":[2,0,66],
-"structEBChoice.html#a27a604a24adb3c767c187fed54865d58":[2,0,66,0],
-"structEBChoice.html#a6d6d3723ced4f16e9515f108170b4e8d":[2,0,66,3],
-"structEBChoice.html#aac92c1256485157c821f8dc3625ad640":[2,0,66,1],
-"structEBChoice.html#ad8630487546ba19d7c2e38fd228305e4":[2,0,66,2]
+"structEBChoice.html":[2,0,66]
 };
