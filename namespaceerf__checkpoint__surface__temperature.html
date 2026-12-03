@@ -1322,22 +1322,22 @@ Here is the caller graph for this function:</div>
 <dl class="section return"><dt>Returns</dt><dd>the cells of this rank that were not converted or reconstructed </dd></dl>
 <div class="fragment"><div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;{</div>
 <div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(source != <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">erf_surface_temperature::SurfaceTemperatureSource::prescribed</a>);</div>
-<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!use.lmask || (use.lmask-&gt;boxArray() == field.boxArray() &amp;&amp;</div>
-<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;                                       use.lmask-&gt;DistributionMap() == field.DistributionMap()));</div>
+<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!use.lmask || (use.lmask-&gt;boxArray() == <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;                                       use.lmask-&gt;DistributionMap() == <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.DistributionMap()));</div>
 <div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;    amrex::Gpu::DeviceScalar&lt;LegacyConversionFailure&gt; d_fail(LegacyConversionFailure{});</div>
 <div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;    LegacyConversionFailure* fail = d_fail.dataPtr();</div>
 <div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> have_sst = use.have_sst;</div>
 <div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> have_tsk = use.have_tsk;</div>
 <div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> ignore_sst = use.ignore_sst;</div>
-<div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;    amrex::iMultiFab converted(field.boxArray(), field.DistributionMap(), 1,</div>
-<div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;                               field.nGrowVect());</div>
+<div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;    amrex::iMultiFab converted(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.boxArray(), <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.DistributionMap(), 1,</div>
+<div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;                               <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.nGrowVect());</div>
 <div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;    converted.setVal(0);</div>
 <div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160; </div>
 <div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;    <span class="comment">// Convert valid cells first.  A later ghost pass can then safely copy a converted</span></div>
 <div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;    <span class="comment">// neighbor, without racing a valid-cell thread that is still changing theta to kelvin.</span></div>
-<div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>); mfi.isValid(); ++mfi) {</div>
 <div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; vbx = mfi.validbox();</div>
-<div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = field.array(mfi);</div>
+<div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.array(mfi);</div>
 <div class="line"><a name="l00596"></a><span class="lineno">  596</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const amrex::Real&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = pressure.const_array(mfi);</div>
 <div class="line"><a name="l00597"></a><span class="lineno">  597</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const int&gt; mask = (use.lmask) ? use.lmask-&gt;const_array(mfi)</div>
 <div class="line"><a name="l00598"></a><span class="lineno">  598</span>&#160;                                                          : amrex::Array4&lt;const int&gt;{};</div>
@@ -1373,11 +1373,11 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00628"></a><span class="lineno">  628</span>&#160;        });</div>
 <div class="line"><a name="l00629"></a><span class="lineno">  629</span>&#160;    }</div>
 <div class="line"><a name="l00630"></a><span class="lineno">  630</span>&#160; </div>
-<div class="line"><a name="l00631"></a><span class="lineno">  631</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00631"></a><span class="lineno">  631</span>&#160;    <span class="keywordflow">for</span> (amrex::MFIter mfi(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>); mfi.isValid(); ++mfi) {</div>
 <div class="line"><a name="l00632"></a><span class="lineno">  632</span>&#160;        <span class="keyword">const</span> amrex::Box&amp; vbx = mfi.validbox();</div>
 <div class="line"><a name="l00633"></a><span class="lineno">  633</span>&#160;        <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = vbx.smallEnd();</div>
 <div class="line"><a name="l00634"></a><span class="lineno">  634</span>&#160;        <span class="keyword">const</span> amrex::IntVect <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = vbx.bigEnd();</div>
-<div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = field.array(mfi);</div>
+<div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;amrex::Real&gt; f = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.array(mfi);</div>
 <div class="line"><a name="l00636"></a><span class="lineno">  636</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const amrex::Real&gt; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = pressure.const_array(mfi);</div>
 <div class="line"><a name="l00637"></a><span class="lineno">  637</span>&#160;        <span class="keyword">const</span> amrex::Array4&lt;const int&gt; mask = (use.lmask) ? use.lmask-&gt;const_array(mfi)</div>
 <div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;                                                          : amrex::Array4&lt;const int&gt;{};</div>
@@ -1446,7 +1446,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00701"></a><span class="lineno">  701</span>&#160;        });</div>
 <div class="line"><a name="l00702"></a><span class="lineno">  702</span>&#160;    }</div>
 <div class="line"><a name="l00703"></a><span class="lineno">  703</span>&#160;    amrex::Gpu::streamSynchronize();</div>
-<div class="line"><a name="l00704"></a><span class="lineno">  704</span>&#160;    field.FillBoundary(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a>);</div>
+<div class="line"><a name="l00704"></a><span class="lineno">  704</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.FillBoundary(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a>);</div>
 <div class="line"><a name="l00705"></a><span class="lineno">  705</span>&#160;    <span class="keywordflow">return</span> d_fail.dataValue();</div>
 <div class="line"><a name="l00706"></a><span class="lineno">  706</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a40f41e8dc5aa2c6b46cde59a015f4185"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; period</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
@@ -1460,6 +1460,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_aa97f737767e883b152887e497e706c3b"><div class="ttname"><a href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b">erf_surface_temperature::theta_to_temperature</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool theta_to_temperature(const amrex::Real theta, const amrex::Real pressure, const amrex::Real rdOcp, amrex::Real &amp;temperature)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceTemperature.H:136</div></div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae"><div class="ttname"><a href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">erf_surface_temperature::SurfaceTemperatureSource::prescribed</a></div><div class="ttdeci">@ prescribed</div><div class="ttdoc">the prescribed land surface potential temperature (most.pot_surf_temp)</div></div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_ae9dc62e9cb2f12051d9b6562f7bdce25"><div class="ttname"><a href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25">erf_surface_temperature::valid_temperature</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool valid_temperature(const amrex::Real temperature)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceTemperature.H:129</div></div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a8362985fe54eee8aad1a4d11c04c3453">ERF::convert_legacy_surface_temperature()</a>.</p>
 <div class="dynheader">
@@ -1467,14 +1468,17 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__checkpoint__surface__temperature_a2c3ce549c69af985d2f315b8f84a4564_cgraph.png" border="0" usemap="#anamespaceerf__checkpoint__surface__temperature_a2c3ce549c69af985d2f315b8f84a4564_cgraph" alt=""/></div>
 <map name="anamespaceerf__checkpoint__surface__temperature_a2c3ce549c69af985d2f315b8f84a4564_cgraph" id="anamespaceerf__checkpoint__surface__temperature_a2c3ce549c69af985d2f315b8f84a4564_cgraph">
-<area shape="rect" title=" " alt="" coords="5,107,199,163"/>
+<area shape="rect" title=" " alt="" coords="5,141,199,197"/>
 <area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="247,5,429,32"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="293,56,383,83"/>
-<area shape="rect" href="namespaceerf__surface__temperature.html#a8419ff5f306a14099d25de417d70de75" title=" " alt="" coords="247,107,429,163"/>
-<area shape="rect" href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b" title=" " alt="" coords="247,187,429,229"/>
-<area shape="rect" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25" title=" " alt="" coords="477,250,660,291"/>
-<area shape="rect" href="ERF__EOS_8H.html#ae76d3ce3486d0e450849c56159f2dbd4" title=" " alt="" coords="501,133,636,160"/>
-<area shape="rect" href="namespaceerf__surface__temperature.html#a84dca0169ccf8237a8902ddb28895b30" title=" " alt="" coords="477,185,660,226"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="265,57,411,98"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="293,123,383,149"/>
+<area shape="rect" href="namespaceerf__surface__temperature.html#a8419ff5f306a14099d25de417d70de75" title=" " alt="" coords="247,173,429,229"/>
+<area shape="rect" href="namespaceerf__surface__temperature.html#aa97f737767e883b152887e497e706c3b" title=" " alt="" coords="247,254,429,295"/>
+<area shape="rect" href="namespaceerf__surface__temperature.html#ae9dc62e9cb2f12051d9b6562f7bdce25" title=" " alt="" coords="484,317,667,358"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="477,39,673,65"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="480,89,671,116"/>
+<area shape="rect" href="ERF__EOS_8H.html#ae76d3ce3486d0e450849c56159f2dbd4" title=" " alt="" coords="508,200,643,227"/>
+<area shape="rect" href="namespaceerf__surface__temperature.html#a84dca0169ccf8237a8902ddb28895b30" title=" " alt="" coords="484,251,667,293"/>
 </map>
 </div>
 <div class="dynheader">

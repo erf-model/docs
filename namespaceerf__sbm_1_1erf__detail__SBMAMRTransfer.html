@@ -142,11 +142,11 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;{</div>
 <div class="line"><a name="l00459"></a><span class="lineno">  459</span>&#160;    <span class="keyword">using</span> AddressRange = std::pair&lt;std::uintptr_t, std::uintptr_t&gt;;</div>
-<div class="line"><a name="l00460"></a><span class="lineno">  460</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> storage_ranges = [] (<span class="keyword">const</span> MultiFab&amp; field) {</div>
+<div class="line"><a name="l00460"></a><span class="lineno">  460</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> storage_ranges = [] (<span class="keyword">const</span> MultiFab&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
 <div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;        std::vector&lt;AddressRange&gt; ranges;</div>
-<div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;        ranges.reserve(<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(field.size()));</div>
-<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;        <span class="keywordflow">for</span> (amrex::MFIter mfi(field); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; fab = field[mfi];</div>
+<div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;        ranges.reserve(<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.size()));</div>
+<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;        <span class="keywordflow">for</span> (amrex::MFIter mfi(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; fab = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>[mfi];</div>
 <div class="line"><a name="l00465"></a><span class="lineno">  465</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> begin = <span class="keyword">reinterpret_cast&lt;</span>std::uintptr_t<span class="keyword">&gt;</span>(fab.dataPtr());</div>
 <div class="line"><a name="l00466"></a><span class="lineno">  466</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> size = <span class="keyword">static_cast&lt;</span>std::uintptr_t<span class="keyword">&gt;</span>(fab.box().numPts()) *</div>
 <div class="line"><a name="l00467"></a><span class="lineno">  467</span>&#160;                              <span class="keyword">static_cast&lt;</span>std::uintptr_t<span class="keyword">&gt;</span>(fab.nComp()) * <span class="keyword">sizeof</span>(Real);</div>
@@ -156,9 +156,9 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00471"></a><span class="lineno">  471</span>&#160;    };</div>
 <div class="line"><a name="l00472"></a><span class="lineno">  472</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> candidate_ranges = storage_ranges(candidate);</div>
 <div class="line"><a name="l00473"></a><span class="lineno">  473</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> overlaps = [&amp;candidate, &amp;candidate_ranges, &amp;storage_ranges]</div>
-<div class="line"><a name="l00474"></a><span class="lineno">  474</span>&#160;                          (<span class="keyword">const</span> MultiFab&amp; field) {</div>
-<div class="line"><a name="l00475"></a><span class="lineno">  475</span>&#160;        <span class="keywordflow">if</span> (&amp;candidate == &amp;field) { <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
-<div class="line"><a name="l00476"></a><span class="lineno">  476</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> field_ranges = storage_ranges(field);</div>
+<div class="line"><a name="l00474"></a><span class="lineno">  474</span>&#160;                          (<span class="keyword">const</span> MultiFab&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
+<div class="line"><a name="l00475"></a><span class="lineno">  475</span>&#160;        <span class="keywordflow">if</span> (&amp;candidate == &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) { <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
+<div class="line"><a name="l00476"></a><span class="lineno">  476</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> field_ranges = storage_ranges(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>);</div>
 <div class="line"><a name="l00477"></a><span class="lineno">  477</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; candidate_range : candidate_ranges) {</div>
 <div class="line"><a name="l00478"></a><span class="lineno">  478</span>&#160;            <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; field_range : field_ranges) {</div>
 <div class="line"><a name="l00479"></a><span class="lineno">  479</span>&#160;                <span class="keywordflow">if</span> (candidate_range.first &lt; field_range.second &amp;&amp;</div>
@@ -173,8 +173,20 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00488"></a><span class="lineno">  488</span>&#160;           view.mapped_measure != <span class="keyword">nullptr</span> &amp;&amp; !overlaps(*view.spectrum) &amp;&amp;</div>
 <div class="line"><a name="l00489"></a><span class="lineno">  489</span>&#160;           !overlaps(*view.dry_air_density) &amp;&amp; !overlaps(*view.mapped_measure);</div>
 <div class="line"><a name="l00490"></a><span class="lineno">  490</span>&#160;}</div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__sbm.html#a96e5ddede2fa840d9576ffced619800b">erf_sbm::prolong_carrier_relative_spectrum_impl()</a>, <a class="el" href="namespaceerf__sbm.html#a7cfe63aa055190432c624410f97f902d">erf_sbm::RemapRegriddedSpectrumPrivate()</a>, and <a class="el" href="namespaceerf__sbm.html#a8422dbc94a0d04ac89af28431bdaf57c">erf_sbm::restrict_mapped_spectrum_impl()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_afbc2e6dd26daa1483edc247486008d86_cgraph.png" border="0" usemap="#anamespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_afbc2e6dd26daa1483edc247486008d86_cgraph" alt=""/></div>
+<map name="anamespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_afbc2e6dd26daa1483edc247486008d86_cgraph" id="anamespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_afbc2e6dd26daa1483edc247486008d86_cgraph">
+<area shape="rect" title=" " alt="" coords="5,16,216,72"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="264,23,411,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="459,5,655,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="461,56,652,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -1004,9 +1016,12 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_af1b7589ae443b658f21a69db6005796d_cgraph.png" border="0" usemap="#anamespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_af1b7589ae443b658f21a69db6005796d_cgraph" alt=""/></div>
 <map name="anamespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_af1b7589ae443b658f21a69db6005796d_cgraph" id="anamespaceerf__sbm_1_1erf__detail__SBMAMRTransfer_af1b7589ae443b658f21a69db6005796d_cgraph">
-<area shape="rect" title=" " alt="" coords="5,5,205,61"/>
-<area shape="rect" href="namespaceerf__auxiliary.html#a9a8f6f6e469c0049efbc4eec062ad367" title=" " alt="" coords="253,13,469,54"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="517,20,608,47"/>
+<area shape="rect" title=" " alt="" coords="5,45,205,101"/>
+<area shape="rect" href="namespaceerf__auxiliary.html#a9a8f6f6e469c0049efbc4eec062ad367" title=" " alt="" coords="253,53,469,94"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="517,23,664,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="545,89,636,116"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="712,5,908,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="715,56,905,83"/>
 </map>
 </div>
 <div class="dynheader">

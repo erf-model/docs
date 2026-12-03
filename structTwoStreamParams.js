@@ -39,6 +39,7 @@ var structTwoStreamParams =
     [ "sw_kabs_vapor", "structTwoStreamParams.html#a39eb187293cfe3cccfa9299dd701d510", null ],
     [ "sw_kext_cloud", "structTwoStreamParams.html#a783ebd0f3ec4d4a9800c9f92fa9b88eb", null ],
     [ "sw_kscat_dry", "structTwoStreamParams.html#a7ac2add09280f9f0e6d73f2bba2dd9a8", null ],
+    [ "sw_visible_fraction", "structTwoStreamParams.html#ae2803648529c4273e4c1347ea7d82326", null ],
     [ "t_sfc_default", "structTwoStreamParams.html#aa68ecc097648a603076f3f6c3819fc94", null ],
     [ "tau_lw_coeff_qc", "structTwoStreamParams.html#a91fb1404949adb2a768939b0214d99a0", null ],
     [ "tau_lw_coeff_qv", "structTwoStreamParams.html#a60cd5d88bf023caa5c3242e6d6aa9aa6", null ],

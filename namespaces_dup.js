@@ -377,6 +377,12 @@ var namespaces_dup =
         [ "ext_dir_upwind", "namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca87f4264e223d4c9fba88b023509a1c6d", null ]
       ] ]
     ] ],
+    [ "force_restore_lsm", "namespaceforce__restore__lsm.html", [
+      [ "field", "namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02", null ],
+      [ "fill_or_copy", "namespaceforce__restore__lsm.html#a38f263fea2533be4a4e6614669ceaada", null ],
+      [ "has_field", "namespaceforce__restore__lsm.html#ad59cc2c747b1c91a83a4b578733ee58b", null ],
+      [ "broadband_albedo_name", "namespaceforce__restore__lsm.html#a62543db5191dff99961a1cd9f9cc7d68", null ]
+    ] ],
     [ "GpVars", "namespaceGpVars.html", null ],
     [ "HSEutils", "namespaceHSEutils.html", [
       [ "compute_dewpoint_temperature", "namespaceHSEutils.html#a110bf2ce123041ca2a045531c2d65f6d", null ],

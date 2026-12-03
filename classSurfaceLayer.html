@@ -4227,21 +4227,21 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01363"></a><span class="lineno"> 1363</span>&#160;            <a class="code" href="classSurfaceLayer.html#a7c2f77b55037499d5dd7f597c017e272">u_star</a>[lev].get(), <a class="code" href="classSurfaceLayer.html#aaf823aaf71baf1d39ecf290b266922ba">t_star</a>[lev].get(), <a class="code" href="classSurfaceLayer.html#a373bea15dedd27321c3ba917f28a62d4">q_star</a>[lev].get(), <a class="code" href="classSurfaceLayer.html#ae0ef57726e45173a45b3835904543d54">olen</a>[lev].get(),</div>
 <div class="line"><a name="l01364"></a><span class="lineno"> 1364</span>&#160;            <a class="code" href="classSurfaceLayer.html#a29a63e7fc9ea6026a7044649a163afb0">t_surf</a>[lev].get(), <a class="code" href="classSurfaceLayer.html#a7faee03e46d3adf23aaa8a43e7edd539">q_surf</a>[lev].get(), <a class="code" href="classSurfaceLayer.html#aec05c4944fa291578b695cb83456355b">pblh</a>[lev].get(),</div>
 <div class="line"><a name="l01365"></a><span class="lineno"> 1365</span>&#160;            <a class="code" href="classSurfaceLayer.html#a2c5da51e5a124e511df1a182b1cdef20">surface_diagnostic_source</a>[lev].get()};</div>
-<div class="line"><a name="l01366"></a><span class="lineno"> 1366</span>&#160;        <span class="keywordflow">for</span> (MultiFab* field : all_fields) {</div>
-<div class="line"><a name="l01367"></a><span class="lineno"> 1367</span>&#160;            <span class="keywordflow">if</span> (field) { fields.push_back(field); }</div>
+<div class="line"><a name="l01366"></a><span class="lineno"> 1366</span>&#160;        <span class="keywordflow">for</span> (MultiFab* <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : all_fields) {</div>
+<div class="line"><a name="l01367"></a><span class="lineno"> 1367</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) { fields.push_back(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>); }</div>
 <div class="line"><a name="l01368"></a><span class="lineno"> 1368</span>&#160;        }</div>
 <div class="line"><a name="l01369"></a><span class="lineno"> 1369</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="classSurfaceLayer.html#a07f0ee519b7c55db56a3d75c21b00234">m_include_wstar</a> &amp;&amp; <a class="code" href="classSurfaceLayer.html#a682e8f6431b496598cc714b5be4810e3">w_star</a>[lev]) { fields.push_back(<a class="code" href="classSurfaceLayer.html#a682e8f6431b496598cc714b5be4810e3">w_star</a>[lev].<a class="code" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af">get</a>()); }</div>
 <div class="line"><a name="l01370"></a><span class="lineno"> 1370</span>&#160;    }</div>
 <div class="line"><a name="l01371"></a><span class="lineno"> 1371</span>&#160; </div>
-<div class="line"><a name="l01372"></a><span class="lineno"> 1372</span>&#160;    <span class="keywordflow">for</span> (MultiFab* field : fields) {</div>
+<div class="line"><a name="l01372"></a><span class="lineno"> 1372</span>&#160;    <span class="keywordflow">for</span> (MultiFab* <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : fields) {</div>
 <div class="line"><a name="l01373"></a><span class="lineno"> 1373</span>&#160;        <span class="comment">// Each parameter field owns its own index type and BoxArray. Build</span></div>
 <div class="line"><a name="l01374"></a><span class="lineno"> 1374</span>&#160;        <span class="comment">// the compact layout from that field rather than reusing u_star&#39;s</span></div>
 <div class="line"><a name="l01375"></a><span class="lineno"> 1375</span>&#160;        <span class="comment">// layout for all parameters.</span></div>
 <div class="line"><a name="l01376"></a><span class="lineno"> 1376</span>&#160;        BoxList face_boxes;</div>
 <div class="line"><a name="l01377"></a><span class="lineno"> 1377</span>&#160;        Vector&lt;int&gt; face_pmap;</div>
 <div class="line"><a name="l01378"></a><span class="lineno"> 1378</span>&#160;        Vector&lt;int&gt; source_indices;</div>
-<div class="line"><a name="l01379"></a><span class="lineno"> 1379</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; source_ba = field-&gt;boxArray();</div>
-<div class="line"><a name="l01380"></a><span class="lineno"> 1380</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; source_pmap = field-&gt;DistributionMap().ProcessorMap();</div>
+<div class="line"><a name="l01379"></a><span class="lineno"> 1379</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; source_ba = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;boxArray();</div>
+<div class="line"><a name="l01380"></a><span class="lineno"> 1380</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; source_pmap = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;DistributionMap().ProcessorMap();</div>
 <div class="line"><a name="l01381"></a><span class="lineno"> 1381</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> ibox = 0; ibox &lt; mask_ba.size(); ++ibox) {</div>
 <div class="line"><a name="l01382"></a><span class="lineno"> 1382</span>&#160;            <span class="keyword">const</span> Box&amp; mask_box = mask_ba[ibox];</div>
 <div class="line"><a name="l01383"></a><span class="lineno"> 1383</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> owns_face = <a class="code" href="classSurfaceLayer.html#ae5d12052ef45b32eab7f59b2bcba292b">m_face</a>.isLow()</div>
@@ -4257,7 +4257,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01393"></a><span class="lineno"> 1393</span>&#160; </div>
 <div class="line"><a name="l01394"></a><span class="lineno"> 1394</span>&#160;        BoxArray face_ba(std::move(face_boxes));</div>
 <div class="line"><a name="l01395"></a><span class="lineno"> 1395</span>&#160;        DistributionMapping face_dm(std::move(face_pmap));</div>
-<div class="line"><a name="l01396"></a><span class="lineno"> 1396</span>&#160;        MultiFab face_values(face_ba, face_dm, 1, field-&gt;nGrowVect());</div>
+<div class="line"><a name="l01396"></a><span class="lineno"> 1396</span>&#160;        MultiFab face_values(face_ba, face_dm, 1, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;nGrowVect());</div>
 <div class="line"><a name="l01397"></a><span class="lineno"> 1397</span>&#160; </div>
 <div class="line"><a name="l01398"></a><span class="lineno"> 1398</span>&#160;        <span class="comment">// Selectively gather only face-owned FABs. A direct FillBoundary on</span></div>
 <div class="line"><a name="l01399"></a><span class="lineno"> 1399</span>&#160;        <span class="comment">// field would also treat interior-grid FABs as valid sources because</span></div>
@@ -4265,14 +4265,14 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01401"></a><span class="lineno"> 1401</span>&#160;        <span class="keywordflow">for</span> (MFIter fmfi(face_values, <span class="keyword">false</span>); fmfi.isValid(); ++fmfi) {</div>
 <div class="line"><a name="l01402"></a><span class="lineno"> 1402</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> compact_index = fmfi.index();</div>
 <div class="line"><a name="l01403"></a><span class="lineno"> 1403</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> source_index = source_indices[compact_index];</div>
-<div class="line"><a name="l01404"></a><span class="lineno"> 1404</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> src = field-&gt;const_array(source_index);</div>
+<div class="line"><a name="l01404"></a><span class="lineno"> 1404</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> src = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;const_array(source_index);</div>
 <div class="line"><a name="l01405"></a><span class="lineno"> 1405</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> dst = face_values.array(fmfi);</div>
 <div class="line"><a name="l01406"></a><span class="lineno"> 1406</span>&#160;            <span class="comment">// Preserve the source FAB&#39;s existing ghosts.  A nonperiodic</span></div>
 <div class="line"><a name="l01407"></a><span class="lineno"> 1407</span>&#160;            <span class="comment">// physical ghost has no FillBoundary source, so leaving the</span></div>
 <div class="line"><a name="l01408"></a><span class="lineno"> 1408</span>&#160;            <span class="comment">// temporary FAB uninitialized would replace a valid local value</span></div>
 <div class="line"><a name="l01409"></a><span class="lineno"> 1409</span>&#160;            <span class="comment">// with garbage at mixed-face corners.</span></div>
-<div class="line"><a name="l01410"></a><span class="lineno"> 1410</span>&#160;            Box source_fab = field-&gt;boxArray()[source_index];</div>
-<div class="line"><a name="l01411"></a><span class="lineno"> 1411</span>&#160;            source_fab.grow(field-&gt;nGrowVect());</div>
+<div class="line"><a name="l01410"></a><span class="lineno"> 1410</span>&#160;            Box source_fab = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;boxArray()[source_index];</div>
+<div class="line"><a name="l01411"></a><span class="lineno"> 1411</span>&#160;            source_fab.grow(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;nGrowVect());</div>
 <div class="line"><a name="l01412"></a><span class="lineno"> 1412</span>&#160;            <span class="keyword">const</span> Box copy_box = fmfi.fabbox() &amp; source_fab;</div>
 <div class="line"><a name="l01413"></a><span class="lineno"> 1413</span>&#160;            <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
 <div class="line"><a name="l01414"></a><span class="lineno"> 1414</span>&#160;                !copy_box.isEmpty(),</div>
@@ -4290,9 +4290,9 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01426"></a><span class="lineno"> 1426</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> compact_index = fmfi.index();</div>
 <div class="line"><a name="l01427"></a><span class="lineno"> 1427</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> source_index = source_indices[compact_index];</div>
 <div class="line"><a name="l01428"></a><span class="lineno"> 1428</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> src = face_values.const_array(fmfi);</div>
-<div class="line"><a name="l01429"></a><span class="lineno"> 1429</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> dst = field-&gt;array(source_index);</div>
-<div class="line"><a name="l01430"></a><span class="lineno"> 1430</span>&#160;            Box source_fab = field-&gt;boxArray()[source_index];</div>
-<div class="line"><a name="l01431"></a><span class="lineno"> 1431</span>&#160;            source_fab.grow(field-&gt;nGrowVect());</div>
+<div class="line"><a name="l01429"></a><span class="lineno"> 1429</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> dst = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;array(source_index);</div>
+<div class="line"><a name="l01430"></a><span class="lineno"> 1430</span>&#160;            Box source_fab = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;boxArray()[source_index];</div>
+<div class="line"><a name="l01431"></a><span class="lineno"> 1431</span>&#160;            source_fab.grow(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;nGrowVect());</div>
 <div class="line"><a name="l01432"></a><span class="lineno"> 1432</span>&#160;            <span class="keyword">const</span> Box copy_box = fmfi.fabbox() &amp; source_fab;</div>
 <div class="line"><a name="l01433"></a><span class="lineno"> 1433</span>&#160;            <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
 <div class="line"><a name="l01434"></a><span class="lineno"> 1434</span>&#160;                !copy_box.isEmpty(),</div>
@@ -4305,16 +4305,20 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01441"></a><span class="lineno"> 1441</span>&#160;    }</div>
 <div class="line"><a name="l01442"></a><span class="lineno"> 1442</span>&#160;    Gpu::streamSynchronize();</div>
 <div class="line"><a name="l01443"></a><span class="lineno"> 1443</span>&#160;}</div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceLayer_a8d14aff376fdda7f29f84858f976df58_cgraph.png" border="0" usemap="#aclassSurfaceLayer_a8d14aff376fdda7f29f84858f976df58_cgraph" alt=""/></div>
 <map name="aclassSurfaceLayer_a8d14aff376fdda7f29f84858f976df58_cgraph" id="aclassSurfaceLayer_a8d14aff376fdda7f29f84858f976df58_cgraph">
-<area shape="rect" title=" " alt="" coords="5,79,207,135"/>
+<area shape="rect" title=" " alt="" coords="5,115,207,171"/>
 <area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="255,5,437,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="255,57,437,98"/>
-<area shape="rect" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af" title=" " alt="" coords="325,123,367,149"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="301,173,391,200"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="273,122,419,163"/>
+<area shape="rect" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af" title=" " alt="" coords="325,188,367,215"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="301,239,391,265"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="485,104,681,131"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="488,155,679,181"/>
 </map>
 </div>
 

@@ -178,20 +178,20 @@ Classes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p><a class="el" href="classRadiation.html">Radiation</a> module diagnostic output and CSV logging. </p>
 <p>Follows the debug-print and diagnostic-output conventions established in the ERF-SLUCM branch (see Source/UrbanCanopy/ERF_UCMDiagnostics.H for reference pattern).</p>
-<h2><a class="anchor" id="autotoc_md12"></a>
+<h2><a class="anchor" id="autotoc_md13"></a>
 TAGGED DEBUG FORMAT:</h2>
 <p>All debug prints use the bracketed-tag prefix format: [RAD][ClassName::function] step={nstep} time={time} ...</p>
 <p>Tags:</p><ul>
 <li>[RAD] — module tag (parallel to [UCM])</li>
 <li>[ClassName::function] — call-site tag for grepability</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md13"></a>
+<h2><a class="anchor" id="autotoc_md14"></a>
 VERBOSITY CONTROL:</h2>
 <p>Debug prints only emit when erf.radiation.v &gt;= 1 (default 0). However, RADIATION_DIAG: lines always print (required for RegTest scripts).</p>
-<h2><a class="anchor" id="autotoc_md14"></a>
+<h2><a class="anchor" id="autotoc_md15"></a>
 MPI SAFETY:</h2>
 <p>All host-side debug output is guarded by amrex::ParallelDescriptor::IOProcessor(), matching the UCMDiagnostics pattern.</p>
-<h2><a class="anchor" id="autotoc_md15"></a>
+<h2><a class="anchor" id="autotoc_md16"></a>
 CSV OUTPUT:</h2>
 <p>The <a class="el" href="classRadiationDiagnostics.html" title="CSV logger and debug-print manager for radiation module.">RadiationDiagnostics</a> class appends rows to a CSV file containing simulation-level radiation quantities (e.g., surface SW/LW, TOA fluxes). RegTest check scripts parse the RADIATION_DIAG: prefix to extract values. </p>
 </div></div><!-- contents -->

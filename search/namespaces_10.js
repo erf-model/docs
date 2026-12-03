@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['vars_11710',['Vars',['../namespaceVars.html',1,'']]]
+  ['twostreamscratch_11759',['TwoStreamScratch',['../namespaceTwoStreamScratch.html',1,'']]]
 ];

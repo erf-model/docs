@@ -1113,12 +1113,12 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01554"></a><span class="lineno"> 1554</span>&#160;  <span class="keyword">const</span> Real dx_inv = cellSizeInv[0];</div>
 <div class="line"><a name="l01555"></a><span class="lineno"> 1555</span>&#160;  <span class="keyword">const</span> Real dy_inv = cellSizeInv[1];</div>
 <div class="line"><a name="l01556"></a><span class="lineno"> 1556</span>&#160;  <span class="keyword">const</span> Real dz_inv = cellSizeInv[2];</div>
-<div class="line"><a name="l01557"></a><span class="lineno"> 1557</span>&#160;  <span class="keyword">const</span> Array4&lt;const Real&gt; xflux(field.<a class="code" href="structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6">xflux</a>);</div>
-<div class="line"><a name="l01558"></a><span class="lineno"> 1558</span>&#160;  <span class="keyword">const</span> Array4&lt;const Real&gt; yflux(field.<a class="code" href="structScalarDiffusionFieldViews.html#aad6488bf69e0557e0b2906ac96bf0ee2">yflux</a>);</div>
-<div class="line"><a name="l01559"></a><span class="lineno"> 1559</span>&#160;  <span class="keyword">const</span> Array4&lt;const Real&gt; zflux(field.<a class="code" href="structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd">zflux</a>);</div>
-<div class="line"><a name="l01560"></a><span class="lineno"> 1560</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> rhs = field.<a class="code" href="structScalarDiffusionFieldViews.html#a76d5bbfc532d69d70d5ee0ef92efdddf">rhs</a>;</div>
-<div class="line"><a name="l01561"></a><span class="lineno"> 1561</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75">flux_comp</a>;</div>
-<div class="line"><a name="l01562"></a><span class="lineno"> 1562</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rhs_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#a8933cfdcf5f55a2032c40b68a127402d">rhs_comp</a>;</div>
+<div class="line"><a name="l01557"></a><span class="lineno"> 1557</span>&#160;  <span class="keyword">const</span> Array4&lt;const Real&gt; xflux(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.xflux);</div>
+<div class="line"><a name="l01558"></a><span class="lineno"> 1558</span>&#160;  <span class="keyword">const</span> Array4&lt;const Real&gt; yflux(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.yflux);</div>
+<div class="line"><a name="l01559"></a><span class="lineno"> 1559</span>&#160;  <span class="keyword">const</span> Array4&lt;const Real&gt; zflux(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.zflux);</div>
+<div class="line"><a name="l01560"></a><span class="lineno"> 1560</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> rhs = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rhs;</div>
+<div class="line"><a name="l01561"></a><span class="lineno"> 1561</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.flux_comp;</div>
+<div class="line"><a name="l01562"></a><span class="lineno"> 1562</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rhs_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rhs_comp;</div>
 <div class="line"><a name="l01563"></a><span class="lineno"> 1563</span>&#160; </div>
 <div class="line"><a name="l01564"></a><span class="lineno"> 1564</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
 <div class="line"><a name="l01565"></a><span class="lineno"> 1565</span>&#160;    <span class="keyword">const</span> Real mapped_Fx_lo = <a class="code" href="ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd">TerrainDiffusionMappedTx</a>(</div>
@@ -1148,12 +1148,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01589"></a><span class="lineno"> 1589</span>&#160;}</div>
 <div class="ttc" id="aERF__ScalarDiffusion_8H_html_aa5b5e166d65331c31207d7bb541b99ce"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#aa5b5e166d65331c31207d7bb541b99ce">TerrainDiffusionDivergence_T</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real TerrainDiffusionDivergence_T(const amrex::Real mapped_Fx_hi, const amrex::Real mapped_Fx_lo, const amrex::Real mapped_Fy_hi, const amrex::Real mapped_Fy_lo, const amrex::Real Gz_hi, const amrex::Real Gz_lo, const amrex::Real dx_inv, const amrex::Real dy_inv, const amrex::Real dz_inv, const amrex::Real mfsq, const amrex::Real detJ_cell) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:757</div></div>
 <div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_a4af8a6b333dbbec1c9a7a6d25f350cc6"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6">ScalarDiffusionFieldViews::xflux</a></div><div class="ttdeci">amrex::Array4&lt; amrex::Real &gt; xflux</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:40</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_a76d5bbfc532d69d70d5ee0ef92efdddf"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#a76d5bbfc532d69d70d5ee0ef92efdddf">ScalarDiffusionFieldViews::rhs</a></div><div class="ttdeci">amrex::Array4&lt; amrex::Real &gt; rhs</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:44</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_a8933cfdcf5f55a2032c40b68a127402d"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#a8933cfdcf5f55a2032c40b68a127402d">ScalarDiffusionFieldViews::rhs_comp</a></div><div class="ttdeci">int rhs_comp</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:45</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_aad6488bf69e0557e0b2906ac96bf0ee2"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#aad6488bf69e0557e0b2906ac96bf0ee2">ScalarDiffusionFieldViews::yflux</a></div><div class="ttdeci">amrex::Array4&lt; amrex::Real &gt; yflux</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:41</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_ab12e61d9c2f7cc40012e3eeb862ced75"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75">ScalarDiffusionFieldViews::flux_comp</a></div><div class="ttdeci">int flux_comp</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:43</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_addc37c995ee5ec380d591667413437bd"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd">ScalarDiffusionFieldViews::zflux</a></div><div class="ttdeci">amrex::Array4&lt; amrex::Real &gt; zflux</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:42</div></div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForState__T_8cpp.html#a17130efb12bffcbb232713c9539074bb">DiffusionSrcForState_T()</a>.</p>
 <div class="dynheader">
@@ -1161,15 +1156,18 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_a72e66f3d624128e9562f6e1ecfd34029_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a72e66f3d624128e9562f6e1ecfd34029_cgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_a72e66f3d624128e9562f6e1ecfd34029_cgraph" id="aERF__ScalarDiffusion_8H_a72e66f3d624128e9562f6e1ecfd34029_cgraph">
-<area shape="rect" title=" " alt="" coords="5,99,215,141"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="324,5,415,32"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#aa5b5e166d65331c31207d7bb541b99ce" title=" " alt="" coords="263,56,476,83"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd" title=" " alt="" coords="273,107,465,133"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#adc99877243e2308fcf9123b4e23b7238" title=" " alt="" coords="274,157,465,184"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#ae49ce136a07e91fb73405cfd56357591" title=" " alt="" coords="279,209,460,250"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a8da553dd3ba6cc23c2a3c6ae26a2f725" title=" " alt="" coords="524,165,707,192"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a1185cc41a4d28ecc781ba87736dde5b8" title=" " alt="" coords="529,216,702,243"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a189adb928ff0e9a2d88912fdd4d18859" title=" " alt="" coords="545,267,686,293"/>
+<area shape="rect" title=" " alt="" coords="5,158,215,199"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="296,23,443,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="324,89,415,116"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#aa5b5e166d65331c31207d7bb541b99ce" title=" " alt="" coords="263,140,476,167"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd" title=" " alt="" coords="273,191,465,217"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#adc99877243e2308fcf9123b4e23b7238" title=" " alt="" coords="274,241,465,268"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#ae49ce136a07e91fb73405cfd56357591" title=" " alt="" coords="279,293,460,334"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="524,5,720,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="527,56,717,83"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a8da553dd3ba6cc23c2a3c6ae26a2f725" title=" " alt="" coords="531,249,713,276"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a1185cc41a4d28ecc781ba87736dde5b8" title=" " alt="" coords="535,300,709,327"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a189adb928ff0e9a2d88912fdd4d18859" title=" " alt="" coords="551,351,693,377"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1421,20 +1419,20 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00940"></a><span class="lineno">  940</span>&#160;  <span class="keywordflow">if</span> (mode.molecular_is_kinematic) {</div>
 <div class="line"><a name="l00941"></a><span class="lineno">  941</span>&#160;    <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l00942"></a><span class="lineno">  942</span>&#160;      BuildScalarDiffusionFluxes_N_Impl&lt;true, true&gt;(</div>
-<div class="line"><a name="l00943"></a><span class="lineno">  943</span>&#160;        bx, domain, field, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
+<div class="line"><a name="l00943"></a><span class="lineno">  943</span>&#160;        bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
 <div class="line"><a name="l00944"></a><span class="lineno">  944</span>&#160;        mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l00945"></a><span class="lineno">  945</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00946"></a><span class="lineno">  946</span>&#160;      BuildScalarDiffusionFluxes_N_Impl&lt;true, false&gt;(</div>
-<div class="line"><a name="l00947"></a><span class="lineno">  947</span>&#160;        bx, domain, field, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
+<div class="line"><a name="l00947"></a><span class="lineno">  947</span>&#160;        bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
 <div class="line"><a name="l00948"></a><span class="lineno">  948</span>&#160;        mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l00949"></a><span class="lineno">  949</span>&#160;    }</div>
 <div class="line"><a name="l00950"></a><span class="lineno">  950</span>&#160;  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l00951"></a><span class="lineno">  951</span>&#160;    BuildScalarDiffusionFluxes_N_Impl&lt;false, true&gt;(</div>
-<div class="line"><a name="l00952"></a><span class="lineno">  952</span>&#160;      bx, domain, field, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
+<div class="line"><a name="l00952"></a><span class="lineno">  952</span>&#160;      bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
 <div class="line"><a name="l00953"></a><span class="lineno">  953</span>&#160;      mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l00954"></a><span class="lineno">  954</span>&#160;  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00955"></a><span class="lineno">  955</span>&#160;    BuildScalarDiffusionFluxes_N_Impl&lt;false, false&gt;(</div>
-<div class="line"><a name="l00956"></a><span class="lineno">  956</span>&#160;      bx, domain, field, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
+<div class="line"><a name="l00956"></a><span class="lineno">  956</span>&#160;      bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_uy, mf_vx,</div>
 <div class="line"><a name="l00957"></a><span class="lineno">  957</span>&#160;      mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l00958"></a><span class="lineno">  958</span>&#160;  }</div>
 <div class="line"><a name="l00959"></a><span class="lineno">  959</span>&#160;}</div>
@@ -1442,6 +1440,17 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_aa77bdb5e377f21bf69c0dbcd59eaf33b"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#aa77bdb5e377f21bf69c0dbcd59eaf33b">ScalarDiffusionFluxPolicy::coefficient_mode</a></div><div class="ttdeci">ScalarDiffusionCoefficientMode coefficient_mode</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:95</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a015a474401c1135c4359fee02b6577ed">erf_sbm::erf_detail_SBMTransport::add_high_order_mixing()</a>, and <a class="el" href="ERF__DiffusionSrcForState__N_8cpp.html#a4a8312a72246b1cc9c8b20ec722fb5e1">DiffusionSrcForState_N()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__ScalarDiffusion_8H_a159e7aeace9cc2e38324166d9cd753e1_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a159e7aeace9cc2e38324166d9cd753e1_cgraph" alt=""/></div>
+<map name="aERF__ScalarDiffusion_8H_a159e7aeace9cc2e38324166d9cd753e1_cgraph" id="aERF__ScalarDiffusion_8H_a159e7aeace9cc2e38324166d9cd753e1_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,217,57"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="265,23,412,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="460,5,656,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="463,56,653,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -1574,15 +1583,15 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="line"><a name="l00810"></a><span class="lineno">  810</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">prescribed</a> = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709">prescribed</a>;</div>
 <div class="line"><a name="l00811"></a><span class="lineno">  811</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> diagnostic = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab">diagnostic</a>;</div>
 <div class="line"><a name="l00812"></a><span class="lineno">  812</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> surface = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986">surface</a>;</div>
-<div class="line"><a name="l00813"></a><span class="lineno">  813</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a">scalar_comp</a>;</div>
-<div class="line"><a name="l00814"></a><span class="lineno">  814</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#a0ec87b55520b731f64ce5db5cb0acdaa">rho_comp</a>;</div>
-<div class="line"><a name="l00815"></a><span class="lineno">  815</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75">flux_comp</a>;</div>
-<div class="line"><a name="l00816"></a><span class="lineno">  816</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = field.<a class="code" href="structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26">scalar</a>;</div>
-<div class="line"><a name="l00817"></a><span class="lineno">  817</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4">density</a>;</div>
-<div class="line"><a name="l00818"></a><span class="lineno">  818</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = field.<a class="code" href="structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176">mu_turb</a>;</div>
-<div class="line"><a name="l00819"></a><span class="lineno">  819</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> xflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6">xflux</a>;</div>
-<div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> yflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#aad6488bf69e0557e0b2906ac96bf0ee2">yflux</a>;</div>
-<div class="line"><a name="l00821"></a><span class="lineno">  821</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd">zflux</a>;</div>
+<div class="line"><a name="l00813"></a><span class="lineno">  813</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar_comp;</div>
+<div class="line"><a name="l00814"></a><span class="lineno">  814</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rho_comp;</div>
+<div class="line"><a name="l00815"></a><span class="lineno">  815</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.flux_comp;</div>
+<div class="line"><a name="l00816"></a><span class="lineno">  816</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar;</div>
+<div class="line"><a name="l00817"></a><span class="lineno">  817</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.density;</div>
+<div class="line"><a name="l00818"></a><span class="lineno">  818</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mu_turb;</div>
+<div class="line"><a name="l00819"></a><span class="lineno">  819</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> xflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.xflux;</div>
+<div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> yflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.yflux;</div>
+<div class="line"><a name="l00821"></a><span class="lineno">  821</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.zflux;</div>
 <div class="line"><a name="l00822"></a><span class="lineno">  822</span>&#160; </div>
 <div class="line"><a name="l00823"></a><span class="lineno">  823</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xbx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
 <div class="line"><a name="l00824"></a><span class="lineno">  824</span>&#160;    <span class="keyword">const</span> Real coeff = <a class="code" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a>&lt;</div>
@@ -1688,11 +1697,6 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="ttc" id="anamespaceERFBCType_html_a40fbdd5a379a92debb4bcaaccac6e01ca4b16988b22c277c9f812ddb5fb1539af"><div class="ttname"><a href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4b16988b22c277c9f812ddb5fb1539af">ERFBCType::ext_dir</a></div><div class="ttdeci">@ ext_dir</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:317</div></div>
 <div class="ttc" id="anamespaceERFBCType_html_a40fbdd5a379a92debb4bcaaccac6e01ca52a76d5c6aeb74655f726be3ae8a1eab"><div class="ttname"><a href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca52a76d5c6aeb74655f726be3ae8a1eab">ERFBCType::ext_dir_prim</a></div><div class="ttdeci">@ ext_dir_prim</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:320</div></div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae"><div class="ttname"><a href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">erf_surface_temperature::SurfaceTemperatureSource::prescribed</a></div><div class="ttdeci">@ prescribed</div><div class="ttdoc">the prescribed land surface potential temperature (most.pot_surf_temp)</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_a0ec87b55520b731f64ce5db5cb0acdaa"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#a0ec87b55520b731f64ce5db5cb0acdaa">ScalarDiffusionFieldViews::rho_comp</a></div><div class="ttdeci">int rho_comp</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:38</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_a9c57454839f9d94b5fe4e49f31463c26"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26">ScalarDiffusionFieldViews::scalar</a></div><div class="ttdeci">amrex::Array4&lt; const amrex::Real &gt; scalar</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:35</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_ad1b3baaa146d71be234cf7ab8d6365b4"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4">ScalarDiffusionFieldViews::density</a></div><div class="ttdeci">amrex::Array4&lt; const amrex::Real &gt; density</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:37</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_ad1ef291518d87396465914ce03ae097a"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a">ScalarDiffusionFieldViews::scalar_comp</a></div><div class="ttdeci">int scalar_comp</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:36</div></div>
-<div class="ttc" id="astructScalarDiffusionFieldViews_html_afef24d71114779f62df1c6d454965176"><div class="ttname"><a href="structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176">ScalarDiffusionFieldViews::mu_turb</a></div><div class="ttdeci">amrex::Array4&lt; const amrex::Real &gt; mu_turb</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:39</div></div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_a07116a20dd0a510711de8936c44b6dab"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab">ScalarDiffusionFluxPolicy::diagnostic</a></div><div class="ttdeci">ScalarDiffusionRawFluxDiagnostic diagnostic</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:97</div></div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_aa54afe4678e3cf864789f68a51c7a709"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709">ScalarDiffusionFluxPolicy::prescribed</a></div><div class="ttdeci">ScalarDiffusionPrescribedFluxes prescribed</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:96</div></div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_ac9250124c0b53f86cc23bb0d874f6986"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986">ScalarDiffusionFluxPolicy::surface</a></div><div class="ttdeci">ScalarDiffusionSurfaceFaces surface</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:98</div></div>
@@ -1702,9 +1706,12 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_aa4f6d41e7620dec56d3236fcac1920d3_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_aa4f6d41e7620dec56d3236fcac1920d3_cgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_aa4f6d41e7620dec56d3236fcac1920d3_cgraph" id="aERF__ScalarDiffusion_8H_aa4f6d41e7620dec56d3236fcac1920d3_cgraph">
-<area shape="rect" title=" " alt="" coords="5,23,200,65"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="312,5,403,32"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="248,56,467,83"/>
+<area shape="rect" title=" " alt="" coords="5,82,200,123"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="284,23,431,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="312,89,403,116"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="248,140,467,167"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="515,5,711,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="517,56,708,83"/>
 </map>
 </div>
 
@@ -1839,20 +1846,20 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l01104"></a><span class="lineno"> 1104</span>&#160;  <span class="keywordflow">if</span> (mode.molecular_is_kinematic) {</div>
 <div class="line"><a name="l01105"></a><span class="lineno"> 1105</span>&#160;    <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l01106"></a><span class="lineno"> 1106</span>&#160;      BuildScalarDiffusionFluxes_S_Impl&lt;true, true&gt;(</div>
-<div class="line"><a name="l01107"></a><span class="lineno"> 1107</span>&#160;        bx, domain, field, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
+<div class="line"><a name="l01107"></a><span class="lineno"> 1107</span>&#160;        bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
 <div class="line"><a name="l01108"></a><span class="lineno"> 1108</span>&#160;        mf_ux, mf_uy, mf_vx, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01109"></a><span class="lineno"> 1109</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01110"></a><span class="lineno"> 1110</span>&#160;      BuildScalarDiffusionFluxes_S_Impl&lt;true, false&gt;(</div>
-<div class="line"><a name="l01111"></a><span class="lineno"> 1111</span>&#160;        bx, domain, field, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
+<div class="line"><a name="l01111"></a><span class="lineno"> 1111</span>&#160;        bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
 <div class="line"><a name="l01112"></a><span class="lineno"> 1112</span>&#160;        mf_ux, mf_uy, mf_vx, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01113"></a><span class="lineno"> 1113</span>&#160;    }</div>
 <div class="line"><a name="l01114"></a><span class="lineno"> 1114</span>&#160;  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l01115"></a><span class="lineno"> 1115</span>&#160;    BuildScalarDiffusionFluxes_S_Impl&lt;false, true&gt;(</div>
-<div class="line"><a name="l01116"></a><span class="lineno"> 1116</span>&#160;      bx, domain, field, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
+<div class="line"><a name="l01116"></a><span class="lineno"> 1116</span>&#160;      bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
 <div class="line"><a name="l01117"></a><span class="lineno"> 1117</span>&#160;      mf_ux, mf_uy, mf_vx, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01118"></a><span class="lineno"> 1118</span>&#160;  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01119"></a><span class="lineno"> 1119</span>&#160;    BuildScalarDiffusionFluxes_S_Impl&lt;false, false&gt;(</div>
-<div class="line"><a name="l01120"></a><span class="lineno"> 1120</span>&#160;      bx, domain, field, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
+<div class="line"><a name="l01120"></a><span class="lineno"> 1120</span>&#160;      bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, dx_inv, dy_inv, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>, <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff">khi</a>, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>,</div>
 <div class="line"><a name="l01121"></a><span class="lineno"> 1121</span>&#160;      mf_ux, mf_uy, mf_vx, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01122"></a><span class="lineno"> 1122</span>&#160;  }</div>
 <div class="line"><a name="l01123"></a><span class="lineno"> 1123</span>&#160;}</div>
@@ -1860,6 +1867,17 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aERF__InitCustomPert__KE_8H_html_a0bf09411f9d81d1b592910222600fb45"><div class="ttname"><a href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a></div><div class="ttdeci">const int klo</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_KE.H:9</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a015a474401c1135c4359fee02b6577ed">erf_sbm::erf_detail_SBMTransport::add_high_order_mixing()</a>, and <a class="el" href="ERF__DiffusionSrcForState__S_8cpp.html#a3836af3970afdfd401ef57d0c17bfb56">DiffusionSrcForState_S()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__ScalarDiffusion_8H_a164db0ac7bacc3605f6c4ade1cf0fbb7_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a164db0ac7bacc3605f6c4ade1cf0fbb7_cgraph" alt=""/></div>
+<map name="aERF__ScalarDiffusion_8H_a164db0ac7bacc3605f6c4ade1cf0fbb7_cgraph" id="aERF__ScalarDiffusion_8H_a164db0ac7bacc3605f6c4ade1cf0fbb7_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,216,57"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="264,23,411,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="459,5,655,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="461,56,652,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -2012,15 +2030,15 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="line"><a name="l00989"></a><span class="lineno">  989</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">prescribed</a> = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709">prescribed</a>;</div>
 <div class="line"><a name="l00990"></a><span class="lineno">  990</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> diagnostic = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab">diagnostic</a>;</div>
 <div class="line"><a name="l00991"></a><span class="lineno">  991</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> surface = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986">surface</a>;</div>
-<div class="line"><a name="l00992"></a><span class="lineno">  992</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a">scalar_comp</a>;</div>
-<div class="line"><a name="l00993"></a><span class="lineno">  993</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#a0ec87b55520b731f64ce5db5cb0acdaa">rho_comp</a>;</div>
-<div class="line"><a name="l00994"></a><span class="lineno">  994</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75">flux_comp</a>;</div>
-<div class="line"><a name="l00995"></a><span class="lineno">  995</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = field.<a class="code" href="structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26">scalar</a>;</div>
-<div class="line"><a name="l00996"></a><span class="lineno">  996</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4">density</a>;</div>
-<div class="line"><a name="l00997"></a><span class="lineno">  997</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = field.<a class="code" href="structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176">mu_turb</a>;</div>
-<div class="line"><a name="l00998"></a><span class="lineno">  998</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> xflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6">xflux</a>;</div>
-<div class="line"><a name="l00999"></a><span class="lineno">  999</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> yflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#aad6488bf69e0557e0b2906ac96bf0ee2">yflux</a>;</div>
-<div class="line"><a name="l01000"></a><span class="lineno"> 1000</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd">zflux</a>;</div>
+<div class="line"><a name="l00992"></a><span class="lineno">  992</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar_comp;</div>
+<div class="line"><a name="l00993"></a><span class="lineno">  993</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rho_comp;</div>
+<div class="line"><a name="l00994"></a><span class="lineno">  994</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.flux_comp;</div>
+<div class="line"><a name="l00995"></a><span class="lineno">  995</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar;</div>
+<div class="line"><a name="l00996"></a><span class="lineno">  996</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.density;</div>
+<div class="line"><a name="l00997"></a><span class="lineno">  997</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mu_turb;</div>
+<div class="line"><a name="l00998"></a><span class="lineno">  998</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> xflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.xflux;</div>
+<div class="line"><a name="l00999"></a><span class="lineno">  999</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> yflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.yflux;</div>
+<div class="line"><a name="l01000"></a><span class="lineno"> 1000</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.zflux;</div>
 <div class="line"><a name="l01001"></a><span class="lineno"> 1001</span>&#160; </div>
 <div class="line"><a name="l01002"></a><span class="lineno"> 1002</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xbx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
 <div class="line"><a name="l01003"></a><span class="lineno"> 1003</span>&#160;    <span class="keyword">const</span> Real coeff = <a class="code" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a>&lt;</div>
@@ -2107,11 +2125,14 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_a91b7a09734861dadd0b7fd6690e67536_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a91b7a09734861dadd0b7fd6690e67536_cgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_a91b7a09734861dadd0b7fd6690e67536_cgraph" id="aERF__ScalarDiffusion_8H_a91b7a09734861dadd0b7fd6690e67536_cgraph">
-<area shape="rect" title=" " alt="" coords="5,49,200,90"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="312,5,403,32"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="248,56,467,83"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#ac51c3f849f3b9281c961d91224e7d952" title=" " alt="" coords="267,107,447,133"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a14db4e5fe3d108576dcc27ab69fd4a4f" title=" " alt="" coords="515,99,712,141"/>
+<area shape="rect" title=" " alt="" coords="5,107,200,149"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="284,23,431,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="312,89,403,116"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="248,140,467,167"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#ac51c3f849f3b9281c961d91224e7d952" title=" " alt="" coords="267,191,447,217"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="515,5,711,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="518,56,709,83"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a14db4e5fe3d108576dcc27ab69fd4a4f" title=" " alt="" coords="515,183,712,225"/>
 </map>
 </div>
 
@@ -2224,7 +2245,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>As above, with policy.coefficients on every face. </p>
 <div class="fragment"><div class="line"><a name="l01320"></a><span class="lineno"> 1320</span>&#160;{</div>
-<div class="line"><a name="l01321"></a><span class="lineno"> 1321</span>&#160;  <a class="code" href="ERF__ScalarDiffusion_8H.html#a538fabc8a5667df59e11d16df58a08f8">BuildScalarDiffusionFluxes_T</a>(bx, domain, field, policy, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>,</div>
+<div class="line"><a name="l01321"></a><span class="lineno"> 1321</span>&#160;  <a class="code" href="ERF__ScalarDiffusion_8H.html#a538fabc8a5667df59e11d16df58a08f8">BuildScalarDiffusionFluxes_T</a>(bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>,</div>
 <div class="line"><a name="l01322"></a><span class="lineno"> 1322</span>&#160;                               rotate, z_nd, z_cc, cellSizeInv, u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_vy,</div>
 <div class="line"><a name="l01323"></a><span class="lineno"> 1323</span>&#160;                               bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01324"></a><span class="lineno"> 1324</span>&#160;}</div>
@@ -2234,8 +2255,11 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_ad1750fbd644305af5cfb23f0a9ebb988_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_ad1750fbd644305af5cfb23f0a9ebb988_cgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_ad1750fbd644305af5cfb23f0a9ebb988_cgraph" id="aERF__ScalarDiffusion_8H_ad1750fbd644305af5cfb23f0a9ebb988_cgraph">
-<area shape="rect" title=" " alt="" coords="5,5,216,32"/>
+<area shape="rect" title=" " alt="" coords="5,31,216,57"/>
 <area shape="rect" href="ERF__ScalarDiffusion_8H.html#a538fabc8a5667df59e11d16df58a08f8" title=" " alt="" coords="264,5,475,32"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="523,23,669,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="717,5,913,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="720,56,911,83"/>
 </map>
 </div>
 
@@ -2359,25 +2383,36 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l01282"></a><span class="lineno"> 1282</span>&#160;  <span class="keywordflow">if</span> (mode.molecular_is_kinematic) {</div>
 <div class="line"><a name="l01283"></a><span class="lineno"> 1283</span>&#160;    <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l01284"></a><span class="lineno"> 1284</span>&#160;      BuildScalarDiffusionFluxes_T_Impl&lt;true, true&gt;(</div>
-<div class="line"><a name="l01285"></a><span class="lineno"> 1285</span>&#160;        bx, domain, field, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
+<div class="line"><a name="l01285"></a><span class="lineno"> 1285</span>&#160;        bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
 <div class="line"><a name="l01286"></a><span class="lineno"> 1286</span>&#160;        u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01287"></a><span class="lineno"> 1287</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01288"></a><span class="lineno"> 1288</span>&#160;      BuildScalarDiffusionFluxes_T_Impl&lt;true, false&gt;(</div>
-<div class="line"><a name="l01289"></a><span class="lineno"> 1289</span>&#160;        bx, domain, field, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
+<div class="line"><a name="l01289"></a><span class="lineno"> 1289</span>&#160;        bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
 <div class="line"><a name="l01290"></a><span class="lineno"> 1290</span>&#160;        u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01291"></a><span class="lineno"> 1291</span>&#160;    }</div>
 <div class="line"><a name="l01292"></a><span class="lineno"> 1292</span>&#160;  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l01293"></a><span class="lineno"> 1293</span>&#160;    BuildScalarDiffusionFluxes_T_Impl&lt;false, true&gt;(</div>
-<div class="line"><a name="l01294"></a><span class="lineno"> 1294</span>&#160;      bx, domain, field, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
+<div class="line"><a name="l01294"></a><span class="lineno"> 1294</span>&#160;      bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
 <div class="line"><a name="l01295"></a><span class="lineno"> 1295</span>&#160;      u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01296"></a><span class="lineno"> 1296</span>&#160;  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01297"></a><span class="lineno"> 1297</span>&#160;    BuildScalarDiffusionFluxes_T_Impl&lt;false, false&gt;(</div>
-<div class="line"><a name="l01298"></a><span class="lineno"> 1298</span>&#160;      bx, domain, field, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
+<div class="line"><a name="l01298"></a><span class="lineno"> 1298</span>&#160;      bx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy, vertical, rotate, z_nd, z_cc, cellSizeInv,</div>
 <div class="line"><a name="l01299"></a><span class="lineno"> 1299</span>&#160;      u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, mf_ux, mf_vy, bc_ptr, bc_comp);</div>
 <div class="line"><a name="l01300"></a><span class="lineno"> 1300</span>&#160;  }</div>
 <div class="line"><a name="l01301"></a><span class="lineno"> 1301</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3524ff0fd57315a0db2d5e80a35c3601">erf_sbm::erf_detail_SBMTransport::build_terrain_high_order_mixing()</a>, <a class="el" href="ERF__ScalarDiffusion_8H.html#ad1750fbd644305af5cfb23f0a9ebb988">BuildScalarDiffusionFluxes_T()</a>, and <a class="el" href="ERF__DiffusionSrcForState__T_8cpp.html#a17130efb12bffcbb232713c9539074bb">DiffusionSrcForState_T()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__ScalarDiffusion_8H_a538fabc8a5667df59e11d16df58a08f8_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a538fabc8a5667df59e11d16df58a08f8_cgraph" alt=""/></div>
+<map name="aERF__ScalarDiffusion_8H_a538fabc8a5667df59e11d16df58a08f8_cgraph" id="aERF__ScalarDiffusion_8H_a538fabc8a5667df59e11d16df58a08f8_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,216,57"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="264,23,411,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="459,5,655,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="461,56,652,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -2525,15 +2560,15 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="line"><a name="l01157"></a><span class="lineno"> 1157</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">prescribed</a> = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709">prescribed</a>;</div>
 <div class="line"><a name="l01158"></a><span class="lineno"> 1158</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> diagnostic = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab">diagnostic</a>;</div>
 <div class="line"><a name="l01159"></a><span class="lineno"> 1159</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> surface = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986">surface</a>;</div>
-<div class="line"><a name="l01160"></a><span class="lineno"> 1160</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a">scalar_comp</a>;</div>
-<div class="line"><a name="l01161"></a><span class="lineno"> 1161</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#a0ec87b55520b731f64ce5db5cb0acdaa">rho_comp</a>;</div>
-<div class="line"><a name="l01162"></a><span class="lineno"> 1162</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75">flux_comp</a>;</div>
-<div class="line"><a name="l01163"></a><span class="lineno"> 1163</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = field.<a class="code" href="structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26">scalar</a>;</div>
-<div class="line"><a name="l01164"></a><span class="lineno"> 1164</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4">density</a>;</div>
-<div class="line"><a name="l01165"></a><span class="lineno"> 1165</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = field.<a class="code" href="structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176">mu_turb</a>;</div>
-<div class="line"><a name="l01166"></a><span class="lineno"> 1166</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> xflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6">xflux</a>;</div>
-<div class="line"><a name="l01167"></a><span class="lineno"> 1167</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> yflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#aad6488bf69e0557e0b2906ac96bf0ee2">yflux</a>;</div>
-<div class="line"><a name="l01168"></a><span class="lineno"> 1168</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd">zflux</a>;</div>
+<div class="line"><a name="l01160"></a><span class="lineno"> 1160</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar_comp;</div>
+<div class="line"><a name="l01161"></a><span class="lineno"> 1161</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rho_comp;</div>
+<div class="line"><a name="l01162"></a><span class="lineno"> 1162</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.flux_comp;</div>
+<div class="line"><a name="l01163"></a><span class="lineno"> 1163</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar;</div>
+<div class="line"><a name="l01164"></a><span class="lineno"> 1164</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.density;</div>
+<div class="line"><a name="l01165"></a><span class="lineno"> 1165</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mu_turb;</div>
+<div class="line"><a name="l01166"></a><span class="lineno"> 1166</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> xflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.xflux;</div>
+<div class="line"><a name="l01167"></a><span class="lineno"> 1167</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> yflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.yflux;</div>
+<div class="line"><a name="l01168"></a><span class="lineno"> 1168</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.zflux;</div>
 <div class="line"><a name="l01169"></a><span class="lineno"> 1169</span>&#160; </div>
 <div class="line"><a name="l01170"></a><span class="lineno"> 1170</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xbx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
 <div class="line"><a name="l01171"></a><span class="lineno"> 1171</span>&#160;    <span class="keyword">const</span> Real coeff = <a class="code" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a>&lt;</div>
@@ -2625,18 +2660,21 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_a55737636e1b75d20fca8ee93f3b28d1a_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a55737636e1b75d20fca8ee93f3b28d1a_cgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_a55737636e1b75d20fca8ee93f3b28d1a_cgraph" id="aERF__ScalarDiffusion_8H_a55737636e1b75d20fca8ee93f3b28d1a_cgraph">
-<area shape="rect" title=" " alt="" coords="5,107,200,149"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="312,5,403,32"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="248,56,467,83"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#ab3aa0f7b44947e71b7c1c1ff20851aa1" title=" " alt="" coords="261,107,453,149"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a01a5aebba3f7bfbcb25ad1ff2e1c307c" title=" " alt="" coords="261,173,453,214"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a85a2b0642fbb685cec2237043951da47" title=" " alt="" coords="261,259,453,301"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#ae4903e73bbdfe155d450a88e02c7336a" title=" " alt="" coords="525,64,693,91"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a10127d25f04f1733ab1f4a4c97541d87" title=" " alt="" coords="524,115,695,141"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a1bd1550a0467cfa83e96893d943b1047" title=" " alt="" coords="521,165,698,192"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a7c511184248bce5cd334b96ffbd88e57" title=" " alt="" coords="525,216,694,243"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a9c5637d9d729688798e176620f1f1e65" title=" " alt="" coords="515,267,704,293"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#aabdc11508a2b9970dfad77991c48feae" title=" " alt="" coords="529,317,689,344"/>
+<area shape="rect" title=" " alt="" coords="5,162,200,203"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="284,23,431,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="312,89,403,116"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="248,140,467,167"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#ab3aa0f7b44947e71b7c1c1ff20851aa1" title=" " alt="" coords="261,191,453,233"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a01a5aebba3f7bfbcb25ad1ff2e1c307c" title=" " alt="" coords="261,257,453,298"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a85a2b0642fbb685cec2237043951da47" title=" " alt="" coords="261,343,453,385"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="515,5,711,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="517,56,708,83"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#ae4903e73bbdfe155d450a88e02c7336a" title=" " alt="" coords="529,148,697,175"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a10127d25f04f1733ab1f4a4c97541d87" title=" " alt="" coords="527,199,698,225"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a1bd1550a0467cfa83e96893d943b1047" title=" " alt="" coords="524,249,701,276"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a7c511184248bce5cd334b96ffbd88e57" title=" " alt="" coords="528,300,697,327"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a9c5637d9d729688798e176620f1f1e65" title=" " alt="" coords="518,351,707,377"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#aabdc11508a2b9970dfad77991c48feae" title=" " alt="" coords="533,401,693,428"/>
 </map>
 </div>
 
@@ -4455,21 +4493,32 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01714"></a><span class="lineno"> 1714</span>&#160;  <span class="keywordflow">if</span> (mode.molecular_is_kinematic) {</div>
 <div class="line"><a name="l01715"></a><span class="lineno"> 1715</span>&#160;    <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l01716"></a><span class="lineno"> 1716</span>&#160;      SubtractTerrainMetricImplicitPart_T_Impl&lt;true, true&gt;(</div>
-<div class="line"><a name="l01717"></a><span class="lineno"> 1717</span>&#160;        zbx, domain, field, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
+<div class="line"><a name="l01717"></a><span class="lineno"> 1717</span>&#160;        zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
 <div class="line"><a name="l01718"></a><span class="lineno"> 1718</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01719"></a><span class="lineno"> 1719</span>&#160;      SubtractTerrainMetricImplicitPart_T_Impl&lt;true, false&gt;(</div>
-<div class="line"><a name="l01720"></a><span class="lineno"> 1720</span>&#160;        zbx, domain, field, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
+<div class="line"><a name="l01720"></a><span class="lineno"> 1720</span>&#160;        zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
 <div class="line"><a name="l01721"></a><span class="lineno"> 1721</span>&#160;    }</div>
 <div class="line"><a name="l01722"></a><span class="lineno"> 1722</span>&#160;  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
 <div class="line"><a name="l01723"></a><span class="lineno"> 1723</span>&#160;    SubtractTerrainMetricImplicitPart_T_Impl&lt;false, true&gt;(</div>
-<div class="line"><a name="l01724"></a><span class="lineno"> 1724</span>&#160;      zbx, domain, field, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
+<div class="line"><a name="l01724"></a><span class="lineno"> 1724</span>&#160;      zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
 <div class="line"><a name="l01725"></a><span class="lineno"> 1725</span>&#160;  } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01726"></a><span class="lineno"> 1726</span>&#160;    SubtractTerrainMetricImplicitPart_T_Impl&lt;false, false&gt;(</div>
-<div class="line"><a name="l01727"></a><span class="lineno"> 1727</span>&#160;      zbx, domain, field, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
+<div class="line"><a name="l01727"></a><span class="lineno"> 1727</span>&#160;      zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, z_nd, cellSizeInv, mf_mx, mf_my, implicit_fac);</div>
 <div class="line"><a name="l01728"></a><span class="lineno"> 1728</span>&#160;  }</div>
 <div class="line"><a name="l01729"></a><span class="lineno"> 1729</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForState__T_8cpp.html#a17130efb12bffcbb232713c9539074bb">DiffusionSrcForState_T()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__ScalarDiffusion_8H_a911c760f89d72f988de90fd6f7b87603_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a911c760f89d72f988de90fd6f7b87603_cgraph" alt=""/></div>
+<map name="aERF__ScalarDiffusion_8H_a911c760f89d72f988de90fd6f7b87603_cgraph" id="aERF__ScalarDiffusion_8H_a911c760f89d72f988de90fd6f7b87603_cgraph">
+<area shape="rect" title=" " alt="" coords="5,23,216,65"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="264,23,411,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="459,5,655,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="461,56,652,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -4564,13 +4613,13 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="line"><a name="l01672"></a><span class="lineno"> 1672</span>&#160;  <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
 <div class="line"><a name="l01673"></a><span class="lineno"> 1673</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_klo = domain.smallEnd(2);</div>
 <div class="line"><a name="l01674"></a><span class="lineno"> 1674</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_khi = domain.bigEnd(2);</div>
-<div class="line"><a name="l01675"></a><span class="lineno"> 1675</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = field.<a class="code" href="structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26">scalar</a>;</div>
-<div class="line"><a name="l01676"></a><span class="lineno"> 1676</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4">density</a>;</div>
-<div class="line"><a name="l01677"></a><span class="lineno"> 1677</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = field.<a class="code" href="structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176">mu_turb</a>;</div>
-<div class="line"><a name="l01678"></a><span class="lineno"> 1678</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = field.<a class="code" href="structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd">zflux</a>;</div>
-<div class="line"><a name="l01679"></a><span class="lineno"> 1679</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a">scalar_comp</a>;</div>
-<div class="line"><a name="l01680"></a><span class="lineno"> 1680</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#a0ec87b55520b731f64ce5db5cb0acdaa">rho_comp</a>;</div>
-<div class="line"><a name="l01681"></a><span class="lineno"> 1681</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = field.<a class="code" href="structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75">flux_comp</a>;</div>
+<div class="line"><a name="l01675"></a><span class="lineno"> 1675</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> scalar = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar;</div>
+<div class="line"><a name="l01676"></a><span class="lineno"> 1676</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.density;</div>
+<div class="line"><a name="l01677"></a><span class="lineno"> 1677</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mu_turb;</div>
+<div class="line"><a name="l01678"></a><span class="lineno"> 1678</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.zflux;</div>
+<div class="line"><a name="l01679"></a><span class="lineno"> 1679</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> scalar_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.scalar_comp;</div>
+<div class="line"><a name="l01680"></a><span class="lineno"> 1680</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rho_comp;</div>
+<div class="line"><a name="l01681"></a><span class="lineno"> 1681</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.flux_comp;</div>
 <div class="line"><a name="l01682"></a><span class="lineno"> 1682</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(zbx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
 <div class="line"><a name="l01683"></a><span class="lineno"> 1683</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="ERF__TerrainImplicitMetric_8H.html#a0b668055bf18fb9ba82ab0a8b5bd5faf">TerrainMetricImplicitFace</a>(k, dom_klo, dom_khi)) { <span class="keywordflow">return</span>; }</div>
 <div class="line"><a name="l01684"></a><span class="lineno"> 1684</span>&#160;    <span class="keyword">const</span> Real kh = <a class="code" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a>&lt;</div>
@@ -4598,14 +4647,17 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_a70a98a5430cfd0944e868b1d7f818477_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a70a98a5430cfd0944e868b1d7f818477_cgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_a70a98a5430cfd0944e868b1d7f818477_cgraph" id="aERF__ScalarDiffusion_8H_a70a98a5430cfd0944e868b1d7f818477_cgraph">
-<area shape="rect" title=" " alt="" coords="5,150,216,191"/>
+<area shape="rect" title=" " alt="" coords="5,187,216,229"/>
 <area shape="rect" href="ERF__TerrainMetrics_8H.html#a8da553dd3ba6cc23c2a3c6ae26a2f725" title=" " alt="" coords="282,5,465,32"/>
 <area shape="rect" href="ERF__TerrainMetrics_8H.html#a1185cc41a4d28ecc781ba87736dde5b8" title=" " alt="" coords="287,56,460,83"/>
 <area shape="rect" href="ERF__TerrainMetrics_8H.html#a9c5637d9d729688798e176620f1f1e65" title=" " alt="" coords="279,107,468,133"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="328,157,419,184"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="264,208,483,235"/>
-<area shape="rect" href="ERF__TerrainImplicitMetric_8H.html#a0b668055bf18fb9ba82ab0a8b5bd5faf" title=" " alt="" coords="281,259,466,285"/>
-<area shape="rect" href="ERF__TerrainImplicitMetric_8H.html#a6311ac9e7c62783368239b07fe92a354" title=" " alt="" coords="280,309,467,336"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="300,158,447,199"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="328,224,419,251"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="264,275,483,301"/>
+<area shape="rect" href="ERF__TerrainImplicitMetric_8H.html#a0b668055bf18fb9ba82ab0a8b5bd5faf" title=" " alt="" coords="281,325,466,352"/>
+<area shape="rect" href="ERF__TerrainImplicitMetric_8H.html#a6311ac9e7c62783368239b07fe92a354" title=" " alt="" coords="280,376,467,403"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="531,140,727,167"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="533,191,724,217"/>
 </map>
 </div>
 

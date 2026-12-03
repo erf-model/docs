@@ -571,27 +571,39 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00649"></a><span class="lineno">  649</span>&#160;    <span class="keyword">auto</span> field_it = <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>);</div>
 <div class="line"><a name="l00650"></a><span class="lineno">  650</span>&#160;    <span class="keywordflow">if</span> (field_it == <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) { <span class="keywordflow">return</span>; }</div>
 <div class="line"><a name="l00651"></a><span class="lineno">  651</span>&#160; </div>
-<div class="line"><a name="l00652"></a><span class="lineno">  652</span>&#160;    Field&amp; field = field_it-&gt;second;</div>
-<div class="line"><a name="l00653"></a><span class="lineno">  653</span>&#160;    field.active = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00654"></a><span class="lineno">  654</span>&#160;    field.persistent_consumer = field.persistent_consumer || persistent;</div>
-<div class="line"><a name="l00655"></a><span class="lineno">  655</span>&#160;    <span class="keywordflow">if</span> (field.mf_ind == -1) {</div>
-<div class="line"><a name="l00656"></a><span class="lineno">  656</span>&#160;        field.mf_ind = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size());</div>
+<div class="line"><a name="l00652"></a><span class="lineno">  652</span>&#160;    Field&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = field_it-&gt;second;</div>
+<div class="line"><a name="l00653"></a><span class="lineno">  653</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.active = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00654"></a><span class="lineno">  654</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.persistent_consumer = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.persistent_consumer || persistent;</div>
+<div class="line"><a name="l00655"></a><span class="lineno">  655</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind == -1) {</div>
+<div class="line"><a name="l00656"></a><span class="lineno">  656</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size());</div>
 <div class="line"><a name="l00657"></a><span class="lineno">  657</span>&#160;        <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.emplace_back(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
 <div class="line"><a name="l00658"></a><span class="lineno">  658</span>&#160;    }</div>
 <div class="line"><a name="l00659"></a><span class="lineno">  659</span>&#160; </div>
 <div class="line"><a name="l00660"></a><span class="lineno">  660</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> lev = 0; lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>; ++lev) {</div>
-<div class="line"><a name="l00661"></a><span class="lineno">  661</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind][lev] == <span class="keyword">nullptr</span>) {</div>
-<div class="line"><a name="l00662"></a><span class="lineno">  662</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind][lev] = std::make_unique&lt;amrex::MultiFab&gt;(</div>
+<div class="line"><a name="l00661"></a><span class="lineno">  661</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind][lev] == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><a name="l00662"></a><span class="lineno">  662</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind][lev] = std::make_unique&lt;amrex::MultiFab&gt;(</div>
 <div class="line"><a name="l00663"></a><span class="lineno">  663</span>&#160;                <a class="code" href="classSurfaceModel.html#a0f1f69a3cd003790459bb3af4914f5ed">m_ba2d</a>[lev], <a class="code" href="classSurfaceModel.html#afb8e3cf0ed6cbf5940593e1eea7d920d">m_dmap</a>[lev], 1, IntVect(1,1,0));</div>
-<div class="line"><a name="l00664"></a><span class="lineno">  664</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind][lev]-&gt;setVal(0.0);</div>
+<div class="line"><a name="l00664"></a><span class="lineno">  664</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind][lev]-&gt;setVal(0.0);</div>
 <div class="line"><a name="l00665"></a><span class="lineno">  665</span>&#160;        }</div>
 <div class="line"><a name="l00666"></a><span class="lineno">  666</span>&#160;    }</div>
 <div class="line"><a name="l00667"></a><span class="lineno">  667</span>&#160;}</div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:147</div></div>
 <div class="ttc" id="aclassSurfaceModel_html_a0f1f69a3cd003790459bb3af4914f5ed"><div class="ttname"><a href="classSurfaceModel.html#a0f1f69a3cd003790459bb3af4914f5ed">SurfaceModel::m_ba2d</a></div><div class="ttdeci">amrex::Vector&lt; amrex::BoxArray &gt; m_ba2d</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:1080</div></div>
 <div class="ttc" id="aclassSurfaceModel_html_ac18d483cd980560dfae1471549cce2ad"><div class="ttname"><a href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">SurfaceModel::fields</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt; &gt; &gt; fields</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:1142</div></div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classSurfaceModel.html#af0056014660ff8d8ccde2c257cb96272">get_field()</a>, and <a class="el" href="classSurfaceModel.html#af4e2d3ed6325bc36f26d37d78570f039">initialize_for_level()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSurfaceModel_a21588a73dd29078f93f33e02cb4c71a6_cgraph.png" border="0" usemap="#aclassSurfaceModel_a21588a73dd29078f93f33e02cb4c71a6_cgraph" alt=""/></div>
+<map name="aclassSurfaceModel_a21588a73dd29078f93f33e02cb4c71a6_cgraph" id="aclassSurfaceModel_a21588a73dd29078f93f33e02cb4c71a6_cgraph">
+<area shape="rect" title="Activates a mapped field and allocates its storage on all levels." alt="" coords="5,23,177,65"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="225,23,372,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="420,5,616,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="423,56,613,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -1031,13 +1043,13 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#accd5f0c1baf5aeb2bd9957d7a2e28351">m_surface_outputs_requested</a>[lev] &amp;&amp; output_fields_registered &amp;&amp; !use_weights) {</div>
 <div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; provider_fields = use_land ? <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a> : <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>;</div>
 <div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; provider_data = use_land ? <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev] : <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev];</div>
-<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;        <span class="keyword">auto</span> source_for = [&amp;] (<span class="keyword">const</span> <span class="keywordtype">int</span> field) -&gt; <span class="keyword">const</span> amrex::MultiFab* {</div>
-<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;            <span class="keywordflow">if</span> (field &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_fields.size()) ||</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;                provider_fields[field] &lt; 0 ||</div>
-<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;                provider_fields[field] &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_data.size())) {</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;        <span class="keyword">auto</span> source_for = [&amp;] (<span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) -&gt; <span class="keyword">const</span> amrex::MultiFab* {</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_fields.size()) ||</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;                provider_fields[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] &lt; 0 ||</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;                provider_fields[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_data.size())) {</div>
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;                <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
 <div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;            }</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;            <span class="keywordflow">return</span> provider_data[provider_fields[field]];</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;            <span class="keywordflow">return</span> provider_data[provider_fields[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]];</div>
 <div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        };</div>
 <div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160; </div>
 <div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;        <span class="keyword">const</span> amrex::MultiFab* source0 = source_for(0);</div>
@@ -1100,20 +1112,20 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;        <span class="keywordflow">if</span> (!use_fluxes) {</div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;            <a class="code" href="classSurfaceModel.html#a6ea5609742fd726d647b40376ddfe242">u_star</a>[lev]-&gt;setVal(<a class="code" href="ERF__Constants_8H.html#aedc589a54f2b3ed39a16c75375014017">lsm_undefined</a>, 1, 1, 0);</div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;        }</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field = 0; field &lt; nfields; ++field)</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = 0; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &lt; nfields; ++<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>)</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;        {</div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;            <span class="keywordtype">int</span> output_field = (use_fluxes &amp;&amp; field &gt; 0) ? field - 1 : field;</div>
-<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;            <span class="keywordtype">int</span> comp = (use_fluxes &amp;&amp; field &lt; 2) ? field : 0;</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;            <span class="keywordtype">int</span> output_field = (use_fluxes &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &gt; 0) ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> - 1 : <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
+<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;            <span class="keywordtype">int</span> comp = (use_fluxes &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &lt; 2) ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : 0;</div>
 <div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160; </div>
 <div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;            <span class="comment">// whether we have a valid LSM multifab</span></div>
 <div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;            <span class="keywordtype">bool</span> valid_land = (use_land &amp;&amp;</div>
-<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;                               <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field] != -1 &amp;&amp;</div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;                               <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field]]);</div>
+<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;                               <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] != -1 &amp;&amp;</div>
+<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;                               <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]]);</div>
 <div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160; </div>
 <div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            <span class="comment">// whether we have a valid urban multifab</span></div>
 <div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            <span class="keywordtype">bool</span> valid_urban = (use_urban &amp;&amp;</div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;                                <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field] != -1 &amp;&amp;</div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;                                <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field]]);</div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;                                <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] != -1 &amp;&amp;</div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;                                <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]]);</div>
 <div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160; </div>
 <div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;            <span class="keywordflow">for</span> (MFIter mfi(*<a class="code" href="classSurfaceModel.html#a6ea5609742fd726d647b40376ddfe242">u_star</a>[lev], <a class="code" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00">TileNoZ</a>()); mfi.isValid(); ++mfi)</div>
 <div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;            {</div>
@@ -1124,8 +1136,8 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160; </div>
 <div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;                <span class="comment">// Outputs for surface boundary condition</span></div>
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;                <span class="keyword">auto</span> output_arr = outputs[output_field]-&gt;array(mfi);</div>
-<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;                <span class="keyword">const</span> amrex::MultiFab* lsm_mf = valid_land ? <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field]] : <span class="keyword">nullptr</span>;</div>
-<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;                <span class="keyword">const</span> amrex::MultiFab* urban_mf = valid_urban ? <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field]] : <span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;                <span class="keyword">const</span> amrex::MultiFab* lsm_mf = valid_land ? <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]] : <span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;                <span class="keyword">const</span> amrex::MultiFab* urban_mf = valid_urban ? <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]] : <span class="keyword">nullptr</span>;</div>
 <div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> lsm_khi   = valid_land  ? lsm_mf-&gt;box(mfi.index()).bigEnd(2) : 0;</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> urban_klo = valid_urban ? urban_mf-&gt;box(mfi.index()).smallEnd(2) : 0;</div>
 <div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;                <span class="keyword">auto</span> lsm_data_arr   = valid_land  ? lsm_mf-&gt;const_array(mfi) : Array4&lt;const Real&gt;{};</div>
@@ -1162,11 +1174,11 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;    <span class="comment">// Write weighted copies only when both providers contribute.  With one</span></div>
 <div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;    <span class="comment">// provider, get_weighted_model_data() returns the provider-owned source.</span></div>
 <div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    <span class="keywordflow">if</span> (update_derived &amp;&amp; use_weights &amp;&amp; use_land) {</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field = nfields; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>.size()); ++field) {</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field] == -1) <span class="keywordflow">continue</span>;</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a16dd5e914cacfb01ac6bc0d491c96f7c">is_field_mapped</a>(lev, <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb">SurfaceModelType::LAND</a>, <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field],</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;                                <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field]])) <span class="keywordflow">continue</span>;</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> field_idx = <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[field];</div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = nfields; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>.size()); ++<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] == -1) <span class="keywordflow">continue</span>;</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a16dd5e914cacfb01ac6bc0d491c96f7c">is_field_mapped</a>(lev, <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb">SurfaceModelType::LAND</a>, <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>],</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;                                <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]])) <span class="keywordflow">continue</span>;</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> field_idx = <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>];</div>
 <div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;            <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a638330237c01c44f63c3181166c7eda1">weighted_lsm_data_lev</a>[lev].size()) &lt;= field_idx) {</div>
 <div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                <a class="code" href="classSurfaceModel.html#a638330237c01c44f63c3181166c7eda1">weighted_lsm_data_lev</a>[lev].resize(<a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev].size());</div>
 <div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;            }</div>
@@ -1183,11 +1195,11 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    }</div>
 <div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
 <div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;    <span class="keywordflow">if</span> (update_derived &amp;&amp; use_weights &amp;&amp; use_urban) {</div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field = nfields; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>.size()); ++field) {</div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field] == -1) <span class="keywordflow">continue</span>;</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a16dd5e914cacfb01ac6bc0d491c96f7c">is_field_mapped</a>(lev, <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aad299fddac2aa295df4b7d508292d5953">SurfaceModelType::URBAN</a>, <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field],</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;                                <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field]])) <span class="keywordflow">continue</span>;</div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> field_idx = <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[field];</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = nfields; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>.size()); ++<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] == -1) <span class="keywordflow">continue</span>;</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a16dd5e914cacfb01ac6bc0d491c96f7c">is_field_mapped</a>(lev, <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aad299fddac2aa295df4b7d508292d5953">SurfaceModelType::URBAN</a>, <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>],</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;                                <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>]])) <span class="keywordflow">continue</span>;</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> field_idx = <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>];</div>
 <div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;            <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a5b5961aff241c10016d8d14fc0075ccd">weighted_urban_data_lev</a>[lev].size()) &lt;= field_idx) {</div>
 <div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;                <a class="code" href="classSurfaceModel.html#a5b5961aff241c10016d8d14fc0075ccd">weighted_urban_data_lev</a>[lev].resize(<a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev].size());</div>
 <div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;            }</div>
@@ -1264,11 +1276,14 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a8ac9bf35e8e9f6c330e11f656e4e10ba_cgraph.png" border="0" usemap="#aclassSurfaceModel_a8ac9bf35e8e9f6c330e11f656e4e10ba_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a8ac9bf35e8e9f6c330e11f656e4e10ba_cgraph" id="aclassSurfaceModel_a8ac9bf35e8e9f6c330e11f656e4e10ba_cgraph">
-<area shape="rect" title="Computes land and urban weights and applies them to registered fields." alt="" coords="5,74,184,115"/>
-<area shape="rect" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af" title=" " alt="" coords="284,5,327,32"/>
-<area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="232,56,379,83"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="260,107,351,133"/>
-<area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="269,157,342,184"/>
+<area shape="rect" title="Computes land and urban weights and applies them to registered fields." alt="" coords="5,133,184,174"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="232,23,379,65"/>
+<area shape="rect" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af" title=" " alt="" coords="284,89,327,116"/>
+<area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="232,140,379,167"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="260,191,351,217"/>
+<area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="269,241,342,268"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="427,5,623,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="429,56,620,83"/>
 </map>
 </div>
 
@@ -1340,16 +1355,27 @@ Here is the call graph for this function:</div>
 <p>Disables and releases mapped fields used only by the last output. </p>
 <div class="fragment"><div class="line"><a name="l00677"></a><span class="lineno">  677</span>&#160;{</div>
 <div class="line"><a name="l00678"></a><span class="lineno">  678</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; entry : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
-<div class="line"><a name="l00679"></a><span class="lineno">  679</span>&#160;        Field&amp; field = entry.second;</div>
-<div class="line"><a name="l00680"></a><span class="lineno">  680</span>&#160;        <span class="keywordflow">if</span> (field.persistent_consumer) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00681"></a><span class="lineno">  681</span>&#160;        field.active = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00682"></a><span class="lineno">  682</span>&#160;        <span class="keywordflow">if</span> (field.mf_ind == -1) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00683"></a><span class="lineno">  683</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; mf : <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind]) {</div>
+<div class="line"><a name="l00679"></a><span class="lineno">  679</span>&#160;        Field&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = entry.second;</div>
+<div class="line"><a name="l00680"></a><span class="lineno">  680</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.persistent_consumer) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00681"></a><span class="lineno">  681</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.active = <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00682"></a><span class="lineno">  682</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind == -1) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00683"></a><span class="lineno">  683</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; mf : <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind]) {</div>
 <div class="line"><a name="l00684"></a><span class="lineno">  684</span>&#160;            mf.reset();</div>
 <div class="line"><a name="l00685"></a><span class="lineno">  685</span>&#160;        }</div>
 <div class="line"><a name="l00686"></a><span class="lineno">  686</span>&#160;    }</div>
 <div class="line"><a name="l00687"></a><span class="lineno">  687</span>&#160;}</div>
-</div><!-- fragment -->
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSurfaceModel_af5c01dc5e3bf1da3447177e498ff546a_cgraph.png" border="0" usemap="#aclassSurfaceModel_af5c01dc5e3bf1da3447177e498ff546a_cgraph" alt=""/></div>
+<map name="aclassSurfaceModel_af5c01dc5e3bf1da3447177e498ff546a_cgraph" id="aclassSurfaceModel_af5c01dc5e3bf1da3447177e498ff546a_cgraph">
+<area shape="rect" title="Disables and releases mapped fields used only by the last output." alt="" coords="5,23,193,65"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,23,388,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="436,5,632,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="439,56,629,83"/>
+</map>
+</div>
+
 </div>
 </div>
 <a id="a5bf3fda88283a79e4ba6820b10bf9bbd"></a>
@@ -1674,9 +1700,9 @@ Here is the caller graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Pointer to the registered field, or nullptr if it is unknown. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;                                                                  {</div>
-<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;        <span class="keywordflow">if</span> (<span class="keyword">auto</span> field = <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>); field != <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) {</div>
+<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;        <span class="keywordflow">if</span> (<span class="keyword">auto</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>); <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> != <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) {</div>
 <div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;            <a class="code" href="classSurfaceModel.html#a21588a73dd29078f93f33e02cb4c71a6">activate_field_map</a>(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>);</div>
-<div class="line"><a name="l00645"></a><span class="lineno">  645</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field-&gt;second.mf_ind][lev].get();</div>
+<div class="line"><a name="l00645"></a><span class="lineno">  645</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>-&gt;second.mf_ind][lev].get();</div>
 <div class="line"><a name="l00646"></a><span class="lineno">  646</span>&#160;        } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00647"></a><span class="lineno">  647</span>&#160;            <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
 <div class="line"><a name="l00648"></a><span class="lineno">  648</span>&#160;        }</div>
@@ -1686,8 +1712,11 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_af0056014660ff8d8ccde2c257cb96272_cgraph.png" border="0" usemap="#aclassSurfaceModel_af0056014660ff8d8ccde2c257cb96272_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_af0056014660ff8d8ccde2c257cb96272_cgraph" id="aclassSurfaceModel_af0056014660ff8d8ccde2c257cb96272_cgraph">
-<area shape="rect" title="Retrieves a registered field by its common name." alt="" coords="5,13,180,39"/>
+<area shape="rect" title="Retrieves a registered field by its common name." alt="" coords="5,42,180,69"/>
 <area shape="rect" href="classSurfaceModel.html#a21588a73dd29078f93f33e02cb4c71a6" title="Activates a mapped field and allocates its storage on all levels." alt="" coords="228,5,400,47"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="448,35,595,76"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="643,17,839,43"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="645,67,836,94"/>
 </map>
 </div>
 
@@ -1961,11 +1990,11 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00489"></a><span class="lineno">  489</span>&#160;            ? <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a> : <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>;</div>
 <div class="line"><a name="l00490"></a><span class="lineno">  490</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; provider_data = (mode == <a class="code" href="ERF__SurfaceModel_8H.html#abe8d3c91e03e68dd691887e3b789d7f6aa78837f0596c12d3fd7c2e77e0449589">SurfaceProviderMode::LandOnly</a>)</div>
 <div class="line"><a name="l00491"></a><span class="lineno">  491</span>&#160;            ? <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev] : <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev];</div>
-<div class="line"><a name="l00492"></a><span class="lineno">  492</span>&#160;        <span class="keyword">auto</span> get_provider_field = [&amp;] (<span class="keyword">const</span> <span class="keywordtype">int</span> field) -&gt; amrex::Array4&lt;const amrex::Real&gt; {</div>
-<div class="line"><a name="l00493"></a><span class="lineno">  493</span>&#160;            <span class="keywordflow">if</span> (field &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_fields.size())) {</div>
+<div class="line"><a name="l00492"></a><span class="lineno">  492</span>&#160;        <span class="keyword">auto</span> get_provider_field = [&amp;] (<span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) -&gt; amrex::Array4&lt;const amrex::Real&gt; {</div>
+<div class="line"><a name="l00493"></a><span class="lineno">  493</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_fields.size())) {</div>
 <div class="line"><a name="l00494"></a><span class="lineno">  494</span>&#160;                <span class="keywordflow">return</span> {};</div>
 <div class="line"><a name="l00495"></a><span class="lineno">  495</span>&#160;            }</div>
-<div class="line"><a name="l00496"></a><span class="lineno">  496</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> index = provider_fields[field];</div>
+<div class="line"><a name="l00496"></a><span class="lineno">  496</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> index = provider_fields[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>];</div>
 <div class="line"><a name="l00497"></a><span class="lineno">  497</span>&#160;            <span class="keywordflow">if</span> (index &lt; 0 || index &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(provider_data.size()) ||</div>
 <div class="line"><a name="l00498"></a><span class="lineno">  498</span>&#160;                provider_data[index] == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a name="l00499"></a><span class="lineno">  499</span>&#160;                <span class="keywordflow">return</span> {};</div>
@@ -1981,8 +2010,11 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph.png" border="0" usemap="#aclassSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph" id="aclassSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph">
-<area shape="rect" title="Returns provider or blended surface&#45;flux views for one tile." alt="" coords="5,5,200,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="248,13,431,39"/>
+<area shape="rect" title="Returns provider or blended surface&#45;flux views for one tile." alt="" coords="5,27,200,69"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="248,5,431,32"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="266,57,413,98"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="479,39,675,65"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="481,89,672,116"/>
 </map>
 </div>
 
@@ -2211,9 +2243,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00524"></a><span class="lineno">  524</span>&#160;                ? <a class="code" href="classSurfaceModel.html#a4a01c7cb90d6a3f7959a4362b247e6f7">lsm_fields</a> : <a class="code" href="classSurfaceModel.html#abc2cd2516c6e41f9405c368a461d34b9">urban_fields</a>;</div>
 <div class="line"><a name="l00525"></a><span class="lineno">  525</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> first_output_field = <a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a> ? 5 : 4;</div>
 <div class="line"><a name="l00526"></a><span class="lineno">  526</span>&#160;            <span class="keywordtype">bool</span> is_weighted_field = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00527"></a><span class="lineno">  527</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field = first_output_field;</div>
-<div class="line"><a name="l00528"></a><span class="lineno">  528</span>&#160;                 field &lt; static_cast&lt;int&gt;(selected.size()); ++field) {</div>
-<div class="line"><a name="l00529"></a><span class="lineno">  529</span>&#160;                <span class="keywordflow">if</span> (selected[field] == field_idx) {</div>
+<div class="line"><a name="l00527"></a><span class="lineno">  527</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = first_output_field;</div>
+<div class="line"><a name="l00528"></a><span class="lineno">  528</span>&#160;                 field &lt; static_cast&lt;int&gt;(selected.size()); ++<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
+<div class="line"><a name="l00529"></a><span class="lineno">  529</span>&#160;                <span class="keywordflow">if</span> (selected[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] == field_idx) {</div>
 <div class="line"><a name="l00530"></a><span class="lineno">  530</span>&#160;                    is_weighted_field = <span class="keyword">true</span>;</div>
 <div class="line"><a name="l00531"></a><span class="lineno">  531</span>&#160;                    <span class="keywordflow">break</span>;</div>
 <div class="line"><a name="l00532"></a><span class="lineno">  532</span>&#160;                }</div>
@@ -2237,7 +2269,18 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00550"></a><span class="lineno">  550</span>&#160;        }</div>
 <div class="line"><a name="l00551"></a><span class="lineno">  551</span>&#160;        <span class="keywordflow">return</span> weighted[field_idx].get();</div>
 <div class="line"><a name="l00552"></a><span class="lineno">  552</span>&#160;    }</div>
-</div><!-- fragment -->
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSurfaceModel_a821fed6a7e0f4638b86d47921c6dcb91_cgraph.png" border="0" usemap="#aclassSurfaceModel_a821fed6a7e0f4638b86d47921c6dcb91_cgraph" alt=""/></div>
+<map name="aclassSurfaceModel_a821fed6a7e0f4638b86d47921c6dcb91_cgraph" id="aclassSurfaceModel_a821fed6a7e0f4638b86d47921c6dcb91_cgraph">
+<area shape="rect" title="Returns weighted data for a selected model field." alt="" coords="5,23,212,65"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="260,23,407,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="455,5,651,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="457,56,648,83"/>
+</map>
+</div>
+
 </div>
 </div>
 <a id="a44c47c973e53a5f3ff055a2426904dda"></a>
@@ -2392,8 +2435,8 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160; </div>
 <div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;        <span class="comment">// Recreate registered fields on the current level layout. This is also</span></div>
 <div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;        <span class="comment">// needed when an existing AMR level is remade with a new grid layout.</span></div>
-<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field = 0; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size()); ++field) {</div>
-<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field][lev].reset();</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = 0; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size()); ++<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>][lev].reset();</div>
 <div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;        }</div>
 <div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;        <span class="comment">// Keep each map&#39;s consumer kind: a map active only for one output must not</span></div>
 <div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;        <span class="comment">//    become persistent because a regrid happened while it was active</span></div>
@@ -2426,9 +2469,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;                <span class="comment">// t_surf starts at 300 but is lsm_undefined where its provider has no field</span></div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;                transfers.push_back({<a class="code" href="classSurfaceModel.html#a50133d3a7912e2fac2f05a6d3d868db2">t_surf</a>[lev].get(), <a class="code" href="classSurfaceModel.html#a50133d3a7912e2fac2f05a6d3d868db2">t_surf</a>[lev-1].<a class="code" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af">get</a>(), 1});</div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;            }</div>
-<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field = 0; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size()); ++field) {</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field][lev] == <span class="keyword">nullptr</span> || <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field][lev-1] == <span class="keyword">nullptr</span>) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;                transfers.push_back({<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field][lev].get(), <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field][lev-1].get(), 1});</div>
+<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = 0; field &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size()); ++<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>) {</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>][lev] == <span class="keyword">nullptr</span> || <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>][lev-1] == <span class="keyword">nullptr</span>) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;                transfers.push_back({<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>][lev].get(), <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>][lev-1].get(), 1});</div>
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;            }</div>
 <div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;            <span class="keywordflow">if</span> (!transfers.empty()) {</div>
 <div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;                <a class="code" href="classSurfaceModel.html#a0713e96a97cea4b544b261b0f304a265">interp_surface_fields_from_coarse</a>(lev, transfers, domain_bcs_type[<a class="code" href="namespaceBCVars.html#aa5bb40192aa03c435b8f7096cb02e16daaf601346b01655b32acf66d07b856aec">BCVars::cons_bc</a>],</div>
@@ -2446,17 +2489,20 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_af4e2d3ed6325bc36f26d37d78570f039_cgraph.png" border="0" usemap="#aclassSurfaceModel_af4e2d3ed6325bc36f26d37d78570f039_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_af4e2d3ed6325bc36f26d37d78570f039_cgraph" id="aclassSurfaceModel_af4e2d3ed6325bc36f26d37d78570f039_cgraph">
-<area shape="rect" title="Initializes storage and boundary data for an AMR level." alt="" coords="5,129,180,171"/>
+<area shape="rect" title="Initializes storage and boundary data for an AMR level." alt="" coords="5,152,180,193"/>
 <area shape="rect" href="classSurfaceModel.html#a21588a73dd29078f93f33e02cb4c71a6" title="Activates a mapped field and allocates its storage on all levels." alt="" coords="228,5,400,47"/>
-<area shape="rect" href="classSurfaceModel.html#a4d81367c8ff76bff6f15814726f206df" title="Allocates surface&#45;output fields for one level." alt="" coords="233,71,395,112"/>
-<area shape="rect" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af" title=" " alt="" coords="293,137,335,163"/>
-<area shape="rect" href="classSurfaceModel.html#a0713e96a97cea4b544b261b0f304a265" title="Fills fine&#45;level surface fields from the next coarser level with interp_by_type." alt="" coords="235,187,393,243"/>
-<area shape="rect" href="classSurfaceModel.html#a0567b40cf22b37f5cdd9a875a08bba27" title="Sets the number of AMR levels and resizes all per&#45;level storage to match." alt="" coords="235,268,393,309"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="448,126,631,153"/>
-<area shape="rect" href="ERF__TypedInterp_8H.html#aa04191bccf0b3df0543e2eb77ead369d" title=" " alt="" coords="453,177,625,203"/>
-<area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="466,227,613,254"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="494,278,585,305"/>
-<area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="679,169,861,211"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="466,35,613,76"/>
+<area shape="rect" href="classSurfaceModel.html#a4d81367c8ff76bff6f15814726f206df" title="Allocates surface&#45;output fields for one level." alt="" coords="233,123,395,164"/>
+<area shape="rect" href="ERF__InitCustomPertVels__CouettePoiseuille_8H.html#a15979e857437874d84fd52db041001af" title=" " alt="" coords="293,189,335,215"/>
+<area shape="rect" href="classSurfaceModel.html#a0713e96a97cea4b544b261b0f304a265" title="Fills fine&#45;level surface fields from the next coarser level with interp_by_type." alt="" coords="235,239,393,295"/>
+<area shape="rect" href="classSurfaceModel.html#a0567b40cf22b37f5cdd9a875a08bba27" title="Sets the number of AMR levels and resizes all per&#45;level storage to match." alt="" coords="235,320,393,361"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="679,17,875,43"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="681,67,872,94"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="448,178,631,205"/>
+<area shape="rect" href="ERF__TypedInterp_8H.html#aa04191bccf0b3df0543e2eb77ead369d" title=" " alt="" coords="453,229,625,255"/>
+<area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="466,279,613,306"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="494,330,585,357"/>
+<area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="685,221,868,263"/>
 </map>
 </div>
 
@@ -2663,19 +2709,19 @@ Here is the caller graph for this function:</div>
 <dl class="section return"><dt>Returns</dt><dd>True when the field is part of a registered mapping. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00504"></a><span class="lineno">  504</span>&#160;{</div>
 <div class="line"><a name="l00505"></a><span class="lineno">  505</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; entry : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
-<div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;        <span class="keyword">const</span> Field&amp; field = entry.second;</div>
+<div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;        <span class="keyword">const</span> Field&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = entry.second;</div>
 <div class="line"><a name="l00507"></a><span class="lineno">  507</span>&#160; </div>
 <div class="line"><a name="l00508"></a><span class="lineno">  508</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> mapped_idx = (type == <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb">SurfaceModelType::LAND</a>)</div>
-<div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;            ? field.map.first : field.map.second;</div>
+<div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;            ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first : <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second;</div>
 <div class="line"><a name="l00510"></a><span class="lineno">  510</span>&#160;        <a class="code" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5">if</a> (mapped_idx == field_idx) {</div>
 <div class="line"><a name="l00511"></a><span class="lineno">  511</span>&#160;            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a name="l00512"></a><span class="lineno">  512</span>&#160;        }</div>
 <div class="line"><a name="l00513"></a><span class="lineno">  513</span>&#160; </div>
 <div class="line"><a name="l00514"></a><span class="lineno">  514</span>&#160;        <span class="comment">// Pointer-based mappings have no model-field index.  Match the</span></div>
 <div class="line"><a name="l00515"></a><span class="lineno">  515</span>&#160;        <span class="comment">// registered pointer for the current level instead.</span></div>
-<div class="line"><a name="l00516"></a><span class="lineno">  516</span>&#160;        <span class="keywordflow">if</span> (field.map.first == -1 &amp;&amp; field.map.second == -1 &amp;&amp; mf != <span class="keyword">nullptr</span>) {</div>
+<div class="line"><a name="l00516"></a><span class="lineno">  516</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first == -1 &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second == -1 &amp;&amp; mf != <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a name="l00517"></a><span class="lineno">  517</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; ptrs = (type == <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb">SurfaceModelType::LAND</a>)</div>
-<div class="line"><a name="l00518"></a><span class="lineno">  518</span>&#160;                ? field.lsm_ptr : field.urb_ptr;</div>
+<div class="line"><a name="l00518"></a><span class="lineno">  518</span>&#160;                ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr : <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr;</div>
 <div class="line"><a name="l00519"></a><span class="lineno">  519</span>&#160;            <a class="code" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5">if</a> (lev &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(ptrs.size()) &amp;&amp; ptrs[lev] == mf) {</div>
 <div class="line"><a name="l00520"></a><span class="lineno">  520</span>&#160;                <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a name="l00521"></a><span class="lineno">  521</span>&#160;            }</div>
@@ -2700,9 +2746,12 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a16dd5e914cacfb01ac6bc0d491c96f7c_cgraph.png" border="0" usemap="#aclassSurfaceModel_a16dd5e914cacfb01ac6bc0d491c96f7c_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a16dd5e914cacfb01ac6bc0d491c96f7c_cgraph" id="aclassSurfaceModel_a16dd5e914cacfb01ac6bc0d491c96f7c_cgraph">
-<area shape="rect" title="Checks whether a model field participates in a registered mapping." alt="" coords="5,5,171,47"/>
-<area shape="rect" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5" title=" " alt="" coords="219,13,257,39"/>
-<area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="305,5,488,47"/>
+<area shape="rect" title="Checks whether a model field participates in a registered mapping." alt="" coords="5,78,171,119"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="219,49,365,90"/>
+<area shape="rect" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5" title=" " alt="" coords="273,115,311,141"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="413,5,609,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="416,56,607,83"/>
+<area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="420,107,603,149"/>
 </map>
 </div>
 
@@ -2929,27 +2978,27 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l01137"></a><span class="lineno"> 1137</span>&#160;            }</div>
 <div class="line"><a name="l01138"></a><span class="lineno"> 1138</span>&#160;        }</div>
 <div class="line"><a name="l01139"></a><span class="lineno"> 1139</span>&#160;        checkpoint_field_names.push_back(field_name);</div>
-<div class="line"><a name="l01140"></a><span class="lineno"> 1140</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> &amp;field = field_it-&gt;second;</div>
-<div class="line"><a name="l01141"></a><span class="lineno"> 1141</span>&#160;        <span class="keywordflow">if</span> (field.mf_ind &lt; 0 || field.mf_ind &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size())) {</div>
+<div class="line"><a name="l01140"></a><span class="lineno"> 1140</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = field_it-&gt;second;</div>
+<div class="line"><a name="l01141"></a><span class="lineno"> 1141</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind &lt; 0 || <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size())) {</div>
 <div class="line"><a name="l01142"></a><span class="lineno"> 1142</span>&#160;            checkpoint_error(<span class="stringliteral">&quot;current mapped-field storage is invalid for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01143"></a><span class="lineno"> 1143</span>&#160;        }</div>
-<div class="line"><a name="l01144"></a><span class="lineno"> 1144</span>&#160;        <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind].size()) != <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
+<div class="line"><a name="l01144"></a><span class="lineno"> 1144</span>&#160;        <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind].size()) != <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
 <div class="line"><a name="l01145"></a><span class="lineno"> 1145</span>&#160;            checkpoint_error(<span class="stringliteral">&quot;current mapped-field level storage is invalid for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01146"></a><span class="lineno"> 1146</span>&#160;        }</div>
 <div class="line"><a name="l01147"></a><span class="lineno"> 1147</span>&#160;        <span class="comment">// As above, the provider indices may have shifted; only whether the field maps to the</span></div>
 <div class="line"><a name="l01148"></a><span class="lineno"> 1148</span>&#160;        <span class="comment">// land and/or urban provider has to match.</span></div>
-<div class="line"><a name="l01149"></a><span class="lineno"> 1149</span>&#160;        <span class="keywordflow">if</span> ((field.map.first == -1) != (lsm_ind == -1) ||</div>
-<div class="line"><a name="l01150"></a><span class="lineno"> 1150</span>&#160;            (field.map.second == -1) != (urb_ind == -1) ||</div>
-<div class="line"><a name="l01151"></a><span class="lineno"> 1151</span>&#160;            field.fill_bound != fill_bound) {</div>
+<div class="line"><a name="l01149"></a><span class="lineno"> 1149</span>&#160;        <span class="keywordflow">if</span> ((<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first == -1) != (lsm_ind == -1) ||</div>
+<div class="line"><a name="l01150"></a><span class="lineno"> 1150</span>&#160;            (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second == -1) != (urb_ind == -1) ||</div>
+<div class="line"><a name="l01151"></a><span class="lineno"> 1151</span>&#160;            <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.fill_bound != fill_bound) {</div>
 <div class="line"><a name="l01152"></a><span class="lineno"> 1152</span>&#160;            checkpoint_error(<span class="stringliteral">&quot;mapped-field metadata mismatch for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01153"></a><span class="lineno"> 1153</span>&#160;        }</div>
 <div class="line"><a name="l01154"></a><span class="lineno"> 1154</span>&#160;        <span class="keywordflow">if</span> (lsm_ind == -1 &amp;&amp; urb_ind == -1) {</div>
-<div class="line"><a name="l01155"></a><span class="lineno"> 1155</span>&#160;            <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(field.lsm_ptr.size()) != <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a> ||</div>
-<div class="line"><a name="l01156"></a><span class="lineno"> 1156</span>&#160;                <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(field.urb_ptr.size()) != <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
+<div class="line"><a name="l01155"></a><span class="lineno"> 1155</span>&#160;            <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr.size()) != <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a> ||</div>
+<div class="line"><a name="l01156"></a><span class="lineno"> 1156</span>&#160;                <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr.size()) != <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
 <div class="line"><a name="l01157"></a><span class="lineno"> 1157</span>&#160;                checkpoint_error(<span class="stringliteral">&quot;pointer mapping has the wrong number of levels for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01158"></a><span class="lineno"> 1158</span>&#160;            }</div>
 <div class="line"><a name="l01159"></a><span class="lineno"> 1159</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> lev = 0; lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>; ++lev) {</div>
-<div class="line"><a name="l01160"></a><span class="lineno"> 1160</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind][lev] == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><a name="l01160"></a><span class="lineno"> 1160</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind][lev] == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a name="l01161"></a><span class="lineno"> 1161</span>&#160;                    checkpoint_error(<span class="stringliteral">&quot;mapped-field storage is missing at level &quot;</span> +</div>
 <div class="line"><a name="l01162"></a><span class="lineno"> 1162</span>&#160;                                     std::to_string(lev) + <span class="stringliteral">&quot; for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01163"></a><span class="lineno"> 1163</span>&#160;                }</div>
@@ -2958,14 +3007,14 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l01166"></a><span class="lineno"> 1166</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> lev = 0; lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>; ++lev) {</div>
 <div class="line"><a name="l01167"></a><span class="lineno"> 1167</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">bool</span> invalid_land_index =</div>
 <div class="line"><a name="l01168"></a><span class="lineno"> 1168</span>&#160;                    !<a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev].empty() &amp;&amp;</div>
-<div class="line"><a name="l01169"></a><span class="lineno"> 1169</span>&#160;                    field.map.first &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev].size());</div>
+<div class="line"><a name="l01169"></a><span class="lineno"> 1169</span>&#160;                    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev].size());</div>
 <div class="line"><a name="l01170"></a><span class="lineno"> 1170</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">bool</span> invalid_urban_index =</div>
 <div class="line"><a name="l01171"></a><span class="lineno"> 1171</span>&#160;                    !<a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev].empty() &amp;&amp;</div>
-<div class="line"><a name="l01172"></a><span class="lineno"> 1172</span>&#160;                    field.map.second &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev].size());</div>
+<div class="line"><a name="l01172"></a><span class="lineno"> 1172</span>&#160;                    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second &gt;= <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev].size());</div>
 <div class="line"><a name="l01173"></a><span class="lineno"> 1173</span>&#160;                <span class="keywordflow">if</span> (invalid_land_index || invalid_urban_index) {</div>
 <div class="line"><a name="l01174"></a><span class="lineno"> 1174</span>&#160;                    checkpoint_error(<span class="stringliteral">&quot;mapped-field index is out of range for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01175"></a><span class="lineno"> 1175</span>&#160;                }</div>
-<div class="line"><a name="l01176"></a><span class="lineno"> 1176</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.mf_ind][lev] == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><a name="l01176"></a><span class="lineno"> 1176</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind][lev] == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a name="l01177"></a><span class="lineno"> 1177</span>&#160;                    checkpoint_error(<span class="stringliteral">&quot;mapped-field storage is missing at level &quot;</span> +</div>
 <div class="line"><a name="l01178"></a><span class="lineno"> 1178</span>&#160;                                     std::to_string(lev) + <span class="stringliteral">&quot; for &#39;&quot;</span> + field_name + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
 <div class="line"><a name="l01179"></a><span class="lineno"> 1179</span>&#160;                }</div>
@@ -3015,9 +3064,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l01223"></a><span class="lineno"> 1223</span>&#160;        validate_multifab_header(MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;tstar&quot;</span>), lev, 1);</div>
 <div class="line"><a name="l01224"></a><span class="lineno"> 1224</span>&#160;        validate_multifab_header(MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;qstar&quot;</span>), lev, 1);</div>
 <div class="line"><a name="l01225"></a><span class="lineno"> 1225</span>&#160;        validate_multifab_header(MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;tsurf&quot;</span>), lev, 1);</div>
-<div class="line"><a name="l01226"></a><span class="lineno"> 1226</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;field : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
+<div class="line"><a name="l01226"></a><span class="lineno"> 1226</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
 <div class="line"><a name="l01227"></a><span class="lineno"> 1227</span>&#160;            validate_multifab_header(</div>
-<div class="line"><a name="l01228"></a><span class="lineno"> 1228</span>&#160;                MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;_f_&quot;</span> + field.first), lev, 1);</div>
+<div class="line"><a name="l01228"></a><span class="lineno"> 1228</span>&#160;                MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;_f_&quot;</span> + <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.first), lev, 1);</div>
 <div class="line"><a name="l01229"></a><span class="lineno"> 1229</span>&#160;        }</div>
 <div class="line"><a name="l01230"></a><span class="lineno"> 1230</span>&#160;    }</div>
 <div class="line"><a name="l01231"></a><span class="lineno"> 1231</span>&#160; </div>
@@ -3065,9 +3114,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l01273"></a><span class="lineno"> 1273</span>&#160;        VisMF::Read(mf, MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;tsurf&quot;</span>));</div>
 <div class="line"><a name="l01274"></a><span class="lineno"> 1274</span>&#160;        redistribute(*<a class="code" href="classSurfaceModel.html#a50133d3a7912e2fac2f05a6d3d868db2">t_surf</a>[lev],mf,1,lev);</div>
 <div class="line"><a name="l01275"></a><span class="lineno"> 1275</span>&#160; </div>
-<div class="line"><a name="l01276"></a><span class="lineno"> 1276</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;field : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
-<div class="line"><a name="l01277"></a><span class="lineno"> 1277</span>&#160;            VisMF::Read(mf, MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;_f_&quot;</span> + field.first));</div>
-<div class="line"><a name="l01278"></a><span class="lineno"> 1278</span>&#160;            redistribute(*(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.second.mf_ind][lev]), mf, 1, lev);</div>
+<div class="line"><a name="l01276"></a><span class="lineno"> 1276</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
+<div class="line"><a name="l01277"></a><span class="lineno"> 1277</span>&#160;            VisMF::Read(mf, MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;_f_&quot;</span> + <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.first));</div>
+<div class="line"><a name="l01278"></a><span class="lineno"> 1278</span>&#160;            redistribute(*(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.mf_ind][lev]), mf, 1, lev);</div>
 <div class="line"><a name="l01279"></a><span class="lineno"> 1279</span>&#160;        }</div>
 <div class="line"><a name="l01280"></a><span class="lineno"> 1280</span>&#160;    }</div>
 <div class="line"><a name="l01281"></a><span class="lineno"> 1281</span>&#160; </div>
@@ -3092,7 +3141,18 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aclassSurfaceModel_html_ad493d611f2c30929352c88f4efaae46c"><div class="ttname"><a href="classSurfaceModel.html#ad493d611f2c30929352c88f4efaae46c">SurfaceModel::request_surface_outputs</a></div><div class="ttdeci">void request_surface_outputs(const bool persistent=true)</div><div class="ttdoc">Enables and materializes the surface outputs consumed by ERF.</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:396</div></div>
 <div class="ttc" id="aclassSurfaceModel_html_af5c01dc5e3bf1da3447177e498ff546a"><div class="ttname"><a href="classSurfaceModel.html#af5c01dc5e3bf1da3447177e498ff546a">SurfaceModel::deactivate_transient_field_maps</a></div><div class="ttdeci">void deactivate_transient_field_maps()</div><div class="ttdoc">Disables and releases mapped fields used only by the last output.</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.cpp:676</div></div>
 <div class="ttc" id="aclassSurfaceModel_html_afdfaf6506476653d5a31c3b7b6ddf3ab"><div class="ttname"><a href="classSurfaceModel.html#afdfaf6506476653d5a31c3b7b6ddf3ab">SurfaceModel::m_use_land</a></div><div class="ttdeci">bool m_use_land</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:1064</div></div>
-</div><!-- fragment -->
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSurfaceModel_a51cdb223702ed9aea1e93fc10a8c9ecf_cgraph.png" border="0" usemap="#aclassSurfaceModel_a51cdb223702ed9aea1e93fc10a8c9ecf_cgraph" alt=""/></div>
+<map name="aclassSurfaceModel_a51cdb223702ed9aea1e93fc10a8c9ecf_cgraph" id="aclassSurfaceModel_a51cdb223702ed9aea1e93fc10a8c9ecf_cgraph">
+<area shape="rect" title="Restores surface&#45;model state from a checkpoint file." alt="" coords="5,31,231,57"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="279,23,425,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="473,5,669,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="476,56,667,83"/>
+</map>
+</div>
+
 </div>
 </div>
 <a id="ac1dbc594519f08c4e94a7e366ce9f001"></a>
@@ -3151,21 +3211,21 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00606"></a><span class="lineno">  606</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lsm_lev_mf.size() == urb_lev_mf.size());</div>
 <div class="line"><a name="l00607"></a><span class="lineno">  607</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>) == <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) {</div>
 <div class="line"><a name="l00608"></a><span class="lineno">  608</span>&#160; </div>
-<div class="line"><a name="l00609"></a><span class="lineno">  609</span>&#160;        Field field;</div>
-<div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;        field.map = std::pair&lt;int,int&gt;(-1,-1);</div>
-<div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;        field.mf_ind = -1;</div>
-<div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;        field.fill_bound = fill_boundary;</div>
-<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;        field.lsm_ptr = lsm_lev_mf;</div>
-<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;        field.urb_ptr = urb_lev_mf;</div>
+<div class="line"><a name="l00609"></a><span class="lineno">  609</span>&#160;        Field <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
+<div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map = std::pair&lt;int,int&gt;(-1,-1);</div>
+<div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind = -1;</div>
+<div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.fill_bound = fill_boundary;</div>
+<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr = lsm_lev_mf;</div>
+<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr = urb_lev_mf;</div>
 <div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160; </div>
 <div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;        <span class="comment">// Storage is allocated when a consumer activates this mapping.</span></div>
 <div class="line"><a name="l00617"></a><span class="lineno">  617</span>&#160;        amrex::Vector&lt;std::unique_ptr&lt;amrex::MultiFab&gt;&gt; mf_lev(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
 <div class="line"><a name="l00618"></a><span class="lineno">  618</span>&#160;        <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.push_back(std::move(mf_lev));</div>
-<div class="line"><a name="l00619"></a><span class="lineno">  619</span>&#160;        field.mf_ind = <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size() - 1;</div>
+<div class="line"><a name="l00619"></a><span class="lineno">  619</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind = <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size() - 1;</div>
 <div class="line"><a name="l00620"></a><span class="lineno">  620</span>&#160; </div>
-<div class="line"><a name="l00621"></a><span class="lineno">  621</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;    -- created at ind = &quot;</span> &lt;&lt; field.mf_ind &lt;&lt; std::endl;</div>
+<div class="line"><a name="l00621"></a><span class="lineno">  621</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;    -- created at ind = &quot;</span> &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00622"></a><span class="lineno">  622</span>&#160; </div>
-<div class="line"><a name="l00623"></a><span class="lineno">  623</span>&#160;        <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.insert({<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>, field});</div>
+<div class="line"><a name="l00623"></a><span class="lineno">  623</span>&#160;        <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.insert({<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>});</div>
 <div class="line"><a name="l00624"></a><span class="lineno">  624</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00625"></a><span class="lineno">  625</span>&#160;        <span class="keywordflow">return</span>;</div>
 <div class="line"><a name="l00626"></a><span class="lineno">  626</span>&#160;    }</div>
@@ -3175,8 +3235,11 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph.png" border="0" usemap="#aclassSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph" id="aclassSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph">
-<area shape="rect" title="Registers a field map using per&#45;level land and urban pointers." alt="" coords="5,5,175,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,13,405,39"/>
+<area shape="rect" title="Registers a field map using per&#45;level land and urban pointers." alt="" coords="5,27,175,69"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,57,387,98"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,39,649,65"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="456,89,647,116"/>
 </map>
 </div>
 
@@ -3229,19 +3292,19 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!(lsm_urb_map.first == -1 &amp;&amp; lsm_urb_map.second == -1));</div>
 <div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>) == <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) {</div>
 <div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160; </div>
-<div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;        Field field;</div>
-<div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;        field.map = lsm_urb_map;</div>
-<div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;        field.mf_ind = -1;</div>
-<div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;        field.fill_bound = fill_boundary;</div>
+<div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;        Field <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
+<div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map = lsm_urb_map;</div>
+<div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind = -1;</div>
+<div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.fill_bound = fill_boundary;</div>
 <div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160; </div>
 <div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;        <span class="comment">// Storage is allocated when a consumer activates this mapping.</span></div>
 <div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;        amrex::Vector&lt;std::unique_ptr&lt;amrex::MultiFab&gt;&gt; mf_lev(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
 <div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;        <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.push_back(std::move(mf_lev));</div>
-<div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;        field.mf_ind = <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size() - 1;</div>
+<div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind = <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>.size() - 1;</div>
 <div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160; </div>
-<div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;    -- created at ind = &quot;</span> &lt;&lt; field.mf_ind &lt;&lt; std::endl;</div>
+<div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;    -- created at ind = &quot;</span> &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mf_ind &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160; </div>
-<div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;        <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.insert({<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>, field});</div>
+<div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;        <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.insert({<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>});</div>
 <div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00596"></a><span class="lineno">  596</span>&#160;        <span class="keywordflow">return</span>;</div>
 <div class="line"><a name="l00597"></a><span class="lineno">  597</span>&#160;    }</div>
@@ -3251,8 +3314,11 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph.png" border="0" usemap="#aclassSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph" id="aclassSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph">
-<area shape="rect" title="Registers a field map using land and urban field indices." alt="" coords="5,5,175,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,13,405,39"/>
+<area shape="rect" title="Registers a field map using land and urban field indices." alt="" coords="5,27,175,69"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,57,387,98"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,39,649,65"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="456,89,647,116"/>
 </map>
 </div>
 
@@ -3306,10 +3372,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &gt;= 0) {</div>
 <div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.size()));</div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;    }</div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    RadiationField field;</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    field.map = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>;</div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    field.weighted.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
-<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;    <a class="code" href="classSurfaceModel.html#a04eaa0fc97cd5c9a740c5c3639adae1d">radiation_input_map</a>[<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>] = std::move(field);</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    RadiationField <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>;</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.weighted.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
+<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;    <a class="code" href="classSurfaceModel.html#a04eaa0fc97cd5c9a740c5c3639adae1d">radiation_input_map</a>[<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>] = std::move(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>);</div>
 <div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; fields_at_level : <a class="code" href="classSurfaceModel.html#ad1188b770cd087a6e3053aa8e25bce85">rad_fields</a>) { fields_at_level.clear(); }</div>
 <div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;}</div>
 <div class="ttc" id="aclassSurfaceModel_html_a0e079bff31712b7a09a80ad4ab7002cb"><div class="ttname"><a href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">SurfaceModel::m_lsm_names</a></div><div class="ttdeci">amrex::Vector&lt; std::string &gt; m_lsm_names</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:1145</div></div>
@@ -3319,9 +3385,12 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph.png" border="0" usemap="#aclassSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph" id="aclassSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph">
-<area shape="rect" title="Registers a canonical radiation input mapping." alt="" coords="5,27,175,69"/>
+<area shape="rect" title="Registers a canonical radiation input mapping." alt="" coords="5,57,175,98"/>
 <area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="223,57,405,98"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,122,387,163"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,104,649,131"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="456,155,647,181"/>
 </map>
 </div>
 
@@ -3415,9 +3484,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;            <a class="code" href="classSurfaceModel.html#a86dbae15255f5ab588d9cc333c3523a1">validate_radiation_output_layout</a>(lev, <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second]);</div>
 <div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;        }</div>
 <div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;    }</div>
-<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;    RadiationField field;</div>
-<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;    field.map = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>;</div>
-<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;    <a class="code" href="classSurfaceModel.html#a0932e1c6c884e1c1f9679c61451c93a6">radiation_output_map</a>[<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>] = std::move(field);</div>
+<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;    RadiationField <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
+<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>;</div>
+<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;    <a class="code" href="classSurfaceModel.html#a0932e1c6c884e1c1f9679c61451c93a6">radiation_output_map</a>[<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>] = std::move(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>);</div>
 <div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; fields_at_level : <a class="code" href="classSurfaceModel.html#a25f2fe6bee81d5aabdc46335a099ca48">rad_output_fields</a>) { fields_at_level.clear(); }</div>
 <div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;}</div>
 </div><!-- fragment --><div class="dynheader">
@@ -3425,9 +3494,12 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph.png" border="0" usemap="#aclassSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph" id="aclassSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph">
-<area shape="rect" title="Registers a canonical radiation output mapping." alt="" coords="5,27,175,69"/>
+<area shape="rect" title="Registers a canonical radiation output mapping." alt="" coords="5,57,175,98"/>
 <area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="223,57,405,98"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,122,387,163"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,104,649,131"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="456,155,647,181"/>
 </map>
 </div>
 
@@ -3734,23 +3806,26 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00633"></a><span class="lineno">  633</span>&#160;    <span class="keyword">auto</span> field_it = <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>);</div>
 <div class="line"><a name="l00634"></a><span class="lineno">  634</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(field_it != <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end());</div>
 <div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160; </div>
-<div class="line"><a name="l00636"></a><span class="lineno">  636</span>&#160;    Field&amp; field = field_it-&gt;second;</div>
-<div class="line"><a name="l00637"></a><span class="lineno">  637</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(field.map.first == -1 &amp;&amp; field.map.second == -1);</div>
-<div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;    <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(field.lsm_ptr.size()) &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
-<div class="line"><a name="l00639"></a><span class="lineno">  639</span>&#160;        field.lsm_ptr.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00640"></a><span class="lineno">  640</span>&#160;        field.urb_ptr.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00636"></a><span class="lineno">  636</span>&#160;    Field&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = field_it-&gt;second;</div>
+<div class="line"><a name="l00637"></a><span class="lineno">  637</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first == -1 &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second == -1);</div>
+<div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;    <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr.size()) &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
+<div class="line"><a name="l00639"></a><span class="lineno">  639</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00640"></a><span class="lineno">  640</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>, <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00641"></a><span class="lineno">  641</span>&#160;    }</div>
 <div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
-<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;    field.lsm_ptr[lev] = lsm_mf;</div>
-<div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;    field.urb_ptr[lev] = urban_mf;</div>
+<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr[lev] = lsm_mf;</div>
+<div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr[lev] = urban_mf;</div>
 <div class="line"><a name="l00645"></a><span class="lineno">  645</span>&#160;}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph.png" border="0" usemap="#aclassSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph" id="aclassSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph">
-<area shape="rect" title="Updates a pointer&#45;based field mapping for one level." alt="" coords="5,5,180,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="228,13,411,39"/>
+<area shape="rect" title="Updates a pointer&#45;based field mapping for one level." alt="" coords="5,27,180,69"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="228,5,411,32"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="246,57,393,98"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="459,39,655,65"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="461,89,652,116"/>
 </map>
 </div>
 
@@ -3954,9 +4029,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> nregistered = (type == <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb">SurfaceModelType::LAND</a>)</div>
 <div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;            ? <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>.size())</div>
 <div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;            : <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.size());</div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keywordtype">int</span> field : field_indices) {</div>
+<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : field_indices) {</div>
 <div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;            <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;                field == -1 || (field &gt;= 0 &amp;&amp; field &lt; nregistered),</div>
+<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;                <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> == -1 || (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &gt;= 0 &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &lt; nregistered),</div>
 <div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;                <span class="stringliteral">&quot;Model field index must be -1 or within the registered provider data range&quot;</span>);</div>
 <div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;        }</div>
 <div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160; </div>
@@ -3980,8 +4055,11 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a5a26f4fc4c286de0310f278b7ddab4fc_cgraph.png" border="0" usemap="#aclassSurfaceModel_a5a26f4fc4c286de0310f278b7ddab4fc_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a5a26f4fc4c286de0310f278b7ddab4fc_cgraph" id="aclassSurfaceModel_a5a26f4fc4c286de0310f278b7ddab4fc_cgraph">
-<area shape="rect" title="Selects the model fields that participate in weighted averaging." alt="" coords="5,5,192,47"/>
+<area shape="rect" title="Selects the model fields that participate in weighted averaging." alt="" coords="5,39,192,80"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="240,5,423,47"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="258,71,405,112"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="471,53,667,79"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="473,103,664,130"/>
 </map>
 </div>
 
@@ -4265,14 +4343,14 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00694"></a><span class="lineno">  694</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> use_urban = mode == <a class="code" href="ERF__SurfaceModel_8H.html#abe8d3c91e03e68dd691887e3b789d7f6ac1772c85f6594aab550e10ecf11d2d77">SurfaceProviderMode::UrbanOnly</a> ||</div>
 <div class="line"><a name="l00695"></a><span class="lineno">  695</span>&#160;                           mode == <a class="code" href="ERF__SurfaceModel_8H.html#abe8d3c91e03e68dd691887e3b789d7f6a130c5b3473c57faa76e2a1c54e26f88e">SurfaceProviderMode::Both</a>;</div>
 <div class="line"><a name="l00696"></a><span class="lineno">  696</span>&#160; </div>
-<div class="line"><a name="l00697"></a><span class="lineno">  697</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;field : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>)</div>
+<div class="line"><a name="l00697"></a><span class="lineno">  697</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>)</div>
 <div class="line"><a name="l00698"></a><span class="lineno">  698</span>&#160;    {</div>
-<div class="line"><a name="l00699"></a><span class="lineno">  699</span>&#160;        <span class="keywordflow">if</span> (!field.second.active) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00700"></a><span class="lineno">  700</span>&#160;        <span class="keywordtype">int</span> mf_idx = field.second.mf_ind;</div>
+<div class="line"><a name="l00699"></a><span class="lineno">  699</span>&#160;        <span class="keywordflow">if</span> (!<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.active) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00700"></a><span class="lineno">  700</span>&#160;        <span class="keywordtype">int</span> mf_idx = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.mf_ind;</div>
 <div class="line"><a name="l00701"></a><span class="lineno">  701</span>&#160;        AMREX_ASSERT(mf_idx != -1);</div>
 <div class="line"><a name="l00702"></a><span class="lineno">  702</span>&#160; </div>
-<div class="line"><a name="l00703"></a><span class="lineno">  703</span>&#160;        <span class="keywordtype">int</span> lsm_idx = field.second.map.first;</div>
-<div class="line"><a name="l00704"></a><span class="lineno">  704</span>&#160;        <span class="keywordtype">int</span> urb_idx = field.second.map.second;</div>
+<div class="line"><a name="l00703"></a><span class="lineno">  703</span>&#160;        <span class="keywordtype">int</span> lsm_idx = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.map.first;</div>
+<div class="line"><a name="l00704"></a><span class="lineno">  704</span>&#160;        <span class="keywordtype">int</span> urb_idx = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.map.second;</div>
 <div class="line"><a name="l00705"></a><span class="lineno">  705</span>&#160; </div>
 <div class="line"><a name="l00706"></a><span class="lineno">  706</span>&#160;        <span class="comment">// whether we have a valid LSM multifab</span></div>
 <div class="line"><a name="l00707"></a><span class="lineno">  707</span>&#160;        <span class="keywordtype">bool</span> valid_land = (use_land &amp;&amp;</div>
@@ -4288,8 +4366,8 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00717"></a><span class="lineno">  717</span>&#160;        <span class="keywordflow">if</span> (lsm_idx == -1 &amp;&amp; urb_idx == -1) {</div>
 <div class="line"><a name="l00718"></a><span class="lineno">  718</span>&#160;            <span class="comment">// use explicit MF ptrs rather than indices</span></div>
 <div class="line"><a name="l00719"></a><span class="lineno">  719</span>&#160;            use_mf = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00720"></a><span class="lineno">  720</span>&#160;            valid_land = (use_land &amp;&amp; field.second.lsm_ptr[lev]);</div>
-<div class="line"><a name="l00721"></a><span class="lineno">  721</span>&#160;            valid_urban = (use_urban &amp;&amp; field.second.urb_ptr[lev]);</div>
+<div class="line"><a name="l00720"></a><span class="lineno">  720</span>&#160;            valid_land = (use_land &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.lsm_ptr[lev]);</div>
+<div class="line"><a name="l00721"></a><span class="lineno">  721</span>&#160;            valid_urban = (use_urban &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.urb_ptr[lev]);</div>
 <div class="line"><a name="l00722"></a><span class="lineno">  722</span>&#160;        }</div>
 <div class="line"><a name="l00723"></a><span class="lineno">  723</span>&#160; </div>
 <div class="line"><a name="l00724"></a><span class="lineno">  724</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(*<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[mf_idx][lev], <a class="code" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00">TileNoZ</a>()); mfi.isValid(); ++mfi)</div>
@@ -4300,8 +4378,8 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00729"></a><span class="lineno">  729</span>&#160; </div>
 <div class="line"><a name="l00730"></a><span class="lineno">  730</span>&#160;            <span class="comment">// Calculate weight average into output</span></div>
 <div class="line"><a name="l00731"></a><span class="lineno">  731</span>&#160;            <span class="keyword">auto</span> output_arr = <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[mf_idx][lev]-&gt;array(mfi);</div>
-<div class="line"><a name="l00732"></a><span class="lineno">  732</span>&#160;            <span class="keyword">const</span> amrex::MultiFab *lsm_mf = (use_mf) ? field.second.lsm_ptr[lev] : (lsm_idx != -1 ? <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][lsm_idx] : <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00733"></a><span class="lineno">  733</span>&#160;            <span class="keyword">const</span> amrex::MultiFab *urb_mf = (use_mf) ? field.second.urb_ptr[lev] : (urb_idx != -1 ? <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][urb_idx] : <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00732"></a><span class="lineno">  732</span>&#160;            <span class="keyword">const</span> amrex::MultiFab *lsm_mf = (use_mf) ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.lsm_ptr[lev] : (lsm_idx != -1 ? <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][lsm_idx] : <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00733"></a><span class="lineno">  733</span>&#160;            <span class="keyword">const</span> amrex::MultiFab *urb_mf = (use_mf) ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.urb_ptr[lev] : (urb_idx != -1 ? <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][urb_idx] : <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00734"></a><span class="lineno">  734</span>&#160; </div>
 <div class="line"><a name="l00735"></a><span class="lineno">  735</span>&#160;            <span class="keyword">auto</span> lsm_data_arr = (valid_land) ? lsm_mf-&gt;const_array(mfi) : Array4&lt;const Real&gt;{};</div>
 <div class="line"><a name="l00736"></a><span class="lineno">  736</span>&#160;            <span class="keyword">auto</span> urban_data_arr = (valid_urban) ? urb_mf-&gt;const_array(mfi) : Array4&lt;const Real&gt;{};</div>
@@ -4328,7 +4406,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00757"></a><span class="lineno">  757</span>&#160;                });</div>
 <div class="line"><a name="l00758"></a><span class="lineno">  758</span>&#160;            }</div>
 <div class="line"><a name="l00759"></a><span class="lineno">  759</span>&#160;        }</div>
-<div class="line"><a name="l00760"></a><span class="lineno">  760</span>&#160;        <span class="keywordflow">if</span> (field.second.fill_bound) {</div>
+<div class="line"><a name="l00760"></a><span class="lineno">  760</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.fill_bound) {</div>
 <div class="line"><a name="l00761"></a><span class="lineno">  761</span>&#160;            <a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[mf_idx][lev]-&gt;FillBoundary(<a class="code" href="classSurfaceModel.html#a1c575e4ed88518ef45e3425685a68cf1">m_geom</a>[lev].periodicity());</div>
 <div class="line"><a name="l00762"></a><span class="lineno">  762</span>&#160;        }</div>
 <div class="line"><a name="l00763"></a><span class="lineno">  763</span>&#160;        <span class="comment">//outputs[output_field]-&gt;FillBoundary(comp, 1, m_geom[lev].periodicity());</span></div>
@@ -4339,9 +4417,12 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a9cf0fba209f17d5aa13bf44aebc3b030_cgraph.png" border="0" usemap="#aclassSurfaceModel_a9cf0fba209f17d5aa13bf44aebc3b030_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a9cf0fba209f17d5aa13bf44aebc3b030_cgraph" id="aclassSurfaceModel_a9cf0fba209f17d5aa13bf44aebc3b030_cgraph">
-<area shape="rect" title="Applies the current land and urban weights to selected model fields." alt="" coords="5,23,168,65"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="216,5,307,32"/>
-<area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="225,56,298,83"/>
+<area shape="rect" title="Applies the current land and urban weights to selected model fields." alt="" coords="5,82,168,123"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="216,23,363,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="244,89,335,116"/>
+<area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="253,140,326,167"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="411,5,607,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="413,56,604,83"/>
 </map>
 </div>
 
@@ -4508,14 +4589,14 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00788"></a><span class="lineno">  788</span>&#160; </div>
 <div class="line"><a name="l00789"></a><span class="lineno">  789</span>&#160;        <span class="comment">// Output weighted surface fluxes into ustar, tstar, qstar and surface temperature into tsurf</span></div>
 <div class="line"><a name="l00790"></a><span class="lineno">  790</span>&#160;        <span class="comment">// TODO: make sure grids of urban and LSM inputs match</span></div>
-<div class="line"><a name="l00791"></a><span class="lineno">  791</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> field=0; field &lt; nfields; field++)</div>
+<div class="line"><a name="l00791"></a><span class="lineno">  791</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>=0; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &lt; nfields; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>++)</div>
 <div class="line"><a name="l00792"></a><span class="lineno">  792</span>&#160;        {</div>
-<div class="line"><a name="l00793"></a><span class="lineno">  793</span>&#160;            <span class="keywordtype">int</span> output_field = (<a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a> &amp;&amp; field &gt; 0) ? field - 1 : field;</div>
-<div class="line"><a name="l00794"></a><span class="lineno">  794</span>&#160;            <span class="keywordtype">int</span> comp = (<a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a> &amp;&amp; field &lt; 2) ? field : 0;</div>
+<div class="line"><a name="l00793"></a><span class="lineno">  793</span>&#160;            <span class="keywordtype">int</span> output_field = (<a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a> &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &gt; 0) ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> - 1 : <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
+<div class="line"><a name="l00794"></a><span class="lineno">  794</span>&#160;            <span class="keywordtype">int</span> comp = (<a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a> &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> &lt; 2) ? <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : 0;</div>
 <div class="line"><a name="l00795"></a><span class="lineno">  795</span>&#160; </div>
-<div class="line"><a name="l00796"></a><span class="lineno">  796</span>&#160;            MultiFab::Copy(fab[lev], *(outputs[output_field]), comp, field, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
+<div class="line"><a name="l00796"></a><span class="lineno">  796</span>&#160;            MultiFab::Copy(fab[lev], *(outputs[output_field]), comp, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
 <div class="line"><a name="l00797"></a><span class="lineno">  797</span>&#160; </div>
-<div class="line"><a name="l00798"></a><span class="lineno">  798</span>&#160;            varnames[field] = <a class="code" href="classSurfaceModel.html#aa4db3f4dabbf804670ce72af91a81419">field_names</a>[field];</div>
+<div class="line"><a name="l00798"></a><span class="lineno">  798</span>&#160;            varnames[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>] = <a class="code" href="classSurfaceModel.html#aa4db3f4dabbf804670ce72af91a81419">field_names</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>];</div>
 <div class="line"><a name="l00799"></a><span class="lineno">  799</span>&#160;        }</div>
 <div class="line"><a name="l00800"></a><span class="lineno">  800</span>&#160; </div>
 <div class="line"><a name="l00801"></a><span class="lineno">  801</span>&#160;        <span class="comment">// The outputs hold lsm_undefined where no provider gives a valid value (water, an</span></div>
@@ -4544,10 +4625,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00824"></a><span class="lineno">  824</span>&#160;        }</div>
 <div class="line"><a name="l00825"></a><span class="lineno">  825</span>&#160; </div>
 <div class="line"><a name="l00826"></a><span class="lineno">  826</span>&#160;        <span class="comment">// Add any mapped fields</span></div>
-<div class="line"><a name="l00827"></a><span class="lineno">  827</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;field : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
-<div class="line"><a name="l00828"></a><span class="lineno">  828</span>&#160;            MultiFab::Copy(fab[lev], *(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.second.mf_ind][lev]), 0, nout, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
+<div class="line"><a name="l00827"></a><span class="lineno">  827</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
+<div class="line"><a name="l00828"></a><span class="lineno">  828</span>&#160;            MultiFab::Copy(fab[lev], *(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.mf_ind][lev]), 0, nout, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
 <div class="line"><a name="l00829"></a><span class="lineno">  829</span>&#160;            <span class="keywordflow">if</span> (lev == 0) {</div>
-<div class="line"><a name="l00830"></a><span class="lineno">  830</span>&#160;                varnames.push_back(field.first);</div>
+<div class="line"><a name="l00830"></a><span class="lineno">  830</span>&#160;                varnames.push_back(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.first);</div>
 <div class="line"><a name="l00831"></a><span class="lineno">  831</span>&#160;            }</div>
 <div class="line"><a name="l00832"></a><span class="lineno">  832</span>&#160;            nout++;</div>
 <div class="line"><a name="l00833"></a><span class="lineno">  833</span>&#160;        }</div>
@@ -4567,11 +4648,14 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph.png" border="0" usemap="#aclassSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph" id="aclassSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph">
-<area shape="rect" title="Writes registered surface&#45;model fields to plotfile output." alt="" coords="5,74,157,115"/>
+<area shape="rect" title="Writes registered surface&#45;model fields to plotfile output." alt="" coords="5,115,157,157"/>
 <area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="205,5,388,32"/>
-<area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="223,56,370,83"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="251,107,342,133"/>
-<area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="260,157,333,184"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="223,57,370,98"/>
+<area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="223,123,370,149"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="251,173,342,200"/>
+<area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="260,224,333,251"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="436,39,632,65"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="439,89,629,116"/>
 </map>
 </div>
 
@@ -4666,9 +4750,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00916"></a><span class="lineno">  916</span>&#160;        <span class="comment">// Field mapping</span></div>
 <div class="line"><a name="l00917"></a><span class="lineno">  917</span>&#160;        HeaderFile &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
 <div class="line"><a name="l00918"></a><span class="lineno">  918</span>&#160;        HeaderFile &lt;&lt; <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.size() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line"><a name="l00919"></a><span class="lineno">  919</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;field : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
+<div class="line"><a name="l00919"></a><span class="lineno">  919</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
 <div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;            <span class="comment">// pointer fields are reconstructed at load</span></div>
-<div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;            HeaderFile &lt;&lt; field.first &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; field.second.mf_ind &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; field.second.map.first &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; field.second.map.second &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; field.second.fill_bound &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;            HeaderFile &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.first &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.mf_ind &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.map.first &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.map.second &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.fill_bound &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
 <div class="line"><a name="l00922"></a><span class="lineno">  922</span>&#160;        }</div>
 <div class="line"><a name="l00923"></a><span class="lineno">  923</span>&#160;        HeaderFile &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
 <div class="line"><a name="l00924"></a><span class="lineno">  924</span>&#160;    }</div>
@@ -4703,9 +4787,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00953"></a><span class="lineno">  953</span>&#160;        MultiFab::Copy(mf,*<a class="code" href="classSurfaceModel.html#a50133d3a7912e2fac2f05a6d3d868db2">t_surf</a>[lev],0,0,1,<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
 <div class="line"><a name="l00954"></a><span class="lineno">  954</span>&#160;        VisMF::Write(mf, MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;tsurf&quot;</span>));</div>
 <div class="line"><a name="l00955"></a><span class="lineno">  955</span>&#160; </div>
-<div class="line"><a name="l00956"></a><span class="lineno">  956</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;field : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
-<div class="line"><a name="l00957"></a><span class="lineno">  957</span>&#160;            MultiFab::Copy(mf, *(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[field.second.mf_ind][lev]), 0, 0, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
-<div class="line"><a name="l00958"></a><span class="lineno">  958</span>&#160;            VisMF::Write(mf, MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;_f_&quot;</span> + field.first));</div>
+<div class="line"><a name="l00956"></a><span class="lineno">  956</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> : <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>) {</div>
+<div class="line"><a name="l00957"></a><span class="lineno">  957</span>&#160;            MultiFab::Copy(mf, *(<a class="code" href="classSurfaceModel.html#ac18d483cd980560dfae1471549cce2ad">fields</a>[<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.second.mf_ind][lev]), 0, 0, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
+<div class="line"><a name="l00958"></a><span class="lineno">  958</span>&#160;            VisMF::Write(mf, MultiFabFileFullPrefix(lev, checkpointname, <span class="stringliteral">&quot;Level_&quot;</span>, prefix + <span class="stringliteral">&quot;_f_&quot;</span> + <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.first));</div>
 <div class="line"><a name="l00959"></a><span class="lineno">  959</span>&#160;        }</div>
 <div class="line"><a name="l00960"></a><span class="lineno">  960</span>&#160;    }</div>
 <div class="line"><a name="l00961"></a><span class="lineno">  961</span>&#160; </div>
@@ -4715,7 +4799,18 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00965"></a><span class="lineno">  965</span>&#160;    ParallelDescriptor::ReduceRealMax(check_end,ParallelDescriptor::IOProcessorNumber());</div>
 <div class="line"><a name="l00966"></a><span class="lineno">  966</span>&#160;    amrex::Print() &lt;&lt; <span class="stringliteral">&quot;    SurfaceModel Checkpoint write time = &quot;</span> &lt;&lt; check_end &lt;&lt; <span class="stringliteral">&quot; seconds.&quot;</span> &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
 <div class="line"><a name="l00967"></a><span class="lineno">  967</span>&#160;}</div>
-</div><!-- fragment -->
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSurfaceModel_acc301e8d5bf0caec6aafbab7ec13df1b_cgraph.png" border="0" usemap="#aclassSurfaceModel_acc301e8d5bf0caec6aafbab7ec13df1b_cgraph" alt=""/></div>
+<map name="aclassSurfaceModel_acc301e8d5bf0caec6aafbab7ec13df1b_cgraph" id="aclassSurfaceModel_acc301e8d5bf0caec6aafbab7ec13df1b_cgraph">
+<area shape="rect" title="Writes surface&#45;model state to a checkpoint file." alt="" coords="5,31,232,57"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="280,23,427,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="475,5,671,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="477,56,668,83"/>
+</map>
+</div>
+
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>

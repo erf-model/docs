@@ -105,6 +105,7 @@ var structRadChoice =
     [ "sw_kabs_vapor", "structRadChoice.html#a0514a7883c00ccd979c8d2071a5fbd05", null ],
     [ "sw_kext_cloud", "structRadChoice.html#a3f607eb6edaf272c541118a7c6d3c2fd", null ],
     [ "sw_kscat_dry", "structRadChoice.html#a96ba7da511aa2e19e9dbd5a7210ae7b1", null ],
+    [ "sw_visible_fraction", "structRadChoice.html#ade1220096e6cee828115b4fba5b46b68", null ],
     [ "tau_lw_coeff_qc", "structRadChoice.html#a8741f52c135c00c9748e8d1c2997f8a1", null ],
     [ "tau_lw_coeff_qv", "structRadChoice.html#ad0397d2363f1406d1cfe5351d106476f", null ],
     [ "tau_lw_dynamic_enable", "structRadChoice.html#a472fcccf4f4a6aa2739b03306e68ebb9", null ],

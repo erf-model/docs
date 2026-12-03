@@ -4,7 +4,7 @@ var ERF__KesslerUtils_8H =
     [ "KesslerSaturationAdjustment", "structKesslerSaturationAdjustment.html", "structKesslerSaturationAdjustment" ],
     [ "KesslerFaceState", "structKesslerFaceState.html", "structKesslerFaceState" ],
     [ "kessler_face_donor_k", "ERF__KesslerUtils_8H.html#af826e8d68a07c7a4418f90820149a2a1", null ],
-    [ "kessler_face_state", "ERF__KesslerUtils_8H.html#aefdd008b566edd084f6309139f4f45d4", null ],
+    [ "kessler_face_state", "ERF__KesslerUtils_8H.html#a788952fdceb3defee55337d98e67291b", null ],
     [ "kessler_fall_courant", "ERF__KesslerUtils_8H.html#a8846c4889763c4b1a883c04e601bba57", null ],
     [ "kessler_is_small_sedimentation_value", "ERF__KesslerUtils_8H.html#af46476b8058c3fb86b0b2dac1f90bd43", null ],
     [ "kessler_limit_precip_flux", "ERF__KesslerUtils_8H.html#a89a18ca4708194e6ebaf088ab87fdf1c", null ],

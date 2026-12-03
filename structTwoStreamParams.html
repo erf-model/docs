@@ -138,6 +138,8 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a67341d5e227f0f82a9bfb460d78d5ab8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab5988ad2b6b34ee37c1573dabd4c6522"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTwoStreamParams.html#ab5988ad2b6b34ee37c1573dabd4c6522">surface_albedo_sw_diffuse</a> = -1.0</td></tr>
 <tr class="separator:ab5988ad2b6b34ee37c1573dabd4c6522"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2803648529c4273e4c1347ea7d82326"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTwoStreamParams.html#ae2803648529c4273e4c1347ea7d82326">sw_visible_fraction</a> = 0.5</td></tr>
+<tr class="separator:ae2803648529c4273e4c1347ea7d82326"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4bf1bba41b7ec746b522cf8484a7d91f"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTwoStreamParams.html#a4bf1bba41b7ec746b522cf8484a7d91f">surface_emissivity_lw</a> = 0.99</td></tr>
 <tr class="separator:a4bf1bba41b7ec746b522cf8484a7d91f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa68ecc097648a603076f3f6c3819fc94"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTwoStreamParams.html#aa68ecc097648a603076f3f6c3819fc94">t_sfc_default</a> = 300.0</td></tr>
@@ -213,7 +215,7 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Trivially copyable subset of <a class="el" href="structRadChoice.html" title="Container holding radiation-related choices and parameters.">RadChoice</a> used by the column kernels. </p>
-<p><a class="el" href="structRadChoice.html" title="Container holding radiation-related choices and parameters.">RadChoice</a> carries std::string members (diagnostics file name, call-site mode) and therefore cannot be captured by value in a GPU device lambda. The level driver builds one <a class="el" href="structTwoStreamParams.html" title="Trivially copyable subset of RadChoice used by the column kernels.">TwoStreamParams</a> per call with <a class="el" href="ERF__TwoStreamColumn_8H.html#a1008289521b9417c2e96145a7954912c" title="Copy the column-kernel parameters out of a RadChoice.">make_two_stream_params()</a> and passes that to <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882" title="GPU-safe per-column vertical integration kernel for two-stream radiation, computing either the clear-...">vertical_two_stream_sweep()</a> and its helpers. Field names match <a class="el" href="structRadChoice.html" title="Container holding radiation-related choices and parameters.">RadChoice</a>. </p>
+<p><a class="el" href="structRadChoice.html" title="Container holding radiation-related choices and parameters.">RadChoice</a> carries std::string members (diagnostics file name, call-site mode) and therefore cannot be captured by value in a GPU device lambda. The level driver builds one <a class="el" href="structTwoStreamParams.html" title="Trivially copyable subset of RadChoice used by the column kernels.">TwoStreamParams</a> per call with <a class="el" href="ERF__TwoStreamColumn_8H.html#a1008289521b9417c2e96145a7954912c" title="Copy the column-kernel parameters out of a RadChoice.">make_two_stream_params()</a> and passes that to <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6" title="GPU-safe per-column vertical integration kernel for two-stream radiation, computing either the clear-...">vertical_two_stream_sweep()</a> and its helpers. Field names match <a class="el" href="structRadChoice.html" title="Container holding radiation-related choices and parameters.">RadChoice</a>. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a454724af339ae14e6c3a1a09c54d019b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a454724af339ae14e6c3a1a09c54d019b">&#9670;&nbsp;</a></span>aerosol_enable</h2>
@@ -547,7 +549,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>
@@ -627,7 +629,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>
@@ -643,7 +645,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>
@@ -707,7 +709,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056">TwoStreamRadiation::advance()</a>, and <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056">TwoStreamRadiation::advance()</a>, and <a class="el" href="ERF__TwoStreamColumn_8H.html#a11bd16662ad94aeeae55c0bcd4fe4a08">resolve_two_stream_surface_albedos()</a>.</p>
 
 </div>
 </div>
@@ -771,7 +773,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>
@@ -839,6 +841,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ae2803648529c4273e4c1347ea7d82326"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2803648529c4273e4c1347ea7d82326">&#9670;&nbsp;</a></span>sw_visible_fraction</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real TwoStreamParams::sw_visible_fraction = 0.5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a11bd16662ad94aeeae55c0bcd4fe4a08">resolve_two_stream_surface_albedos()</a>.</p>
+
+</div>
+</div>
 <a id="aa68ecc097648a603076f3f6c3819fc94"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa68ecc097648a603076f3f6c3819fc94">&#9670;&nbsp;</a></span>t_sfc_default</h2>
 
@@ -851,7 +869,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#acd4308093febfc6a671b742f27245a66">resolve_surface_temp_k()</a>, and <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#acd4308093febfc6a671b742f27245a66">resolve_surface_temp_k()</a>, and <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>
@@ -915,7 +933,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>
@@ -947,7 +965,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#ad9fb3e8d724ff2848a3667533c96a882">vertical_two_stream_sweep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__TwoStreamColumn_8H.html#a90e274ff0da91beaeccf1aae15f35ea6">vertical_two_stream_sweep()</a>.</p>
 
 </div>
 </div>

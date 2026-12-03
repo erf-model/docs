@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ERF: Source/Radiation/TwoStream/ERF_SEBSurfaceMaps.cpp File Reference</title>
+<title>ERF: Source/LandSurfaceModel/ForceRestore/ERF_SEBSurfaceMaps.cpp File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -96,17 +96,17 @@ $(document).ready(function(){initNavTree('ERF__SEBSurfaceMaps_8cpp.html',''); in
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for ERF_SEBSurfaceMaps.cpp:</div>
 <div class="dyncontent">
-<div class="center"><img src="ERF__SEBSurfaceMaps_8cpp__incl.png" border="0" usemap="#aSource_2Radiation_2TwoStream_2ERF__SEBSurfaceMaps_8cpp" alt=""/></div>
-<map name="aSource_2Radiation_2TwoStream_2ERF__SEBSurfaceMaps_8cpp" id="aSource_2Radiation_2TwoStream_2ERF__SEBSurfaceMaps_8cpp">
-<area shape="rect" title=" " alt="" coords="156,5,364,47"/>
-<area shape="rect" title=" " alt="" coords="5,95,64,121"/>
-<area shape="rect" title=" " alt="" coords="88,95,171,121"/>
-<area shape="rect" title=" " alt="" coords="195,95,325,121"/>
-<area shape="rect" title=" " alt="" coords="349,95,488,121"/>
-<area shape="rect" href="ERF__SEBSurfaceMaps_8H.html" title="The ground&#39;s shortwave albedo and longwave emissivity of the two&#45;stream sweep and force&#45;restore balan..." alt="" coords="513,95,690,121"/>
-<area shape="rect" title=" " alt="" coords="394,169,505,196"/>
-<area shape="rect" title=" " alt="" coords="529,169,674,196"/>
-<area shape="rect" title=" " alt="" coords="699,169,821,196"/>
+<div class="center"><img src="ERF__SEBSurfaceMaps_8cpp__incl.png" border="0" usemap="#aSource_2LandSurfaceModel_2ForceRestore_2ERF__SEBSurfaceMaps_8cpp" alt=""/></div>
+<map name="aSource_2LandSurfaceModel_2ForceRestore_2ERF__SEBSurfaceMaps_8cpp" id="aSource_2LandSurfaceModel_2ForceRestore_2ERF__SEBSurfaceMaps_8cpp">
+<area shape="rect" title=" " alt="" coords="149,5,371,61"/>
+<area shape="rect" title=" " alt="" coords="5,109,64,136"/>
+<area shape="rect" title=" " alt="" coords="88,109,171,136"/>
+<area shape="rect" title=" " alt="" coords="195,109,325,136"/>
+<area shape="rect" title=" " alt="" coords="349,109,488,136"/>
+<area shape="rect" href="ERF__SEBSurfaceMaps_8H.html" title="The ground&#39;s shortwave albedo and longwave emissivity of the two&#45;stream sweep and force&#45;restore balan..." alt="" coords="513,109,690,136"/>
+<area shape="rect" title=" " alt="" coords="394,184,505,211"/>
+<area shape="rect" title=" " alt="" coords="529,184,674,211"/>
+<area shape="rect" title=" " alt="" coords="699,184,821,211"/>
 </map>
 </div>
 </div><table class="memberdecls">
@@ -150,29 +150,41 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;{</div>
-<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;    <span class="keywordflow">if</span> (field.boxArray() != <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.boxArray() ||</div>
-<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;        field.DistributionMap() != <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.DistributionMap() || <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.nComp() != 1) {</div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.boxArray() != <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.boxArray() ||</div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.DistributionMap() != <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.DistributionMap() || <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.nComp() != 1) {</div>
 <div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;        Abort(std::string(<span class="stringliteral">&quot;seb_apply_surface_map: the file&#39;s &quot;</span>) + what +</div>
 <div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;              <span class="stringliteral">&quot; is not one component on the grids of the two-stream surface fields&quot;</span>);</div>
 <div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;    }</div>
 <div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;    <span class="comment">// The ghost columns both fields hold are copied too. Nothing reads the ghost columns</span></div>
 <div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;    <span class="comment">// of the two fields today; the copy keeps them from holding the one domain value next</span></div>
 <div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;    <span class="comment">// to valid columns that hold the file&#39;s.</span></div>
-<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> = amrex::min(field.nGrowVect(), <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.nGrowVect());</div>
-<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;    MultiFab::Copy(field, <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>, 0, 0, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a> = amrex::min(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.nGrowVect(), <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.nGrowVect());</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;    MultiFab::Copy(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>, 0, 0, 1, <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>);</div>
 <div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;}</div>
 <div class="ttc" id="anamespaceMicVar__Morr_html_a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821"><div class="ttname"><a href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">MicVar_Morr::ng</a></div><div class="ttdeci">@ ng</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:51</div></div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 <div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_a64d1dbc60d88744cfc20429a0ed53a7c"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">module_mp_morr_two_moment::map</a></div><div class="ttdeci">real(c_double), private map</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:222</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056">TwoStreamRadiation::advance()</a>, and <a class="el" href="classTwoStreamRadiation.html#abe7fb2aa1d279c12b0d751cb2c12d07c">TwoStreamRadiation::apply_surface_maps()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#adbd945b5bf3e44624a1d87328bed2d20">ForceRestoreLand::apply_surface_maps()</a>, and <a class="el" href="classForceRestoreLand.html#af131434bcd019f45ee1a10add52d4429">ForceRestoreLand::fill_forcing()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_cgraph.png" border="0" usemap="#aERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_cgraph" alt=""/></div>
+<map name="aERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_cgraph" id="aERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,184,57"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="232,23,379,65"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="427,5,623,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="429,56,620,83"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_icgraph.png" border="0" usemap="#aERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_icgraph" alt=""/></div>
 <map name="aERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_icgraph" id="aERF__SEBSurfaceMaps_8cpp_a83fefe1b480dc6f19d274d4a489ef923_icgraph">
-<area shape="rect" title=" " alt="" coords="217,46,396,73"/>
-<area shape="rect" href="classTwoStreamRadiation.html#ae66a080404ffaf00ac3f32e69ba96056" title="One radiation call at one level." alt="" coords="9,5,165,47"/>
-<area shape="rect" href="classTwoStreamRadiation.html#abe7fb2aa1d279c12b0d751cb2c12d07c" title="Copy the maps of lev over the ground&#39;s albedo and emissivity (erf.radiation.seb_albedo_from_file,..." alt="" coords="5,71,169,112"/>
+<area shape="rect" title=" " alt="" coords="236,46,415,73"/>
+<area shape="rect" href="classForceRestoreLand.html#adbd945b5bf3e44624a1d87328bed2d20" title="Copy the maps of lev over the ground&#39;s albedo and emissivity (erf.radiation.seb_albedo_from_file,..." alt="" coords="5,5,188,47"/>
+<area shape="rect" href="classForceRestoreLand.html#af131434bcd019f45ee1a10add52d4429" title="Fill the forcing of lev before the dycore: the albedo and emissivity (a land&#45;surface model&#39;s fields w..." alt="" coords="15,71,178,112"/>
 </map>
 </div>
 
@@ -240,7 +252,7 @@ Here is the caller graph for this function:</div>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a class="el" href="dir_6ac3198e61556f99812dcb8dcfabb874.html">Radiation</a></li><li class="navelem"><a class="el" href="dir_216bf39a7a805c13e29a8f94f90e2abe.html">TwoStream</a></li><li class="navelem"><a class="el" href="ERF__SEBSurfaceMaps_8cpp.html">ERF_SEBSurfaceMaps.cpp</a></li>
+    <li class="navelem"><a class="el" href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a class="el" href="dir_9a689d3cc574517c40c68b6e60e836b7.html">LandSurfaceModel</a></li><li class="navelem"><a class="el" href="dir_fb4c141fab7d2cfb0d314f3f519c5ff9.html">ForceRestore</a></li><li class="navelem"><a class="el" href="ERF__SEBSurfaceMaps_8cpp.html">ERF_SEBSurfaceMaps.cpp</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>

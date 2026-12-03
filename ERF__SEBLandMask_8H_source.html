@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ERF: Source/Radiation/TwoStream/ERF_SEBLandMask.H Source File</title>
+<title>ERF: Source/LandSurfaceModel/ForceRestore/ERF_SEBLandMask.H Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -128,11 +128,11 @@ $(document).ready(function(){initNavTree('ERF__SEBLandMask_8H_source.html',''); 
 <div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;<span class="comment"> * @param who the caller, named in the message</span></div>
 <div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;<span class="keyword">inline</span> <span class="keywordtype">void</span></div>
-<div class="line"><a name="l00043"></a><span class="lineno"><a class="line" href="ERF__SEBLandMask_8H.html#a99f5157556974d215c290baff25b66f4">   43</a></span>&#160;<a class="code" href="ERF__SEBLandMask_8H.html#a99f5157556974d215c290baff25b66f4">seb_assert_land_mask_layout</a> (<span class="keyword">const</span> amrex::iMultiFab* mask, <span class="keyword">const</span> amrex::FabArrayBase&amp; field,</div>
+<div class="line"><a name="l00043"></a><span class="lineno"><a class="line" href="ERF__SEBLandMask_8H.html#a99f5157556974d215c290baff25b66f4">   43</a></span>&#160;<a class="code" href="ERF__SEBLandMask_8H.html#a99f5157556974d215c290baff25b66f4">seb_assert_land_mask_layout</a> (<span class="keyword">const</span> amrex::iMultiFab* mask, <span class="keyword">const</span> amrex::FabArrayBase&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>,</div>
 <div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;                             <span class="keyword">const</span> <span class="keywordtype">char</span>* who)</div>
 <div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;{</div>
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keywordflow">if</span> (mask == <span class="keyword">nullptr</span>) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keywordflow">if</span> (mask-&gt;boxArray() != field.boxArray() || mask-&gt;DistributionMap() != field.DistributionMap()) {</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keywordflow">if</span> (mask-&gt;boxArray() != <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.boxArray() || mask-&gt;DistributionMap() != <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.DistributionMap()) {</div>
 <div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;        amrex::Abort(std::string(who) + <span class="stringliteral">&quot;: the land mask is not on the level&#39;s 2D grids&quot;</span>);</div>
 <div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    }</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;}</div>
@@ -164,6 +164,7 @@ $(document).ready(function(){initNavTree('ERF__SEBLandMask_8H_source.html',''); 
 <div class="ttc" id="aERF__SEBLandMask_8H_html_a01489bee60b5d4dac415c7238ab4f0f2"><div class="ttname"><a href="ERF__SEBLandMask_8H.html#a01489bee60b5d4dac415c7238ab4f0f2">seb_land_mask_view</a></div><div class="ttdeci">SEBLandMaskView seb_land_mask_view(const amrex::iMultiFab *mask, const amrex::MFIter &amp;mfi)</div><div class="ttdoc">The view of mask on the box of mfi; off when mask is nullptr.</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:54</div></div>
 <div class="ttc" id="aERF__SEBLandMask_8H_html_a48abe133f688df3c0d3492e9ce0604f2"><div class="ttname"><a href="ERF__SEBLandMask_8H.html#a48abe133f688df3c0d3492e9ce0604f2">seb_land_mask_has_water</a></div><div class="ttdeci">bool seb_land_mask_has_water(const amrex::iMultiFab *mask)</div><div class="ttdoc">True when mask holds a water column on any rank; false for nullptr.</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:69</div></div>
 <div class="ttc" id="aERF__SEBLandMask_8H_html_a99f5157556974d215c290baff25b66f4"><div class="ttname"><a href="ERF__SEBLandMask_8H.html#a99f5157556974d215c290baff25b66f4">seb_assert_land_mask_layout</a></div><div class="ttdeci">void seb_assert_land_mask_layout(const amrex::iMultiFab *mask, const amrex::FabArrayBase &amp;field, const char *who)</div><div class="ttdoc">Stop when mask is given and is not on the grids of field.</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:43</div></div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 <div class="ttc" id="astructSEBLandMaskView_html"><div class="ttname"><a href="structSEBLandMaskView.html">SEBLandMaskView</a></div><div class="ttdoc">The land mask of one box, for a device kernel. Captured by value.</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:29</div></div>
 <div class="ttc" id="astructSEBLandMaskView_html_a4c42da2ac5cd10a0a29c1dd8e5c86732"><div class="ttname"><a href="structSEBLandMaskView.html#a4c42da2ac5cd10a0a29c1dd8e5c86732">SEBLandMaskView::arr</a></div><div class="ttdeci">amrex::Array4&lt; const int &gt; arr</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:31</div></div>
 <div class="ttc" id="astructSEBLandMaskView_html_a773d317314a7f123af74d478f96223f2"><div class="ttname"><a href="structSEBLandMaskView.html#a773d317314a7f123af74d478f96223f2">SEBLandMaskView::water</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool water(int i, int j) const noexcept</div><div class="ttdoc">True when the balance does not run on column (i, j).</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:35</div></div>
@@ -173,7 +174,7 @@ $(document).ready(function(){initNavTree('ERF__SEBLandMask_8H_source.html',''); 
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a class="el" href="dir_6ac3198e61556f99812dcb8dcfabb874.html">Radiation</a></li><li class="navelem"><a class="el" href="dir_216bf39a7a805c13e29a8f94f90e2abe.html">TwoStream</a></li><li class="navelem"><a class="el" href="ERF__SEBLandMask_8H.html">ERF_SEBLandMask.H</a></li>
+    <li class="navelem"><a class="el" href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a class="el" href="dir_9a689d3cc574517c40c68b6e60e836b7.html">LandSurfaceModel</a></li><li class="navelem"><a class="el" href="dir_fb4c141fab7d2cfb0d314f3f519c5ff9.html">ForceRestore</a></li><li class="navelem"><a class="el" href="ERF__SEBLandMask_8H.html">ERF_SEBLandMask.H</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>

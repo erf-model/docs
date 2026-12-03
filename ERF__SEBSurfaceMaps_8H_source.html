@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ERF: Source/Radiation/TwoStream/ERF_SEBSurfaceMaps.H Source File</title>
+<title>ERF: Source/LandSurfaceModel/ForceRestore/ERF_SEBSurfaceMaps.H Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -126,7 +126,7 @@ $(document).ready(function(){initNavTree('ERF__SEBSurfaceMaps_8H_source.html',''
 <div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;<span class="comment"> * @param[in]     map   the file&#39;s field on the same grids</span></div>
 <div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;<span class="comment"> * @param[in]     what  the name of the field, for the message when the grids differ</span></div>
 <div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;<span class="comment"> */</span></div>
-<div class="line"><a name="l00041"></a><span class="lineno"><a class="line" href="ERF__SEBSurfaceMaps_8H.html#a4aa51482c45bd562b66ab3decb0af56e">   41</a></span>&#160;<span class="keywordtype">void</span> <a class="code" href="ERF__SEBSurfaceMaps_8H.html#a4aa51482c45bd562b66ab3decb0af56e">seb_apply_surface_map</a> (amrex::MultiFab&amp; field, <span class="keyword">const</span> amrex::MultiFab&amp; <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* what);</div>
+<div class="line"><a name="l00041"></a><span class="lineno"><a class="line" href="ERF__SEBSurfaceMaps_8H.html#a4aa51482c45bd562b66ab3decb0af56e">   41</a></span>&#160;<span class="keywordtype">void</span> <a class="code" href="ERF__SEBSurfaceMaps_8H.html#a4aa51482c45bd562b66ab3decb0af56e">seb_apply_surface_map</a> (amrex::MultiFab&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, <span class="keyword">const</span> amrex::MultiFab&amp; <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* what);</div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;<span class="comment"></span> </div>
 <div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;<span class="comment">/** @brief The columns of a map on the boxes of this rank and the range of their values. */</span></div>
 <div class="line"><a name="l00044"></a><span class="lineno"><a class="line" href="structSEBSurfaceMapRange.html">   44</a></span>&#160;<span class="keyword">struct </span><a class="code" href="structSEBSurfaceMapRange.html">SEBSurfaceMapRange</a></div>
@@ -145,6 +145,7 @@ $(document).ready(function(){initNavTree('ERF__SEBSurfaceMaps_8H_source.html',''
 <div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aERF__SEBSurfaceMaps_8H_html_a38e0bf43fd19f416f330a49b5efd1a69"><div class="ttname"><a href="ERF__SEBSurfaceMaps_8H.html#a38e0bf43fd19f416f330a49b5efd1a69">seb_surface_map_range</a></div><div class="ttdeci">SEBSurfaceMapRange seb_surface_map_range(const amrex::MultiFab &amp;map)</div><div class="ttdoc">Count the valid columns of map and find the range of its values, on this rank. The caller reduces the...</div></div>
 <div class="ttc" id="aERF__SEBSurfaceMaps_8H_html_a4aa51482c45bd562b66ab3decb0af56e"><div class="ttname"><a href="ERF__SEBSurfaceMaps_8H.html#a4aa51482c45bd562b66ab3decb0af56e">seb_apply_surface_map</a></div><div class="ttdeci">void seb_apply_surface_map(amrex::MultiFab &amp;field, const amrex::MultiFab &amp;map, const char *what)</div><div class="ttdoc">Copy map into field, on the valid columns and on the ghost columns both hold.</div></div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 <div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_a64d1dbc60d88744cfc20429a0ed53a7c"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">module_mp_morr_two_moment::map</a></div><div class="ttdeci">real(c_double), private map</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:222</div></div>
 <div class="ttc" id="astructSEBSurfaceMapRange_html"><div class="ttname"><a href="structSEBSurfaceMapRange.html">SEBSurfaceMapRange</a></div><div class="ttdoc">The columns of a map on the boxes of this rank and the range of their values.</div><div class="ttdef"><b>Definition:</b> ERF_SEBSurfaceMaps.H:45</div></div>
 <div class="ttc" id="astructSEBSurfaceMapRange_html_a08a8f0efae21959a862ae8f5d15dbe96"><div class="ttname"><a href="structSEBSurfaceMapRange.html#a08a8f0efae21959a862ae8f5d15dbe96">SEBSurfaceMapRange::v_max</a></div><div class="ttdeci">amrex::Real v_max</div><div class="ttdoc">highest value; meaningful when n_columns &gt; 0</div><div class="ttdef"><b>Definition:</b> ERF_SEBSurfaceMaps.H:48</div></div>
@@ -158,7 +159,7 @@ $(document).ready(function(){initNavTree('ERF__SEBSurfaceMaps_8H_source.html',''
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a class="el" href="dir_6ac3198e61556f99812dcb8dcfabb874.html">Radiation</a></li><li class="navelem"><a class="el" href="dir_216bf39a7a805c13e29a8f94f90e2abe.html">TwoStream</a></li><li class="navelem"><a class="el" href="ERF__SEBSurfaceMaps_8H.html">ERF_SEBSurfaceMaps.H</a></li>
+    <li class="navelem"><a class="el" href="dir_74389ed8173ad57b461b9d623a1f3867.html">Source</a></li><li class="navelem"><a class="el" href="dir_9a689d3cc574517c40c68b6e60e836b7.html">LandSurfaceModel</a></li><li class="navelem"><a class="el" href="dir_fb4c141fab7d2cfb0d314f3f519c5ff9.html">ForceRestore</a></li><li class="navelem"><a class="el" href="ERF__SEBSurfaceMaps_8H.html">ERF_SEBSurfaceMaps.H</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
