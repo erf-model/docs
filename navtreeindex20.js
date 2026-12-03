@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"ERF__StructureModelRegistry_8cpp.html":[3,0,1,18,1,4],
 "ERF__StructureModelRegistry_8cpp.html#a1ad48912a161b47612517e757d51e89d":[3,0,1,18,1,4,2],
 "ERF__StructureModelRegistry_8cpp.html#a92b7c5ba1d0510fdcdf1e642e35996a4":[3,0,1,18,1,4,1],
 "ERF__StructureModelRegistry_8cpp.html#aaab2e78ae96ba9946728dde5aba90130":[3,0,1,18,1,4,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__TerrainDiffusionLimits_8H.html#a68b9251c9e6d31b10325aa6046ef37d0":[3,0,1,6,33,12],
 "ERF__TerrainDiffusionLimits_8H.html#a8fb80dc32c315c90a693e289655cfd6c":[3,0,1,6,33,3],
 "ERF__TerrainDiffusionLimits_8H.html#a9a7e9f0fd4daec72833c3135f9d5d287":[3,0,1,6,33,13],
-"ERF__TerrainDiffusionLimits_8H.html#a9b0c2d959918432668c7b54284a12761":[3,0,1,6,33,9],
-"ERF__TerrainDiffusionLimits_8H.html#ac596ffc0e3246485b4614eb5f1140865":[3,0,1,6,33,6]
+"ERF__TerrainDiffusionLimits_8H.html#a9b0c2d959918432668c7b54284a12761":[3,0,1,6,33,9]
 };

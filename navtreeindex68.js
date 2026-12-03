@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SpectralPopulationSpec.html#a904f6ddb6e810c0606444073b73548f3":[2,0,14,19,4],
 "structerf__sbm_1_1SpectralPopulationSpec.html#a960c533427981ea9ad5c43691e6dab48":[2,0,14,19,3],
 "structerf__sbm_1_1SpectralPopulationSpec.html#acb6ee21f6e65045a0ab826cd6718f03d":[2,0,14,19,0],
 "structerf__sbm_1_1SpectralPopulationSpec.html#ad2580e6dedd217537e0b4e6b74d939c3":[2,0,14,19,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structmost__data.html#af1d069399319831cf4ae17fba1dda19f":[2,0,135,12],
 "structmost__flux__scale.html":[2,0,136],
 "structmost__flux__scale.html#a6f3d8a59e040db4a342d1544a4ef303b":[2,0,136,1],
-"structmost__flux__scale.html#aa23cb04e6a295e8562a4b0a33eccc6ee":[2,0,136,0],
-"structncutils_1_1NCDim.html":[2,0,24,0]
+"structmost__flux__scale.html#aa23cb04e6a295e8562a4b0a33eccc6ee":[2,0,136,0]
 };

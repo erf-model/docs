@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"structTwoStreamRadiation_1_1OrbitalCache.html#a8f5f1b91e54f9b42a0d6bec4d34c3ca4":[2,0,285,1,1],
 "structTwoStreamRadiation_1_1OrbitalCache.html#ab3bc3c80a27bc7da1d1c351acb717d07":[2,0,285,1,2],
 "structTwoStreamRadiation_1_1OrbitalCache.html#ac8baf8a918099efa13a1e466f0387849":[2,0,285,1,0],
 "structTwoStreamRoof.html":[2,0,286],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "structerf__actuator_1_1ActuatorDeviceBuffers.html#a7f7aaf9014fdfb157d38c3b795925470":[2,0,0,2,1],
 "structerf__actuator_1_1ActuatorDeviceBuffers.html#a8be8006e525775bbe9c9ad755c863394":[2,0,0,2,4],
 "structerf__actuator_1_1ActuatorDeviceBuffers.html#ab3980e8aae7a0e45cd52ad0ffad5447f":[2,0,0,2,5],
-"structerf__actuator_1_1ActuatorDeviceBuffers.html#ad5ecaad063fa408fa9785cf097802c15":[2,0,0,2,3],
-"structerf__actuator_1_1ActuatorDeviceBuffers.html#af5d993c788f6fe802da2eb95338251cf":[2,0,0,2,9]
+"structerf__actuator_1_1ActuatorDeviceBuffers.html#ad5ecaad063fa408fa9785cf097802c15":[2,0,0,2,3]
 };

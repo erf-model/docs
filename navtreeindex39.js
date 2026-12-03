@@ -1,5 +1,6 @@
 var NAVTREEINDEX39 =
 {
+"classStructureModel.html#af1b2b7d8ed310804f24a1fc10c74d5c6":[2,0,250,10],
 "classSurfaceEngineRegistry.html":[2,0,265],
 "classSurfaceEngineRegistry.html#a2674ac464b3b14e6b73a0ca5a5f31d31":[2,0,265,2],
 "classSurfaceEngineRegistry.html#a5e1934b3be68a397a38299749a4bcde5":[2,0,265,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX39 =
 "classSurfaceLayer.html#afacb49749e5898238b7d71b7638ce209":[2,0,268,18],
 "classSurfaceLayer.html#afc2584c96f2d8231ade66f2cc364ec05":[2,0,268,149],
 "classSurfaceLayer.html#afe7f143e6fa426e965a7e655a4139b6a":[2,0,268,154],
-"classSurfaceModel.html":[2,0,269],
-"classSurfaceModel.html#a003e5869dc6759c01564df4bc9cf4eac":[2,0,269,25]
+"classSurfaceModel.html":[2,0,269]
 };

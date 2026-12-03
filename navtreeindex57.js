@@ -1,5 +1,6 @@
 var NAVTREEINDEX57 =
 {
+"structIBSEBParams.html#ad51cb821ea2c0e4bc33285ca4ba216b5":[2,0,108,62],
 "structIBSEBParams.html#ad92b6e475019edea6595b226df9a6fd5":[2,0,108,61],
 "structIBSEBParams.html#adb75c680a0ce666a7ef10b1f3e0e302e":[2,0,108,44],
 "structIBSEBParams.html#adcddd325af3afe8c125b9960403ffa30":[2,0,108,40],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "structMYNNLevel25.html#abccb8d9a56c593f5f75ce7f6a170a3be":[2,0,140,9],
 "structMYNNLevel25.html#ac7e13ad757f1bdcc4d92f3065cf34931":[2,0,140,15],
 "structMYNNLevel25.html#ace68a5b1b7849dea2539f926c2eef9dd":[2,0,140,19],
-"structMYNNLevel25.html#aced785de363616db2d7f46f1d0965c37":[2,0,140,18],
-"structMYNNLevel25.html#af059aaff0f5dd837293d497198c5ca02":[2,0,140,1]
+"structMYNNLevel25.html#aced785de363616db2d7f46f1d0965c37":[2,0,140,18]
 };

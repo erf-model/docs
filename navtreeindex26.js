@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"classERF.html#a0283270546a99c123a9a9a12d62c0865":[2,0,67,23],
 "classERF.html#a02ac7c5474e3ff00efc5513eebcde726":[2,0,67,78],
 "classERF.html#a02ca43d12f19ec1c04637c892fc0daf1":[2,0,67,326],
 "classERF.html#a02ffce02260e25ef7aca43ffc70deeb0":[2,0,67,834],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "classERF.html#a4ac1ff125bf321228c5da32322917686":[2,0,67,852],
 "classERF.html#a4b7277d54649219f31fe286eee9d415a":[2,0,67,663],
 "classERF.html#a4bfd0f93a8df78721a7ba9b5edb72416":[2,0,67,367],
-"classERF.html#a4c1ecbcc5ec9ba6b5ff676cf0d7e180c":[2,0,67,617],
-"classERF.html#a4c1fae5e620fcd64cc9ede73715e3b7c":[2,0,67,425]
+"classERF.html#a4c1ecbcc5ec9ba6b5ff676cf0d7e180c":[2,0,67,617]
 };
