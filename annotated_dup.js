@@ -328,6 +328,7 @@ var annotated_dup =
     [ "ForceRestoreLand", "classForceRestoreLand.html", "classForceRestoreLand" ],
     [ "ForceRestorePrecipInput", "structForceRestorePrecipInput.html", "structForceRestorePrecipInput" ],
     [ "ForceRestorePrecipRate", "classForceRestorePrecipRate.html", "classForceRestorePrecipRate" ],
+    [ "ForceRestoreRRTMGP", "classForceRestoreRRTMGP.html", "classForceRestoreRRTMGP" ],
     [ "ForceRestoreSnow", "classForceRestoreSnow.html", "classForceRestoreSnow" ],
     [ "ForceRestoreSnowFluxes", "structForceRestoreSnowFluxes.html", "structForceRestoreSnowFluxes" ],
     [ "ForceRestoreSnowParams", "structForceRestoreSnowParams.html", "structForceRestoreSnowParams" ],

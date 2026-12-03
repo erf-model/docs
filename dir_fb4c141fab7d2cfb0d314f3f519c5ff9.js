@@ -19,6 +19,10 @@ var dir_fb4c141fab7d2cfb0d314f3f519c5ff9 =
       [ "ForceRestorePrecipInput", "structForceRestorePrecipInput.html", "structForceRestorePrecipInput" ],
       [ "ForceRestorePrecipRate", "classForceRestorePrecipRate.html", "classForceRestorePrecipRate" ]
     ] ],
+    [ "ERF_ForceRestoreRRTMGP.cpp", "ERF__ForceRestoreRRTMGP_8cpp.html", null ],
+    [ "ERF_ForceRestoreRRTMGP.H", "ERF__ForceRestoreRRTMGP_8H.html", [
+      [ "ForceRestoreRRTMGP", "classForceRestoreRRTMGP.html", "classForceRestoreRRTMGP" ]
+    ] ],
     [ "ERF_ForceRestoreSnow.H", "ERF__ForceRestoreSnow_8H.html", "ERF__ForceRestoreSnow_8H" ],
     [ "ERF_ForceRestoreSnowState.cpp", "ERF__ForceRestoreSnowState_8cpp.html", null ],
     [ "ERF_ForceRestoreSnowState.H", "ERF__ForceRestoreSnowState_8H.html", [

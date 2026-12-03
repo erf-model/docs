@@ -80,6 +80,8 @@ var namespaceplotfile2d =
       [ "SebSoilResistance", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ada80de12da1d61f75ebb1aa5178db1a8", null ],
       [ "SebGroundRh", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a38488c53bc49c8277b4755f388abeee3", null ],
       [ "SebCanopyHs", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2af979612187495ce0b68209f4514a6b93", null ],
+      [ "SebSwDown", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a433021455f1f38d5fc24f7aba102a6f5", null ],
+      [ "SebLwDown", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2aa6a68db598bda6c229c02bfcc9cda2b0", null ],
       [ "SensFlux", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ac4310fc628fc5f0408a2ef1cefa1d8f9", null ],
       [ "LatenFlux", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ab3956a7240dabc798cd72ed10e0ef218", null ],
       [ "SurfPres", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a5f7e7cf65fbb3ce112b40e636e18f505", null ],

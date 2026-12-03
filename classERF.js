@@ -742,6 +742,7 @@ var classERF =
     [ "restart_chkfile", "classERF.html#a8e758060d3dede9694fbfcabddc17169", null ],
     [ "rhoqt_src", "classERF.html#ab1f03bc497873b80e044aeb56e91333e", null ],
     [ "rhotheta_src", "classERF.html#a8531e494a4760386cd1904a16503157a", null ],
+    [ "rrtmgp_land", "classERF.html#a1c2f3523d9f99aa994d57ab6543fed00", null ],
     [ "rU_new", "classERF.html#a01f3db32272f53dc68025f0a98195e57", null ],
     [ "rU_old", "classERF.html#a6eecc44323f77917c95869928284f61d", null ],
     [ "rV_new", "classERF.html#a54e37988486ef96e55e84bd8e91bb688", null ],
