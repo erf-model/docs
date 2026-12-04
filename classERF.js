@@ -363,6 +363,7 @@ var classERF =
     [ "solve_with_if_mlmg", "classERF.html#a020a82fbc066faa19ff88dbe436f1fe7", null ],
     [ "solve_with_terrain_mlmg", "classERF.html#ad5433a58f2b8f0649f79588207205ee8", null ],
     [ "sounding_at_level", "classERF.html#aac417461ecc1c8f1eaca5d3bc6e43fa7", null ],
+    [ "SpreadSkillConsistencyCheck_Idealized", "classERF.html#a57168483ba835229fd53f14db81f35d5", null ],
     [ "station_ground", "classERF.html#a87559824e13bb18588b5cf804844b458", null ],
     [ "sum_acoustic_energy", "classERF.html#abb7002e9568cf499bb08de2e109f9b85", null ],
     [ "sum_derived_quantities", "classERF.html#a378a97217db96ad544b8b8026ce01cae", null ],

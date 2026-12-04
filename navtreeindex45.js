@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"dir_69c083efebc9f3baa63d38f1fbef5a62.html":[3,0,1,18,1],
 "dir_6ac3198e61556f99812dcb8dcfabb874.html":[3,0,1,24],
 "dir_6bcd38e0f38c45483124bff73646bdb6.html":[3,0,1,19],
 "dir_7183b7ad72ce977fb08d4de094d36c18.html":[3,0,1,18,0],
@@ -47,8 +48,8 @@ var NAVTREEINDEX45 =
 "functions_enum.html":[2,3,4],
 "functions_eval.html":[2,3,5],
 "functions_f.html":[2,3,0,5],
-"functions_func.html":[2,3,1],
 "functions_func.html":[2,3,1,0],
+"functions_func.html":[2,3,1],
 "functions_func_b.html":[2,3,1,1],
 "functions_func_c.html":[2,3,1,2],
 "functions_func_d.html":[2,3,1,3],
@@ -176,8 +177,8 @@ var NAVTREEINDEX45 =
 "globals_type.html":[3,1,3],
 "globals_u.html":[3,1,0,20],
 "globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2],
 "globals_vars.html":[3,1,2,0],
+"globals_vars.html":[3,1,2],
 "globals_vars_b.html":[3,1,2,1],
 "globals_vars_c.html":[3,1,2,2],
 "globals_vars_d.html":[3,1,2,3],
@@ -221,10 +222,10 @@ var NAVTREEINDEX45 =
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,0],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,1],
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,23,1],
-"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
-"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
+"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
 "interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,1,46,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "namespaceBaseState.html":[1,0,3],
 "namespaceERF.html":[1,0,8],
 "namespaceERFBCType.html":[1,0,66],
-"namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01c":[1,0,66,0],
-"namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca0b217c3380adcde8f3cd9b58d949db60":[1,0,66,0,10]
+"namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01c":[1,0,66,0]
 };

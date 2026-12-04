@@ -1,5 +1,6 @@
 var NAVTREEINDEX56 =
 {
+"structDiffusiveRateSettings.html#ad30c89773b6b92de43c9ef8bd4ea8dce":[2,0,55,2],
 "structDiffusiveRateSettings.html#ae0e9f220cd0335038a1bf61491eac55b":[2,0,55,5],
 "structDiffusiveRateSettings.html#af607c3947fbf2a7d21cf1d27bebd4248":[2,0,55,1],
 "structDiffusiveRateSettings.html#af98035e599b7fa9bf320ad761f286e0e":[2,0,55,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX56 =
 "structIBSEBParams.html#a3a4654b54c55012a061c4575fde04ecb":[2,0,109,31],
 "structIBSEBParams.html#a3c5ba2d79d55680bc832eddf79111582":[2,0,109,23],
 "structIBSEBParams.html#a3d1f5f46cefdbf0bcbc12726dce48ac2":[2,0,109,55],
-"structIBSEBParams.html#a43eb110334673d307ceeeae99eedb2ef":[2,0,109,28],
-"structIBSEBParams.html#a49db1dc346224e652de4f0791e03282d":[2,0,109,29]
+"structIBSEBParams.html#a43eb110334673d307ceeeae99eedb2ef":[2,0,109,28]
 };

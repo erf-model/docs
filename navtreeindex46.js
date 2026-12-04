@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca0b217c3380adcde8f3cd9b58d949db60":[1,0,66,0,10],
 "namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca138e8c6c2427dcd78959f3e0e84b3462":[1,0,66,0,9],
 "namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca2b4e1a73027449d9af83a25ed67ae914":[1,0,66,0,12],
 "namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca41cecdb4487b15207675ae9ee564e705":[1,0,66,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "namespaceerf__auxiliary.html#a72565fcb8b90b8bb5b86e18a214a1154":[1,0,10,47],
 "namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85":[1,0,10,29],
 "namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85a3726b0350cccc330f38079b09dfb4f67":[1,0,10,29,0],
-"namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85a7ba201eb5e95abb7b2934e1538de5c88":[1,0,10,29,3],
-"namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85a8f5c726a79d28111b32b6a4e3bc56dc5":[1,0,10,29,1]
+"namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85a7ba201eb5e95abb7b2934e1538de5c88":[1,0,10,29,3]
 };

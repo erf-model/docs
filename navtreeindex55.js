@@ -1,5 +1,6 @@
 var NAVTREEINDEX55 =
 {
+"namespacerrtmgp_1_1amrex__port.html#aeac517abc14616500bc2d184400f75ad":[1,0,111,1,22],
 "namespacerrtmgp_1_1amrex__port.html#aeb410026b18ecc5e1c760cff22f6d67f":[1,0,111,1,61],
 "namespacerrtmgp_1_1amrex__port.html#af261ea46f55393c8280c7bcbbdc2bda1":[1,0,111,1,49],
 "namespacerrtmgp_1_1amrex__port.html#afa3c3a13d5270b139f6b02446ebadc2c":[1,0,111,1,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX55 =
 "structDiffusiveRateSettings.html#a7e4561bac3928c48d9656f0ac44c9b42":[2,0,55,0],
 "structDiffusiveRateSettings.html#aabe25f485742495dc89a31ca36d4fe8e":[2,0,55,13],
 "structDiffusiveRateSettings.html#abaa0f5dec23e1c544f10d80d301c6b72":[2,0,55,6],
-"structDiffusiveRateSettings.html#abd430a113b133e497e598e4036940e91":[2,0,55,4],
-"structDiffusiveRateSettings.html#ad30c89773b6b92de43c9ef8bd4ea8dce":[2,0,55,2]
+"structDiffusiveRateSettings.html#abd430a113b133e497e598e4036940e91":[2,0,55,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structSAMPrecipSources.html#aeacc066d8f3f5762bc988f4a51ebdc2a":[2,0,190,4],
 "structSAMPrecipSources.html#aff484863f57dc3f6a35121dfed057d30":[2,0,190,7],
 "structSAMPrimitiveCell.html":[2,0,191],
 "structSAMPrimitiveCell.html#a1b2a4c2d91bec80f90a70d233a3d16f3":[2,0,191,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structShocColumnData.html#af2cd402ff504a41e34e64e73f9ef20bf":[2,0,223,43],
 "structShocColumnData.html#af5942a93af7ad0d85b58e7e6ee1030ae":[2,0,223,24],
 "structShocColumnData.html#af6f35bad54d0edffa8ba708311309a54":[2,0,223,0],
-"structShocColumnData.html#afb243cc90f9697c71046d7a9d0a224b9":[2,0,223,27],
-"structShocColumnData.html#afc3236facdb9e7a3f9d6a7226d0cd0ea":[2,0,223,42]
+"structShocColumnData.html#afb243cc90f9697c71046d7a9d0a224b9":[2,0,223,27]
 };
