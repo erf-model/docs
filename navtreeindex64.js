@@ -1,5 +1,9 @@
 var NAVTREEINDEX64 =
 {
+"structTwoStreamParams.html#a67341d5e227f0f82a9bfb460d78d5ab8":[2,0,285,29],
+"structTwoStreamParams.html#a6c286539a0930459fdc6ebae21655f8b":[2,0,285,44],
+"structTwoStreamParams.html#a6cfe92b03289f3d337ba2d380144bc34":[2,0,285,27],
+"structTwoStreamParams.html#a6f3498a0998b361cfa0c0a63ad6b41ce":[2,0,285,26],
 "structTwoStreamParams.html#a72476bc2881cab6658d976712aa75788":[2,0,285,18],
 "structTwoStreamParams.html#a783ebd0f3ec4d4a9800c9f92fa9b88eb":[2,0,285,37],
 "structTwoStreamParams.html#a7a41372a0be132ec11a109582f382602":[2,0,285,35],
@@ -245,9 +249,5 @@ var NAVTREEINDEX64 =
 "structadiabatic__mod__charnock.html#ad33aa4fea2aa05dbb4057dcef251e0da":[2,0,36,3],
 "structadiabatic__mod__charnock.html#adb448818932dcacccd5b7b81394a6d55":[2,0,36,1],
 "structadiabatic__wave__coupled.html":[2,0,37],
-"structadiabatic__wave__coupled.html#a0f170e13ddeda4fa026e319a31395a8b":[2,0,37,2],
-"structadiabatic__wave__coupled.html#a3f907fc7025d3d3f7e44c222e12b4df1":[2,0,37,3],
-"structadiabatic__wave__coupled.html#a51bc09852a8614117aad6a5a36a32fa6":[2,0,37,0],
-"structadiabatic__wave__coupled.html#a65e83816b9e25954eeca654167627fd8":[2,0,37,6],
-"structadiabatic__wave__coupled.html#a812ea5ea7d6223e5512c372b3260d1bc":[2,0,37,4]
+"structadiabatic__wave__coupled.html#a0f170e13ddeda4fa026e319a31395a8b":[2,0,37,2]
 };

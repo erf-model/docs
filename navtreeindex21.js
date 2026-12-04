@@ -1,5 +1,7 @@
 var NAVTREEINDEX21 =
 {
+"ERF__TerrainDiffusionLimits_8H.html#a133e621a9d8d3a0abc8710654b3e1b53":[3,0,1,6,33,2],
+"ERF__TerrainDiffusionLimits_8H.html#a1b0ead57a9488dff9b819892c0b3e470":[3,0,1,6,33,11],
 "ERF__TerrainDiffusionLimits_8H.html#a38915aa4acdf9225b339aa934e289157":[3,0,1,6,33,8],
 "ERF__TerrainDiffusionLimits_8H.html#a3ad8dbce4bea41c4c2e8c6ca6ce8c930":[3,0,1,6,33,4],
 "ERF__TerrainDiffusionLimits_8H.html#a663b96891e0de30bb55a0374189e0497":[3,0,1,6,33,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX21 =
 "ERF__UpdateGeostrophicProfile__GATE_8H.html#aac2e5b107bfa4ac340f62bd3584c3c3b":[3,0,1,23,59,0],
 "ERF__UpdateGeostrophicProfile__GATE_8H.html#aada30199a52709bfe69b46aa5a2b9731":[3,0,1,23,59,1],
 "ERF__UpdateGeostrophicProfile__GATE_8H_source.html":[3,0,1,23,59],
-"ERF__UpdateGeostrophicProfile__RICO_8H.html":[3,0,1,23,60],
-"ERF__UpdateGeostrophicProfile__RICO_8H.html#aac2e5b107bfa4ac340f62bd3584c3c3b":[3,0,1,23,60,0],
-"ERF__UpdateGeostrophicProfile__RICO_8H_source.html":[3,0,1,23,60]
+"ERF__UpdateGeostrophicProfile__RICO_8H.html":[3,0,1,23,60]
 };

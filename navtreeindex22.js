@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"ERF__UpdateGeostrophicProfile__RICO_8H.html#aac2e5b107bfa4ac340f62bd3584c3c3b":[3,0,1,23,60,0],
+"ERF__UpdateGeostrophicProfile__RICO_8H_source.html":[3,0,1,23,60],
 "ERF__UpdateGeostrophicProfile__SineMassFlux_8H.html":[3,0,1,23,61],
 "ERF__UpdateGeostrophicProfile__SineMassFlux_8H.html#aac2e5b107bfa4ac340f62bd3584c3c3b":[3,0,1,23,61,0],
 "ERF__UpdateGeostrophicProfile__SineMassFlux_8H_source.html":[3,0,1,23,61],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "ERF__WDM6_8H.html#af03567346c720321bbf522322a2dc1d5":[3,0,1,17,8,8,1],
 "ERF__WDM6_8H_source.html":[3,0,1,17,8,8],
 "ERF__WDM6__Fortran__Interface_8H.html":[3,0,1,17,8,9],
-"ERF__WDM6__Fortran__Interface_8H.html#a6fd47fb081ea55cfa9a81866c9edb79d":[3,0,1,17,8,9,1],
-"ERF__WDM6__Fortran__Interface_8H.html#af034d67fcc0e6ae8a72bd081290ff570":[3,0,1,17,8,9,0],
-"ERF__WDM6__Fortran__Interface_8H_source.html":[3,0,1,17,8,9]
+"ERF__WDM6__Fortran__Interface_8H.html#a6fd47fb081ea55cfa9a81866c9edb79d":[3,0,1,17,8,9,1]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"namespaceerf__detail__PoissonWallDist.html":[1,0,29],
+"namespaceerf__detail__PoissonWallDist.html#a847c863fe70740478b1919a5329ed34f":[1,0,29,0],
+"namespaceerf__detail__SEBTurbulentFlux.html":[1,0,30],
+"namespaceerf__detail__SEBTurbulentFlux.html#a80cf79147648673db55a5c83f4cc9293":[1,0,30,0],
 "namespaceerf__detail__ShocDriver.html":[1,0,31],
 "namespaceerf__detail__ShocDriver.html#a001832192065f824a25551645c70d44b":[1,0,31,5],
 "namespaceerf__detail__ShocDriver.html#a319599affa53c8e3ee6e132805c131d2":[1,0,31,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__sbm.html#a0a07a42f7aaff4c1f51dedbef513832e":[1,0,56,114],
 "namespaceerf__sbm.html#a0f73bf0ea502375b3dbba9c4e220134e":[1,0,56,140],
 "namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0c":[1,0,56,52],
-"namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0ca337b351a16eec0266760deed722bab69":[1,0,56,52,0],
-"namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0ca3a13ac2c152c8fb33c6ef585a4ceb85b":[1,0,56,52,1],
-"namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0ca3e26c9dd94428ed4f56d31010ab55df1":[1,0,56,52,5],
-"namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0ca5f0ec470eaa0c6d07d93ec56d517dc9c":[1,0,56,52,3],
-"namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0ca8b01c4ced3a5e115cd39425026d627be":[1,0,56,52,4]
+"namespaceerf__sbm.html#a10c9dba6bad5934a5a30e82837833f0ca337b351a16eec0266760deed722bab69":[1,0,56,52,0]
 };

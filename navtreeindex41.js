@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"classTwoStreamRadiation.html#af4375a33d11cf9a511e4202689da2038":[2,0,286,68],
+"classTwoStreamRadiation.html#af7d1a03e76d1f37f19be1c95dd05734c":[2,0,286,40],
 "classTwoStreamRadiation.html#af94ac18f3a2a007e4d028f4c4f142e26":[2,0,286,11],
 "classTwoStreamRadiation.html#afa5b3f451aa27070a4f2f0cf2cc9a67b":[2,0,286,2],
 "classTwoStreamRadiation.html#afa5b3f451aa27070a4f2f0cf2cc9a67ba11ce7e809d119292c391a0bc7725e57a":[2,0,286,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "classWRFSurfaceFields.html#a902410b953e225448707ffda020abd3e":[2,0,306,7],
 "classWRFSurfaceFields.html#a9bc37c23dedddba28827b3d39367fdb3":[2,0,306,13],
 "classWRFSurfaceFields.html#aa3fcf4cf12b5fd60ad1b91c0c9542ead":[2,0,306,8],
-"classWRFSurfaceFields.html#ab242699ae3c422e808bd9570c60ecf58":[2,0,306,11],
-"classWRFSurfaceFields.html#ab9e59b7efde346aa6fd3abf5ec1f0912":[2,0,306,23],
-"classWRFSurfaceFields.html#ac40aa97cfddbe36deedd2e3bf1a2cfa6":[2,0,306,21]
+"classWRFSurfaceFields.html#ab242699ae3c422e808bd9570c60ecf58":[2,0,306,11]
 };

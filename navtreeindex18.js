@@ -1,5 +1,7 @@
 var NAVTREEINDEX18 =
 {
+"ERF__SDInitialization_8H.html#ab505d10c559f668f2a12be8bb09c4a7b":[3,0,1,20,2,13],
+"ERF__SDInitialization_8H_source.html":[3,0,1,20,2],
 "ERF__SDInitialization_8cpp.html":[3,0,1,20,1],
 "ERF__SDInitialization_8cpp.html#aade8a7aa1952a9b3398255b4a38dc2df":[3,0,1,20,1,0],
 "ERF__SDInitialization_8cpp.html#af7e79a7f268cba9d64df575208ab993a":[3,0,1,20,1,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX18 =
 "ERF__ShocConstants_8H.html#a80a94b75e90f4b0c2b05f0cb4f7e2414":[3,0,1,21,0,1,1],
 "ERF__ShocConstants_8H_source.html":[3,0,1,21,0,1],
 "ERF__ShocCoupling_8cpp.html":[3,0,1,21,0,2],
-"ERF__ShocDiagnostics_8H.html":[3,0,1,21,0,4],
-"ERF__ShocDiagnostics_8H_source.html":[3,0,1,21,0,4],
-"ERF__ShocDiagnostics_8cpp.html":[3,0,1,21,0,3]
+"ERF__ShocDiagnostics_8H.html":[3,0,1,21,0,4]
 };

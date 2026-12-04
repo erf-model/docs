@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"ERF__ShocDiagnostics_8H_source.html":[3,0,1,21,0,4],
+"ERF__ShocDiagnostics_8cpp.html":[3,0,1,21,0,3],
 "ERF__ShocDriver_8H.html":[3,0,1,21,0,6],
 "ERF__ShocDriver_8H.html#a24fa375e9116800a5a2c5e4b27cea631":[3,0,1,21,0,6,1],
 "ERF__ShocDriver_8H.html#a571ae33a4143dfaf36d4aba0b2e05a26":[3,0,1,21,0,6,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__StructureCoarseSource_8cpp.html#afd46f85d274d27f9e0467bc9e8d3603d":[3,0,1,18,1,0,2],
 "ERF__StructureCoupling_8cpp.html":[3,0,1,18,1,2],
 "ERF__StructureModelRegistry_8H.html":[3,0,1,18,1,5],
-"ERF__StructureModelRegistry_8H.html#a0c7b18af99a85ff47b328acf8f691243":[3,0,1,18,1,5,1],
-"ERF__StructureModelRegistry_8H.html#a1ad48912a161b47612517e757d51e89d":[3,0,1,18,1,5,6],
-"ERF__StructureModelRegistry_8H.html#a2a21bd7ee7be639a7d558493e0e0c6d3":[3,0,1,18,1,5,3]
+"ERF__StructureModelRegistry_8H.html#a0c7b18af99a85ff47b328acf8f691243":[3,0,1,18,1,5,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"dir_5fd49a4902d2be6de89aa853af0db784.html":[3,0,1,17,1],
+"dir_62358ddc7484f5a2f546a9892c126ed2.html":[3,0,1,16],
 "dir_69c083efebc9f3baa63d38f1fbef5a62.html":[3,0,1,18,1],
 "dir_6ac3198e61556f99812dcb8dcfabb874.html":[3,0,1,24],
 "dir_6bcd38e0f38c45483124bff73646bdb6.html":[3,0,1,19],
@@ -126,8 +128,8 @@ var NAVTREEINDEX45 =
 "functions_y.html":[2,3,0,24],
 "functions_z.html":[2,3,0,25],
 "functions_~.html":[2,3,0,26],
-"globals.html":[3,1,0,0],
 "globals.html":[3,1,0],
+"globals.html":[3,1,0,0],
 "globals_b.html":[3,1,0,1],
 "globals_c.html":[3,1,0,2],
 "globals_d.html":[3,1,0,3],
@@ -217,15 +219,15 @@ var NAVTREEINDEX45 =
 "index.html#dev_model":[0,3],
 "index.html#getting_started":[0,2],
 "interfacemodule__libmassv_1_1vrec.html":[2,0,23,0],
-"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,23,0,2],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,23,0,3],
+"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,23,0,2],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,0],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,1],
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,23,1],
-"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
-"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
+"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
 "interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,1,46,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "namespaceBCVars.html":[1,0,4],
 "namespaceBaseBCVars.html":[1,0,2],
 "namespaceBaseState.html":[1,0,3],
-"namespaceERF.html":[1,0,8],
-"namespaceERFBCType.html":[1,0,66],
-"namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01c":[1,0,66,0]
+"namespaceERF.html":[1,0,8]
 };

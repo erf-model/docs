@@ -400,9 +400,11 @@ var namespaces_dup =
       [ "init_isentropic_hse_no_terrain_column", "namespaceHSEutils.html#a730b5d81b91b0d2d87a4b2fb64812bbb", null ],
       [ "init_isentropic_hse_stretched_dz", "namespaceHSEutils.html#a8130e78848531ae6668c651be0be010f", null ],
       [ "init_isentropic_hse_terrain", "namespaceHSEutils.html#ab38b424f8934564898ddc0e0ee852b07", null ],
-      [ "Newton_Raphson_hse", "namespaceHSEutils.html#af006ebbfafe3deddc3bf90a75f129b00", null ],
+      [ "newton_p_tolerance", "namespaceHSEutils.html#a0a02a1aaddbca76c4357819a08b2248c", null ],
+      [ "Newton_Raphson_hse", "namespaceHSEutils.html#a93eeda69900b26bd79434e93de590781", null ],
       [ "vapor_mixing_ratio", "namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1", null ],
-      [ "MAX_ITER", "namespaceHSEutils.html#a10de540cb8ad96aea8cd080f4d1e72fa", null ],
+      [ "newton_max_iter", "namespaceHSEutils.html#ac320db0e122bec3604dd6fd610d02f53", null ],
+      [ "newton_p_abs_tol", "namespaceHSEutils.html#a1c0f2981d88f3539ca31e12b0129089c", null ],
       [ "TOL", "namespaceHSEutils.html#aace33d14958f235a111e6cead400a61e", null ]
     ] ],
     [ "ib_stability", "namespaceib__stability.html", [
