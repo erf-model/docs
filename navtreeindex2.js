@@ -157,6 +157,11 @@ var NAVTREEINDEX2 =
 "ERF__ConvertForProjection_8cpp.html#ac2bb283091a175f7483442845755cfa7":[3,0,1,31,5,2],
 "ERF__ConvertForProjection_8cpp.html#acc66b29963c596c36b63827baf095c9d":[3,0,1,31,5,4],
 "ERF__ConvertForProjection_8cpp.html#ae7b6af432609f901295686681f7b934b":[3,0,1,31,5,0],
+"ERF__CustomBinaryFiles_8H.html":[3,0,1,31,6],
+"ERF__CustomBinaryFiles_8H.html#a9fc4ef7ed9dd910de9d643b2cb860184":[3,0,1,31,6,0],
+"ERF__CustomBinaryFiles_8H.html#aeff68874f0c56051405d4e1004a2ec18":[3,0,1,31,6,1],
+"ERF__CustomBinaryFiles_8H.html#af56e314c8173bf5f640e7ea85c25d045":[3,0,1,31,6,2],
+"ERF__CustomBinaryFiles_8H_source.html":[3,0,1,31,6],
 "ERF__DampingStruct_8H.html":[3,0,1,4,3],
 "ERF__DampingStruct_8H.html#ada1fed43d749500e09ded1d6800449a1":[3,0,1,4,3,1],
 "ERF__DampingStruct_8H.html#ada1fed43d749500e09ded1d6800449a1a09f7d3b242b6ede7372125e32efaaef1":[3,0,1,4,3,1,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX2 =
 "ERF__Derive_8H.html#ae7aff8d5c152597cc23d8946c1f47766":[3,0,1,38,7],
 "ERF__Derive_8H.html#af7605ac50148a29eecebcc9233d5c0cf":[3,0,1,38,13],
 "ERF__Derive_8H_source.html":[3,0,1,38],
-"ERF__Derive_8cpp.html":[3,0,1,37],
-"ERF__Derive_8cpp.html#a047b18c7cb8f69e3ffbaa31c1e211382":[3,0,1,37,5],
-"ERF__Derive_8cpp.html#a08daea4ea9f5a994fabf82dfb74f7b23":[3,0,1,37,1],
-"ERF__Derive_8cpp.html#a298d5945b4ca75e88c33facc599c2214":[3,0,1,37,4],
-"ERF__Derive_8cpp.html#a322f5ba239a6a4e98dcb93513ce1582d":[3,0,1,37,3],
-"ERF__Derive_8cpp.html#a3786c6a8399bc2508bc129337c446af1":[3,0,1,37,12]
+"ERF__Derive_8cpp.html":[3,0,1,37]
 };

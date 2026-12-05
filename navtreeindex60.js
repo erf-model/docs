@@ -1,5 +1,14 @@
 var NAVTREEINDEX60 =
 {
+"structSAMCoefficientRow.html#a009965343155295da5d9a8ddac755a2b":[2,0,182,5],
+"structSAMCoefficientRow.html#a0be100c0d3f5c0079e9664ac7d9e1e1c":[2,0,182,11],
+"structSAMCoefficientRow.html#a105aa71aa5a07c2368f7f17ea1d1f047":[2,0,182,4],
+"structSAMCoefficientRow.html#a1a40037b9d7d76b7acb01e577523a752":[2,0,182,0],
+"structSAMCoefficientRow.html#a36cb0fd9f0eef621042dbfd97cedf173":[2,0,182,1],
+"structSAMCoefficientRow.html#a4946200de956e60c2abb75d9c30618e3":[2,0,182,3],
+"structSAMCoefficientRow.html#a58405de0ab15745fb30a5b18f0ba3092":[2,0,182,6],
+"structSAMCoefficientRow.html#a7c6d5745af9c246c5ad08c8656f2507d":[2,0,182,8],
+"structSAMCoefficientRow.html#a8f695221a20aa34ca074460234ab7ff1":[2,0,182,7],
 "structSAMCoefficientRow.html#a9dbbc4288ed884182a1df7989e622437":[2,0,182,2],
 "structSAMCoefficientRow.html#add81a882ca19836cecc5bee4b3309ca4":[2,0,182,9],
 "structSAMCoefficientRow.html#aea617a09401352c4a109f313485bea36":[2,0,182,10],
@@ -240,14 +249,5 @@ var NAVTREEINDEX60 =
 "structScalarDiffusionSurfaceFaces.html#a14de0417e648af8e590eee21d6802d6c":[2,0,202,5],
 "structScalarDiffusionSurfaceFaces.html#a2fd712eba472a1b09a51e93aba7af393":[2,0,202,1],
 "structScalarDiffusionSurfaceFaces.html#a8362a44561b8944fff113d6b13a6c09d":[2,0,202,3],
-"structScalarDiffusionSurfaceFaces.html#a8c03712387f0ec8243bf85bda62de9cc":[2,0,202,0],
-"structScalarDiffusionSurfaceFaces.html#a91519057d0d317786344ed56ae1e910c":[2,0,202,2],
-"structScalarDiffusionSurfaceFaces.html#ad7c4a059aa45349094e1db82d0f77fc5":[2,0,202,4],
-"structSedimentationFlux.html":[2,0,222],
-"structSedimentationFlux.html#a102f2749b984888d6a4a0c701a04fbf4":[2,0,222,5],
-"structSedimentationFlux.html#a2661f365c1ddd1af417b3b5615a12683":[2,0,222,1],
-"structSedimentationFlux.html#a4fb8506ddd4c50202da07b4354ba3524":[2,0,222,4],
-"structSedimentationFlux.html#a54c428e1ba31f369d25acca70942bacc":[2,0,222,3],
-"structSedimentationFlux.html#a6e5d8c8842a24cb49280015fb50c2979":[2,0,222,0],
-"structSedimentationFlux.html#aaad36702599b454971f956d271c7d5d3":[2,0,222,2]
+"structScalarDiffusionSurfaceFaces.html#a8c03712387f0ec8243bf85bda62de9cc":[2,0,202,0]
 };

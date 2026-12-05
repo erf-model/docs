@@ -6,6 +6,7 @@ var dir_5c09e96eccedf512ae411d636afd2712 =
     [ "ERF_ColumnBands.H", "ERF__ColumnBands_8H.html", "ERF__ColumnBands_8H" ],
     [ "ERF_Container.H", "ERF__Container_8H.html", "ERF__Container_8H" ],
     [ "ERF_ConvertForProjection.cpp", "ERF__ConvertForProjection_8cpp.html", "ERF__ConvertForProjection_8cpp" ],
+    [ "ERF_CustomBinaryFiles.H", "ERF__CustomBinaryFiles_8H.html", "ERF__CustomBinaryFiles_8H" ],
     [ "ERF_DirectionSelector.H", "ERF__DirectionSelector_8H.html", "ERF__DirectionSelector_8H" ],
     [ "ERF_EarthRelativeWind.H", "ERF__EarthRelativeWind_8H.html", "ERF__EarthRelativeWind_8H" ],
     [ "ERF_EnforceConstraintOnBdy.cpp", "ERF__EnforceConstraintOnBdy_8cpp.html", "ERF__EnforceConstraintOnBdy_8cpp" ],

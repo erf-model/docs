@@ -26,6 +26,11 @@ var namespaces_dup =
       [ "limited_length", "namespacecanopy__turbulence.html#ae9ea584204bb901f9c64042b2f596d5e", null ],
       [ "tke_source", "namespacecanopy__turbulence.html#aa45912125dc0a03d496cee941cf97ed5", null ]
     ] ],
+    [ "custom_binary_files", "namespacecustom__binary__files.html", [
+      [ "days_from_civil", "namespacecustom__binary__files.html#a9fc4ef7ed9dd910de9d643b2cb860184", null ],
+      [ "list_files", "namespacecustom__binary__files.html#aeff68874f0c56051405d4e1004a2ec18", null ],
+      [ "time_from_name", "namespacecustom__binary__files.html#af56e314c8173bf5f640e7ea85c25d045", null ]
+    ] ],
     [ "derived", "namespacederived.html", [
       [ "erf_derenstrophysq", "namespacederived.html#add92f6727c3836e499820f2a0b1c4d5e", null ],
       [ "erf_derenstrophysq", "namespacederived.html#a43928c16a78ec1369696d658c99781e1", null ],
