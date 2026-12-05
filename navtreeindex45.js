@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a2621ad04e0ad7526c93a17f26f125e2a":[2,0,29,0,4,7],
 "classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a58c4ce40ff3271ef66490af132cfe6f0":[2,0,29,0,4,1],
 "classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a693377e35e74b616ccb7d4384b8ddf7b":[2,0,29,0,4,8],
 "classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a6d44ff9082724b6b5d9abafc7d4a1563":[2,0,29,0,4,3],
@@ -86,8 +87,8 @@ var NAVTREEINDEX45 =
 "dir_fc0c15590968603ac439df7b0a572228.html":[3,0,1,6],
 "dir_fe91a8fbb093201ca644a6af203c5b77.html":[3,0,1,27],
 "files.html":[3,0],
-"functions.html":[2,3,0,0],
 "functions.html":[2,3,0],
+"functions.html":[2,3,0,0],
 "functions_b.html":[2,3,0,1],
 "functions_c.html":[2,3,0,2],
 "functions_d.html":[2,3,0,3],
@@ -173,8 +174,8 @@ var NAVTREEINDEX45 =
 "functions_y.html":[2,3,0,24],
 "functions_z.html":[2,3,0,25],
 "functions_~.html":[2,3,0,26],
-"globals.html":[3,1,0],
 "globals.html":[3,1,0,0],
+"globals.html":[3,1,0],
 "globals_b.html":[3,1,0,1],
 "globals_c.html":[3,1,0,2],
 "globals_d.html":[3,1,0,3],
@@ -224,8 +225,8 @@ var NAVTREEINDEX45 =
 "globals_type.html":[3,1,3],
 "globals_u.html":[3,1,0,20],
 "globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2,0],
 "globals_vars.html":[3,1,2],
+"globals_vars.html":[3,1,2,0],
 "globals_vars_b.html":[3,1,2,1],
 "globals_vars_c.html":[3,1,2,2],
 "globals_vars_d.html":[3,1,2,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "globals_vars_u.html":[3,1,2,20],
 "globals_vars_v.html":[3,1,2,21],
 "globals_vars_w.html":[3,1,2,22],
-"globals_vars_x.html":[3,1,2,23],
-"globals_vars_y.html":[3,1,2,24]
+"globals_vars_x.html":[3,1,2,23]
 };

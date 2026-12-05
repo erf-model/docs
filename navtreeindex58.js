@@ -1,5 +1,6 @@
 var NAVTREEINDEX58 =
 {
+"structLatLonLocation.html#af7ad9de53ca85c1808f82aef197bced7":[2,0,121,4],
 "structLatLonLocation.html#afaf710f26589464a71101b48e194018b":[2,0,121,2],
 "structLineSampler.html":[2,0,123],
 "structLineSampler.html#a0163f14bf92e399ff2d8511ab01893ed":[2,0,123,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX58 =
 "structNoahMPSoilParams.html#a728bf2178767fc69f4978d0b295baef2":[2,0,146,0],
 "structNoahMPSoilParams.html#a8263283bab4a41a8bd36df1a2f0cb3eb":[2,0,146,4],
 "structNoahMPSoilParams.html#ad6a09a33813137ed3e2dce4633234f1c":[2,0,146,2],
-"structNoahMPSoilParams.html#aee90c86ba73819408b08fd6d9fa781e5":[2,0,146,5],
-"structNoahMPSoilParams.html#af0d5a3575a78bd56e84e3e781b352172":[2,0,146,3]
+"structNoahMPSoilParams.html#aee90c86ba73819408b08fd6d9fa781e5":[2,0,146,5]
 };

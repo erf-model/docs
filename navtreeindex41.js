@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classTwoStreamRadiation.html#a45fe87428d8445aa4e77e56a0f711fca":[2,0,286,58],
 "classTwoStreamRadiation.html#a47c54a712c4379654cffc14c7d7961b8":[2,0,286,26],
 "classTwoStreamRadiation.html#a4985394d9780238d4afe410e28f33292":[2,0,286,37],
 "classTwoStreamRadiation.html#a586c5369be70413de62acef98c8d1605":[2,0,286,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classWDM6.html#af5910a3b2513958e8c20285e6e06fa81":[2,0,297,159],
 "classWDM6.html#af8871bf8f74d49d76c66cbcd234bd1ea":[2,0,297,145],
 "classWDM6.html#afad80f8fed90a344f65e52010f51532a":[2,0,297,129],
-"classWDM6.html#afbcc798f1ce33c2f66e875d5543e15d1":[2,0,297,122],
-"classWDM6.html#aff3ea94f12fccda15f4be02bedbfc6d5":[2,0,297,63]
+"classWDM6.html#afbcc798f1ce33c2f66e875d5543e15d1":[2,0,297,122]
 };

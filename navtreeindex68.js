@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SBMBoundaryLedger.html#ae0b7ef1cf15cb7627b12552c7cb5d16b":[2,0,14,28,0],
 "structerf__sbm_1_1SBMBoundaryLedger.html#aee49e1903f2e8e2ec380350f49049547":[2,0,14,28,5],
 "structerf__sbm_1_1SBMLayoutSpec.html":[2,0,14,23],
 "structerf__sbm_1_1SBMLayoutSpec.html#a0295717ac34e8283a979ebab6d333094":[2,0,14,23,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structib__wall_1_1WallCond.html#a006d0c426d24d07e4a5f695793141d5a":[2,0,20,0,0],
 "structib__wall_1_1WallCond.html#a19810ee0889626f61ec924f49b67cd16":[2,0,20,0,1],
 "structib__wall_1_1WallCond.html#a1a37e7c0ab82b18aad7b4e140c981bc1":[2,0,20,0,7],
-"structib__wall_1_1WallCond.html#a1fc8bda1e3a709fb3faf4aa63abc5314":[2,0,20,0,12],
-"structib__wall_1_1WallCond.html#a59b81ff2feecfe6b438a3c24c766324b":[2,0,20,0,15]
+"structib__wall_1_1WallCond.html#a1fc8bda1e3a709fb3faf4aa63abc5314":[2,0,20,0,12]
 };

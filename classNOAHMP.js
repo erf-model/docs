@@ -83,6 +83,7 @@ var classNOAHMP =
     [ "m_refRatio", "classNOAHMP.html#a60641c76857f0d6d37e424fcfe51362b", null ],
     [ "m_updated", "classNOAHMP.html#a324693abeb0fd2acfabaac1048481c81", null ],
     [ "m_warned_radiation_inputs", "classNOAHMP.html#ac4b1959651a5d96e9bd86cf3ff62e9ec", null ],
+    [ "m_wrfinput_init", "classNOAHMP.html#a871f1976200ee871ac37d888bddf7fc8", null ],
     [ "noahmp_input_tmp", "classNOAHMP.html#a4ec2b1db184a7f933c47dcc0a4d23193", null ],
     [ "noahmp_output_tmp", "classNOAHMP.html#a48bd23f47b90bccac4e41b449fc3cbe9", null ],
     [ "noahmpio_vect", "classNOAHMP.html#a65195247ebb837a0b8749b30fd8dd3a2", null ]

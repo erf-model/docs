@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structScalarDiffusionSurfaceFaces.html#a8c03712387f0ec8243bf85bda62de9cc":[2,0,202,0],
 "structScalarDiffusionSurfaceFaces.html#a91519057d0d317786344ed56ae1e910c":[2,0,202,2],
 "structScalarDiffusionSurfaceFaces.html#ad7c4a059aa45349094e1db82d0f77fc5":[2,0,202,4],
 "structSedimentationFlux.html":[2,0,222],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structSolverChoice.html#a7727d8252f75e7b1588a8f3429cd9133":[2,0,240,217],
 "structSolverChoice.html#a77ac2f26fce7a85fe9a0241e34378cf8":[2,0,240,22],
 "structSolverChoice.html#a780ca3ce0ac9fe641e0b204cd28c95f7":[2,0,240,98],
-"structSolverChoice.html#a78134024e67244f72eeebd5ca89521c9":[2,0,240,31],
-"structSolverChoice.html#a781dfe73231106628ee1a9a7610b06ab":[2,0,240,176]
+"structSolverChoice.html#a78134024e67244f72eeebd5ca89521c9":[2,0,240,31]
 };
