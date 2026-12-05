@@ -1,5 +1,8 @@
 var NAVTREEINDEX56 =
 {
+"structCanopyTurbulence.html#a140273eb457d9fae16ea83d098aeb773":[2,0,46,2],
+"structCanopyTurbulence.html#a5b1da2c94ef287e4f3c7e555af7a79f6":[2,0,46,1],
+"structCanopyTurbulence.html#a79f524571f8dbbb0a458beac6f71d392":[2,0,46,3],
 "structCanopyTurbulence.html#a8d001fe55a7ed48b416f8e9b38037022":[2,0,46,4],
 "structCanopyTurbulence.html#ac04a52da3ce353932bbcbe777669bfa7":[2,0,46,0],
 "structDampingChoice.html":[2,0,53],
@@ -246,8 +249,5 @@ var NAVTREEINDEX56 =
 "structForceRestoreSnowFluxes.html#ad9b63dfafda082bf1df5ec2463d46fa2":[2,0,100,2],
 "structForceRestoreSnowParams.html":[2,0,101],
 "structForceRestoreSnowParams.html#a2fac1c17a92676cb2fc2323187393f0d":[2,0,101,1],
-"structForceRestoreSnowParams.html#aa4c7b045d75515d3d6d4a7c879070bf3":[2,0,101,3],
-"structForceRestoreSnowParams.html#abf15e9beb486c2dc87063c2d88954daf":[2,0,101,0],
-"structForceRestoreSnowParams.html#afa52ffb92a9eb833e6f6760a151863dd":[2,0,101,2],
-"structForceRestoreSnow_1_1StepSums.html":[2,0,99,0]
+"structForceRestoreSnowParams.html#aa4c7b045d75515d3d6d4a7c879070bf3":[2,0,101,3]
 };

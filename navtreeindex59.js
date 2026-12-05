@@ -1,5 +1,8 @@
 var NAVTREEINDEX59 =
 {
+"structObsNudgingStation.html#a9c0f60375555a0e645574642e60c31ec":[2,0,154,10],
+"structObsNudgingStation.html#aba795a1c2deff47f2ea1d61eabda6c14":[2,0,154,9],
+"structObsNudgingStation.html#ae9daf55243a3088876c465a79a56cb36":[2,0,154,3],
 "structObsNudgingStation.html#aeb5603f0ae1e473f04eab6cb7d875b0a":[2,0,154,5],
 "structObsNudgingStation.html#af400fc61f712de60452fe5b105ddd054":[2,0,154,13],
 "structOpenBCPatch.html":[2,0,155],
@@ -246,8 +249,5 @@ var NAVTREEINDEX59 =
 "structSAMFaceState.html#a5fce43d045ea97733c971188ebd1d866":[2,0,183,0],
 "structSAMFaceState.html#a8ec6b3bcb00afc9d8e864761f846f2a3":[2,0,183,3],
 "structSAMFaceState.html#ad1eecd24465385e3f0681a0ec7493b80":[2,0,183,2],
-"structSAMPhaseFractions.html":[2,0,184],
-"structSAMPhaseFractions.html#a20c9d09227a84d37d871914970c7e65c":[2,0,184,0],
-"structSAMPhaseFractions.html#a6369f0c62d9b61c96720a53547ceac72":[2,0,184,2],
-"structSAMPhaseFractions.html#a73f8e00f9b519a6e38b288bb05ddc93f":[2,0,184,1]
+"structSAMPhaseFractions.html":[2,0,184]
 };

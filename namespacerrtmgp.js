@@ -47,6 +47,7 @@ var namespacerrtmgp =
     [ "initialize", "namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493", null ],
     [ "inverse_exner", "namespacerrtmgp.html#afe7ac984082f5b29fda054aaee4f5caf", null ],
     [ "is_initialized", "namespacerrtmgp.html#affcf204ebd8f1e5ce330e3b034854f51", null ],
+    [ "kokkos_backend_supports_precision", "namespacerrtmgp.html#ae5216db8b368c2cfef80e2c30943e136", null ],
     [ "limit_to_bounds_1d", "namespacerrtmgp.html#af4b69bff8dd184127a31693738155898", null ],
     [ "limit_to_bounds_2d", "namespacerrtmgp.html#a8179e28926650ddbac40ebf2aecbe1a7", null ],
     [ "lw", "namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0", null ],

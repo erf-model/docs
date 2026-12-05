@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"classMOSTAverage.html#a49cb4a29276c80a13be2a7be2a2ca2a0":[2,0,138,48],
 "classMOSTAverage.html#a4b14ba1b568a0106ffd883d8c1c8f53c":[2,0,138,40],
 "classMOSTAverage.html#a4f8b85f2557e3363d84fe6b0a71037bc":[2,0,138,85],
 "classMOSTAverage.html#a514120312387f28a1624387b0e3af360":[2,0,138,39],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "classNOAHMP.html#a503ac8565922f61b017b5e8e31bf234d":[2,0,145,69],
 "classNOAHMP.html#a50b550a9bcf8ad13a8e55d2731c187f3":[2,0,145,63],
 "classNOAHMP.html#a5225d1e21e4974e966f4410f9560a5cf":[2,0,145,18],
-"classNOAHMP.html#a52bc16ee1108070e6097f862df4ccc05":[2,0,145,8],
-"classNOAHMP.html#a55eed6ab58df45bbbc5c47392608e8aa":[2,0,145,14]
+"classNOAHMP.html#a52bc16ee1108070e6097f862df4ccc05":[2,0,145,8]
 };

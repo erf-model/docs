@@ -143,6 +143,8 @@ Functions</h2></td></tr>
 <tr class="separator:a2ebde93089979964ed9d0843938aa56e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e22a3e861d35b5e00eaf15eb4a2c942"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">have_kokkos_backend</a> ()</td></tr>
 <tr class="separator:a6e22a3e861d35b5e00eaf15eb4a2c942"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5216db8b368c2cfef80e2c30943e136"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerrtmgp.html#ae5216db8b368c2cfef80e2c30943e136">kokkos_backend_supports_precision</a> ()</td></tr>
+<tr class="separator:ae5216db8b368c2cfef80e2c30943e136"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26c1c3f8b571d8999d977c5474ad964e"><td class="memTemplParams" colspan="2">template&lt;typename T , int N&gt; </td></tr>
 <tr class="memitem:a26c1c3f8b571d8999d977c5474ad964e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structrrtmgp_1_1amrex__port_1_1Array.html">amrex_port::Array</a>&lt; T, N &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacerrtmgp.html#a26c1c3f8b571d8999d977c5474ad964e">rows</a> (<a class="el" href="structrrtmgp_1_1amrex__port_1_1Array.html">amrex_port::Array</a>&lt; T, N &gt; const &amp;a, int <a class="el" href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a>, int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>)</td></tr>
 <tr class="separator:a26c1c3f8b571d8999d977c5474ad964e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -198,7 +200,7 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:aeeddd626d918aaabe7f6b00c609160e2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755f">Backend</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> = <a class="el" href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">have_kokkos_backend</a>() ? <a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755fa8f76b9cae77c98519b9d797b65f0d965">Backend::Kokkos</a> : <a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755fa60aa78f8a992890c0e4c4fd4015e4897">Backend::AMReX</a></td></tr>
+<tr class="memitem:aeeddd626d918aaabe7f6b00c609160e2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755f">Backend</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a></td></tr>
 <tr class="separator:aeeddd626d918aaabe7f6b00c609160e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab59973d1fb13376b727f6dd9941d46d4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacerrtmgp.html#ab59973d1fb13376b727f6dd9941d46d4">report_timing</a> = false</td></tr>
 <tr class="separator:ab59973d1fb13376b727f6dd9941d46d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -945,14 +947,14 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Release them </p>
-<div class="fragment"><div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;{</div>
-<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::AMReX) { <a class="code" href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">kokkos_backend::finalize</a>(); }</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::Kokkos) { <a class="code" href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">amrex_backend::finalize</a>(); }</div>
-<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;    <a class="code" href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">initialized</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;}</div>
-<div class="ttc" id="anamespacerrtmgp_html_a6419accb0ab265941cfd070429565d6f"><div class="ttname"><a href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">rrtmgp::finalize</a></div><div class="ttdeci">void finalize()</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:247</div></div>
+<div class="fragment"><div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;{</div>
+<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
+<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::AMReX) { <a class="code" href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">kokkos_backend::finalize</a>(); }</div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::Kokkos) { <a class="code" href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">amrex_backend::finalize</a>(); }</div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    <a class="code" href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">initialized</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;}</div>
+<div class="ttc" id="anamespacerrtmgp_html_a6419accb0ab265941cfd070429565d6f"><div class="ttname"><a href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">rrtmgp::finalize</a></div><div class="ttdeci">void finalize()</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:248</div></div>
 <div class="ttc" id="anamespacerrtmgp_html_ac823ff1c3775e0e3a1e231b5ae5a9e3d"><div class="ttname"><a href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">rrtmgp::initialized</a></div><div class="ttdeci">bool initialized</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Interface.cpp:25</div></div>
 <div class="ttc" id="anamespacerrtmgp_html_aeeddd626d918aaabe7f6b00c609160e2"><div class="ttname"><a href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">rrtmgp::backend</a></div><div class="ttdeci">Backend backend</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:22</div></div>
 </div><!-- fragment -->
@@ -1904,23 +1906,23 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;{</div>
-<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::AMReX) {</div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;        heating_stats.t_amrex += timed([&amp;] () { <a class="code" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">amrex_backend::heating_rate</a>(flux_up, flux_dn, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, heating); });</div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        heating_stats.t_kokkos += timed([&amp;] () { <a class="code" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">kokkos_backend::heating_rate</a>(flux_up, flux_dn, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, heating); });</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::Both) {</div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;            Scratch s;</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span> heating_amrex = s.like(heating);</div>
-<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;            heating_stats.t_amrex += timed([&amp;] () { <a class="code" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">amrex_backend::heating_rate</a>(flux_up, flux_dn, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, heating_amrex); });</div>
-<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;            heating_stats.max_rel_diff = std::max(heating_stats.max_rel_diff, diff(heating, heating_amrex));</div>
-<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;        }</div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;    }</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;    ++heating_stats.ncalls;</div>
-<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;}</div>
-<div class="ttc" id="anamespacerrtmgp_html_ac6070ed1627c728420d7e4809700a5d3"><div class="ttname"><a href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">rrtmgp::heating_rate</a></div><div class="ttdeci">void heating_rate(ap::Array&lt; Real const, 2 &gt; const &amp;flux_up, ap::Array&lt; Real const, 2 &gt; const &amp;flux_dn, ap::Array&lt; Real const, 2 &gt; const &amp;rho, ap::Array&lt; Real const, 2 &gt; const &amp;dz, ap::Array&lt; Real, 2 &gt; const &amp;heating)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:287</div></div>
+<div class="fragment"><div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;{</div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::AMReX) {</div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;        heating_stats.t_amrex += timed([&amp;] () { <a class="code" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">amrex_backend::heating_rate</a>(flux_up, flux_dn, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, heating); });</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;        heating_stats.t_kokkos += timed([&amp;] () { <a class="code" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">kokkos_backend::heating_rate</a>(flux_up, flux_dn, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, heating); });</div>
+<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::Both) {</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;            Scratch s;</div>
+<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span> heating_amrex = s.like(heating);</div>
+<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;            heating_stats.t_amrex += timed([&amp;] () { <a class="code" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">amrex_backend::heating_rate</a>(flux_up, flux_dn, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>, <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>, heating_amrex); });</div>
+<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;            heating_stats.max_rel_diff = std::max(heating_stats.max_rel_diff, diff(heating, heating_amrex));</div>
+<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;        }</div>
+<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;    }</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;    ++heating_stats.ncalls;</div>
+<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;}</div>
+<div class="ttc" id="anamespacerrtmgp_html_ac6070ed1627c728420d7e4809700a5d3"><div class="ttname"><a href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">rrtmgp::heating_rate</a></div><div class="ttdeci">void heating_rate(ap::Array&lt; Real const, 2 &gt; const &amp;flux_up, ap::Array&lt; Real const, 2 &gt; const &amp;flux_dn, ap::Array&lt; Real const, 2 &gt; const &amp;rho, ap::Array&lt; Real const, 2 &gt; const &amp;dz, ap::Array&lt; Real, 2 &gt; const &amp;heating)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:288</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespacerrtmgp_1_1amrex__port.html#a51cd63ef110ac7d6dc1608c0937afeb2">rrtmgp::amrex_port::compute_heating_rate()</a>, <a class="el" href="namespacerrtmgp.html#aa7956500d2e4612dfd097a3d3556c051">compute_heating_rate()</a>, and <a class="el" href="classRadiation.html#aeaf3a71c1c8c83d78353e30fdd14a0dc">Radiation::finalize_impl()</a>.</p>
 <div class="dynheader">
@@ -1977,40 +1979,40 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Load the tables of the chosen backend(s); with both, check that they are the same </p>
-<div class="fragment"><div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;{</div>
-<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    BL_PROFILE(<span class="stringliteral">&quot;rrtmgp::initialize&quot;</span>);</div>
-<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::AMReX || <a class="code" href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">have_kokkos_backend</a>(),</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;                                     <span class="stringliteral">&quot;rrtmgp: the Kokkos backend needs ERF built with USE_RRTMGP=TRUE&quot;</span>);</div>
-<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::AMReX) { <a class="code" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">kokkos_backend::initialize</a>(setup); }</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::Kokkos) { <a class="code" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">amrex_backend::initialize</a>(setup); }</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160; </div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;    <span class="comment">// With &quot;both&quot;, check that the two backends&#39; tables are the same, bit for bit</span></div>
-<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::Both) {</div>
-<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">bool</span> <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a> : {<span class="keyword">false</span>, <span class="keyword">true</span>}) {</div>
-<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span> diffs = <a class="code" href="namespacerrtmgp_1_1amrex__port.html#a2b2661b401fd2b1c7d92b1297b3c7d8e">ap::diff_tables</a>(<a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">amrex_backend::tables</a>(<a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a>), *<a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">kokkos_backend::tables</a>(<a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a>));</div>
-<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;            <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a> ? <span class="stringliteral">&quot;LW&quot;</span> : <span class="stringliteral">&quot;SW&quot;</span>;</div>
-<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;            <span class="keywordflow">if</span> (diffs.empty()) {</div>
-<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;rrtmgp: the AMReX &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; tables are the same as RRTMGP&#39;s\n&quot;</span>;</div>
-<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;            } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;rrtmgp: WARNING: the AMReX &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; tables differ from RRTMGP&#39;s in&quot;</span>;</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;                <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; d : diffs) { amrex::Print() &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; d; }</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;            }</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;        }</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    }</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160; </div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <a class="code" href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">initialized</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;{</div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    BL_PROFILE(<span class="stringliteral">&quot;rrtmgp::initialize&quot;</span>);</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::AMReX || <a class="code" href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">have_kokkos_backend</a>(),</div>
+<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;                                     <span class="stringliteral">&quot;rrtmgp: the Kokkos backend needs ERF built with USE_RRTMGP=TRUE&quot;</span>);</div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
+<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::AMReX) { <a class="code" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">kokkos_backend::initialize</a>(setup); }</div>
+<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> != Backend::Kokkos) { <a class="code" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">amrex_backend::initialize</a>(setup); }</div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160; </div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    <span class="comment">// With &quot;both&quot;, check that the two backends&#39; tables are the same, bit for bit</span></div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacerrtmgp.html#aeeddd626d918aaabe7f6b00c609160e2">backend</a> == Backend::Both) {</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">bool</span> <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a> : {<span class="keyword">false</span>, <span class="keyword">true</span>}) {</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span> diffs = <a class="code" href="namespacerrtmgp_1_1amrex__port.html#a2b2661b401fd2b1c7d92b1297b3c7d8e">ap::diff_tables</a>(<a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">amrex_backend::tables</a>(<a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a>), *<a class="code" href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">kokkos_backend::tables</a>(<a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a>));</div>
+<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;            <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">lw</a> ? <span class="stringliteral">&quot;LW&quot;</span> : <span class="stringliteral">&quot;SW&quot;</span>;</div>
+<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;            <span class="keywordflow">if</span> (diffs.empty()) {</div>
+<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;rrtmgp: the AMReX &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; tables are the same as RRTMGP&#39;s\n&quot;</span>;</div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;            } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;rrtmgp: WARNING: the AMReX &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; tables differ from RRTMGP&#39;s in&quot;</span>;</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;                <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; d : diffs) { amrex::Print() &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; d; }</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;            }</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;        }</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    }</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160; </div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    <a class="code" href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">initialized</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__AnelasticWallDiffusion_8H_html_a0ff1c019188789cc0c35749d6f523b86"><div class="ttname"><a href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT_WITH_MESSAGE(axis &gt;=0 &amp;&amp;axis&lt; AMREX_SPACEDIM, &quot;prob.axis must be 0, 1 or 2&quot;)</div></div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:153</div></div>
 <div class="ttc" id="anamespacerrtmgp_1_1amrex__backend_html_ae835296f7418cdd5228a8d2ca1eea777"><div class="ttname"><a href="namespacerrtmgp_1_1amrex__backend.html#ae835296f7418cdd5228a8d2ca1eea777">rrtmgp::amrex_backend::tables</a></div><div class="ttdeci">ap::RadTables&lt; Real &gt; const  &amp; tables(bool lw)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXBackend.cpp:65</div></div>
 <div class="ttc" id="anamespacerrtmgp_1_1amrex__port_html_a2b2661b401fd2b1c7d92b1297b3c7d8e"><div class="ttname"><a href="namespacerrtmgp_1_1amrex__port.html#a2b2661b401fd2b1c7d92b1297b3c7d8e">rrtmgp::amrex_port::diff_tables</a></div><div class="ttdeci">std::vector&lt; std::string &gt; diff_tables(RadTables&lt; RealT &gt; const &amp;a, RadTables&lt; RealT &gt; const &amp;b)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:609</div></div>
-<div class="ttc" id="anamespacerrtmgp_html_a10526beccda7de7f189e97b2e4ecf5a0"><div class="ttname"><a href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">rrtmgp::lw</a></div><div class="ttdeci">void lw(Columns const &amp;c, LWOutputs const &amp;out)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:275</div></div>
-<div class="ttc" id="anamespacerrtmgp_html_a3147c97a0da2ef7aec6c59bdb5186493"><div class="ttname"><a href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">rrtmgp::initialize</a></div><div class="ttdeci">void initialize(Setup const &amp;setup)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:216</div></div>
+<div class="ttc" id="anamespacerrtmgp_html_a10526beccda7de7f189e97b2e4ecf5a0"><div class="ttname"><a href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">rrtmgp::lw</a></div><div class="ttdeci">void lw(Columns const &amp;c, LWOutputs const &amp;out)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:276</div></div>
+<div class="ttc" id="anamespacerrtmgp_html_a3147c97a0da2ef7aec6c59bdb5186493"><div class="ttname"><a href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">rrtmgp::initialize</a></div><div class="ttdeci">void initialize(Setup const &amp;setup)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:217</div></div>
 <div class="ttc" id="anamespacerrtmgp_html_a6e22a3e861d35b5e00eaf15eb4a2c942"><div class="ttname"><a href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">rrtmgp::have_kokkos_backend</a></div><div class="ttdeci">constexpr bool have_kokkos_backend()</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.H:44</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classRadiation.html#a1b62f5c6d533259bde824b1789b9505c">Radiation::initialize_impl()</a>.</p>
@@ -2139,9 +2141,9 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Whether initialize was called since the last finalize </p>
-<div class="fragment"><div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;{</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">initialized</a>;</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;{</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacerrtmgp.html#ac823ff1c3775e0e3a1e231b5ae5a9e3d">initialized</a>;</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespacerrtmgp_1_1kokkos__backend.html#a0bd92c0306f03bfb2ed2f9386d2f70e4">rrtmgp::kokkos_backend::initialize()</a>, <a class="el" href="classRadiation.html#a1b62f5c6d533259bde824b1789b9505c">Radiation::initialize_impl()</a>, <a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main()</a>, and <a class="el" href="classRadiation.html#ab612392d4d1557339c9975ca73b34d10">Radiation::~Radiation()</a>.</p>
 <div class="dynheader">
@@ -2157,6 +2159,50 @@ Here is the caller graph for this function:</div>
 <area shape="rect" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493" title=" " alt="" coords="628,17,759,43"/>
 <area shape="rect" href="classRadiation.html#a1ddb33bff9f775945f0c0eaf066561ab" title=" " alt="" coords="171,46,348,73"/>
 <area shape="rect" href="classRadiation.html#a7fd52924256648fd36c27b77add6f034" title=" " alt="" coords="5,46,123,73"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae5216db8b368c2cfef80e2c30943e136"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5216db8b368c2cfef80e2c30943e136">&#9670;&nbsp;</a></span>kokkos_backend_supports_precision()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr bool rrtmgp::kokkos_backend_supports_precision </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the Kokkos backend gives usable answers in this precision. In single precision the RRTMGP library's minor-gas scaling overflows (tau = inf, NaN fluxes; issue #5470), and the library is not <a class="el" href="classERF.html">ERF</a>'s to change, so single-precision builds must use the AMReX backend. </p>
+<div class="fragment"><div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;{</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_FLOAT</span></div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;<span class="preprocessor">#else</span></div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classRadiation.html#a24e38c9089cbbec5e990a86b52196b41">Radiation::Radiation()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespacerrtmgp_ae5216db8b368c2cfef80e2c30943e136_icgraph.png" border="0" usemap="#anamespacerrtmgp_ae5216db8b368c2cfef80e2c30943e136_icgraph" alt=""/></div>
+<map name="anamespacerrtmgp_ae5216db8b368c2cfef80e2c30943e136_icgraph" id="anamespacerrtmgp_ae5216db8b368c2cfef80e2c30943e136_icgraph">
+<area shape="rect" title=" " alt="" coords="208,5,388,47"/>
+<area shape="rect" href="classRadiation.html#a24e38c9089cbbec5e990a86b52196b41" title=" " alt="" coords="5,13,160,39"/>
 </map>
 </div>
 
@@ -2313,15 +2359,15 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>The LW of a chunk of columns </p>
-<div class="fragment"><div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;{</div>
-<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;    <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>(lw_stats, c, out,</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;        [] ([[maybe_unused]] Columns <span class="keyword">const</span>&amp; cc, [[maybe_unused]] LWOutputs <span class="keyword">const</span>&amp; o) {</div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;            <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">kokkos_backend::lw</a>(cc, o);</div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;        },</div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;        [] (Columns <span class="keyword">const</span>&amp; cc, LWOutputs <span class="keyword">const</span>&amp; o) { <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">amrex_backend::lw</a>(cc, o); });</div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;{</div>
+<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;    <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>(lw_stats, c, out,</div>
+<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;        [] ([[maybe_unused]] Columns <span class="keyword">const</span>&amp; cc, [[maybe_unused]] LWOutputs <span class="keyword">const</span>&amp; o) {</div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;            <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">kokkos_backend::lw</a>(cc, o);</div>
+<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;        },</div>
+<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;        [] (Columns <span class="keyword">const</span>&amp; cc, LWOutputs <span class="keyword">const</span>&amp; o) { <a class="code" href="namespacerrtmgp.html#a10526beccda7de7f189e97b2e4ecf5a0">amrex_backend::lw</a>(cc, o); });</div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;}</div>
 <div class="ttc" id="anamespaceerf__preflight_html_ab940d11a42ab960fa3b20446fab2efcf"><div class="ttname"><a href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">erf_preflight::run</a></div><div class="ttdeci">int run(int argc, char *argv[])</div><div class="ttdef"><b>Definition:</b> ERF_InputPreflight.cpp:333</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">initialize()</a>, <a class="el" href="namespacerrtmgp_1_1amrex__port.html#a84512adcc6d8bb6cf7dc5bfb7c9468c0">rrtmgp::amrex_port::load_tables()</a>, and <a class="el" href="classRadiation.html#a3eab5714d47ed767884a66a8dc1058df">Radiation::run_impl()</a>.</p>
@@ -2433,11 +2479,11 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Print the timing and, with both, the differences since the last call; then reset them </p>
-<div class="fragment"><div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;{</div>
-<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    report(<span class="stringliteral">&quot;SW&quot;</span>, sw_stats);</div>
-<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    report(<span class="stringliteral">&quot;LW&quot;</span>, lw_stats);</div>
-<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;    report(<span class="stringliteral">&quot;clear-sky heating&quot;</span>, heating_stats);</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;{</div>
+<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    report(<span class="stringliteral">&quot;SW&quot;</span>, sw_stats);</div>
+<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;    report(<span class="stringliteral">&quot;LW&quot;</span>, lw_stats);</div>
+<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    report(<span class="stringliteral">&quot;clear-sky heating&quot;</span>, heating_stats);</div>
+<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classRadiation.html#a1ddb33bff9f775945f0c0eaf066561ab">Radiation::rad_run_impl()</a>.</p>
 <div class="dynheader">
@@ -2621,14 +2667,14 @@ template&lt;typename T , int N&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Rows [start, start+n) of the first dimension of a </p>
-<div class="fragment"><div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;{</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    <span class="keywordtype">long</span> stride = 1;</div>
-<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> d = 1; d &lt; N; ++d) { stride *= a.n[d]; }</div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    amrex_port::Array&lt;T, N&gt; r = a;</div>
-<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    r.p = a.p + <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a> * stride;</div>
-<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;    r.n[0] = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>;</div>
-<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    <span class="keywordflow">return</span> r;</div>
-<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;{</div>
+<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;    <span class="keywordtype">long</span> stride = 1;</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> d = 1; d &lt; N; ++d) { stride *= a.n[d]; }</div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    amrex_port::Array&lt;T, N&gt; r = a;</div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    r.p = a.p + <a class="code" href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a> * stride;</div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    r.n[0] = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>;</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;    <span class="keywordflow">return</span> r;</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a37722a150250e2a5a98e5e0d11e53449"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a37722a150250e2a5a98e5e0d11e53449">start</a></div><div class="ttdeci">int start</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:263</div></div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
 </div><!-- fragment -->
@@ -3820,16 +3866,16 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>The SW of a chunk of columns </p>
-<div class="fragment"><div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;{</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>(sw_stats, c, out,</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;        [] ([[maybe_unused]] Columns <span class="keyword">const</span>&amp; cc, [[maybe_unused]] SWOutputs <span class="keyword">const</span>&amp; o) {</div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;            <a class="code" href="namespacerrtmgp.html#a10cebbe811f5a4875f6622f283d31109">kokkos_backend::sw</a>(cc, o);</div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;        },</div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;        [] (Columns <span class="keyword">const</span>&amp; cc, SWOutputs <span class="keyword">const</span>&amp; o) { <a class="code" href="namespacerrtmgp.html#a10cebbe811f5a4875f6622f283d31109">amrex_backend::sw</a>(cc, o); });</div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;}</div>
-<div class="ttc" id="anamespacerrtmgp_html_a10cebbe811f5a4875f6622f283d31109"><div class="ttname"><a href="namespacerrtmgp.html#a10cebbe811f5a4875f6622f283d31109">rrtmgp::sw</a></div><div class="ttdeci">void sw(Columns const &amp;c, SWOutputs const &amp;out)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:263</div></div>
+<div class="fragment"><div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;{</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>(sw_stats, c, out,</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;        [] ([[maybe_unused]] Columns <span class="keyword">const</span>&amp; cc, [[maybe_unused]] SWOutputs <span class="keyword">const</span>&amp; o) {</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;<span class="preprocessor">#ifdef ERF_USE_RRTMGP</span></div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;            <a class="code" href="namespacerrtmgp.html#a10cebbe811f5a4875f6622f283d31109">kokkos_backend::sw</a>(cc, o);</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;        },</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;        [] (Columns <span class="keyword">const</span>&amp; cc, SWOutputs <span class="keyword">const</span>&amp; o) { <a class="code" href="namespacerrtmgp.html#a10cebbe811f5a4875f6622f283d31109">amrex_backend::sw</a>(cc, o); });</div>
+<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;}</div>
+<div class="ttc" id="anamespacerrtmgp_html_a10cebbe811f5a4875f6622f283d31109"><div class="ttname"><a href="namespacerrtmgp.html#a10cebbe811f5a4875f6622f283d31109">rrtmgp::sw</a></div><div class="ttdeci">void sw(Columns const &amp;c, SWOutputs const &amp;out)</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.cpp:264</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classRadiation.html#a3eab5714d47ed767884a66a8dc1058df">Radiation::run_impl()</a>.</p>
 <div class="dynheader">
@@ -3887,11 +3933,14 @@ Here is the caller graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755f">Backend</a> rrtmgp::backend = <a class="el" href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">have_kokkos_backend</a>() ? <a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755fa8f76b9cae77c98519b9d797b65f0d965">Backend::Kokkos</a> : <a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755fa60aa78f8a992890c0e4c4fd4015e4897">Backend::AMReX</a></td>
+          <td class="memname"><a class="el" href="namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755f">Backend</a> rrtmgp::backend</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>The backend chosen by erf.rrtmgp_backend </p>
+<b>Initial value:</b><div class="fragment"><div class="line">= (<a class="code" href="namespacerrtmgp.html#a6e22a3e861d35b5e00eaf15eb4a2c942">have_kokkos_backend</a>() &amp;&amp; <a class="code" href="namespacerrtmgp.html#ae5216db8b368c2cfef80e2c30943e136">kokkos_backend_supports_precision</a>())</div>
+<div class="line">                ? Backend::Kokkos : Backend::AMReX</div>
+<div class="ttc" id="anamespacerrtmgp_html_ae5216db8b368c2cfef80e2c30943e136"><div class="ttname"><a href="namespacerrtmgp.html#ae5216db8b368c2cfef80e2c30943e136">rrtmgp::kokkos_backend_supports_precision</a></div><div class="ttdeci">constexpr bool kokkos_backend_supports_precision()</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_Backend.H:60</div></div>
+</div><!-- fragment --><p>The backend chosen by erf.rrtmgp_backend </p>
 
 <p class="reference">Referenced by <a class="el" href="namespacerrtmgp.html#a6419accb0ab265941cfd070429565d6f">finalize()</a>, <a class="el" href="namespacerrtmgp.html#ac6070ed1627c728420d7e4809700a5d3">heating_rate()</a>, <a class="el" href="namespacerrtmgp.html#a3147c97a0da2ef7aec6c59bdb5186493">initialize()</a>, and <a class="el" href="classRadiation.html#a24e38c9089cbbec5e990a86b52196b41">Radiation::Radiation()</a>.</p>
 

@@ -1,5 +1,8 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SBMStageMixingInputs.html#a7079befb05b6280a794be7e26774c978":[2,0,14,43,0],
+"structerf__sbm_1_1SBMStageMixingInputs.html#a8b7fe7966e4b330363164e3a12b323ca":[2,0,14,43,2],
+"structerf__sbm_1_1SBMStageMixingInputs.html#affeb5a74b64e40cf036b2604d2f91f78":[2,0,14,43,1],
 "structerf__sbm_1_1SBMStateAdmission_1_1Counters.html":[2,0,14,39,0],
 "structerf__sbm_1_1SBMStateAdmission_1_1Counters.html#a0991033e515a73e7e3272a54f86b84ad":[2,0,14,39,0,0],
 "structerf__sbm_1_1SBMStateAdmission_1_1Counters.html#a236a7d3f2f404f067448d7fd9d159539":[2,0,14,39,0,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX68 =
 "structib__wall_1_1WallState.html#af405399a578db74ef1508ed24b47be3a":[2,0,20,1,1],
 "structibseb_1_1RayMap.html":[2,0,21,0],
 "structibseb_1_1RayMap.html#a1ca4a39a522cb5859dc1618a60c40d08":[2,0,21,0,17],
-"structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0":[2,0,21,0,14],
-"structibseb_1_1RayMap.html#a32007121fceba2bbb6de24f05b362066":[2,0,21,0,12],
-"structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f":[2,0,21,0,7],
-"structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4":[2,0,21,0,2]
+"structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0":[2,0,21,0,14]
 };

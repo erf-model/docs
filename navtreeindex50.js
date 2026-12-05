@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__sbm_1_1remap__detail.html#afc85b4c9bf730f1e15c41ea4ca7f940b":[1,0,56,3,7],
 "namespaceerf__structure.html":[1,0,57],
 "namespaceerf__structure.html#a031962e37cd24875ef903f3afdb01b09":[1,0,57,1],
 "namespaceerf__structure.html#a64b9e318a2e9255f5a65e38083bedd03":[1,0,57,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "namespacemembers_eval_s.html":[1,1,5,17],
 "namespacemembers_eval_t.html":[1,1,5,18],
 "namespacemembers_eval_u.html":[1,1,5,19],
-"namespacemembers_eval_v.html":[1,1,5,20],
-"namespacemembers_eval_w.html":[1,1,5,21]
+"namespacemembers_eval_v.html":[1,1,5,20]
 };

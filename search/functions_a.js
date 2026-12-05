@@ -18,5 +18,6 @@ var searchData=
   ['kessler_5fterminal_5fvelocity_14413',['kessler_terminal_velocity',['../ERF__KesslerUtils_8H.html#abc352e07d135f186f89703dc34532b2a',1,'ERF_KesslerUtils.H']]],
   ['kessler_5fwarm_5frain_5fsources_14414',['kessler_warm_rain_sources',['../ERF__KesslerUtils_8H.html#a7b173466750097304a64eb343d84335e',1,'ERF_KesslerUtils.H']]],
   ['key_14415',['key',['../structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136',1,'SurfaceCouplingNames::key()'],['../classerf__description_1_1Writer.html#a79236fb4f53908ba68295e0f4a52e2a1',1,'erf_description::Writer::key()']]],
-  ['kh_5fkv_5fcan_5fdiffer_14416',['kh_kv_can_differ',['../structTurbChoice.html#a7c3614a59283922601fca9beba5f1491',1,'TurbChoice']]]
+  ['kh_5fkv_5fcan_5fdiffer_14416',['kh_kv_can_differ',['../structTurbChoice.html#a7c3614a59283922601fca9beba5f1491',1,'TurbChoice']]],
+  ['kokkos_5fbackend_5fsupports_5fprecision_14417',['kokkos_backend_supports_precision',['../namespacerrtmgp.html#ae5216db8b368c2cfef80e2c30943e136',1,'rrtmgp']]]
 ];

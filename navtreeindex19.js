@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"ERF__SetupScalarDiffusion_8H.html":[3,0,1,6,31],
 "ERF__SetupScalarDiffusion_8H_source.html":[3,0,1,6,31],
 "ERF__SetupVertDiff_8H.html":[3,0,1,6,32],
 "ERF__SetupVertDiff_8H_source.html":[3,0,1,6,32],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbee":[3,0,1,13,57,5],
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea5007a4f7d58ddc5ded9de435f0ab1029":[3,0,1,13,57,5,2],
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea53507b29eae1132f87967d592b211b59":[3,0,1,13,57,5,1],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea6328f85ee818ed4dcb04d51f89a9532d":[3,0,1,13,57,5,4],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea6adf97f83acf6453d4a6a4b1070f3754":[3,0,1,13,57,5,0]
+"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea6328f85ee818ed4dcb04d51f89a9532d":[3,0,1,13,57,5,4]
 };

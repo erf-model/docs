@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"structplotfile2d_1_1SampledLevelDefinition.html#aad9e998a6f1cee7361e32317c2ecf80d":[2,0,28,12,5],
+"structplotfile2d_1_1SampledLevelMetadata.html":[2,0,28,10],
+"structplotfile2d_1_1SampledLevelMetadata.html#a3aef72ad512a0fcbdacf6da1d0f3740d":[2,0,28,10,1],
 "structplotfile2d_1_1SampledLevelMetadata.html#a8a3d109d198d211008b84149f7b9ea2c":[2,0,28,10,0],
 "structplotfile2d_1_1SampledLevelMetadata.html#ac022cad3942d222c9bd1d4810b0c38cd":[2,0,28,10,2],
 "structplotfile2d_1_1SampledVerticalCoordinateMetadata.html":[2,0,28,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "structshoc_1_1ShocEnergyFixerView.html#aec5f2e0bb8516a9a9dd73ccc35871b84":[2,0,30,0,7],
 "structsimilarity__funs.html":[2,0,236],
 "structsimilarity__funs.html#a162d7d1aa4113335a7d5ad9d0c184c75":[2,0,236,0],
-"structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2":[2,0,236,4],
-"structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555":[2,0,236,8],
-"structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355":[2,0,236,12],
-"structsimilarity__funs.html#a38b867a4d10be55d2329ff85040889d3":[2,0,236,3]
+"structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2":[2,0,236,4]
 };

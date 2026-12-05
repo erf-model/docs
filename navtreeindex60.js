@@ -1,5 +1,8 @@
 var NAVTREEINDEX60 =
 {
+"structSAMPhaseFractions.html#a20c9d09227a84d37d871914970c7e65c":[2,0,184,0],
+"structSAMPhaseFractions.html#a6369f0c62d9b61c96720a53547ceac72":[2,0,184,2],
+"structSAMPhaseFractions.html#a73f8e00f9b519a6e38b288bb05ddc93f":[2,0,184,1],
 "structSAMPrecipCellDiagnostics.html":[2,0,185],
 "structSAMPrecipCellDiagnostics.html#a00aec052e0cb147b679acee08c7ef2bc":[2,0,185,3],
 "structSAMPrecipCellDiagnostics.html#a2885e87ee78d16caa7fac54d20e57786":[2,0,185,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX60 =
 "structShocColumnData.html#a1581356bc2390a7a5f6fecfa387ad675":[2,0,223,57],
 "structShocColumnData.html#a186c9cef9ed6537156cc57381a18f2e2":[2,0,223,28],
 "structShocColumnData.html#a191334c6ff4a505bb239fd9eb48651fd":[2,0,223,16],
-"structShocColumnData.html#a25c8d3a0240142cf1ba2315549812108":[2,0,223,1],
-"structShocColumnData.html#a280f51cad942d39eef1ff2a7cbdefd6b":[2,0,223,3],
-"structShocColumnData.html#a2c43905c4fe3cc1138ad553102e6e16b":[2,0,223,2],
-"structShocColumnData.html#a2f07668d1ddf205bc42d1d9154ee2112":[2,0,223,61]
+"structShocColumnData.html#a25c8d3a0240142cf1ba2315549812108":[2,0,223,1]
 };

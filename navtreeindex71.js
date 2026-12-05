@@ -1,5 +1,8 @@
 var NAVTREEINDEX71 =
 {
+"structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555":[2,0,236,8],
+"structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355":[2,0,236,12],
+"structsimilarity__funs.html#a38b867a4d10be55d2329ff85040889d3":[2,0,236,3],
 "structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4":[2,0,236,11],
 "structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460":[2,0,236,19],
 "structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842":[2,0,236,18],

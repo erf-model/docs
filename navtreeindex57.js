@@ -1,5 +1,8 @@
 var NAVTREEINDEX57 =
 {
+"structForceRestoreSnowParams.html#abf15e9beb486c2dc87063c2d88954daf":[2,0,101,0],
+"structForceRestoreSnowParams.html#afa52ffb92a9eb833e6f6760a151863dd":[2,0,101,2],
+"structForceRestoreSnow_1_1StepSums.html":[2,0,99,0],
 "structForceRestoreSnow_1_1StepSums.html#a00b9a4487c2259b00ed9504a99c84bdb":[2,0,99,0,6],
 "structForceRestoreSnow_1_1StepSums.html#a23890fe07d3e6ddb0d1563b22cf12d31":[2,0,99,0,5],
 "structForceRestoreSnow_1_1StepSums.html#a6b41fbcbf29d64b77d4e511f0039b76b":[2,0,99,0,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX57 =
 "structLineSampler.html#a28a3148f54a321101e9bcda143f4b28f":[2,0,123,15],
 "structLineSampler.html#a349f87aea8122cd4d45e1e7b3310d1b1":[2,0,123,45],
 "structLineSampler.html#a389625d49dc5c065f8472e5f56c16427":[2,0,123,17],
-"structLineSampler.html#a38fe677ba78e9f8c31b83cbce5df5d95":[2,0,123,37],
-"structLineSampler.html#a3a7f7cd0373f5d3f94e7bc3001d65aa1":[2,0,123,28],
-"structLineSampler.html#a476239818bdce4a7395f79bd78180b5c":[2,0,123,22],
-"structLineSampler.html#a4bba489d4c50c34b77791584bf3ec4ed":[2,0,123,49]
+"structLineSampler.html#a38fe677ba78e9f8c31b83cbce5df5d95":[2,0,123,37]
 };

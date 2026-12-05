@@ -17,6 +17,7 @@ var ERF__RRTMGP__Backend_8H =
     [ "initialize", "ERF__RRTMGP__Backend_8H.html#ab74f739fee003047020dd0b9a074bea8", null ],
     [ "initialize", "ERF__RRTMGP__Backend_8H.html#a3147c97a0da2ef7aec6c59bdb5186493", null ],
     [ "is_initialized", "ERF__RRTMGP__Backend_8H.html#affcf204ebd8f1e5ce330e3b034854f51", null ],
+    [ "kokkos_backend_supports_precision", "ERF__RRTMGP__Backend_8H.html#ae5216db8b368c2cfef80e2c30943e136", null ],
     [ "lw", "ERF__RRTMGP__Backend_8H.html#a99f9e7e156a7c51cc7cb50b23fe8edce", null ],
     [ "lw", "ERF__RRTMGP__Backend_8H.html#a10526beccda7de7f189e97b2e4ecf5a0", null ],
     [ "report_stats", "ERF__RRTMGP__Backend_8H.html#a2ebde93089979964ed9d0843938aa56e", null ],
