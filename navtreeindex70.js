@@ -1,5 +1,14 @@
 var NAVTREEINDEX70 =
 {
+"structplotfile2d_1_1SampledFieldSelection.html#a15a2c21311d6e40c709b42b6a77ecbf4":[2,0,28,8,1],
+"structplotfile2d_1_1SampledFieldSelection.html#ab879194600c55839e2eb311bd0b203cc":[2,0,28,8,0],
+"structplotfile2d_1_1SampledLevelDefinition.html":[2,0,28,12],
+"structplotfile2d_1_1SampledLevelDefinition.html#a451de3df9ee5b904c6f49cd91a42b0a3":[2,0,28,12,1],
+"structplotfile2d_1_1SampledLevelDefinition.html#a5d9376266f48199bc843dc649ca24ad5":[2,0,28,12,0],
+"structplotfile2d_1_1SampledLevelDefinition.html#a6946a7f1426a8ab002ad19c580a10a91":[2,0,28,12,2],
+"structplotfile2d_1_1SampledLevelDefinition.html#a6e6b7960b5be88c1a5ecaac24d101cb5":[2,0,28,12,4],
+"structplotfile2d_1_1SampledLevelDefinition.html#a809960c438fa5797e545502c50895eff":[2,0,28,12,3],
+"structplotfile2d_1_1SampledLevelDefinition.html#aac78786208c87fa88f7290ec3ce392a0":[2,0,28,12,6],
 "structplotfile2d_1_1SampledLevelDefinition.html#aad9e998a6f1cee7361e32317c2ecf80d":[2,0,28,12,5],
 "structplotfile2d_1_1SampledLevelMetadata.html":[2,0,28,10],
 "structplotfile2d_1_1SampledLevelMetadata.html#a3aef72ad512a0fcbdacf6da1d0f3740d":[2,0,28,10,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX70 =
 "structshoc_1_1ShocEnergyFixerView.html#a998e1d989ab5ac05ef644610689c478a":[2,0,30,0,1],
 "structshoc_1_1ShocEnergyFixerView.html#aa29012d8fa15529c9913755936c87764":[2,0,30,0,11],
 "structshoc_1_1ShocEnergyFixerView.html#aa4c9a66e5a2d9389d832735cfd008f6d":[2,0,30,0,6],
-"structshoc_1_1ShocEnergyFixerView.html#aa719954a9a7906abc216924e397a938f":[2,0,30,0,19],
-"structshoc_1_1ShocEnergyFixerView.html#aa98809aa9d5c98364f8ad713373693e8":[2,0,30,0,18],
-"structshoc_1_1ShocEnergyFixerView.html#abc96284cdc111163d61d7d415ff1b5b5":[2,0,30,0,9],
-"structshoc_1_1ShocEnergyFixerView.html#ac92453ab6f2ba8e446e9de0540e7d859":[2,0,30,0,5],
-"structshoc_1_1ShocEnergyFixerView.html#ae3b0fea969f794f816a91c80c33eec96":[2,0,30,0,13],
-"structshoc_1_1ShocEnergyFixerView.html#ae8dc43f5360d8e1c37303cfb9250e59b":[2,0,30,0,0],
-"structshoc_1_1ShocEnergyFixerView.html#aec5f2e0bb8516a9a9dd73ccc35871b84":[2,0,30,0,7],
-"structsimilarity__funs.html":[2,0,236],
-"structsimilarity__funs.html#a162d7d1aa4113335a7d5ad9d0c184c75":[2,0,236,0],
-"structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2":[2,0,236,4]
+"structshoc_1_1ShocEnergyFixerView.html#aa719954a9a7906abc216924e397a938f":[2,0,30,0,19]
 };

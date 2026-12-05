@@ -1,10 +1,16 @@
 var classNOAHMP =
 [
     [ "FabPtr", "classNOAHMP.html#a37f510c69c4c7a80cf220279862bda60", null ],
+    [ "MaskCheck", "classNOAHMP.html#a8a9b0eed1003324f0aa15504e2c93b7b", [
+      [ "Abort", "classNOAHMP.html#a8a9b0eed1003324f0aa15504e2c93b7ba727b63583e01fa2b3952dab580c84dc2", null ],
+      [ "Warn", "classNOAHMP.html#a8a9b0eed1003324f0aa15504e2c93b7ba56525ae64d370c0b448ac0d60710ef17", null ],
+      [ "Off", "classNOAHMP.html#a8a9b0eed1003324f0aa15504e2c93b7bad15305d7a4e34e02489c74a5ef542f36", null ]
+    ] ],
     [ "NOAHMP", "classNOAHMP.html#a0fee08e9babca5cd750ddcb1e2ad2882", null ],
     [ "~NOAHMP", "classNOAHMP.html#a7944fcb852ed9a3fd1d4043cfb312033", null ],
     [ "advance_precip_snapshots", "classNOAHMP.html#aecc70baf8cee5acdcda4c957d3894719", null ],
     [ "Advance_With_State", "classNOAHMP.html#ab8aa96815cb01a8aa37962c68bbdb84b", null ],
+    [ "check_land_mask", "classNOAHMP.html#a690bdb1cbddb320841e781dba55c4705", null ],
     [ "collect_precip_sources", "classNOAHMP.html#a6ce549aa0619413a8773c7555281d318", null ],
     [ "Define", "classNOAHMP.html#a9ee4f0d3a4f6cc70370c1f4152f7429c", null ],
     [ "Get_LSM_Step", "classNOAHMP.html#a348cd5be86064baca3a2ecc09ba1d14b", null ],
@@ -33,6 +39,7 @@ var classNOAHMP =
     [ "report_precip_diagnostics", "classNOAHMP.html#a760c1a92eca943f5896533f04e37a76a", null ],
     [ "Runs_Own_Land_Driver", "classNOAHMP.html#adf01af6f8ca375aa56b66a68da72d6be", null ],
     [ "Set_LSM_Step", "classNOAHMP.html#ac2c06f896a91768d2e0ed99216a68268", null ],
+    [ "set_terrain_inputs", "classNOAHMP.html#ae043419ef713213ae3ab384c9ed8c2d3", null ],
     [ "soil_data_idx", "classNOAHMP.html#a4939c72c56a2a09caebc7ea592a3f253", null ],
     [ "stage_forcing", "classNOAHMP.html#a4fe330708ef3ad6cdba4687b0f372c9f", null ],
     [ "time_to_fire", "classNOAHMP.html#af193deb567d9d67dc1e9cfcec31a13e0", null ],
@@ -47,6 +54,7 @@ var classNOAHMP =
     [ "LsmDataName", "classNOAHMP.html#a3645a29ce3c3a86c46263fd2354d2fe6", null ],
     [ "LsmFluxMap", "classNOAHMP.html#ab88cbd0404576c3854eeea55b4b4f77d", null ],
     [ "LsmFluxName", "classNOAHMP.html#ae579973046d02efed494e44b56bf53e3", null ],
+    [ "m_checked_land_mask", "classNOAHMP.html#a9b4ce25bb0aa6e5130f3a15cdfc68a6e", null ],
     [ "m_checked_radiation_inputs", "classNOAHMP.html#a6e498a6450e6885330044794a6f9636c", null ],
     [ "m_domain_bcs_type", "classNOAHMP.html#a17643a537de17335402afe49e8147ffb", null ],
     [ "m_dtbl", "classNOAHMP.html#ab186430bca202f7e580657363ebbc664", null ],
@@ -63,6 +71,7 @@ var classNOAHMP =
     [ "m_lsm_data_size", "classNOAHMP.html#a68e1388386dc4c7fc16c0c05ea4cce1c", null ],
     [ "m_lsm_flux_size", "classNOAHMP.html#aa8a00c02fa999dc2c3b3797e86908148", null ],
     [ "m_lsm_geom", "classNOAHMP.html#a8378fec589eecda6ad9845298947284b", null ],
+    [ "m_mask_check", "classNOAHMP.html#a07cf2920f400b83478765834425a06e9", null ],
     [ "m_nsoil", "classNOAHMP.html#a50b550a9bcf8ad13a8e55d2731c187f3", null ],
     [ "m_nsoil_resolved", "classNOAHMP.html#a07cf59f23659d52a62ab6fa61d885308", null ],
     [ "m_num_soil_groups", "classNOAHMP.html#ac526f1301c29c28abb4be0c491c38f69", null ],

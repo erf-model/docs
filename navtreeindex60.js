@@ -1,5 +1,14 @@
 var NAVTREEINDEX60 =
 {
+"structSAMCoefficientRow.html#a9dbbc4288ed884182a1df7989e622437":[2,0,182,2],
+"structSAMCoefficientRow.html#add81a882ca19836cecc5bee4b3309ca4":[2,0,182,9],
+"structSAMCoefficientRow.html#aea617a09401352c4a109f313485bea36":[2,0,182,10],
+"structSAMFaceState.html":[2,0,183],
+"structSAMFaceState.html#a3e997dd570cb321b330fb445c3838e7d":[2,0,183,1],
+"structSAMFaceState.html#a5fce43d045ea97733c971188ebd1d866":[2,0,183,0],
+"structSAMFaceState.html#a8ec6b3bcb00afc9d8e864761f846f2a3":[2,0,183,3],
+"structSAMFaceState.html#ad1eecd24465385e3f0681a0ec7493b80":[2,0,183,2],
+"structSAMPhaseFractions.html":[2,0,184],
 "structSAMPhaseFractions.html#a20c9d09227a84d37d871914970c7e65c":[2,0,184,0],
 "structSAMPhaseFractions.html#a6369f0c62d9b61c96720a53547ceac72":[2,0,184,2],
 "structSAMPhaseFractions.html#a73f8e00f9b519a6e38b288bb05ddc93f":[2,0,184,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX60 =
 "structSedimentationFlux.html#a4fb8506ddd4c50202da07b4354ba3524":[2,0,222,4],
 "structSedimentationFlux.html#a54c428e1ba31f369d25acca70942bacc":[2,0,222,3],
 "structSedimentationFlux.html#a6e5d8c8842a24cb49280015fb50c2979":[2,0,222,0],
-"structSedimentationFlux.html#aaad36702599b454971f956d271c7d5d3":[2,0,222,2],
-"structShocColumnData.html":[2,0,223],
-"structShocColumnData.html#a0b47c32b1773caa04739ff5a47c2a773":[2,0,223,41],
-"structShocColumnData.html#a0ea4b5344cd667118ea2a08dd8476f76":[2,0,223,38],
-"structShocColumnData.html#a12c4e3727a28cc716e40671a75b93f55":[2,0,223,15],
-"structShocColumnData.html#a139cad98eeec7990702474856f401af2":[2,0,223,39],
-"structShocColumnData.html#a1581356bc2390a7a5f6fecfa387ad675":[2,0,223,57],
-"structShocColumnData.html#a186c9cef9ed6537156cc57381a18f2e2":[2,0,223,28],
-"structShocColumnData.html#a191334c6ff4a505bb239fd9eb48651fd":[2,0,223,16],
-"structShocColumnData.html#a25c8d3a0240142cf1ba2315549812108":[2,0,223,1]
+"structSedimentationFlux.html#aaad36702599b454971f956d271c7d5d3":[2,0,222,2]
 };
