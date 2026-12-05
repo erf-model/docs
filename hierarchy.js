@@ -53,6 +53,7 @@ var hierarchy =
     [ "erf_noahmp::ClampedPrecipCell", "structerf__noahmp_1_1ClampedPrecipCell.html", null ],
     [ "CloudChamberBudget", "classCloudChamberBudget.html", null ],
     [ "plotfile2d::CloudOpticsParameters", "structplotfile2d_1_1CloudOpticsParameters.html", null ],
+    [ "plotfile2d::CloudyPBLParameters", "structplotfile2d_1_1CloudyPBLParameters.html", null ],
     [ "erf_actuator::ColumnCells", "structerf__actuator_1_1ColumnCells.html", null ],
     [ "rrtmgp::Columns", "structrrtmgp_1_1Columns.html", null ],
     [ "erf_actuator::erf_detail_ActuatorSampling::ColumnWork", "structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html", null ],

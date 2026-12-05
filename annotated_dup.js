@@ -226,6 +226,7 @@ var annotated_dup =
       ] ],
       [ "DiagnosticDescriptor", "structplotfile2d_1_1DiagnosticDescriptor.html", "structplotfile2d_1_1DiagnosticDescriptor" ],
       [ "CloudOpticsParameters", "structplotfile2d_1_1CloudOpticsParameters.html", "structplotfile2d_1_1CloudOpticsParameters" ],
+      [ "CloudyPBLParameters", "structplotfile2d_1_1CloudyPBLParameters.html", "structplotfile2d_1_1CloudyPBLParameters" ],
       [ "SampledBracket", "structplotfile2d_1_1SampledBracket.html", "structplotfile2d_1_1SampledBracket" ],
       [ "SampledWindSources", "structplotfile2d_1_1SampledWindSources.html", "structplotfile2d_1_1SampledWindSources" ],
       [ "SelectedSurfacePrecipAccumulationComponents", "structplotfile2d_1_1SelectedSurfacePrecipAccumulationComponents.html", "structplotfile2d_1_1SelectedSurfacePrecipAccumulationComponents" ],

@@ -447,6 +447,8 @@ var classERF =
     [ "cloud_chamber_config", "classERF.html#a63bb83cbc186b0c3cc8852f6914dc4c4", null ],
     [ "cloud_optics_parameters", "classERF.html#ae7d08d9b15c954505e860a40aac451ca", null ],
     [ "cloud_optics_parameters_printed", "classERF.html#ad3946e8ec9c1c58fdf1cd8cbd36d9f32", null ],
+    [ "cloudy_pbl_parameters", "classERF.html#ae82637b803705c19efe9a0d6a382ed0e", null ],
+    [ "cloudy_pbl_parameters_printed", "classERF.html#a96857ce9fd8be1c6c301d4c60b6ff326", null ],
     [ "column_kextent", "classERF.html#a0a37911066e33d1257797ca2b45452bd", null ],
     [ "column_kextent_hi_sentinel", "classERF.html#a1423d70f543af8eaa1c99ffefc31d613", null ],
     [ "column_kextent_lo_sentinel", "classERF.html#a335561f9fb913020839c499e92c25334", null ],
