@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a53c6345e33b7e0f35b718a62792fa43c":[2,0,14,27,4],
 "structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a7bde245e85e1094aa575fa309e34fc66":[2,0,14,27,2],
 "structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a803cc618911efe150631ff7339221386":[2,0,14,27,5],
 "structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#ab68f3c290580279ff382667ef0a04e99":[2,0,14,27,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structib__wall_1_1WallCond.html#ab598d322fe61286efc3cfd90bf31183b":[2,0,20,0,11],
 "structib__wall_1_1WallCond.html#ab9b74c2db410330f1dceebb14278544f":[2,0,20,0,9],
 "structib__wall_1_1WallCond.html#ae2724617df7d363a3f853cc5c325877a":[2,0,20,0,3],
-"structib__wall_1_1WallCond.html#ae4c93d90024fb26af65efc7f32070365":[2,0,20,0,6],
-"structib__wall_1_1WallCond.html#af18c98e55c2ec42f837d10f50e316dda":[2,0,20,0,2]
+"structib__wall_1_1WallCond.html#ae4c93d90024fb26af65efc7f32070365":[2,0,20,0,6]
 };

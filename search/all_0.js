@@ -258,7 +258,7 @@ var searchData=
   ['apply_5fbc_255',['apply_BC',['../namespacerrtmgp_1_1amrex__port.html#ac4a9985418e665ae24b8e610b971d511',1,'rrtmgp::amrex_port::apply_BC(int ncol, int nlay, int ngpt, bool top_at_1, real2d&lt; RealT &gt; const &amp;inc_flux, wreal3d&lt; RealT &gt; const &amp;flux_dn)'],['../namespacerrtmgp_1_1amrex__port.html#a17ad5ade1c6a4bd695019878479f9016',1,'rrtmgp::amrex_port::apply_BC(int ncol, int nlay, int ngpt, bool top_at_1, wreal3d&lt; RealT &gt; const &amp;flux_dn)']]],
   ['apply_5fbcs_256',['apply_bcs',['../ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f',1,'ERF_TI_utils.H']]],
   ['apply_5fcolumn_257',['apply_column',['../classShocEnergyFixer.html#a9d8cdee59bf835a5cec3ab7a9b958d30',1,'ShocEnergyFixer']]],
-  ['apply_5fcustom_5fbinary_5fsurface_5fdata_258',['apply_custom_binary_surface_data',['../classERF.html#aaa58212979a99a5323ad662c5a4f15bf',1,'ERF']]],
+  ['apply_5fcustom_5fbinary_5fsurface_5fdata_258',['apply_custom_binary_surface_data',['../classERF.html#a58ec9267caf769669f675e45c207a9d6',1,'ERF']]],
   ['apply_5fenergy_5ffix_5fcolumn_259',['apply_energy_fix_column',['../namespaceshoc.html#af7236b4e3fee03a433b238fc1770702b',1,'shoc']]],
   ['apply_5fface_260',['apply_face',['../namespaceerf__cloud__chamber__wall__stress.html#a07a5b632659f950cfe2b6811fde912f9',1,'erf_cloud_chamber_wall_stress::apply_face()'],['../namespaceerf__cloud__chamber__wall__flux.html#ad1a1af2bbd9eaa843a3a1f280743363d',1,'erf_cloud_chamber_wall_flux::apply_face()']]],
   ['apply_5ffire_5ftendency_5fto_5fcc_5fsource_261',['apply_fire_tendency_to_cc_source',['../ERF__FireAtmCoupling_8H.html#a07dcb016b5da511f15e51068e6e5f469',1,'ERF_FireAtmCoupling.H']]],

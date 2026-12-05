@@ -102,7 +102,7 @@ var NAVTREEINDEX =
 "ERF__to__REMORA_8cpp.html#a03acb2fccdfaf7759d03a0a42ae9eb54",
 "classCloudChamberBudget.html#a5f0883d4383a82ccba88a0f47de28755",
 "classERF.html#a3b5f18f03b67c07d6a6ac9b2826d863a",
-"classERF.html#a8e26257845eddd568c7757da13f0f642",
+"classERF.html#a8dff955c86d8e0c2e4ed81c045440f85",
 "classERF.html#ad75aa0251adc0116892a3cec6202bc8e",
 "classERFPhysBCFunct__v.html#a0118acb2da736e441311582af0a7c9a7",
 "classForceRestoreLand.html#a0a25f6b6e31babd24f2db95fa6eccc9b",
@@ -136,16 +136,16 @@ var NAVTREEINDEX =
 "structObsNudgingStation.html#a02d8a235409fea45f4863aa8b93f8339",
 "structSAMCoefficientRow.html#a9dbbc4288ed884182a1df7989e622437",
 "structShocColumnData.html",
-"structSolverChoice.html#a84b82a6f1a5acc46051ad03cd3e18636",
-"structSurfaceFluxView.html",
-"structTurbulentPerturbation.html#aa096dd2f931597a8ea9b1829cf82a5d6",
-"structWENO__Z7.html#adf413da0e2e51d403226859ed4463de9",
-"structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureProvenance.html#af884f170982fe7c0771862a045f3916d",
-"structerf__sbm_1_1AttachedPropertyDescriptor.html",
-"structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a7bde245e85e1094aa575fa309e34fc66",
-"structib__wall_1_1WallCond.html#af1e7408e8510f08cfcb4c790b8d30e36",
-"structplotfile2d_1_1SampledFieldSelection.html#a15a2c21311d6e40c709b42b6a77ecbf4",
-"structshoc_1_1ShocEnergyFixerView.html#aa98809aa9d5c98364f8ad713373693e8"
+"structSolverChoice.html#a83f6ee9b907101da14d3f805807c72c3",
+"structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136",
+"structTurbulentPerturbation.html#a9eb937c8506d428288706afb6db72146",
+"structWENO__Z7.html#ab34dcf601a1679692239664751e35300",
+"structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureProvenance.html#a7178ac7a8f58e30ebfede2789354fa9c",
+"structerf__sbm_1_1AdvectionFacePolicyInput.html#aed1bb8f66ea39bd936d7f82a0617767b",
+"structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a53c6345e33b7e0f35b718a62792fa43c",
+"structib__wall_1_1WallCond.html#af18c98e55c2ec42f837d10f50e316dda",
+"structplotfile2d_1_1SampledFieldSelection.html",
+"structshoc_1_1ShocEnergyFixerView.html#aa719954a9a7906abc216924e397a938f"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

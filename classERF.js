@@ -18,7 +18,7 @@ var classERF =
     [ "any_nest_start_due", "classERF.html#ab064cff08ba4738c62e31aaa9e3106e8", null ],
     [ "appendPlot3DVariables", "classERF.html#a6caac25d37d358096103bbc14013edbc", null ],
     [ "appendPlotVariables", "classERF.html#a7758f75dc7c9029eddc4c58ac0567654", null ],
-    [ "apply_custom_binary_surface_data", "classERF.html#aaa58212979a99a5323ad662c5a4f15bf", null ],
+    [ "apply_custom_binary_surface_data", "classERF.html#a58ec9267caf769669f675e45c207a9d6", null ],
     [ "apply_gaussian_smoothing_to_perturbations", "classERF.html#a59565840bb5698b7e6a17eb3ed08fad9", null ],
     [ "apply_seb_roughness_map", "classERF.html#aa2008178004f780a37c178d1efc76e90", null ],
     [ "apply_seb_surface_maps", "classERF.html#acc89069a956ee880c4171a34f40cadb7", null ],

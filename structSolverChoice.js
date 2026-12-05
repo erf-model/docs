@@ -65,6 +65,7 @@ var structSolverChoice =
     [ "custom_binary_lateral_forcing", "structSolverChoice.html#a920a9aae2a946e36813991bc868e869d", null ],
     [ "custom_binary_lateral_sponge_length", "structSolverChoice.html#a122ccfe0e0789036e0bf6761720f4bfd", null ],
     [ "custom_binary_lateral_sponge_strength", "structSolverChoice.html#a58aea07782e403b281d215e5aa4dae30", null ],
+    [ "custom_binary_mask_check", "structSolverChoice.html#a5dd97243502768dea8afc9f4d9311a17", null ],
     [ "custom_binary_surface_data_dir", "structSolverChoice.html#ab6d5a88b7cb0b5e15ffdfebba4593315", null ],
     [ "custom_binary_surface_forcing", "structSolverChoice.html#ae4df8e977335fbffd47d32fa8eda6d83", null ],
     [ "custom_binary_zhi_sponge_damping", "structSolverChoice.html#a02d321212815a3ff3ad79feecbaa6b18", null ],

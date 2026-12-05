@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structerf__sbm_1_1AdvectionFacePolicyInput.html#aed1bb8f66ea39bd936d7f82a0617767b":[2,0,14,2,0],
 "structerf__sbm_1_1AttachedPropertyDescriptor.html":[2,0,14,21],
 "structerf__sbm_1_1AttachedPropertyDescriptor.html#a04cd541513fa5d75bda71b884e47c6cc":[2,0,14,21,9],
 "structerf__sbm_1_1AttachedPropertyDescriptor.html#a10e27c72cea8328e475edeaa73492b0a":[2,0,14,21,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structerf__sbm_1_1SBMPhysicalBoundaryConfig.html":[2,0,14,27],
 "structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a1b94b30b3f75fe155f40e5db8121da12":[2,0,14,27,6],
 "structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a30ee84df3d4043f77970407c2efeb4a2":[2,0,14,27,0],
-"structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a441710e385c9e3eca4ca4296668cc6a1":[2,0,14,27,1],
-"structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a53c6345e33b7e0f35b718a62792fa43c":[2,0,14,27,4]
+"structerf__sbm_1_1SBMPhysicalBoundaryConfig.html#a441710e385c9e3eca4ca4296668cc6a1":[2,0,14,27,1]
 };
