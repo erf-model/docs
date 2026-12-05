@@ -1,8 +1,11 @@
 var ERF__to__REMORA_8cpp =
 [
     [ "ApplyConservativeRemap", "ERF__to__REMORA_8cpp.html#a473c9b9a2fd9cfcde8eadf24899eacfe", null ],
+    [ "DefineOnSurfaceLayout", "ERF__to__REMORA_8cpp.html#a8b3604949790c7202a5e6604711046f2", null ],
     [ "FillEastNorth", "ERF__to__REMORA_8cpp.html#ae3d5b38497040d5a55ac10992e007d9d", null ],
+    [ "FillFromCoarser", "ERF__to__REMORA_8cpp.html#a1bf3bc4dac9ec4291fc35a1124d6ffc7", null ],
     [ "PrintFluxLaneStats", "ERF__to__REMORA_8cpp.html#aab3ca5a4200ee20126f280e15acd3bf4", null ],
+    [ "RotateGridToEarth", "ERF__to__REMORA_8cpp.html#a9e4a4d8f0d19bd57a38ebb7e7a890cf2", null ],
     [ "StagedSourceBoxArray", "ERF__to__REMORA_8cpp.html#a1900e11f835df7597f298770d59fcec8", null ],
     [ "iCloud", "ERF__to__REMORA_8cpp.html#a2df17a64ed046545a9b875b678732bd6", null ],
     [ "iFluxEvap", "ERF__to__REMORA_8cpp.html#adf8ebe20686f51a4f3c5fda091f816e4", null ],

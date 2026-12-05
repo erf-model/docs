@@ -68,6 +68,7 @@ var hierarchy =
     [ "erf_surface_temperature::ConversionFailure", "structerf__surface__temperature_1_1ConversionFailure.html", null ],
     [ "erf_sbm::SBMStateAdmission::Counters", "structerf__sbm_1_1SBMStateAdmission_1_1Counters.html", null ],
     [ "erf_detail_SurfaceLayer::CoupledCurrentCells", "structerf__detail__SurfaceLayer_1_1CoupledCurrentCells.html", null ],
+    [ "ERF::CoupledSurfaceFieldsOnLevel", "structERF_1_1CoupledSurfaceFieldsOnLevel.html", null ],
     [ "erf_actuator::CoverageGrids", "structerf__actuator_1_1CoverageGrids.html", null ],
     [ "custom_flux", "structcustom__flux.html", null ],
     [ "DampingChoice", "structDampingChoice.html", null ],

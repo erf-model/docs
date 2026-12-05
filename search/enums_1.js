@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['backend_21399',['Backend',['../namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755f',1,'rrtmgp']]],
-  ['boxz_21400',['BoxZ',['../structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88',1,'RefinementCriterion']]]
+  ['backend_21416',['Backend',['../namespacerrtmgp.html#a2b54e16fd94d445b933728d35609755f',1,'rrtmgp']]],
+  ['boxz_21417',['BoxZ',['../structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88',1,'RefinementCriterion']]]
 ];

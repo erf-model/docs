@@ -1,5 +1,16 @@
 var NAVTREEINDEX55 =
 {
+"namespacerrtmgp_1_1amrex__port.html#a17ad5ade1c6a4bd695019878479f9016":[1,0,111,1,19],
+"namespacerrtmgp_1_1amrex__port.html#a19d148b0268e566a4a2266c9f93a01f7":[1,0,111,1,56],
+"namespacerrtmgp_1_1amrex__port.html#a206cfc2c4bfd9dfdab93c2d29adf8a93":[1,0,111,1,16],
+"namespacerrtmgp_1_1amrex__port.html#a2b2661b401fd2b1c7d92b1297b3c7d8e":[1,0,111,1,27],
+"namespacerrtmgp_1_1amrex__port.html#a2ce8f3842662f1504fdaee17a63f7e77":[1,0,111,1,37],
+"namespacerrtmgp_1_1amrex__port.html#a3116f5b36dc7c6222b7aba273e2cf19d":[1,0,111,1,63],
+"namespacerrtmgp_1_1amrex__port.html#a347454b8db0051a42ddf94da416284c1":[1,0,111,1,35],
+"namespacerrtmgp_1_1amrex__port.html#a3e4753276d650a93da527c15d52be9c7":[1,0,111,1,62],
+"namespacerrtmgp_1_1amrex__port.html#a41150f138871a06a23a7af7fd3a541ea":[1,0,111,1,69],
+"namespacerrtmgp_1_1amrex__port.html#a437866fb049f234a7a2b80a12617e7d3":[1,0,111,1,48],
+"namespacerrtmgp_1_1amrex__port.html#a4420a2d18ea4312bc2d0402a64009aa9":[1,0,111,1,31],
 "namespacerrtmgp_1_1amrex__port.html#a4c54d9f525bb6f5a33bf106965ee097f":[1,0,111,1,15],
 "namespacerrtmgp_1_1amrex__port.html#a51cd63ef110ac7d6dc1608c0937afeb2":[1,0,111,1,25],
 "namespacerrtmgp_1_1amrex__port.html#a557476e5252acf3df638c993cbfe7b5c":[1,0,111,1,41],
@@ -238,16 +249,5 @@ var NAVTREEINDEX55 =
 "structCanopyTurbulence.html#a06e1c3456e7a1c4eaa8d0eb69a9e35a0":[2,0,46,5],
 "structCanopyTurbulence.html#a140273eb457d9fae16ea83d098aeb773":[2,0,46,2],
 "structCanopyTurbulence.html#a5b1da2c94ef287e4f3c7e555af7a79f6":[2,0,46,1],
-"structCanopyTurbulence.html#a79f524571f8dbbb0a458beac6f71d392":[2,0,46,3],
-"structCanopyTurbulence.html#a8d001fe55a7ed48b416f8e9b38037022":[2,0,46,4],
-"structCanopyTurbulence.html#ac04a52da3ce353932bbcbe777669bfa7":[2,0,46,0],
-"structDampingChoice.html":[2,0,53],
-"structDampingChoice.html#a023abcb7e9383b56f7c53feecbf0a9d4":[2,0,53,7],
-"structDampingChoice.html#a07fe988166e52e04f0ef04e8262cf82f":[2,0,53,1],
-"structDampingChoice.html#a1fc4420c0b48436683f1f3d8cd8f7ade":[2,0,53,6],
-"structDampingChoice.html#a298b9e3f7a5c06dad0274cc97180b93f":[2,0,53,3],
-"structDampingChoice.html#a4285c5ca6911d92797b4b246ddd8e904":[2,0,53,4],
-"structDampingChoice.html#a4f28e43f36c945f24c007dfc347b7efa":[2,0,53,5],
-"structDampingChoice.html#a598fa15368159f1f5d4b017719dd4217":[2,0,53,9],
-"structDampingChoice.html#a692fd4e73be3ac2d30d9d1d3931caf89":[2,0,53,11]
+"structCanopyTurbulence.html#a79f524571f8dbbb0a458beac6f71d392":[2,0,46,3]
 };

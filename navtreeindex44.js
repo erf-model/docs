@@ -1,5 +1,13 @@
 var NAVTREEINDEX44 =
 {
+"classerf__sbm_1_1SBMAMRFluxRegister.html":[2,0,14,4],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a01b3b3ef41ec1f3b8b2c2157ce3c7995":[2,0,14,4,29],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a0299f2ac9dbb17483b2fa92db3cf14f1":[2,0,14,4,44],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a084fbabb496322e89c646a4845b113cf":[2,0,14,4,18],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a0dba4e041c2fefd7583f7ceca9d2dee3":[2,0,14,4,8],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a0fdc4f2474044d4eee3cfea64b03b91d":[2,0,14,4,25],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a1491755c8e9c3725a2c2e34cc81e44ae":[2,0,14,4,17],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a17a314689cdaf808876750465491ceb7":[2,0,14,4,4],
 "classerf__sbm_1_1SBMAMRFluxRegister.html#a189e418ab219812b1967ccd29fafe180":[2,0,14,4,35],
 "classerf__sbm_1_1SBMAMRFluxRegister.html#a18eb72a20fb179c0058e042bd63296f8":[2,0,14,4,6],
 "classerf__sbm_1_1SBMAMRFluxRegister.html#a18fd9cf23e1ca3d6b4b889a591469259":[2,0,14,4,40],
@@ -241,13 +249,5 @@ var NAVTREEINDEX44 =
 "classrrtmgp_1_1amrex__port_1_1Random.html#a7b23bf9d87b0334ff33a37236c549a40":[2,0,29,0,7,5],
 "classrrtmgp_1_1amrex__port_1_1Random.html#a892e525a630371313049fe1bf0eba0b1":[2,0,29,0,7,6],
 "classrrtmgp_1_1amrex__port_1_1Random.html#ac8b87f6020b5d3348b87c4a7be61c830":[2,0,29,0,7,1],
-"classrrtmgp_1_1amrex__port_1_1Random.html#af790518e4979e2afb1ecdedb48a8efa7":[2,0,29,0,7,3],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html":[2,0,29,0,1],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#a07cffc31cd63efd7bb7c1c51e6495ec8":[2,0,29,0,1,2],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#a572ec00501eac2c73b7834a4879a3432":[2,0,29,0,1,6],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#a6f63e59722f1c961032e9581b3788b4f":[2,0,29,0,1,1],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#a724ab1583ae4adc91b5af181c62ab585":[2,0,29,0,1,3],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#a839f8f7313e8b3afb18a8a32b2b961c3":[2,0,29,0,1,0],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#aa8382df5fc2e1110d80960d08d19df5c":[2,0,29,0,1,5],
-"classrrtmgp_1_1amrex__port_1_1ScratchArray.html#aafac1650c59900aedb9f22f10ca0065a":[2,0,29,0,1,4]
+"classrrtmgp_1_1amrex__port_1_1Random.html#af790518e4979e2afb1ecdedb48a8efa7":[2,0,29,0,7,3]
 };

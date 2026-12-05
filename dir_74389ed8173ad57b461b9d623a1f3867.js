@@ -38,6 +38,7 @@ var dir_74389ed8173ad57b461b9d623a1f3867 =
       [ "ERF", "classERF.html", "classERF" ],
       [ "DtEstimateInfo", "structERF_1_1DtEstimateInfo.html", "structERF_1_1DtEstimateInfo" ],
       [ "Plot3DScratch", "structERF_1_1Plot3DScratch.html", "structERF_1_1Plot3DScratch" ],
+      [ "CoupledSurfaceFieldsOnLevel", "structERF_1_1CoupledSurfaceFieldsOnLevel.html", "structERF_1_1CoupledSurfaceFieldsOnLevel" ],
       [ "CFZFaceLayout", "structERF_1_1CFZFaceLayout.html", "structERF_1_1CFZFaceLayout" ],
       [ "CFFluxHistory", "structERF_1_1CFFluxHistory.html", "structERF_1_1CFFluxHistory" ]
     ] ],

@@ -234,8 +234,11 @@ var namespaces_dup =
     [ "erf_detail_SurfaceLayer", "namespaceerf__detail__SurfaceLayer.html", "namespaceerf__detail__SurfaceLayer" ],
     [ "erf_detail_to_REMORA", "namespaceerf__detail__to__REMORA.html", [
       [ "ApplyConservativeRemap", "namespaceerf__detail__to__REMORA.html#a473c9b9a2fd9cfcde8eadf24899eacfe", null ],
+      [ "DefineOnSurfaceLayout", "namespaceerf__detail__to__REMORA.html#a8b3604949790c7202a5e6604711046f2", null ],
       [ "FillEastNorth", "namespaceerf__detail__to__REMORA.html#ae3d5b38497040d5a55ac10992e007d9d", null ],
+      [ "FillFromCoarser", "namespaceerf__detail__to__REMORA.html#a1bf3bc4dac9ec4291fc35a1124d6ffc7", null ],
       [ "PrintFluxLaneStats", "namespaceerf__detail__to__REMORA.html#aab3ca5a4200ee20126f280e15acd3bf4", null ],
+      [ "RotateGridToEarth", "namespaceerf__detail__to__REMORA.html#a9e4a4d8f0d19bd57a38ebb7e7a890cf2", null ],
       [ "StagedSourceBoxArray", "namespaceerf__detail__to__REMORA.html#a1900e11f835df7597f298770d59fcec8", null ],
       [ "iCloud", "namespaceerf__detail__to__REMORA.html#a2df17a64ed046545a9b875b678732bd6", null ],
       [ "iFluxEvap", "namespaceerf__detail__to__REMORA.html#adf8ebe20686f51a4f3c5fda091f816e4", null ],

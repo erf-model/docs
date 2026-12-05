@@ -1,5 +1,13 @@
 var NAVTREEINDEX46 =
 {
+"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,23,0,3],
+"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,1],
+"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,0],
+"interfacemodule__libmassv_1_1vsqrt.html":[2,0,23,1],
+"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
+"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,1,46,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX46 =
 "namespaceerf__actuator.html#ae91753539d54102b457f169bd5d8614d":[1,0,9,53],
 "namespaceerf__actuator.html#aee80c48b1341336783cac607937735bf":[1,0,9,29],
 "namespaceerf__actuator.html#aeefb6d778f38fe1ccd90ae32e66778f8":[1,0,9,14],
-"namespaceerf__actuator.html#af46e4ec88ec35d96ec843657080a88da":[1,0,9,35],
-"namespaceerf__actuator.html#afa39bf0e6b3b08d6225c791d9cbc99d1":[1,0,9,36],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html":[1,0,9,0],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a0ec2bade866903687eacfdea5e0ff767":[1,0,9,0,6],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a28ae70fc760e9b53db3ecc8a7f1a65cc":[1,0,9,0,7],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a5c833396de3971841a1da2dd3bb6ef28":[1,0,9,0,5],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a64936851bf8f630835af9bdfb457ffd7":[1,0,9,0,4],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a694d2aa720161d4521b057921cac1953":[1,0,9,0,2],
-"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a9f81542b5b78481fd2894e748b7ded28":[1,0,9,0,3]
+"namespaceerf__actuator.html#af46e4ec88ec35d96ec843657080a88da":[1,0,9,35]
 };

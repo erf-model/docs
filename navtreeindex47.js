@@ -1,5 +1,13 @@
 var NAVTREEINDEX47 =
 {
+"namespaceerf__actuator.html#afa39bf0e6b3b08d6225c791d9cbc99d1":[1,0,9,36],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html":[1,0,9,0],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a0ec2bade866903687eacfdea5e0ff767":[1,0,9,0,6],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a28ae70fc760e9b53db3ecc8a7f1a65cc":[1,0,9,0,7],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a5c833396de3971841a1da2dd3bb6ef28":[1,0,9,0,5],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a64936851bf8f630835af9bdfb457ffd7":[1,0,9,0,4],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a694d2aa720161d4521b057921cac1953":[1,0,9,0,2],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a9f81542b5b78481fd2894e748b7ded28":[1,0,9,0,3],
 "namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#abcd8d8d5b870727d474b4c1a7ccc00bb":[1,0,9,0,1],
 "namespaceerf__auxiliary.html":[1,0,10],
 "namespaceerf__auxiliary.html#a0c9f140deff66b4c8fdf8fd9483b6ca6":[1,0,10,37],
@@ -241,13 +249,5 @@ var NAVTREEINDEX47 =
 "namespaceerf__description.html#a547535de6f63d9d4bcbe255d731b2dc0":[1,0,19,1],
 "namespaceerf__description.html#a547535de6f63d9d4bcbe255d731b2dc0a0ecd11c1d7a287401d148a23bbd7a2f8":[1,0,19,1,0],
 "namespaceerf__description.html#a547535de6f63d9d4bcbe255d731b2dc0a9463f87bbed1fcdacfb8d40e185ca2bc":[1,0,19,1,1],
-"namespaceerf__detail__AdvanceLSM.html":[1,0,20],
-"namespaceerf__detail__AdvanceLSM.html#a799645d42c36d68b5003bdad5574e58f":[1,0,20,0],
-"namespaceerf__detail__AdvanceMicrophysics.html":[1,0,21],
-"namespaceerf__detail__AdvanceMicrophysics.html#a69e2de93cc8f19a13d8a94cff65f9a36":[1,0,21,0],
-"namespaceerf__detail__AdvanceMicrophysics.html#a7c4d77497af4ab0f41cceb163feee188":[1,0,21,1],
-"namespaceerf__detail__CoarseFineFaces.html":[1,0,22],
-"namespaceerf__detail__CoarseFineFaces.html#a3971bd55421c7b3cacfbf5e22f5ef345":[1,0,22,4],
-"namespaceerf__detail__CoarseFineFaces.html#a3bf871589387975e50cca8fbce62ba4e":[1,0,22,2],
-"namespaceerf__detail__CoarseFineFaces.html#a888674c8c29121e539dcef147aaafffd":[1,0,22,5]
+"namespaceerf__detail__AdvanceLSM.html":[1,0,20]
 };
