@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SBMAMRStateView.html#accda17d80ed1822cdf1dc1689da21777":[2,0,14,6,7],
+"structerf__sbm_1_1SBMAMRStateView.html#aeb8e504689f3fa389f3fb8b77d12dda6":[2,0,14,6,2],
 "structerf__sbm_1_1SBMBoundaryLedger.html":[2,0,14,28],
 "structerf__sbm_1_1SBMBoundaryLedger.html#a18cf26798a6eb4a8e71d4b2dc3a86ba4":[2,0,14,28,1],
 "structerf__sbm_1_1SBMBoundaryLedger.html#a4128ab4b9f2fa2ce73ef1a0cccba9baf":[2,0,14,28,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structerf__wall__thermodynamics_1_1TemperatureBandView.html#a314c2bbb34a53b9790d7b2ee8d68c730":[2,0,19,2,2],
 "structerf__wall__thermodynamics_1_1TemperatureBandView.html#a7fabe29aacca8ac49730c9f1a18df82b":[2,0,19,2,1],
 "structerf__wall__thermodynamics_1_1TemperatureBandView.html#afdf50626696a0b163f04924507d245f4":[2,0,19,2,0],
-"structerf__wall__thermodynamics_1_1TemperaturePanel.html":[2,0,19,1],
-"structerf__wall__thermodynamics_1_1TemperaturePanel.html#a157aa4e1b53f674568cebad2bab26605":[2,0,19,1,1],
-"structerf__wall__thermodynamics_1_1TemperaturePanel.html#ab94a6df1f16d0b7109211db2b4eacb2f":[2,0,19,1,0]
+"structerf__wall__thermodynamics_1_1TemperaturePanel.html":[2,0,19,1]
 };

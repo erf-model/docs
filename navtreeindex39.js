@@ -1,5 +1,7 @@
 var NAVTREEINDEX39 =
 {
+"classShocImplicit.html#af8fb7c828a17b5f17b80bf899b1cb63a":[2,0,229,3],
+"classShocMoments.html":[2,0,230],
 "classShocMoments.html#a48c6d655591dc3a4d8ed667f52213f3c":[2,0,230,4],
 "classShocMoments.html#a4f28a26e542b3ffd7935165f628dc142":[2,0,230,0],
 "classShocMoments.html#a610d8bcf7ff86d494bd1939a2dab3d65":[2,0,230,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX39 =
 "classSurfaceLayer.html#a96d8f94b856d55bc4c1d708b82376727":[2,0,269,16],
 "classSurfaceLayer.html#a96e58a052304c87d8c767bda9ed8da33":[2,0,269,49],
 "classSurfaceLayer.html#a981f802b2baa6bb362d0770115c0710d":[2,0,269,50],
-"classSurfaceLayer.html#a98d098d1fab31766609a90f9479963bf":[2,0,269,73],
-"classSurfaceLayer.html#a9ceabedee0c26e0e8187d1418706908e":[2,0,269,60],
-"classSurfaceLayer.html#a9d00c067e8c4c7d6b671fbf2dd0fef67":[2,0,269,46]
+"classSurfaceLayer.html#a98d098d1fab31766609a90f9479963bf":[2,0,269,73]
 };

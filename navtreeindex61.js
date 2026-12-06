@@ -1,5 +1,7 @@
 var NAVTREEINDEX61 =
 {
+"structScalarDiffusionPrescribedFluxes.html#af1db5a0062095b2b4021e661d00115b2":[2,0,200,6],
+"structScalarDiffusionRawFluxDiagnostic.html":[2,0,201],
 "structScalarDiffusionRawFluxDiagnostic.html#a28bc641a041b0cdee721123e584f8f0f":[2,0,201,3],
 "structScalarDiffusionRawFluxDiagnostic.html#a39382db0401036a0ad3a8820412afc1c":[2,0,201,2],
 "structScalarDiffusionRawFluxDiagnostic.html#a3bc1931c37587216f7dd6bab3533be9d":[2,0,201,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX61 =
 "structSolverChoice.html#a6bd52d4ad676b2da4fdc3333d73ad519":[2,0,240,36],
 "structSolverChoice.html#a6c38026e0885b9d0a391d2355962720a":[2,0,240,173],
 "structSolverChoice.html#a6c45de94f60778d9414445fc2a79a32c":[2,0,240,225],
-"structSolverChoice.html#a6c6d8d71fefaeb5e86029aa754a7e0b7":[2,0,240,167],
-"structSolverChoice.html#a6c7ccf82f261f51e0b963f54979c36c8":[2,0,240,147],
-"structSolverChoice.html#a7116cd238a1ddbc4324978a48695eca4":[2,0,240,32]
+"structSolverChoice.html#a6c6d8d71fefaeb5e86029aa754a7e0b7":[2,0,240,167]
 };

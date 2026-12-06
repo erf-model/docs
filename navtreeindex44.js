@@ -1,5 +1,7 @@
 var NAVTREEINDEX44 =
 {
+"classerf__auxiliary_1_1MappedFaceField.html#ac0eb798ae06177bd56a4664c06e154e4":[2,0,1,7,8],
+"classerf__auxiliary_1_1MappedFaceField.html#acf0bed05429e61a7ef008ac5f158eeb7":[2,0,1,7,10],
 "classerf__cloud__chamber_1_1SidewallTemperatureBands.html":[2,0,3,4],
 "classerf__cloud__chamber_1_1SidewallTemperatureBands.html#a31abd1ea9056b9b40df2ae186d52c571":[2,0,3,4,4],
 "classerf__cloud__chamber_1_1SidewallTemperatureBands.html#a78ffa0b25fb249ef49e2114ea9ce7290":[2,0,3,4,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX44 =
 "classpolygon__.html#a7ec649c72fe6b15afb87fad88e167bad":[2,0,166,15],
 "classpolygon__.html#a95e11b016903fad384380abc97c34a3d":[2,0,166,10],
 "classpolygon__.html#a992af088c8ea38dadb89c326edd0596f":[2,0,166,21],
-"classpolygon__.html#ab7787d0004cda4ac8cd3bf06daebb188":[2,0,166,17],
-"classpolygon__.html#abc74b533800e809c1ccc98c95e27fd34":[2,0,166,19],
-"classpolygon__.html#abe76c7126ae5539676381c6c179f80f9":[2,0,166,12]
+"classpolygon__.html#ab7787d0004cda4ac8cd3bf06daebb188":[2,0,166,17]
 };

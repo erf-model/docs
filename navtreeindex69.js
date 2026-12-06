@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"structerf__wall__thermodynamics_1_1TemperaturePanel.html#a157aa4e1b53f674568cebad2bab26605":[2,0,19,1,1],
+"structerf__wall__thermodynamics_1_1TemperaturePanel.html#ab94a6df1f16d0b7109211db2b4eacb2f":[2,0,19,1,0],
 "structerf__wall__thermodynamics_1_1ThermalBoundary.html":[2,0,19,0],
 "structerf__wall__thermodynamics_1_1ThermalBoundary.html#a84a5994552993900f42c606cc372da9e":[2,0,19,0,1],
 "structerf__wall__thermodynamics_1_1ThermalBoundary.html#ac74383ecf06ea833c4c740377853bfa9":[2,0,19,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "structplotfile2d_1_1DiagnosticDescriptor.html#a69376d332df5b24da74792ea3c51ddd6":[2,0,28,1,5],
 "structplotfile2d_1_1DiagnosticDescriptor.html#a721843e2d0fd5176d40123236e89f481":[2,0,28,1,0],
 "structplotfile2d_1_1DiagnosticDescriptor.html#ac674ab50d4fab578561259756ddf96c7":[2,0,28,1,2],
-"structplotfile2d_1_1PlotVariableSelection.html":[2,0,28,13],
-"structplotfile2d_1_1PlotVariableSelection.html#a0003f85a30ea1d4fb062ca95f8a7d8cb":[2,0,28,13,0],
-"structplotfile2d_1_1PlotVariableSelection.html#ad47995916c3ba192318be0a6500f237b":[2,0,28,13,1]
+"structplotfile2d_1_1PlotVariableSelection.html":[2,0,28,13]
 };

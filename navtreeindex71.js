@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#adc80c3adbe08dfffa619b2c47a8deab3":[2,0,29,0,8,6],
+"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#ae8745b68484d2d6246d8cb7439c59f69":[2,0,29,0,8,7],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#af6fd19a44c749414d69e4e020644eca5":[2,0,29,0,8,10],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#afb05936678f9c0f17b22587fcd7c7907":[2,0,29,0,8,8],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#aff8eef387ab64bf152cf4962d131c3f6":[2,0,29,0,8,13],

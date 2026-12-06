@@ -182,7 +182,7 @@ var classERF =
     [ "ibseb_two_stream_buildings", "classERF.html#a3a4ed122e6a4eba24daf1f0768b11912", null ],
     [ "ibseb_write_checkpoint", "classERF.html#a0b6b30420f30a447cfdc7024e614f661", null ],
     [ "immersed_forcing_active", "classERF.html#a2abadd9226b612d1e0f9fc2516a80313", null ],
-    [ "ImposeBCsOnPhi", "classERF.html#ac3a76da346ff580389d3ab81679d3807", null ],
+    [ "ImposeBCsOnPhi", "classERF.html#aa15ef0a5ede40e07b6ec94c42372acf8", null ],
     [ "init1DArrays", "classERF.html#a7261c4eb7722af0dfe6cdfb8e2e9e4db", null ],
     [ "init_bcs", "classERF.html#a618e8fdff3239cc79d4145d02b1ecaa2", null ],
     [ "init_custom", "classERF.html#a604939a8058f7efa36a427adb889739c", null ],
