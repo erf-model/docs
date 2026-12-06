@@ -7,6 +7,7 @@ var classIRadiation =
     [ "Init", "classIRadiation.html#a93a49facdea9a509245196a463491013", null ],
     [ "radiation_updated", "classIRadiation.html#af084b8bdeaf1237c4638ab61e5e180dd", null ],
     [ "Run", "classIRadiation.html#a05617d334e0ba8f86a1c2010a33368ec", null ],
+    [ "set_subgrid_cloud_fraction", "classIRadiation.html#ac97cc369a5e7acd9ab71afd9089bc6e6", null ],
     [ "setDataLogFrequency", "classIRadiation.html#a869627344662a3d31c962dc8bc615868", null ],
     [ "setRecordDataInfo", "classIRadiation.html#ae113ac6df98c25c0a48ab4452461dd2e", null ],
     [ "setupDataLog", "classIRadiation.html#a75a399c98c8696ffca01b1af72297451", null ],

@@ -1,6 +1,10 @@
 var classRadiation =
 [
     [ "Buffer", "classRadiation.html#a91a5a07997234fbd9686dafad39c9c5c", null ],
+    [ "CloudFraction", "classRadiation.html#a19746dd30a40831da3c0dc56c32c5713", [
+      [ "Binary", "classRadiation.html#a19746dd30a40831da3c0dc56c32c5713a6ce976e8f061b2b5cfe4d0c50c3405dd", null ],
+      [ "Shoc", "classRadiation.html#a19746dd30a40831da3c0dc56c32c5713aef457c0c163a5868bc30efe3a3dbacad", null ]
+    ] ],
     [ "Radiation", "classRadiation.html#a24e38c9089cbbec5e990a86b52196b41", null ],
     [ "~Radiation", "classRadiation.html#ab612392d4d1557339c9975ca73b34d10", null ],
     [ "alloc_buffers", "classRadiation.html#af93105fafe4abf6f923848e1061e3811", null ],
@@ -25,6 +29,7 @@ var classRadiation =
     [ "Run", "classRadiation.html#a7fd52924256648fd36c27b77add6f034", null ],
     [ "run_impl", "classRadiation.html#a3eab5714d47ed767884a66a8dc1058df", null ],
     [ "set_grids", "classRadiation.html#a0fff5545d1c07b7e8ee53aa3b8031252", null ],
+    [ "set_subgrid_cloud_fraction", "classRadiation.html#a153c7f22e9b97cdd2055cc3585370306", null ],
     [ "write_rrtmgp_fluxes", "classRadiation.html#aba28af1cb28622e8f8aa674f9a3b9cda", null ],
     [ "WriteDataLog", "classRadiation.html#ad434f3103b92b044bf69fd380b2f34b9", null ],
     [ "aero_g_sw", "classRadiation.html#ab8f760915100d073742176ef58dcc7d5", null ],
@@ -59,6 +64,7 @@ var classRadiation =
     [ "m_buffer_mem", "classRadiation.html#ae26efe17c76d9c8536b88645bfc08377", null ],
     [ "m_calday", "classRadiation.html#af960561427ca6b9d3f2b2da0c2a3733f", null ],
     [ "m_ch4vmr", "classRadiation.html#ac9404e46c2d55b23ce6569f6265f8312", null ],
+    [ "m_cloud_fraction", "classRadiation.html#a8441fb78e8a3fd5ddc4581729a43885c", null ],
     [ "m_co2vmr", "classRadiation.html#a5edc452c1eb45d2a349a3a108f6c41b0", null ],
     [ "m_col_offsets", "classRadiation.html#aefebb8c34aa4462de81826dc6209e73d", null ],
     [ "m_cons_in", "classRadiation.html#a2126fa23092ac733c130ce5a4de97fe8", null ],
@@ -116,8 +122,10 @@ var classRadiation =
     [ "m_rad_write_fluxes", "classRadiation.html#a2a5bd8c4c2bcadd588ef1d4792a6345c", null ],
     [ "m_rdOcp", "classRadiation.html#ae7db318acf628e91d4c5024532e4547f", null ],
     [ "m_step", "classRadiation.html#a42356bd40223375cbdebb2feaffc3632", null ],
+    [ "m_subgrid_cldfrac", "classRadiation.html#a62d97810d47c2232d90007676ddb082e", null ],
     [ "m_time", "classRadiation.html#af94938beb93519837bcffb1efa0dc7b6", null ],
     [ "m_update_rad", "classRadiation.html#aca915b66de043f79dbcc242446e4076b", null ],
+    [ "m_warned_no_subgrid_cldfrac", "classRadiation.html#a6a3516bdcffea1cf0df6dd049d2dd03e", null ],
     [ "m_z_phys", "classRadiation.html#a53d51c426daadbbcbd18b43898d7d54c", null ],
     [ "m_z_sfc", "classRadiation.html#aa61fa2156c3346d9d165cf65d18b8366", null ],
     [ "max_datalog_flux", "classRadiation.html#a722585aff8b9e3098eb9a777db1892fd", null ],
