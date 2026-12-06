@@ -1,5 +1,6 @@
 var NAVTREEINDEX40 =
 {
+"classSurfaceLayer.html#a8f6d99542dedec217b52dfa6368b4cad":[2,0,269,140],
 "classSurfaceLayer.html#a8f6fb65512e5feaf57b1bed5fb966859":[2,0,269,22],
 "classSurfaceLayer.html#a9003fa201aacccbb349c0455bc221166":[2,0,269,110],
 "classSurfaceLayer.html#a90e07b6e5e45fc5a33af4ddd572a2ea2":[2,0,269,150],
@@ -248,6 +249,5 @@ var NAVTREEINDEX40 =
 "classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a11644c2c705bf654bb9ccfd8417f0b67":[2,0,278,3,3],
 "classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a15e18c4db003e90f6121b14bcc11e771":[2,0,278,3,0],
 "classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a421dc630905fb7249f50db0ed43f7519":[2,0,278,3,1],
-"classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a7d27600fc0356103d160a1f866ed6d4c":[2,0,278,3,2],
-"classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a7ee20c99bb6e97388e00e981b99a5b3a":[2,0,278,3,6]
+"classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a7d27600fc0356103d160a1f866ed6d4c":[2,0,278,3,2]
 };

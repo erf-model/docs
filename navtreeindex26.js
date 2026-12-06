@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"classCloudChamberBudget.html":[2,0,51],
 "classCloudChamberBudget.html#a01070139f744321a564edab33cdc6a29":[2,0,51,2],
 "classCloudChamberBudget.html#a090f5d0393176a3f07b3c8ecfd111546":[2,0,51,4],
 "classCloudChamberBudget.html#a300dd037db6126205e9437fb5bc586b8":[2,0,51,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "classERF.html#a378a97217db96ad544b8b8026ce01cae":[2,0,67,371],
 "classERF.html#a37a8598646bcdc1022417146d4d13c4e":[2,0,67,597],
 "classERF.html#a37b2a4257df8ff53d4450de47f16ace1":[2,0,67,433],
-"classERF.html#a37e6651e471f88f0b11368d2f600fddc":[2,0,67,622],
-"classERF.html#a380eab69a1e42920163d02957933dbdf":[2,0,67,715]
+"classERF.html#a37e6651e471f88f0b11368d2f600fddc":[2,0,67,622]
 };

@@ -874,7 +874,7 @@ Here is the call graph for this function:</div>
 <div class="fragment"><div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;{</div>
 <div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="classForceRestoreRRTMGP.html#a16ea1d7019805465b3f1d5ee75f42099">held</a>(lev)) { <span class="keywordflow">return</span>; }</div>
 <div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;    <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = MultiFabFileFullPrefix(lev, restart_chkfile, <span class="stringliteral">&quot;Level_&quot;</span>, <span class="stringliteral">&quot;RRTMGP_Land_Down&quot;</span>);</div>
-<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;    <span class="keywordflow">if</span> (!FileExists(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> + <span class="stringliteral">&quot;_H&quot;</span>)) {</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc">erf_checkpoint::file_exists_on_io</a>(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> + <span class="stringliteral">&quot;_H&quot;</span>)) {</div>
 <div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        <span class="comment">// A checkpoint written without this ground, or before RRTMGP&#39;s first call on the</span></div>
 <div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;        <span class="comment">// level: RRTMGP runs at the restart&#39;s first step instead (needs_radiation).</span></div>
 <div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;        Print() &lt;&lt; <span class="stringliteral">&quot;NOTE: the checkpoint has no RRTMGP_Land_Down for level &quot;</span> &lt;&lt; lev</div>
@@ -887,16 +887,18 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a40f41e8dc5aa2c6b46cde59a015f4185"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; period</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:153</div></div>
-<div class="ttc" id="anamespaceerf__checkpoint_html_aba22b9daf8305eee0648716ae0142fe1"><div class="ttname"><a href="namespaceerf__checkpoint.html#aba22b9daf8305eee0648716ae0142fe1">erf_checkpoint::read_checkpoint_multifab</a></div><div class="ttdeci">void read_checkpoint_multifab(amrex::MultiFab &amp;dst, const std::string &amp;mf_name, int scomp, int dcomp, int ncomp, const amrex::IntVect &amp;dst_ghosts, bool src_ghosts, const amrex::Periodicity &amp;period)</div><div class="ttdef"><b>Definition:</b> ERF_ReadCheckpointMF.H:92</div></div>
+<div class="ttc" id="anamespaceerf__checkpoint_html_aba22b9daf8305eee0648716ae0142fe1"><div class="ttname"><a href="namespaceerf__checkpoint.html#aba22b9daf8305eee0648716ae0142fe1">erf_checkpoint::read_checkpoint_multifab</a></div><div class="ttdeci">void read_checkpoint_multifab(amrex::MultiFab &amp;dst, const std::string &amp;mf_name, int scomp, int dcomp, int ncomp, const amrex::IntVect &amp;dst_ghosts, bool src_ghosts, const amrex::Periodicity &amp;period)</div><div class="ttdef"><b>Definition:</b> ERF_ReadCheckpointMF.H:111</div></div>
+<div class="ttc" id="anamespaceerf__checkpoint_html_ae1d725be73d8a8ee966fa179224471dc"><div class="ttname"><a href="namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc">erf_checkpoint::file_exists_on_io</a></div><div class="ttdeci">bool file_exists_on_io(const std::string &amp;path)</div><div class="ttdef"><b>Definition:</b> ERF_ReadCheckpointMF.H:26</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="classForceRestoreRRTMGP_abead735a3b1b3c22d941cf1676ce7e95_cgraph.png" border="0" usemap="#aclassForceRestoreRRTMGP_abead735a3b1b3c22d941cf1676ce7e95_cgraph" alt=""/></div>
 <map name="aclassForceRestoreRRTMGP_abead735a3b1b3c22d941cf1676ce7e95_cgraph" id="aclassForceRestoreRRTMGP_abead735a3b1b3c22d941cf1676ce7e95_cgraph">
-<area shape="rect" title="Read the held down fluxes of lev; without the file they stay unset." alt="" coords="5,5,168,47"/>
-<area shape="rect" href="namespaceerf__checkpoint.html#aba22b9daf8305eee0648716ae0142fe1" title=" " alt="" coords="216,5,379,47"/>
-<area shape="rect" href="namespaceerf__checkpoint.html#a01085e9e743ed75d567f4231749e1b82" title=" " alt="" coords="427,5,569,47"/>
-<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="617,13,708,39"/>
+<area shape="rect" title="Read the held down fluxes of lev; without the file they stay unset." alt="" coords="5,39,168,80"/>
+<area shape="rect" href="namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc" title=" " alt="" coords="224,5,371,47"/>
+<area shape="rect" href="namespaceerf__checkpoint.html#aba22b9daf8305eee0648716ae0142fe1" title=" " alt="" coords="216,71,379,112"/>
+<area shape="rect" href="namespaceerf__checkpoint.html#a01085e9e743ed75d567f4231749e1b82" title=" " alt="" coords="427,71,569,112"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="617,78,708,105"/>
 </map>
 </div>
 

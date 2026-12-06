@@ -1527,7 +1527,7 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aclassNOAHMP_html_a50b550a9bcf8ad13a8e55d2731c187f3"><div class="ttname"><a href="classNOAHMP.html#a50b550a9bcf8ad13a8e55d2731c187f3">NOAHMP::m_nsoil</a></div><div class="ttdeci">int m_nsoil</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:444</div></div>
 <div class="ttc" id="aclassNOAHMP_html_a60641c76857f0d6d37e424fcfe51362b"><div class="ttname"><a href="classNOAHMP.html#a60641c76857f0d6d37e424fcfe51362b">NOAHMP::m_refRatio</a></div><div class="ttdeci">amrex::IntVect m_refRatio</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:406</div></div>
 <div class="ttc" id="aclassNOAHMP_html_a68e1388386dc4c7fc16c0c05ea4cce1c"><div class="ttname"><a href="classNOAHMP.html#a68e1388386dc4c7fc16c0c05ea4cce1c">NOAHMP::m_lsm_data_size</a></div><div class="ttdeci">int m_lsm_data_size</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:378</div></div>
-<div class="ttc" id="aclassNOAHMP_html_a705c8cbc1bb77b27ecc811a3ddf45220"><div class="ttname"><a href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">NOAHMP::with_land_comm</a></div><div class="ttdeci">void with_land_comm(const std::function&lt; void(NoahmpIO_type &amp;)&gt; &amp;fn) const</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP_IO.cpp:19</div></div>
+<div class="ttc" id="aclassNOAHMP_html_a705c8cbc1bb77b27ecc811a3ddf45220"><div class="ttname"><a href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">NOAHMP::with_land_comm</a></div><div class="ttdeci">void with_land_comm(const std::function&lt; void(NoahmpIO_type &amp;)&gt; &amp;fn) const</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP_IO.cpp:20</div></div>
 <div class="ttc" id="aclassNOAHMP_html_a8378fec589eecda6ad9845298947284b"><div class="ttname"><a href="classNOAHMP.html#a8378fec589eecda6ad9845298947284b">NOAHMP::m_lsm_geom</a></div><div class="ttdeci">amrex::Geometry m_lsm_geom</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:402</div></div>
 <div class="ttc" id="aclassNOAHMP_html_a8c0b1ec2f6b984df8f728180a20329cc"><div class="ttname"><a href="classNOAHMP.html#a8c0b1ec2f6b984df8f728180a20329cc">NOAHMP::m_geom0</a></div><div class="ttdeci">amrex::Geometry m_geom0</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:399</div></div>
 <div class="ttc" id="aclassNOAHMP_html_a9b4ce25bb0aa6e5130f3a15cdfc68a6e"><div class="ttname"><a href="classNOAHMP.html#a9b4ce25bb0aa6e5130f3a15cdfc68a6e">NOAHMP::m_checked_land_mask</a></div><div class="ttdeci">bool m_checked_land_mask</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:490</div></div>
@@ -2311,9 +2311,9 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classNullSurf.html#a3ee75b63861ce70d6fb5110635d2aa16">NullSurf</a>.</p>
-<div class="fragment"><div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;{</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <a class="code" href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">with_land_comm</a>([nstep](NoahmpIO_type&amp; noahmpio) { noahmpio.WriteLand(nstep); });</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;{</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">with_land_comm</a>([nstep](NoahmpIO_type&amp; noahmpio) { noahmpio.WriteLand(nstep); });</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2393,24 +2393,34 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classNullSurf.html#ad91a324287147f1154d361f023242c34">NullSurf</a>.</p>
-<div class="fragment"><div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;{</div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <span class="comment">// Same collective-scope split as Write_Lsm_Restart.</span></div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <a class="code" href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">with_land_comm</a>([&amp;dir](NoahmpIO_type&amp; noahmpio) { noahmpio.ReadRestart(dir); });</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160; </div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;    <span class="comment">// Read saved precip snapshots into a staging store; the first Advance copies them</span></div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;    <span class="comment">// into the live snapshots. Legacy checkpoints lack the files -&gt; Advance cold-seeds.</span></div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> s(0); s &lt; <a class="code" href="namespaceNoahmpPrecipSlot.html#ae61ef38d7d3347ee3160123a61314cd8ae9a0babf8cd25b7e04074a26a358988a">NoahmpPrecipSlot::NumSlots</a>; ++s) {</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = <a class="code" href="classNOAHMP.html#a256fd1c7a6840d79457ad9b7e83d4eb3">m_precip_snapshot_name</a>(dir, <a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>, s);</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;        <span class="keywordflow">if</span> (amrex::FileExists(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> + <span class="stringliteral">&quot;_H&quot;</span>)) {</div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;            <span class="keyword">auto</span> mf = std::make_unique&lt;amrex::MultiFab&gt;();</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;            amrex::VisMF::Read(*mf, <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>);</div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;            <a class="code" href="classNOAHMP.html#adb010410b812030b3832379c128f69d6">m_precip_accum_restored</a>[s] = std::move(mf);</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        }</div>
-<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    }</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;{</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="comment">// Same collective-scope split as Write_Lsm_Restart.</span></div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <a class="code" href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">with_land_comm</a>([&amp;dir](NoahmpIO_type&amp; noahmpio) { noahmpio.ReadRestart(dir); });</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160; </div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;    <span class="comment">// Read saved precip snapshots into a staging store; the first Advance copies them</span></div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;    <span class="comment">// into the live snapshots. Legacy checkpoints lack the files -&gt; Advance cold-seeds.</span></div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> s(0); s &lt; <a class="code" href="namespaceNoahmpPrecipSlot.html#ae61ef38d7d3347ee3160123a61314cd8ae9a0babf8cd25b7e04074a26a358988a">NoahmpPrecipSlot::NumSlots</a>; ++s) {</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;        <span class="keyword">const</span> std::string <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> = <a class="code" href="classNOAHMP.html#a256fd1c7a6840d79457ad9b7e83d4eb3">m_precip_snapshot_name</a>(dir, <a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>, s);</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc">erf_checkpoint::file_exists_on_io</a>(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> + <span class="stringliteral">&quot;_H&quot;</span>)) {</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;            <span class="keyword">auto</span> mf = std::make_unique&lt;amrex::MultiFab&gt;();</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;            amrex::VisMF::Read(*mf, <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>);</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;            <a class="code" href="classNOAHMP.html#adb010410b812030b3832379c128f69d6">m_precip_accum_restored</a>[s] = std::move(mf);</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        }</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    }</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;}</div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:153</div></div>
 <div class="ttc" id="aclassNOAHMP_html_a256fd1c7a6840d79457ad9b7e83d4eb3"><div class="ttname"><a href="classNOAHMP.html#a256fd1c7a6840d79457ad9b7e83d4eb3">NOAHMP::m_precip_snapshot_name</a></div><div class="ttdeci">static std::string m_precip_snapshot_name(const std::string &amp;dir, int l, int s)</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP.H:358</div></div>
-</div><!-- fragment -->
+<div class="ttc" id="anamespaceerf__checkpoint_html_ae1d725be73d8a8ee966fa179224471dc"><div class="ttname"><a href="namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc">erf_checkpoint::file_exists_on_io</a></div><div class="ttdeci">bool file_exists_on_io(const std::string &amp;path)</div><div class="ttdef"><b>Definition:</b> ERF_ReadCheckpointMF.H:26</div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="classNOAHMP_a60f3cea25a3041d994c36c69ec0685b8_cgraph.png" border="0" usemap="#aclassNOAHMP_a60f3cea25a3041d994c36c69ec0685b8_cgraph" alt=""/></div>
+<map name="aclassNOAHMP_a60f3cea25a3041d994c36c69ec0685b8_cgraph" id="aclassNOAHMP_a60f3cea25a3041d994c36c69ec0685b8_cgraph">
+<area shape="rect" title=" " alt="" coords="5,13,216,39"/>
+<area shape="rect" href="namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc" title=" " alt="" coords="264,5,411,47"/>
+</map>
+</div>
+
 </div>
 </div>
 <a id="a3c66d1a1ea05dc92935b09dabb34837c"></a>
@@ -3154,28 +3164,28 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;{</div>
-<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;    <span class="keyword">auto</span>&amp; blocks = <span class="keyword">const_cast&lt;</span>NoahmpIO_vector&amp;<span class="keyword">&gt;</span>(<a class="code" href="classNOAHMP.html#a65195247ebb837a0b8749b30fd8dd3a2">noahmpio_vect</a>);</div>
-<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_MPI</span></div>
-<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> color = blocks.empty() ? MPI_UNDEFINED : 1;</div>
-<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    MPI_Comm land_comm = MPI_COMM_NULL;</div>
-<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    MPI_Comm_split(ParallelDescriptor::Communicator(), color,</div>
-<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;                   ParallelDescriptor::MyProc(), &amp;land_comm);</div>
-<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    <span class="keywordflow">if</span> (land_comm == MPI_COMM_NULL) <span class="keywordflow">return</span>; <span class="comment">// land-free rank</span></div>
-<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> land_comm_f = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(MPI_Comm_c2f(land_comm));</div>
-<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    <span class="keywordflow">for</span> (NoahmpIO_type&amp; noahmpio : blocks) {</div>
-<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> saved = noahmpio.comm;</div>
-<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;        noahmpio.comm   = land_comm_f;</div>
-<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;        fn(noahmpio);</div>
-<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;        noahmpio.comm   = saved;</div>
-<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    }</div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    MPI_Comm_free(&amp;land_comm);</div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;<span class="preprocessor">#else</span></div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;    <span class="keywordflow">for</span> (NoahmpIO_type&amp; noahmpio : blocks) {</div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;        fn(noahmpio);</div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    }</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;{</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;    <span class="keyword">auto</span>&amp; blocks = <span class="keyword">const_cast&lt;</span>NoahmpIO_vector&amp;<span class="keyword">&gt;</span>(<a class="code" href="classNOAHMP.html#a65195247ebb837a0b8749b30fd8dd3a2">noahmpio_vect</a>);</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_MPI</span></div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> color = blocks.empty() ? MPI_UNDEFINED : 1;</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    MPI_Comm land_comm = MPI_COMM_NULL;</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;    MPI_Comm_split(ParallelDescriptor::Communicator(), color,</div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;                   ParallelDescriptor::MyProc(), &amp;land_comm);</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    <span class="keywordflow">if</span> (land_comm == MPI_COMM_NULL) <span class="keywordflow">return</span>; <span class="comment">// land-free rank</span></div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> land_comm_f = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(MPI_Comm_c2f(land_comm));</div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;    <span class="keywordflow">for</span> (NoahmpIO_type&amp; noahmpio : blocks) {</div>
+<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> saved = noahmpio.comm;</div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;        noahmpio.comm   = land_comm_f;</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;        fn(noahmpio);</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;        noahmpio.comm   = saved;</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    }</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;    MPI_Comm_free(&amp;land_comm);</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;<span class="preprocessor">#else</span></div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;    <span class="keywordflow">for</span> (NoahmpIO_type&amp; noahmpio : blocks) {</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;        fn(noahmpio);</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;    }</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -3204,22 +3214,22 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classNullSurf.html#a3f78d2f7f4868fbefd35b9e4b22c85e0">NullSurf</a>.</p>
-<div class="fragment"><div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;{</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="comment">// NetCDF (land-owning ranks) and VisMF below (full communicator) are separate</span></div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="comment">// collective scopes; a land-free early `return` here would skip the VisMF call.</span></div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <a class="code" href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">with_land_comm</a>([&amp;dir](NoahmpIO_type&amp; noahmpio) { noahmpio.WriteRestart(dir); });</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160; </div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="comment">// Also save the precip snapshots so the next land call after restart differences</span></div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="comment">// against the same baseline (no precip dropped or double-counted).</span></div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a> &lt; <span class="keywordtype">int</span>(<a class="code" href="classNOAHMP.html#aaa0e149d2a7ac6eb633f4c694ae38ee4">m_precip_accum_prev</a>.size())) {</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> s(0); s &lt; <a class="code" href="namespaceNoahmpPrecipSlot.html#ae61ef38d7d3347ee3160123a61314cd8ae9a0babf8cd25b7e04074a26a358988a">NoahmpPrecipSlot::NumSlots</a>; ++s) {</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classNOAHMP.html#aaa0e149d2a7ac6eb633f4c694ae38ee4">m_precip_accum_prev</a>[<a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>][s]) {</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;                amrex::VisMF::Write(*<a class="code" href="classNOAHMP.html#aaa0e149d2a7ac6eb633f4c694ae38ee4">m_precip_accum_prev</a>[<a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>][s],</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;                                    <a class="code" href="classNOAHMP.html#a256fd1c7a6840d79457ad9b7e83d4eb3">m_precip_snapshot_name</a>(dir, <a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>, s));</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;            }</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        }</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    }</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;{</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="comment">// NetCDF (land-owning ranks) and VisMF below (full communicator) are separate</span></div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="comment">// collective scopes; a land-free early `return` here would skip the VisMF call.</span></div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <a class="code" href="classNOAHMP.html#a705c8cbc1bb77b27ecc811a3ddf45220">with_land_comm</a>([&amp;dir](NoahmpIO_type&amp; noahmpio) { noahmpio.WriteRestart(dir); });</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160; </div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="comment">// Also save the precip snapshots so the next land call after restart differences</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <span class="comment">// against the same baseline (no precip dropped or double-counted).</span></div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a> &lt; <span class="keywordtype">int</span>(<a class="code" href="classNOAHMP.html#aaa0e149d2a7ac6eb633f4c694ae38ee4">m_precip_accum_prev</a>.size())) {</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> s(0); s &lt; <a class="code" href="namespaceNoahmpPrecipSlot.html#ae61ef38d7d3347ee3160123a61314cd8ae9a0babf8cd25b7e04074a26a358988a">NoahmpPrecipSlot::NumSlots</a>; ++s) {</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="classNOAHMP.html#aaa0e149d2a7ac6eb633f4c694ae38ee4">m_precip_accum_prev</a>[<a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>][s]) {</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;                amrex::VisMF::Write(*<a class="code" href="classNOAHMP.html#aaa0e149d2a7ac6eb633f4c694ae38ee4">m_precip_accum_prev</a>[<a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>][s],</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;                                    <a class="code" href="classNOAHMP.html#a256fd1c7a6840d79457ad9b7e83d4eb3">m_precip_snapshot_name</a>(dir, <a class="code" href="classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044">m_lev</a>, s));</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;            }</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        }</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    }</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;}</div>
 </div><!-- fragment -->
 </div>
 </div>

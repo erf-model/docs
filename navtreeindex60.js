@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88a5174d1309f275ba6f275db3af9eb3e18":[2,0,175,0,0],
+"structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88abc5c5324bda977e3a8ac3fb884d4c048":[2,0,175,0,2],
 "structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88ace898d62ed9ca7653a01fe0c781e97e9":[2,0,175,0,1],
 "structRefinementCriterion.html#a4bd2219947907bbc3d076dcb3c96e662":[2,0,175,6],
 "structRefinementCriterion.html#a61c5c05e1f07e2f386a87828ce5002bf":[2,0,175,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176":[2,0,198,2],
 "structScalarDiffusionFluxPolicy.html":[2,0,199],
 "structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab":[2,0,199,2],
-"structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709":[2,0,199,3],
-"structScalarDiffusionFluxPolicy.html#aa77bdb5e377f21bf69c0dbcd59eaf33b":[2,0,199,0],
-"structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986":[2,0,199,4]
+"structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709":[2,0,199,3]
 };

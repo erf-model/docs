@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"structNDArray.html#a7bd19397e539424afc06e9fe12760434":[2,0,144,1],
+"structNDArray.html#a96033b69f69ea0ae537a24288715752d":[2,0,144,0],
 "structNDArray.html#a99d704051dda7b5635b12cbe785d7bb5":[2,0,144,10],
 "structNDArray.html#aa1c5762c2de2f4286d4f341b618df1e5":[2,0,144,3],
 "structNDArray.html#ad839c3c65bd755311afb6f0dad08f336":[2,0,144,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "structRefinementCriterion.html#a0e98bd5b30997d2c5bba332830817c75":[2,0,175,1],
 "structRefinementCriterion.html#a1247eb956d4a41a562eb60be07d41cf2":[2,0,175,4],
 "structRefinementCriterion.html#a13197d8733432c13f51f4bd59168bafd":[2,0,175,10],
-"structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88":[2,0,175,0],
-"structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88a5174d1309f275ba6f275db3af9eb3e18":[2,0,175,0,0],
-"structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88abc5c5324bda977e3a8ac3fb884d4c048":[2,0,175,0,2]
+"structRefinementCriterion.html#a3a663c744bdae23a2786444ebf5b6d88":[2,0,175,0]
 };

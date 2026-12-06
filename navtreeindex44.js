@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#aea6280894f504f11f044422c67330cb9":[2,0,1,16,11],
 "classerf__auxiliary_1_1MappedFaceField.html":[2,0,1,7],
 "classerf__auxiliary_1_1MappedFaceField.html#a1da71e8b3176012064b572443dfbf1c8":[2,0,1,7,0],
 "classerf__auxiliary_1_1MappedFaceField.html#a382885838eb1e637d02419c8e3985cf7":[2,0,1,7,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "classpolygon__.html#a085dc307c51e6dca9b4bb9d5b0db54ac":[2,0,166,8],
 "classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97":[2,0,166,16],
 "classpolygon__.html#a140788675b2c267f451f198b897670ab":[2,0,166,9],
-"classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e":[2,0,166,14],
-"classpolygon__.html#a1ab69432c8c151b29906a462bbc1d142":[2,0,166,23]
+"classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e":[2,0,166,14]
 };

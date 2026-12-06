@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"ERF__StationSampler_8H.html":[3,0,1,13,57],
 "ERF__StationSampler_8H.html#a039f1c0c3455ddbc2d90ff1307b5cb31":[3,0,1,13,57,7],
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbee":[3,0,1,13,57,5],
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea5007a4f7d58ddc5ded9de435f0ab1029":[3,0,1,13,57,5,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__TI__slow__headers_8H.html#a5424999a650b0fd170c6eaeec90245b4":[3,0,1,28,25,3],
 "ERF__TI__slow__headers_8H.html#a62cf4ff04abac2ef6021bca0bfdd45cc":[3,0,1,28,25,0],
 "ERF__TI__slow__headers_8H.html#a811ac0812b4b7b074a9ad2cebc781178":[3,0,1,28,25,5],
-"ERF__TI__slow__headers_8H.html#ac929631d219852ec3af618c8417c9326":[3,0,1,28,25,1],
-"ERF__TI__slow__headers_8H.html#afadb73bc92687ab9211de97328986451":[3,0,1,28,25,2]
+"ERF__TI__slow__headers_8H.html#ac929631d219852ec3af618c8417c9326":[3,0,1,28,25,1]
 };
