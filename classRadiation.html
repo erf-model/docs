@@ -2041,9 +2041,9 @@ template&lt;int N, typename... Ints&gt; </div>
 <div class="line"><a name="l00737"></a><span class="lineno">  737</span>&#160;    Real <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a> = <a class="code" href="classRadiation.html#ae7db318acf628e91d4c5024532e4547f">m_rdOcp</a>;</div>
 <div class="line"><a name="l00738"></a><span class="lineno">  738</span>&#160;    <span class="keyword">const</span> Real qmax = max_incloud_mixing_ratio;</div>
 <div class="line"><a name="l00739"></a><span class="lineno">  739</span>&#160; </div>
-<div class="line"><a name="l00740"></a><span class="lineno">  740</span>&#160;    <span class="comment">// SHOC&#39;s cloud fraction, when it is asked for and SHOC has computed one for these</span></div>
-<div class="line"><a name="l00741"></a><span class="lineno">  741</span>&#160;    <span class="comment">// grids. Before SHOC&#39;s first call on them (the first step, and after a regrid or a</span></div>
-<div class="line"><a name="l00742"></a><span class="lineno">  742</span>&#160;    <span class="comment">// restart), the binary fraction stands in.</span></div>
+<div class="line"><a name="l00740"></a><span class="lineno">  740</span>&#160;    <span class="comment">// SHOC&#39;s cloud fraction, when it is asked for and SHOC has one for these grids. Before</span></div>
+<div class="line"><a name="l00741"></a><span class="lineno">  741</span>&#160;    <span class="comment">// SHOC&#39;s first call on a level, and in the cells a regrid added to it (where the</span></div>
+<div class="line"><a name="l00742"></a><span class="lineno">  742</span>&#160;    <span class="comment">// fraction is negative), the binary fraction stands in.</span></div>
 <div class="line"><a name="l00743"></a><span class="lineno">  743</span>&#160;    <span class="keyword">const</span> MultiFab* shoc_cldfrac = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a name="l00744"></a><span class="lineno">  744</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classRadiation.html#a8441fb78e8a3fd5ddc4581729a43885c">m_cloud_fraction</a> == <a class="code" href="classRadiation.html#a19746dd30a40831da3c0dc56c32c5713aef457c0c163a5868bc30efe3a3dbacad">CloudFraction::Shoc</a>) {</div>
 <div class="line"><a name="l00745"></a><span class="lineno">  745</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="classRadiation.html#a62d97810d47c2232d90007676ddb082e">m_subgrid_cldfrac</a>) {</div>
@@ -2120,8 +2120,8 @@ template&lt;int N, typename... Ints&gt; </div>
 <div class="line"><a name="l00816"></a><span class="lineno">  816</span>&#160;            <span class="comment">//       otherwise SHOC&#39;s liquid fraction. That is from SHOC&#39;s previous call, so cloud water may</span></div>
 <div class="line"><a name="l00817"></a><span class="lineno">  817</span>&#160;            <span class="comment">//       have moved into a cell it saw as clear, or exceed what its fraction holds at the in-cloud</span></div>
 <div class="line"><a name="l00818"></a><span class="lineno">  818</span>&#160;            <span class="comment">//       cap of mixing_ratio_to_cloud_mass; the fraction is raised to hold it all.</span></div>
-<div class="line"><a name="l00819"></a><span class="lineno">  819</span>&#160;            <span class="keywordflow">if</span> (cf_arr) {</div>
-<div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;                AMREX_ASSERT(amrex::Math::isfinite(cf_arr(i,j,k)));</div>
+<div class="line"><a name="l00819"></a><span class="lineno">  819</span>&#160;            <span class="keywordflow">if</span> (cf_arr) { AMREX_ASSERT(amrex::Math::isfinite(cf_arr(i,j,k))); }</div>
+<div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;            <span class="keywordflow">if</span> (cf_arr &amp;&amp; cf_arr(i,j,k) &gt;= Real(0.)) {</div>
 <div class="line"><a name="l00821"></a><span class="lineno">  821</span>&#160;                Real cf_liq = amrex::Clamp(cf_arr(i,j,k), Real(0.), Real(1.));</div>
 <div class="line"><a name="l00822"></a><span class="lineno">  822</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6acc9abefa6649d1e5bf14534c1a2c98ec">qc</a> &gt; Real(0.)) {</div>
 <div class="line"><a name="l00823"></a><span class="lineno">  823</span>&#160;                    cf_liq = amrex::max(cf_liq, amrex::min(<a class="code" href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6acc9abefa6649d1e5bf14534c1a2c98ec">qc</a> / qmax, Real(1.)));</div>

@@ -1,5 +1,17 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SBMAMRStageParent.html#a82ca1c9093e4faa03578ed256a9a9f9a":[2,0,14,42,1],
+"structerf__sbm_1_1SBMAMRStageParent.html#aa8894ecb7d673cb8ea29df51fd652535":[2,0,14,42,0],
+"structerf__sbm_1_1SBMAMRStageParent.html#ab1e18375cfd484d95dbade2b33c498a3":[2,0,14,42,5],
+"structerf__sbm_1_1SBMAMRStageParent.html#acd4a3f1896579532746a52fbf7ebeaed":[2,0,14,42,3],
+"structerf__sbm_1_1SBMAMRStageParent.html#af4fa70b00fecfb2c440c393d09c28db7":[2,0,14,42,9],
+"structerf__sbm_1_1SBMAMRStateView.html":[2,0,14,6],
+"structerf__sbm_1_1SBMAMRStateView.html#a0d1f0bec546178917ebfb8c937b2893a":[2,0,14,6,6],
+"structerf__sbm_1_1SBMAMRStateView.html#a12a4cb5e832d20be7525a5a61e7ebe13":[2,0,14,6,3],
+"structerf__sbm_1_1SBMAMRStateView.html#a5b936f0499e2ade6e4bc6a99af00a117":[2,0,14,6,0],
+"structerf__sbm_1_1SBMAMRStateView.html#a9ac98cf26173892e3f70c06e5720e1f5":[2,0,14,6,5],
+"structerf__sbm_1_1SBMAMRStateView.html#aa67041bc058dead557a9c66258828aa5":[2,0,14,6,1],
+"structerf__sbm_1_1SBMAMRStateView.html#ab5101d70b03f27ea246d59e94fd599ea":[2,0,14,6,4],
 "structerf__sbm_1_1SBMAMRStateView.html#accda17d80ed1822cdf1dc1689da21777":[2,0,14,6,7],
 "structerf__sbm_1_1SBMAMRStateView.html#aeb8e504689f3fa389f3fb8b77d12dda6":[2,0,14,6,2],
 "structerf__sbm_1_1SBMBoundaryLedger.html":[2,0,14,28],
@@ -237,17 +249,5 @@ var NAVTREEINDEX68 =
 "structerf__wall__thermodynamics_1_1MomentumTransfer.html#a62e204d19811a2a523c9bcb1b2b94e9e":[2,0,19,3,3],
 "structerf__wall__thermodynamics_1_1MomentumTransfer.html#a7ddc9d99a7360e73ec43c3e16ab717dc":[2,0,19,3,0],
 "structerf__wall__thermodynamics_1_1MomentumTransfer.html#a917fd4d722df25068829b3daa6912000":[2,0,19,3,1],
-"structerf__wall__thermodynamics_1_1MomentumTransfer.html#aeff44cc96a7eafc7b43469444d99d3ee":[2,0,19,3,2],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html":[2,0,19,4],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html#a0381486bc9c4f3252850a4a5047aa3c4":[2,0,19,4,0],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html#a2c504fc8968a96921451aa9f6c00c01e":[2,0,19,4,3],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html#a362219a8815abe4f2bc08c418944c686":[2,0,19,4,5],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html#ab453ca332d5d36ca39e9aa82fe43d81f":[2,0,19,4,4],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html#adfb5182e5c37dd5a75c3976a3981e282":[2,0,19,4,2],
-"structerf__wall__thermodynamics_1_1ScalarTransfer.html#af325db7c5d5a9a8a83d55165a3a2fbb9":[2,0,19,4,1],
-"structerf__wall__thermodynamics_1_1TemperatureBandView.html":[2,0,19,2],
-"structerf__wall__thermodynamics_1_1TemperatureBandView.html#a314c2bbb34a53b9790d7b2ee8d68c730":[2,0,19,2,2],
-"structerf__wall__thermodynamics_1_1TemperatureBandView.html#a7fabe29aacca8ac49730c9f1a18df82b":[2,0,19,2,1],
-"structerf__wall__thermodynamics_1_1TemperatureBandView.html#afdf50626696a0b163f04924507d245f4":[2,0,19,2,0],
-"structerf__wall__thermodynamics_1_1TemperaturePanel.html":[2,0,19,1]
+"structerf__wall__thermodynamics_1_1MomentumTransfer.html#aeff44cc96a7eafc7b43469444d99d3ee":[2,0,19,3,2]
 };

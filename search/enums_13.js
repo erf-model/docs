@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['variationoperator_21558',['VariationOperator',['../ERF__NodalReconstruction_8H.html#ab1907b5d4348191ee7380df457e62c01',1,'ERF_NodalReconstruction.H']]]
+  ['variationoperator_21571',['VariationOperator',['../ERF__NodalReconstruction_8H.html#ab1907b5d4348191ee7380df457e62c01',1,'ERF_NodalReconstruction.H']]]
 ];

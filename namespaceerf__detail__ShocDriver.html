@@ -115,8 +115,8 @@ Functions</h2></td></tr>
 <tr class="separator:aced4661b25f32f584b666ba56dd11683"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8505f5e46e51cf7d12c26ff4668617b1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__detail__ShocDriver.html#a8505f5e46e51cf7d12c26ff4668617b1">store_carried_turbulence_impl</a> (Box const &amp;xy_box, <a class="el" href="structShocColumnLayout.html">ShocColumnLayout</a> layout, Array4&lt; Real &gt; const &amp;carried, Array4&lt; const Real &gt; const &amp;tk, Array4&lt; const Real &gt; const &amp;tkh)</td></tr>
 <tr class="separator:a8505f5e46e51cf7d12c26ff4668617b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acb8887e01582545b7638a5515747568d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__detail__ShocDriver.html#acb8887e01582545b7638a5515747568d">seed_carried_buoyancy_flux_impl</a> (Box const &amp;xy_box, <a class="el" href="structShocColumnLayout.html">ShocColumnLayout</a> layout, Array4&lt; const Real &gt; const &amp;carried, Array4&lt; Real &gt; const &amp;wthv_sec)</td></tr>
-<tr class="separator:acb8887e01582545b7638a5515747568d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad390306e3b1e34e93d1d0a7b5f4d76e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__detail__ShocDriver.html#ad390306e3b1e34e93d1d0a7b5f4d76e0">seed_carried_buoyancy_flux_impl</a> (Box const &amp;xy_box, <a class="el" href="structShocColumnLayout.html">ShocColumnLayout</a> layout, Array4&lt; const Real &gt; const &amp;carried_turb, Array4&lt; const Real &gt; const &amp;carried, Array4&lt; Real &gt; const &amp;wthv_sec)</td></tr>
+<tr class="separator:ad390306e3b1e34e93d1d0a7b5f4d76e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade46d4d1406bcd00efadee72a429c6a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__detail__ShocDriver.html#ade46d4d1406bcd00efadee72a429c6a2">store_carried_buoyancy_flux_impl</a> (Box const &amp;xy_box, <a class="el" href="structShocColumnLayout.html">ShocColumnLayout</a> layout, Array4&lt; Real &gt; const &amp;carried, Array4&lt; const Real &gt; const &amp;wthv_sec)</td></tr>
 <tr class="separator:ade46d4d1406bcd00efadee72a429c6a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab3b868472f9ef330bde7f2f3fba05d89"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__detail__ShocDriver.html#ab3b868472f9ef330bde7f2f3fba05d89">sync_face_multifab_impl</a> (MultiFab &amp;mf, const Geometry &amp;geom)</td></tr>
@@ -213,48 +213,48 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;    {</div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;        Real dt = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_d);</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160; </div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_qv = <a class="code" href="ERF__ShocTypes_8H.html#aabd9d324684c5066b3b05730e76769ad">shoc_valid_comp</a>(<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a>, <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.nComp());</div>
-<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_qc = <a class="code" href="ERF__ShocTypes_8H.html#aabd9d324684c5066b3b05730e76769ad">shoc_valid_comp</a>(qc_comp, <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.nComp());</div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_qi = <a class="code" href="ERF__ShocTypes_8H.html#aabd9d324684c5066b3b05730e76769ad">shoc_valid_comp</a>(qi_comp, <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.nComp());</div>
-<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
-<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>, <span class="keyword">false</span>); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a> = <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.const_array(mfi);</div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            <span class="keyword">auto</span> cc = <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.array(mfi);</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> theta_tend = theta_tend_cc.const_array(mfi);</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> qv_tend = qv_tend_cc.const_array(mfi);</div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> qc_tend = qc_tend_cc.const_array(mfi);</div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> qi_tend = qi_tend_cc.const_array(mfi);</div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> tke_tend = tke_tend_cc.const_array(mfi);</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160; </div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(mfi.validbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;                <span class="keyword">const</span> Real rho_val = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>);</div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;                <span class="keywordflow">if</span> (!opts.<a class="code" href="structShocRuntimeOptions.html#a88358d59ca416685ce3258d46a8a5803">debug_disable_theta_state_update</a>) {</div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;                    cc(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>) += rho_val * dt * theta_tend(i,j,k);</div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;                }</div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;                <span class="keywordflow">if</span> (!opts.<a class="code" href="structShocRuntimeOptions.html#a1bd16d3108bea638581a7bc008b1d881">debug_disable_moisture_state_update</a>) {</div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;                    <span class="keywordflow">if</span> (has_qv) {</div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;                        cc(i,j,k,<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a>) = amrex::max(</div>
-<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;                            cc(i,j,k,<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a>) + rho_val * dt * qv_tend(i,j,k), Real(0.));</div>
-<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;                    }</div>
-<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;                    <span class="keywordflow">if</span> (has_qc) {</div>
-<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;                        cc(i,j,k,qc_comp) = amrex::max(</div>
-<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;                            cc(i,j,k,qc_comp) + rho_val * dt * qc_tend(i,j,k), Real(0.));</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;                    }</div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;                    <span class="keywordflow">if</span> (has_qi) {</div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;                        cc(i,j,k,qi_comp) = amrex::max(</div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;                            cc(i,j,k,qi_comp) + rho_val * dt * qi_tend(i,j,k), Real(0.));</div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;                    }</div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;                }</div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;                <span class="keywordflow">if</span> (!opts.<a class="code" href="structShocRuntimeOptions.html#ac78db85f6c234f7c22460262909ddc14">debug_disable_tke_state_update</a>) {</div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;                    cc(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#ae15721db2cb4c2ab4732afe226bbba64">RhoKE_comp</a>) = amrex::max(</div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;                        cc(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#ae15721db2cb4c2ab4732afe226bbba64">RhoKE_comp</a>) + rho_val * dt * tke_tend(i,j,k), Real(0.));</div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;                }</div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;            });</div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;        }</div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    {</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;        Real dt = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_d);</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160; </div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_qv = <a class="code" href="ERF__ShocTypes_8H.html#aabd9d324684c5066b3b05730e76769ad">shoc_valid_comp</a>(<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a>, <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.nComp());</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_qc = <a class="code" href="ERF__ShocTypes_8H.html#aabd9d324684c5066b3b05730e76769ad">shoc_valid_comp</a>(qc_comp, <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.nComp());</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_qi = <a class="code" href="ERF__ShocTypes_8H.html#aabd9d324684c5066b3b05730e76769ad">shoc_valid_comp</a>(qi_comp, <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.nComp());</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160; </div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>, <span class="keyword">false</span>); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a> = <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.const_array(mfi);</div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;            <span class="keyword">auto</span> cc = <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.array(mfi);</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> theta_tend = theta_tend_cc.const_array(mfi);</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> qv_tend = qv_tend_cc.const_array(mfi);</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> qc_tend = qc_tend_cc.const_array(mfi);</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> qi_tend = qi_tend_cc.const_array(mfi);</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> tke_tend = tke_tend_cc.const_array(mfi);</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160; </div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(mfi.validbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;                <span class="keyword">const</span> Real rho_val = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">rho</a>(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>);</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;                <span class="keywordflow">if</span> (!opts.<a class="code" href="structShocRuntimeOptions.html#a88358d59ca416685ce3258d46a8a5803">debug_disable_theta_state_update</a>) {</div>
+<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;                    cc(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>) += rho_val * dt * theta_tend(i,j,k);</div>
+<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;                }</div>
+<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;                <span class="keywordflow">if</span> (!opts.<a class="code" href="structShocRuntimeOptions.html#a1bd16d3108bea638581a7bc008b1d881">debug_disable_moisture_state_update</a>) {</div>
+<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;                    <span class="keywordflow">if</span> (has_qv) {</div>
+<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;                        cc(i,j,k,<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a>) = amrex::max(</div>
+<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;                            cc(i,j,k,<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a>) + rho_val * dt * qv_tend(i,j,k), Real(0.));</div>
+<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;                    }</div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;                    <span class="keywordflow">if</span> (has_qc) {</div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;                        cc(i,j,k,qc_comp) = amrex::max(</div>
+<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;                            cc(i,j,k,qc_comp) + rho_val * dt * qc_tend(i,j,k), Real(0.));</div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;                    }</div>
+<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;                    <span class="keywordflow">if</span> (has_qi) {</div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;                        cc(i,j,k,qi_comp) = amrex::max(</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;                            cc(i,j,k,qi_comp) + rho_val * dt * qi_tend(i,j,k), Real(0.));</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;                    }</div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;                }</div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;                <span class="keywordflow">if</span> (!opts.<a class="code" href="structShocRuntimeOptions.html#ac78db85f6c234f7c22460262909ddc14">debug_disable_tke_state_update</a>) {</div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;                    cc(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#ae15721db2cb4c2ab4732afe226bbba64">RhoKE_comp</a>) = amrex::max(</div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;                        cc(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#ae15721db2cb4c2ab4732afe226bbba64">RhoKE_comp</a>) + rho_val * dt * tke_tend(i,j,k), Real(0.));</div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;                }</div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;            });</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;        }</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;    }</div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a27dcc910aeb002a0fd44727954dc0e49"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a></div><div class="ttdeci">#define Rho_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:61</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a28f96fd04e1ff08fa7a8f53ccde0f877"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a></div><div class="ttdeci">#define RhoTheta_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:62</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_ae15721db2cb4c2ab4732afe226bbba64"><div class="ttname"><a href="ERF__IndexDefines_8H.html#ae15721db2cb4c2ab4732afe226bbba64">RhoKE_comp</a></div><div class="ttdeci">#define RhoKE_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:63</div></div>
@@ -322,16 +322,16 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;    {</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;        Real dt = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_d);</div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(vel_tend, <span class="keyword">false</span>); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;            <span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = vel.array(mfi);</div>
-<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> tend = vel_tend.const_array(mfi);</div>
-<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(mfi.validbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;                <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i,j,k) += dt * tend(i,j,k);</div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;            });</div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;        }</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;    {</div>
+<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;        Real dt = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_d);</div>
+<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(vel_tend, <span class="keyword">false</span>); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;            <span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = vel.array(mfi);</div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> tend = vel_tend.const_array(mfi);</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(mfi.validbox(), [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;                <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i,j,k) += dt * tend(i,j,k);</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;            });</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;        }</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    }</div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_ae6e3b1d3fc5690e515f0001a1891fa5d"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a></div><div class="ttdeci">std::vector&lt; T &gt; v</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:24</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classShocDriver.html#a44c2037c2626642d9c1a402ddc2b2608">ShocDriver::apply_state_update()</a>.</p>
@@ -598,8 +598,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="acb8887e01582545b7638a5515747568d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acb8887e01582545b7638a5515747568d">&#9670;&nbsp;</a></span>seed_carried_buoyancy_flux_impl()</h2>
+<a id="ad390306e3b1e34e93d1d0a7b5f4d76e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad390306e3b1e34e93d1d0a7b5f4d76e0">&#9670;&nbsp;</a></span>seed_carried_buoyancy_flux_impl()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -620,6 +620,12 @@ Here is the caller graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">Array4&lt; const Real &gt; const &amp;&#160;</td>
+          <td class="paramname"><em>carried_turb</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Array4&lt; const Real &gt; const &amp;&#160;</td>
           <td class="paramname"><em>carried</em>, </td>
         </tr>
         <tr>
@@ -635,16 +641,19 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;    {</div>
-<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xy_box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span>) noexcept</div>
-<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;        {</div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = <a class="code" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015">shoc_column_index</a>(layout, i, j);</div>
-<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> kk = 0; kk &lt; layout.<a class="code" href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">nlev</a>; ++kk) {</div>
-<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> k = layout.<a class="code" href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">kmin</a> + kk;</div>
-<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;                wthv_sec(ic,kk,0) = carried(i,j,k,0);</div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;            }</div>
-<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;        });</div>
-<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;    {</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xy_box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span>) noexcept</div>
+<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        {</div>
+<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = <a class="code" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015">shoc_column_index</a>(layout, i, j);</div>
+<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> kk = 0; kk &lt; layout.<a class="code" href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">nlev</a>; ++kk) {</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> k = layout.<a class="code" href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">kmin</a> + kk;</div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;                <span class="comment">// Where SHOC has no carried state the column keeps its zero buoyancy flux</span></div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;                <span class="keywordflow">if</span> (carried_turb(i,j,k,2) &gt; 0.5_rt) {</div>
+<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;                    wthv_sec(ic,kk,0) = carried(i,j,k,0);</div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;                }</div>
+<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;            }</div>
+<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;        });</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;    }</div>
 <div class="ttc" id="aERF__ShocColumnData_8H_html_a190cc95fd46fc4184594d6f6617dc015"><div class="ttname"><a href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015">shoc_column_index</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE int shoc_column_index(const ShocColumnLayout &amp;layout, int i, int j)</div><div class="ttdef"><b>Definition:</b> ERF_ShocColumnData.H:133</div></div>
 <div class="ttc" id="astructShocColumnLayout_html_a613bf2a5a474f7cccfb20c031368a056"><div class="ttname"><a href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">ShocColumnLayout::nlev</a></div><div class="ttdeci">int nlev</div><div class="ttdef"><b>Definition:</b> ERF_ShocTypes.H:62</div></div>
 <div class="ttc" id="astructShocColumnLayout_html_af7c870fc78b7b00c8492f764d7c0f51a"><div class="ttname"><a href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">ShocColumnLayout::kmin</a></div><div class="ttdeci">int kmin</div><div class="ttdef"><b>Definition:</b> ERF_ShocTypes.H:65</div></div>
@@ -653,8 +662,8 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="namespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_cgraph.png" border="0" usemap="#anamespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_cgraph" alt=""/></div>
-<map name="anamespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_cgraph" id="anamespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_cgraph">
+<div class="center"><img src="namespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_cgraph.png" border="0" usemap="#anamespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_cgraph" alt=""/></div>
+<map name="anamespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_cgraph" id="anamespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_cgraph">
 <area shape="rect" title=" " alt="" coords="5,16,188,72"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="266,5,357,32"/>
 <area shape="rect" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015" title=" " alt="" coords="236,56,387,83"/>
@@ -663,8 +672,8 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="namespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_icgraph.png" border="0" usemap="#anamespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_icgraph" alt=""/></div>
-<map name="anamespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_icgraph" id="anamespaceerf__detail__ShocDriver_acb8887e01582545b7638a5515747568d_icgraph">
+<div class="center"><img src="namespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_icgraph.png" border="0" usemap="#anamespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_icgraph" alt=""/></div>
+<map name="anamespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_icgraph" id="anamespaceerf__detail__ShocDriver_ad390306e3b1e34e93d1d0a7b5f4d76e0_icgraph">
 <area shape="rect" title=" " alt="" coords="441,5,624,61"/>
 <area shape="rect" href="classShocDriver.html#a610df4cde5ad767033330b6b373ada6d" title=" " alt="" coords="209,13,393,54"/>
 <area shape="rect" href="classShocDriver.html#a1a088ac7a078e47623720437ab7c9cb8" title=" " alt="" coords="5,20,161,47"/>
@@ -740,7 +749,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = <a class="code" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015">shoc_column_index</a>(layout, i, j);</div>
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> kk = 0; kk &lt; layout.<a class="code" href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">nlev</a>; ++kk) {</div>
 <div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> k = layout.<a class="code" href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">kmin</a> + kk;</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;                <span class="keywordflow">if</span> (prev_turb_valid) {</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;                <span class="keywordflow">if</span> (prev_turb_valid &amp;&amp; carried(i,j,k,2) &gt; 0.5_rt) {</div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;                    <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304da3f4c60bf62fb40d6fa8e6bb1dff12e0f">tk</a>(ic,kk,0) = carried(i,j,k,0);</div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;                    tkh(ic,kk,0) = carried(i,j,k,1);</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;                } <span class="keywordflow">else</span> {</div>
@@ -816,16 +825,16 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    {</div>
-<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xy_box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span>) noexcept</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;        {</div>
-<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = <a class="code" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015">shoc_column_index</a>(layout, i, j);</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> kk = 0; kk &lt; layout.<a class="code" href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">nlev</a>; ++kk) {</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> k = layout.<a class="code" href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">kmin</a> + kk;</div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;                carried(i,j,k,0) = wthv_sec(ic,kk,0);</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;            }</div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;        });</div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;    {</div>
+<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(xy_box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span>) noexcept</div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        {</div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = <a class="code" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015">shoc_column_index</a>(layout, i, j);</div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> kk = 0; kk &lt; layout.<a class="code" href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">nlev</a>; ++kk) {</div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> k = layout.<a class="code" href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">kmin</a> + kk;</div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;                carried(i,j,k,0) = wthv_sec(ic,kk,0);</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;            }</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        });</div>
+<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classShocDriver.html#aa31ad8df4ac4af1a6deb7e3f79f4f807">ShocDriver::store_carried_buoyancy_flux()</a>.</p>
 <div class="dynheader">
@@ -902,9 +911,10 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> k = layout.<a class="code" href="structShocColumnLayout.html#af7c870fc78b7b00c8492f764d7c0f51a">kmin</a> + kk;</div>
 <div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;                carried(i,j,k,0) = <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304da3f4c60bf62fb40d6fa8e6bb1dff12e0f">tk</a>(ic,kk,0);</div>
 <div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;                carried(i,j,k,1) = tkh(ic,kk,0);</div>
-<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;            }</div>
-<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;        });</div>
-<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;    }</div>
+<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;                carried(i,j,k,2) = 1.0_rt;</div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;            }</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;        });</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classShocDriver.html#ab8a86151bd8d620d2c2d4e60ff167692">ShocDriver::store_carried_turbulence()</a>.</p>
 <div class="dynheader">
@@ -955,13 +965,13 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;    {</div>
-<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        <span class="comment">// OverrideSync reconciles duplicate values on overlapping face-centered</span></div>
-<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;        <span class="comment">// tiles before SHOC reads or writes them. It is a no-op for cell-centered</span></div>
-<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;        <span class="comment">// MultiFabs, so the helper can be reused for the face-centered state and</span></div>
-<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;        <span class="comment">// tendency fields without special casing the index type.</span></div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;        mf.OverrideSync(geom.periodicity());</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    {</div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        <span class="comment">// OverrideSync reconciles duplicate values on overlapping face-centered</span></div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;        <span class="comment">// tiles before SHOC reads or writes them. It is a no-op for cell-centered</span></div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;        <span class="comment">// MultiFabs, so the helper can be reused for the face-centered state and</span></div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;        <span class="comment">// tendency fields without special casing the index type.</span></div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;        mf.OverrideSync(geom.periodicity());</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classShocDriver.html#a1a088ac7a078e47623720437ab7c9cb8">ShocDriver::advance()</a>.</p>
 <div class="dynheader">

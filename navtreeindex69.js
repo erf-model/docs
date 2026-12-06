@@ -1,5 +1,17 @@
 var NAVTREEINDEX69 =
 {
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html":[2,0,19,4],
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html#a0381486bc9c4f3252850a4a5047aa3c4":[2,0,19,4,0],
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html#a2c504fc8968a96921451aa9f6c00c01e":[2,0,19,4,3],
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html#a362219a8815abe4f2bc08c418944c686":[2,0,19,4,5],
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html#ab453ca332d5d36ca39e9aa82fe43d81f":[2,0,19,4,4],
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html#adfb5182e5c37dd5a75c3976a3981e282":[2,0,19,4,2],
+"structerf__wall__thermodynamics_1_1ScalarTransfer.html#af325db7c5d5a9a8a83d55165a3a2fbb9":[2,0,19,4,1],
+"structerf__wall__thermodynamics_1_1TemperatureBandView.html":[2,0,19,2],
+"structerf__wall__thermodynamics_1_1TemperatureBandView.html#a314c2bbb34a53b9790d7b2ee8d68c730":[2,0,19,2,2],
+"structerf__wall__thermodynamics_1_1TemperatureBandView.html#a7fabe29aacca8ac49730c9f1a18df82b":[2,0,19,2,1],
+"structerf__wall__thermodynamics_1_1TemperatureBandView.html#afdf50626696a0b163f04924507d245f4":[2,0,19,2,0],
+"structerf__wall__thermodynamics_1_1TemperaturePanel.html":[2,0,19,1],
 "structerf__wall__thermodynamics_1_1TemperaturePanel.html#a157aa4e1b53f674568cebad2bab26605":[2,0,19,1,1],
 "structerf__wall__thermodynamics_1_1TemperaturePanel.html#ab94a6df1f16d0b7109211db2b4eacb2f":[2,0,19,1,0],
 "structerf__wall__thermodynamics_1_1ThermalBoundary.html":[2,0,19,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX69 =
 "structplotfile2d_1_1CloudOpticsParameters.html#afba51814233b2965c9a3172499de00c6":[2,0,28,2,1],
 "structplotfile2d_1_1CloudyPBLParameters.html":[2,0,28,3],
 "structplotfile2d_1_1CloudyPBLParameters.html#a11c92f4a350b81769f8a887877ecc532":[2,0,28,3,4],
-"structplotfile2d_1_1CloudyPBLParameters.html#a43412c63d5f43bd737743bc25b7242d0":[2,0,28,3,1],
-"structplotfile2d_1_1CloudyPBLParameters.html#a824ec2ae6a24c554237e088029bfe06b":[2,0,28,3,2],
-"structplotfile2d_1_1CloudyPBLParameters.html#ab86e42e167b5ab467beec5c292dac911":[2,0,28,3,5],
-"structplotfile2d_1_1CloudyPBLParameters.html#ac52140f44bf340cca7d641aa555c5b78":[2,0,28,3,3],
-"structplotfile2d_1_1CloudyPBLParameters.html#ad65bd237c20a3b33540eefd93615b792":[2,0,28,3,0],
-"structplotfile2d_1_1DiagnosticDescriptor.html":[2,0,28,1],
-"structplotfile2d_1_1DiagnosticDescriptor.html#a20d9ab4c81ed92547a50d52107daedcb":[2,0,28,1,1],
-"structplotfile2d_1_1DiagnosticDescriptor.html#a4afe405ad0088c5f56b5db138c86fed5":[2,0,28,1,3],
-"structplotfile2d_1_1DiagnosticDescriptor.html#a5e882a5e7d17c46f91cb42434b6a1e2f":[2,0,28,1,4],
-"structplotfile2d_1_1DiagnosticDescriptor.html#a69376d332df5b24da74792ea3c51ddd6":[2,0,28,1,5],
-"structplotfile2d_1_1DiagnosticDescriptor.html#a721843e2d0fd5176d40123236e89f481":[2,0,28,1,0],
-"structplotfile2d_1_1DiagnosticDescriptor.html#ac674ab50d4fab578561259756ddf96c7":[2,0,28,1,2],
-"structplotfile2d_1_1PlotVariableSelection.html":[2,0,28,13]
+"structplotfile2d_1_1CloudyPBLParameters.html#a43412c63d5f43bd737743bc25b7242d0":[2,0,28,3,1]
 };

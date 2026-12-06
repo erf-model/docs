@@ -1,5 +1,13 @@
 var classShocDriver =
 [
+    [ "CarriedComp", "classShocDriver.html#a024da3183572965b3c5c4967830cb619", [
+      [ "Carried_tk", "classShocDriver.html#a024da3183572965b3c5c4967830cb619a799c4212f57272cbb55a1f93afa28cfa", null ],
+      [ "Carried_tkh", "classShocDriver.html#a024da3183572965b3c5c4967830cb619a8d815f626e5d5ee5a2c6f0faced31b03", null ],
+      [ "Carried_known", "classShocDriver.html#a024da3183572965b3c5c4967830cb619a2cc7955bb38503aa08fba7b0a8adf64f", null ],
+      [ "Carried_wthv_sec", "classShocDriver.html#a024da3183572965b3c5c4967830cb619a4f9e234ee5e2823ecd9b63f8b1209188", null ],
+      [ "Carried_cldfrac", "classShocDriver.html#a024da3183572965b3c5c4967830cb619a2d23cfcd4c7eba0bc768bc32b21584ab", null ],
+      [ "NumCarried", "classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692", null ]
+    ] ],
     [ "ShocDriver", "classShocDriver.html#a7b7d221e198d43e8bf93ece6a0bd0739", null ],
     [ "add_fast_tend", "classShocDriver.html#a5f4aba13879e67a3a76aba7275601dcd", null ],
     [ "add_slow_tend", "classShocDriver.html#af3f5f0009e1281a9a8c05b4633f2a8bd", null ],
@@ -14,6 +22,9 @@ var classShocDriver =
     [ "disables_momentum_transport", "classShocDriver.html#a8b9637c519d64e6aa98ab02c79ad89b0", null ],
     [ "diss_tke_diagnostics", "classShocDriver.html#a4a870bf5dec943800807eb46c308ba37", null ],
     [ "ensure_storage", "classShocDriver.html#abb81fef90c98d02cc49dff2b965ae87e", null ],
+    [ "get_carried_state", "classShocDriver.html#aebdc5396c4798c41bb5e80c4a8a472dc", null ],
+    [ "has_carried_state", "classShocDriver.html#a7fe1d6ff746596ae43dcd44e1e7e4a0b", null ],
+    [ "has_cloud_fraction", "classShocDriver.html#a012dc98399bc8299ccfeda2c5b8b6c59", null ],
     [ "has_consumed_surface_flux_diagnostics", "classShocDriver.html#a0c2e60782f8f1d8a99e0bd29006725a5", null ],
     [ "has_native_diagnostics", "classShocDriver.html#a55c54acd277a1dd69fc005c9968881a1", null ],
     [ "isotropy_diagnostics", "classShocDriver.html#a6f26089622580a8a8a4255a6dd169093", null ],
@@ -25,6 +36,8 @@ var classShocDriver =
     [ "qwthl_sec_diagnostics", "classShocDriver.html#ab0292328d4f38b4c2f7a3a6b112b088a", null ],
     [ "seed_carried_buoyancy_flux", "classShocDriver.html#a610df4cde5ad767033330b6b373ada6d", null ],
     [ "seed_carried_turbulence", "classShocDriver.html#a74fe0251121dc22c52236c08f68d92d4", null ],
+    [ "set_carried_state", "classShocDriver.html#a7b28704f23008e905914acd200afff11", null ],
+    [ "set_carried_state_unknown", "classShocDriver.html#a3e95267494beeaacd6c49124fc332979", null ],
     [ "set_diff_stresses", "classShocDriver.html#a2a2c64c2df61f3e6bfa6d1113a36479a", null ],
     [ "set_eddy_diffs", "classShocDriver.html#acce53243fa5190d1b8e9945d196b6c58", null ],
     [ "shear_prod_diagnostics", "classShocDriver.html#a53fb5abc7e5dd010cd045d2ee37741ac", null ],

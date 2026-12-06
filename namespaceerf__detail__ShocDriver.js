@@ -7,7 +7,7 @@ var namespaceerf__detail__ShocDriver =
     [ "face_neighbor_cell", "namespaceerf__detail__ShocDriver.html#a63c8b34575b4a8242da45fcedb79bd20", null ],
     [ "print_shoc_debug_settings_once", "namespaceerf__detail__ShocDriver.html#a001832192065f824a25551645c70d44b", null ],
     [ "require_full_height_shoc_boxes", "namespaceerf__detail__ShocDriver.html#ae4dbd454431ba5efd2c50e461a4760e4", null ],
-    [ "seed_carried_buoyancy_flux_impl", "namespaceerf__detail__ShocDriver.html#acb8887e01582545b7638a5515747568d", null ],
+    [ "seed_carried_buoyancy_flux_impl", "namespaceerf__detail__ShocDriver.html#ad390306e3b1e34e93d1d0a7b5f4d76e0", null ],
     [ "seed_carried_turbulence_impl", "namespaceerf__detail__ShocDriver.html#aced4661b25f32f584b666ba56dd11683", null ],
     [ "store_carried_buoyancy_flux_impl", "namespaceerf__detail__ShocDriver.html#ade46d4d1406bcd00efadee72a429c6a2", null ],
     [ "store_carried_turbulence_impl", "namespaceerf__detail__ShocDriver.html#a8505f5e46e51cf7d12c26ff4668617b1", null ],
