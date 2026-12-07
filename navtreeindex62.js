@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"structSolverChoice.html#a5adb68c4b6764d07cf8dc8e35ec47a32":[2,0,240,80],
+"structSolverChoice.html#a5b4ac4ed3997307b4fd7a819d7d339c4":[2,0,240,186],
 "structSolverChoice.html#a5b912d19db204c97201c397fdad32aca":[2,0,240,230],
 "structSolverChoice.html#a5dd97243502768dea8afc9f4d9311a17":[2,0,240,65],
 "structSolverChoice.html#a61a21453467f1f2193afddb4f79b7379":[2,0,240,158],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "structStructureFire.html#a835bae0164aaffe2df5cf9fa8db3a01e":[2,0,249,1],
 "structStructureFire.html#a9440121f08586886f6fa783aa2dc384e":[2,0,249,4],
 "structStructureFire.html#a9c2a3c7f2a9e829fe3b1121a59f98a48":[2,0,249,5],
-"structStructureFire.html#ab0be4dd260d918b87c1080b722471cda":[2,0,249,2],
-"structStructureInit.html":[2,0,250],
-"structStructureInit.html#a27eb49a534744e7566141dd5706d4de3":[2,0,250,6]
+"structStructureFire.html#ab0be4dd260d918b87c1080b722471cda":[2,0,249,2]
 };

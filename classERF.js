@@ -124,6 +124,8 @@ var classERF =
     [ "FillBdyCCVels", "classERF.html#a14e88231520ff2f263c86db1f8e47bdb", null ],
     [ "FillCoarseFineGhostsForImplicit", "classERF.html#af340a27e34adf545187cad6b523dd76a", null ],
     [ "FillCoarsePatch", "classERF.html#a1274269dd2ea27159796a52d0531fc1e", null ],
+    [ "FillCoupledCurrentOnFinerLevels", "classERF.html#af3961781ce4c840e08406421d0cd0fff", null ],
+    [ "FillCoupledSSTOnFinerLevels", "classERF.html#ab7550324c07394f59d0bbf4d18cb4eb2", null ],
     [ "FillForecastStateMultiFabs", "classERF.html#a489b764a2e6fdbb983c1beea2cc80e00", null ],
     [ "FillFromCustomBinaryFile", "classERF.html#ab9de240ae4c611684dd0f73eec5e01aa", null ],
     [ "FillIntermediatePatch", "classERF.html#a7c212ac46f6c3e69093cdf68a6731679", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX39 =
 {
+"classShocDriver.html#af86f8ae5209950323fd19494c9a551f8":[2,0,227,72],
+"classShocDriver.html#af8eb6846f52419492f3770577361ff97":[2,0,227,60],
 "classShocDriver.html#afe7634742dd6d12a0ec8f50d6d79e829":[2,0,227,53],
 "classShocEnergyFixer.html":[2,0,228],
 "classShocEnergyFixer.html#a8bd2a26f06cd00134262b7d0e3dc27f4":[2,0,228,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX39 =
 "classSurfaceLayer.html#a8898847042b3605fcf460f374cb6df8ea59038f4bd084275104842422a6eec21c":[2,0,269,2,1],
 "classSurfaceLayer.html#a8b6a95c0f5f67a32f6c6dc62cf55ab75":[2,0,269,112],
 "classSurfaceLayer.html#a8ba23a085f16e0a8bb3a72bcf6d95e2b":[2,0,269,129],
-"classSurfaceLayer.html#a8c16d4c0dcbb2ab304eafc53a16e9590":[2,0,269,56],
-"classSurfaceLayer.html#a8d14aff376fdda7f29f84858f976df58":[2,0,269,24],
-"classSurfaceLayer.html#a8eb97c00b9e4fe06bd28de3f86863f49":[2,0,269,167]
+"classSurfaceLayer.html#a8c16d4c0dcbb2ab304eafc53a16e9590":[2,0,269,56]
 };

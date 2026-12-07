@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"structerf__auxiliary_1_1MappedDiffusionMetrics.html#aec6af46b2005ca203fd4f018dcf187ff":[2,0,1,1,8],
+"structerf__auxiliary_1_1MappedDiffusionMetrics.html#af5de8d38ff4ce24dc4f9df4ae4988faa":[2,0,1,1,2],
 "structerf__auxiliary_1_1MappedFaceFluxRateTag.html":[2,0,1,5],
 "structerf__auxiliary_1_1MappedFaceTransmissibilityTag.html":[2,0,1,0],
 "structerf__auxiliary_1_1MutableTimedFieldView.html":[2,0,1,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "structerf__plotfile_1_1Plot3DSelectionCapabilities.html#adcbf39a734c1d507d1cd920172a4f85a":[2,0,12,0,7],
 "structerf__plotfile_1_1Plot3DSelectionCapabilities.html#ade4eb2dd691f51a10be95c617f2cc40e":[2,0,12,0,0],
 "structerf__plotfile_1_1Plot3DSelectionCapabilities.html#ae329eb2f09f08f6a95fdbc33fedb316c":[2,0,12,0,3],
-"structerf__provenance_1_1ArtifactProvenance.html":[2,0,13,1],
-"structerf__provenance_1_1ArtifactProvenance.html#a146bdfe1d7d3e049d8c1bd53d12b8e71":[2,0,13,1,1],
-"structerf__provenance_1_1ArtifactProvenance.html#a3b62401d18f17894674425e842ae6979":[2,0,13,1,4]
+"structerf__provenance_1_1ArtifactProvenance.html":[2,0,13,1]
 };

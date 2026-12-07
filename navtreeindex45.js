@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"classpolygon__.html#a140788675b2c267f451f198b897670ab":[2,0,166,9],
+"classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e":[2,0,166,14],
 "classpolygon__.html#a1ab69432c8c151b29906a462bbc1d142":[2,0,166,23],
 "classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f":[2,0,166,11],
 "classpolygon__.html#a29c4ebc9696b5b3ae8480e2bc4cbeaa9":[2,0,166,22],
@@ -119,8 +121,8 @@ var NAVTREEINDEX45 =
 "functions_enum.html":[2,3,4],
 "functions_eval.html":[2,3,5],
 "functions_f.html":[2,3,0,5],
-"functions_func.html":[2,3,1],
 "functions_func.html":[2,3,1,0],
+"functions_func.html":[2,3,1],
 "functions_func_b.html":[2,3,1,1],
 "functions_func_c.html":[2,3,1,2],
 "functions_func_d.html":[2,3,1,3],
@@ -197,8 +199,8 @@ var NAVTREEINDEX45 =
 "functions_y.html":[2,3,0,24],
 "functions_z.html":[2,3,0,25],
 "functions_~.html":[2,3,0,26],
-"globals.html":[3,1,0,0],
 "globals.html":[3,1,0],
+"globals.html":[3,1,0,0],
 "globals_b.html":[3,1,0,1],
 "globals_c.html":[3,1,0,2],
 "globals_d.html":[3,1,0,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "globals_t.html":[3,1,0,19],
 "globals_type.html":[3,1,3],
 "globals_u.html":[3,1,0,20],
-"globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2],
-"globals_vars.html":[3,1,2,0]
+"globals_v.html":[3,1,0,21]
 };
