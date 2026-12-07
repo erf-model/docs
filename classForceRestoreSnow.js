@@ -8,6 +8,7 @@ var classForceRestoreSnow =
       [ "NumTotals", "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaa309700a37aeb6a605d5337b10db08db0", null ]
     ] ],
     [ "apply_albedo", "classForceRestoreSnow.html#a64665285b57fd085980f13df26a487a8", null ],
+    [ "apply_roughness", "classForceRestoreSnow.html#a709c9a58359f92891e5112325e7e072f", null ],
     [ "define_level", "classForceRestoreSnow.html#a3e15d72b3a1a73ed5584ae13991cf4d7", null ],
     [ "defined", "classForceRestoreSnow.html#afd75fe60b497df63072012b422a65480", null ],
     [ "params", "classForceRestoreSnow.html#a757d48687b17690a8a14c47b40cfa3ef", null ],

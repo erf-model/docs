@@ -1,5 +1,16 @@
 var NAVTREEINDEX63 =
 {
+"structStretchedDiffusionBoundaryWeights.html":[2,0,248],
+"structStretchedDiffusionBoundaryWeights.html#a5e5cf65b6c2423dcebef14f6622200e8":[2,0,248,1],
+"structStretchedDiffusionBoundaryWeights.html#aa2a858a67e3646ea656669b3036f36b9":[2,0,248,2],
+"structStretchedDiffusionBoundaryWeights.html#af3bddd707bfe4157ae42679b29ecf891":[2,0,248,0],
+"structStructureFire.html":[2,0,249],
+"structStructureFire.html#a3803acb814134988cab1f7977256d8c9":[2,0,249,0],
+"structStructureFire.html#a628adc35b1bb4171e244c029f7f47cb2":[2,0,249,3],
+"structStructureFire.html#a835bae0164aaffe2df5cf9fa8db3a01e":[2,0,249,1],
+"structStructureFire.html#a9440121f08586886f6fa783aa2dc384e":[2,0,249,4],
+"structStructureFire.html#a9c2a3c7f2a9e829fe3b1121a59f98a48":[2,0,249,5],
+"structStructureFire.html#ab0be4dd260d918b87c1080b722471cda":[2,0,249,2],
 "structStructureInit.html":[2,0,250],
 "structStructureInit.html#a27eb49a534744e7566141dd5706d4de3":[2,0,250,6],
 "structStructureInit.html#a3a0044207093aa31bc9d821235c4bfbf":[2,0,250,4],
@@ -238,16 +249,5 @@ var NAVTREEINDEX63 =
 "structTurbChoice.html#ad1fe1c1b62a292ee5c41291a4cff7dd2":[2,0,280,53],
 "structTurbChoice.html#ad2a82c43ca82f364c70ae5e61f0cd84f":[2,0,280,1],
 "structTurbChoice.html#ad6b344da2506d1868e19ca2c2cd4b623":[2,0,280,87],
-"structTurbChoice.html#ae1d06431d715604b734b80b4515f178f":[2,0,280,92],
-"structTurbChoice.html#ae8b6f0251bcc3adc880a2ebd553a8905":[2,0,280,52],
-"structTurbChoice.html#aee917fe46152655f6f6e073c40886f17":[2,0,280,60],
-"structTurbChoice.html#af3057ffc4531364d521ad151aac2d0e8":[2,0,280,78],
-"structTurbChoice.html#af85ee41e7f98e65534b8b158b6ddde3e":[2,0,280,26],
-"structTurbChoice.html#afda6be5303ff955c7cc5415d5deb8f18":[2,0,280,4],
-"structTurbChoice.html#afed7342f6f7793fd46fe8dce2c556e90":[2,0,280,88],
-"structTurbulentPerturbation.html":[2,0,281],
-"structTurbulentPerturbation.html#a02c84e7a60ba4fc6381a56af28a46a12":[2,0,281,59],
-"structTurbulentPerturbation.html#a02e7c23b7ea84b6cc3cba1ac43101a6e":[2,0,281,50],
-"structTurbulentPerturbation.html#a02fb28091a970f1bacb6b204eb4532b0":[2,0,281,60],
-"structTurbulentPerturbation.html#a08bda9c67fabf092b92be246daa55afa":[2,0,281,32]
+"structTurbChoice.html#ae1d06431d715604b734b80b4515f178f":[2,0,280,92]
 };

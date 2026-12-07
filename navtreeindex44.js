@@ -1,5 +1,13 @@
 var NAVTREEINDEX44 =
 {
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a7940399c5323c6f03299ccee624c70f5":[2,0,1,16,24],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a7c3fe1796e1e7fc35991b0b86e22a512":[2,0,1,16,14],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a8673596714b36b7746e2aabf861312bf":[2,0,1,16,6],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a8f1aa50265809e986da190d3d34fd188":[2,0,1,16,25],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a9da8aca59b888ff02ce1c9bfeebe7ee5":[2,0,1,16,13],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#aa286e57b355b60353abf9625e3c57273":[2,0,1,16,5],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#ab1490d30dc601fa09ecd71d771e7db4e":[2,0,1,16,12],
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#acbfc4475766a6ba6bfcf8959a17bbc33":[2,0,1,16,9],
 "classerf__auxiliary_1_1CompletedStepFluxLedger.html#ace666279301bf37246d2b30b05f23be7":[2,0,1,16,10],
 "classerf__auxiliary_1_1CompletedStepFluxLedger.html#ae6304f3cf59617dd174b71f9931fdffa":[2,0,1,16,17],
 "classerf__auxiliary_1_1CompletedStepFluxLedger.html#aea6280894f504f11f044422c67330cb9":[2,0,1,16,11],
@@ -241,13 +249,5 @@ var NAVTREEINDEX44 =
 "classerf__sbm_1_1SpectralGrid.html#a8bcdf6beaf406565aa75fb218fd63ee9":[2,0,14,49,12],
 "classerf__sbm_1_1SpectralGrid.html#abaa5e6c89072acd88f03092458fb22e2":[2,0,14,49,10],
 "classerf__sbm_1_1SpectralGrid.html#ac821171de1ede9b309bd8c70fa7101cf":[2,0,14,49,11],
-"classerf__sbm_1_1SpectralGrid.html#ad34a466e6f37434423baff4fa40526be":[2,0,14,49,2],
-"classerf__sbm_1_1SpectralGrid.html#ad6c28f446e0cbf5acafb38c9c900c828":[2,0,14,49,3],
-"classes.html":[2,1],
-"classncutils_1_1NCFile.html":[2,0,24,3],
-"classncutils_1_1NCGroup.html":[2,0,24,2],
-"classncutils_1_1NCGroup.html#a860fe8aaf1cd7859541c67594fb8eabd":[2,0,24,2,0],
-"classpolygon__.html":[2,0,166],
-"classpolygon__.html#a085dc307c51e6dca9b4bb9d5b0db54ac":[2,0,166,8],
-"classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97":[2,0,166,16]
+"classerf__sbm_1_1SpectralGrid.html#ad34a466e6f37434423baff4fa40526be":[2,0,14,49,2]
 };

@@ -132,9 +132,12 @@ var NAVTREEINDEX4 =
 "ERF__ForceRestoreSnowState_8cpp.html":[3,0,1,14,0,11],
 "ERF__ForceRestoreSnow_8H.html":[3,0,1,14,0,10],
 "ERF__ForceRestoreSnow_8H.html#a10d997f6bf4c424cd991d288b3bee007":[3,0,1,14,0,10,3],
-"ERF__ForceRestoreSnow_8H.html#a26ee9ee59b97035a9028b2cac73a9167":[3,0,1,14,0,10,4],
+"ERF__ForceRestoreSnow_8H.html#a26ee9ee59b97035a9028b2cac73a9167":[3,0,1,14,0,10,6],
+"ERF__ForceRestoreSnow_8H.html#a9cb3765b8b8b83aeb115a25cc5e55ab8":[3,0,1,14,0,10,4],
 "ERF__ForceRestoreSnow_8H.html#aa36952947311903ba9dd551901d17f03":[3,0,1,14,0,10,2],
-"ERF__ForceRestoreSnow_8H.html#aa950a74988bda77389e17fa460191fa6":[3,0,1,14,0,10,5],
+"ERF__ForceRestoreSnow_8H.html#aa950a74988bda77389e17fa460191fa6":[3,0,1,14,0,10,8],
+"ERF__ForceRestoreSnow_8H.html#ac54666d30051bed99acbb515116e9e5f":[3,0,1,14,0,10,5],
+"ERF__ForceRestoreSnow_8H.html#ad3b8b5873e6bb63933169ecad8971c4e":[3,0,1,14,0,10,7],
 "ERF__ForceRestoreSnow_8H_source.html":[3,0,1,14,0,10],
 "ERF__ForestDrag_8H.html":[3,0,1,26,9],
 "ERF__ForestDrag_8H_source.html":[3,0,1,26,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__IBSEBSolar_8H.html#ad57393ea9cb57e0e9ef59027908c6e3b":[3,0,1,11,8,15],
 "ERF__IBSEBSolar_8H.html#ad5cd2dad18e4e2d6824495e169b7ee9c":[3,0,1,11,8,22],
 "ERF__IBSEBSolar_8H.html#ad7375cdaac9450b0f0731011267b4d08":[3,0,1,11,8,18],
-"ERF__IBSEBSolar_8H.html#adfc0cd9b7db1f60dc0d3562595744cdc":[3,0,1,11,8,4],
-"ERF__IBSEBSolar_8H.html#ae09e2073c1208d7de0c750f830a80bbf":[3,0,1,11,8,23],
-"ERF__IBSEBSolar_8H.html#ae3a1f3e3443d21d2751153121ee65e2f":[3,0,1,11,8,26],
-"ERF__IBSEBSolar_8H.html#ae621d880d59ae6994ad74d05d628dc29":[3,0,1,11,8,29]
+"ERF__IBSEBSolar_8H.html#adfc0cd9b7db1f60dc0d3562595744cdc":[3,0,1,11,8,4]
 };

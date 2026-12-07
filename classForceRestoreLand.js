@@ -5,6 +5,7 @@ var classForceRestoreLand =
     [ "ForceRestoreLand", "classForceRestoreLand.html#a5f776f2f7b638e4fb4fb73ae8bb03b01", null ],
     [ "active", "classForceRestoreLand.html#a1d5f5459a0a65018a0ca0b03650ed6a5", null ],
     [ "albedo_field", "classForceRestoreLand.html#aa84c64cf0ed40bc063478a366ea0731f", null ],
+    [ "apply_snow_roughness", "classForceRestoreLand.html#a94b42f3e5b8ef4b6f0fdf5f172c0eb27", null ],
     [ "apply_surface_maps", "classForceRestoreLand.html#adbd945b5bf3e44624a1d87328bed2d20", null ],
     [ "canopy_reads_shortwave", "classForceRestoreLand.html#a410bec3f3e80197bf10828c8c3d72cda", null ],
     [ "define_level", "classForceRestoreLand.html#a07c3d07451492647b958ecd6b2d159ac", null ],

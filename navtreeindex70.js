@@ -1,5 +1,16 @@
 var NAVTREEINDEX70 =
 {
+"structobs__nudging_1_1Profile.html#afbf09c07cb19a6d5871223b504d87d34":[2,0,27,3,3],
+"structobs__nudging_1_1StationRecord.html":[2,0,27,1],
+"structobs__nudging_1_1StationRecord.html#ad5e340cdcca2994482ee5459e9891a05":[2,0,27,1,2],
+"structobs__nudging_1_1StationRecord.html#ad9d38f93b25e780b691ace588f0cc1a5":[2,0,27,1,0],
+"structobs__nudging_1_1StationRecord.html#af0bf94a25cfbcab76d22b0e3bcfac350":[2,0,27,1,1],
+"structobs__nudging_1_1StationSeries.html":[2,0,27,2],
+"structobs__nudging_1_1StationSeries.html#a1b333bb1f2451089fa11dbb6bd49693c":[2,0,27,2,0],
+"structobs__nudging_1_1StationSeries.html#a2b65ae6a3d3d994577ae5b830eb4a344":[2,0,27,2,2],
+"structobs__nudging_1_1StationSeries.html#a43bbdc00351b6837b8d1515e9cb0bfb8":[2,0,27,2,1],
+"structplotfile2d_1_1CloudOpticsParameters.html":[2,0,28,2],
+"structplotfile2d_1_1CloudOpticsParameters.html#acfdb4dd16f53f38a15dea5bfc03b6bc2":[2,0,28,2,0],
 "structplotfile2d_1_1CloudOpticsParameters.html#afba51814233b2965c9a3172499de00c6":[2,0,28,2,1],
 "structplotfile2d_1_1CloudyPBLParameters.html":[2,0,28,3],
 "structplotfile2d_1_1CloudyPBLParameters.html#a11c92f4a350b81769f8a887877ecc532":[2,0,28,3,4],
@@ -238,16 +249,5 @@ var NAVTREEINDEX70 =
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#af192ae777d2131f466133bf666a7cd5a":[2,0,29,0,5,11],
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#af4a81957e83eb5c9052a56baadc18880":[2,0,29,0,5,12],
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#af8771ed850693478438d3ef7de91d765":[2,0,29,0,5,14],
-"structrrtmgp_1_1amrex__port_1_1RadTables.html#afa81165a403ef80e3f05009665a4f298":[2,0,29,0,5,2],
-"structrrtmgp_1_1amrex__port_1_1RadTables.html#afe8ecbfdab481ebc8ff03f9d2c6b29f4":[2,0,29,0,5,15],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html":[2,0,29,0,5,0],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a04eae72d147d10fe577d53447dce8f93":[2,0,29,0,5,0,5],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a059da5f540a1453e1f5b53e5f45e7f9d":[2,0,29,0,5,0,4],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a28cd48363aabee9d767982a35beafaf6":[2,0,29,0,5,0,2],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a329dc41fff6e00b3700f862a0834f729":[2,0,29,0,5,0,6],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a686ae779d73ca97715faf027aca22e59":[2,0,29,0,5,0,1],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a6d5015da0f1c06e1db454eb476c3aacb":[2,0,29,0,5,0,0],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a86fc5d0851fcc5e4c93cacb515156184":[2,0,29,0,5,0,3],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#abc022c801fbbd478803278014f7feb39":[2,0,29,0,5,0,8],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#ac75878d09dfd496e16934927fb5463fd":[2,0,29,0,5,0,7]
+"structrrtmgp_1_1amrex__port_1_1RadTables.html#afa81165a403ef80e3f05009665a4f298":[2,0,29,0,5,2]
 };

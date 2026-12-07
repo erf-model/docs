@@ -83,6 +83,8 @@ var structRadChoice =
     [ "seb_snow_critical_swe_kg_m2", "structRadChoice.html#ac446626da82fdf2b03c8e21086950d74", null ],
     [ "seb_snow_enable", "structRadChoice.html#a1be7c07e004a8693d2531ddf9d7f1f65", null ],
     [ "seb_snow_initial_swe_kg_m2", "structRadChoice.html#ab7febedaeff28879b19075d5bd99fcde", null ],
+    [ "seb_snow_roughness", "structRadChoice.html#a0cd5877ba3805077d4de3e78f725e4fd", null ],
+    [ "seb_snow_roughness_length_m", "structRadChoice.html#a2672c47e000373efc5cbf888b293e08c", null ],
     [ "seb_soil_moisture_fc", "structRadChoice.html#ab61594db1c73a65d868814fe88a8f26e", null ],
     [ "seb_soil_moisture_wilt", "structRadChoice.html#a9a8c2fd125b38a9573f243041bef1579", null ],
     [ "seb_soil_porosity", "structRadChoice.html#a7c45dc6685c5750ad01362a1f99186fd", null ],

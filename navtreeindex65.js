@@ -1,5 +1,16 @@
 var NAVTREEINDEX65 =
 {
+"structWENO7.html#a6fd89490f6c6a0c209bf34e7fee67d6b":[2,0,300,7],
+"structWENO7.html#a7d4fbd627c2cf088cde83639058b631c":[2,0,300,2],
+"structWENO7.html#a847542024dd131b3455ac46c10969f57":[2,0,300,6],
+"structWENO7.html#a98752679e3240438cc4455aafd9f0aaa":[2,0,300,3],
+"structWENO7.html#aacefd0bc2d7db63fa68026e0d041c637":[2,0,300,10],
+"structWENO__MZQ3.html":[2,0,301],
+"structWENO__MZQ3.html#a074870251e62994daec13919faff1576":[2,0,301,7],
+"structWENO__MZQ3.html#a106585bb6e78f7027658c9c56f3ae892":[2,0,301,9],
+"structWENO__MZQ3.html#a1aefe1ad08f8ce6bf841ab8b214cef59":[2,0,301,0],
+"structWENO__MZQ3.html#a6b740412699868f22d772998895c800e":[2,0,301,4],
+"structWENO__MZQ3.html#a8dcc9655166c1217b7056f244d4cfde2":[2,0,301,1],
 "structWENO__MZQ3.html#a97cfb78afa5c496fb3194141f284556c":[2,0,301,8],
 "structWENO__MZQ3.html#ad02f88cd05b6e31261fb3380887a2099":[2,0,301,5],
 "structWENO__MZQ3.html#ad6c988889194e31f809b878a8b75390e":[2,0,301,6],
@@ -238,16 +249,5 @@ var NAVTREEINDEX65 =
 "structerf__auxiliary_1_1MappedDiffusionBoundary.html#a8ac58793d3f4276ab17003b0be790c1a":[2,0,1,3,0],
 "structerf__auxiliary_1_1MappedDiffusionCoefficients.html":[2,0,1,2],
 "structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a4ea9450b0a03cb6e30e50d2e882d6247":[2,0,1,2,2],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a7b1f1d786b8d5c80126cd6999d96f594":[2,0,1,2,1],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a9615d75d4db43ae03cb9a2a5e920a250":[2,0,1,2,0],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html":[2,0,1,1],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a301c02eb534e330c61e0bd5b0bda736a":[2,0,1,1,6],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a5ddbc6a666f19cee099eedb496727467":[2,0,1,1,0],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a7dbb985f5a72d4ecf656dfb4da8c2434":[2,0,1,1,5],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a8f06027f91401409d102f364c33ff4fe":[2,0,1,1,3],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a944015e57088c73564530bbfc9fbb2df":[2,0,1,1,7],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a94d29831aff9550da84b8e186e4b5467":[2,0,1,1,4],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#a9ca768ddc1ac6e01f3a298929b4a1aea":[2,0,1,1,9],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#aba245275953f1fcd1f04e2ff8d338355":[2,0,1,1,1],
-"structerf__auxiliary_1_1MappedDiffusionMetrics.html#ac35a3f830f4f41233e1a9eb68fbdfb8d":[2,0,1,1,10]
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a7b1f1d786b8d5c80126cd6999d96f594":[2,0,1,2,1]
 };
