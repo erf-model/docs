@@ -92,7 +92,9 @@ $(document).ready(function(){initNavTree('ERF__SEBSkinInit_8H.html',''); initRes
 
 <p>The first value of the two-stream force-restore balance's skin temperature from the skin temperature of the initial file (TSK of a wrfinput file, SKINTEMP of a metgrid file), with erf.radiation.seb_init_skin_from_file.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;AMReX_GpuQualifiers.H&gt;</code><br />
+<div class="textblock"><code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;AMReX_Algorithm.H&gt;</code><br />
+<code>#include &lt;AMReX_GpuQualifiers.H&gt;</code><br />
 <code>#include &lt;AMReX_INT.H&gt;</code><br />
 <code>#include &lt;AMReX_Math.H&gt;</code><br />
 <code>#include &lt;AMReX_MultiFab.H&gt;</code><br />
@@ -103,13 +105,15 @@ Include dependency graph for ERF_SEBSkinInit.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__SEBSkinInit_8H__incl.png" border="0" usemap="#aSource_2LandSurfaceModel_2ForceRestore_2ERF__SEBSkinInit_8H" alt=""/></div>
 <map name="aSource_2LandSurfaceModel_2ForceRestore_2ERF__SEBSkinInit_8H" id="aSource_2LandSurfaceModel_2ForceRestore_2ERF__SEBSkinInit_8H">
-<area shape="rect" title="The first value of the two&#45;stream force&#45;restore balance&#39;s skin temperature from the skin temperature ..." alt="" coords="367,5,601,47"/>
-<area shape="rect" title=" " alt="" coords="5,95,184,121"/>
-<area shape="rect" title=" " alt="" coords="209,95,319,121"/>
-<area shape="rect" title=" " alt="" coords="344,95,467,121"/>
-<area shape="rect" title=" " alt="" coords="491,95,637,121"/>
-<area shape="rect" title=" " alt="" coords="661,95,784,121"/>
-<area shape="rect" title=" " alt="" coords="808,95,957,121"/>
+<area shape="rect" title="The first value of the two&#45;stream force&#45;restore balance&#39;s skin temperature from the skin temperature ..." alt="" coords="479,5,713,47"/>
+<area shape="rect" title=" " alt="" coords="5,95,64,121"/>
+<area shape="rect" title=" " alt="" coords="88,95,243,121"/>
+<area shape="rect" title=" " alt="" coords="267,95,445,121"/>
+<area shape="rect" title=" " alt="" coords="470,95,581,121"/>
+<area shape="rect" title=" " alt="" coords="605,95,728,121"/>
+<area shape="rect" title=" " alt="" coords="753,95,898,121"/>
+<area shape="rect" title=" " alt="" coords="923,95,1045,121"/>
+<area shape="rect" title=" " alt="" coords="1069,95,1219,121"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -246,10 +250,18 @@ seb_prognostic_t_max_k"><code>t_lo</code>, <code>t_hi</code> @a. </a> <a href="E
 
 <p>True when <code>temperature</code> [K] can start the skin: finite and inside the range the balance holds the skin in, <a href="erf.radiation.seb_prognostic_t_min_k and
 seb_prognostic_t_max_k"><code>t_lo</code>, <code>t_hi</code> @a. </a></p>
-<p>A value outside the range would be moved to the nearest bound by the first update of the balance, so it is refused here. </p>
-<div class="fragment"><div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;{</div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    <span class="keywordflow">return</span> amrex::Math::isfinite(temperature) &amp;&amp; temperature &gt;= t_lo &amp;&amp; temperature &lt;= t_hi;</div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;}</div>
+<p>A value outside the range would be moved to the nearest bound by the first update of the balance, so it is refused here.</p>
+<p>The initial file stores the field in single precision. In a double precision build a file value equal to a bound that single precision cannot hold (250.15 K reads as 250.149994 K) would lie outside the range by that rounding, at most 1.6e-5 K at 340 K. Each bound is therefore moved outward to its own single precision value when that lies outside. A single precision build is not changed. A bound beyond the largest single precision value is left as given, since converting it is not defined. </p>
+<div class="fragment"><div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;{</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> float_max = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(std::numeric_limits&lt;float&gt;::max());</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = (amrex::Math::abs(t_lo) &lt;= float_max)</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;        ? amrex::min(t_lo, <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(t_lo))) : t_lo;</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = (amrex::Math::abs(t_hi) &lt;= float_max)</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;        ? amrex::max(t_hi, <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(t_hi))) : t_hi;</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <span class="keywordflow">return</span> amrex::Math::isfinite(temperature) &amp;&amp; temperature &gt;= <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> &amp;&amp; temperature &lt;= <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>;</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;}</div>
+<div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
+<div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__SEBSkinInit_8cpp.html#a2107a32c44337cca6ffdc554e9c3dc86">seb_init_skin_from_file()</a>.</p>
 <div class="dynheader">

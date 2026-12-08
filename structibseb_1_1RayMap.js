@@ -1,7 +1,7 @@
 var structibseb_1_1RayMap =
 [
-    [ "centre_x", "structibseb_1_1RayMap.html#a721ff8d47f63b6a9af3805ccf91614b5", null ],
-    [ "centre_y", "structibseb_1_1RayMap.html#a5f68790a5960b564a33e4e22fbd0397b", null ],
+    [ "center_x", "structibseb_1_1RayMap.html#aa6192db7e0689b8e37112b7d373ddfda", null ],
+    [ "center_y", "structibseb_1_1RayMap.html#a0db6b254472fc0b7651b27d4e723a725", null ],
     [ "column_top", "structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4", null ],
     [ "locate", "structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126", null ],
     [ "dx", "structibseb_1_1RayMap.html#a72d6536f37cb7ec4037a32e9089f87b1", null ],

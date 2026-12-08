@@ -889,7 +889,7 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;    <span class="comment">// (in AdvectionSrcForRho) and then reads them, while the faces at the high end of a tile</span></div>
 <div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;    <span class="comment">// belong to the next tile&#39;s nodaltilebox: zeroed in that loop, they could be reset by the</span></div>
 <div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;    <span class="comment">// next tile, on another thread, between this tile&#39;s write and its read.  With EB,</span></div>
-<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;    <span class="comment">// EBAdvectionSrcForRho also writes one layer of tangential faces in the neighbouring</span></div>
+<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;    <span class="comment">// EBAdvectionSrcForRho also writes one layer of tangential faces in the neighboring</span></div>
 <div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;    <span class="comment">// tiles, which are exposed the same way.</span></div>
 <div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;    <span class="keywordflow">if</span> (l_anelastic) {</div>
 <div class="line"><a name="l00398"></a><span class="lineno">  398</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>

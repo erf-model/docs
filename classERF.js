@@ -309,6 +309,7 @@ var classERF =
     [ "ReadCheckpointFile", "classERF.html#af285247b24b173cd851fe49799d17f42", null ],
     [ "ReadCheckpointFileSurfaceLayer", "classERF.html#afdd04d6a1c2103e654f0cb6eda62436d", null ],
     [ "ReadParameters", "classERF.html#a2d39cd3bdc3d90609ad3b14e266d190a", null ],
+    [ "reads_wrf_surface_fields", "classERF.html#a12c5d21364e0396090a4af4d3c8af1ca", null ],
     [ "ReadStormTrackerRestart", "classERF.html#ad2861e372b6df057322ce5b044c872b1", null ],
     [ "ReadVelsOnlyFromCheckpointFile", "classERF.html#a6aaad5df62df3a0d99fb279812e6633a", null ],
     [ "rebuild_base_state", "classERF.html#a5b4fc1ac28dbd4ca0b65a5609c80d01a", null ],

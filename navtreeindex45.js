@@ -1,5 +1,10 @@
 var NAVTREEINDEX45 =
 {
+"classerf__sbm_1_1SpectralGrid.html#a74d63908d01cdc8d63e6159856e91906":[2,0,14,49,1],
+"classerf__sbm_1_1SpectralGrid.html#a8bcdf6beaf406565aa75fb218fd63ee9":[2,0,14,49,12],
+"classerf__sbm_1_1SpectralGrid.html#abaa5e6c89072acd88f03092458fb22e2":[2,0,14,49,10],
+"classerf__sbm_1_1SpectralGrid.html#ac821171de1ede9b309bd8c70fa7101cf":[2,0,14,49,11],
+"classerf__sbm_1_1SpectralGrid.html#ad34a466e6f37434423baff4fa40526be":[2,0,14,49,2],
 "classerf__sbm_1_1SpectralGrid.html#ad6c28f446e0cbf5acafb38c9c900c828":[2,0,14,49,3],
 "classes.html":[2,1],
 "classncutils_1_1NCFile.html":[2,0,24,3],
@@ -120,8 +125,8 @@ var NAVTREEINDEX45 =
 "dir_fc0c15590968603ac439df7b0a572228.html":[3,0,1,6],
 "dir_fe91a8fbb093201ca644a6af203c5b77.html":[3,0,1,27],
 "files.html":[3,0],
-"functions.html":[2,3,0,0],
 "functions.html":[2,3,0],
+"functions.html":[2,3,0,0],
 "functions_b.html":[2,3,0,1],
 "functions_c.html":[2,3,0,2],
 "functions_d.html":[2,3,0,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX45 =
 "globals_g.html":[3,1,0,6],
 "globals_h.html":[3,1,0,7],
 "globals_i.html":[3,1,0,8],
-"globals_j.html":[3,1,0,9],
-"globals_k.html":[3,1,0,10],
-"globals_l.html":[3,1,0,11],
-"globals_m.html":[3,1,0,12],
-"globals_n.html":[3,1,0,13],
-"globals_o.html":[3,1,0,14]
+"globals_j.html":[3,1,0,9]
 };

@@ -99,7 +99,7 @@ Collaboration diagram for ForceRestoreSnowFluxes:</div>
 <div class="dyncontent">
 <div class="center"><img src="structForceRestoreSnowFluxes__coll__graph.png" border="0" usemap="#aForceRestoreSnowFluxes_coll__map" alt="Collaboration graph"/></div>
 <map name="aForceRestoreSnowFluxes_coll__map" id="aForceRestoreSnowFluxes_coll__map">
-<area shape="rect" title="What one snow step moved in one column [kg/m^2]." alt="" coords="5,124,189,151"/>
+<area shape="rect" title="What one snow step moved in one column [kg/m^2]." alt="" coords="5,139,189,165"/>
 <area shape="rect" title=" " alt="" coords="72,5,123,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
@@ -113,8 +113,10 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:ad9b63dfafda082bf1df5ec2463d46fa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snow sublimated.  <a href="structForceRestoreSnowFluxes.html#ad9b63dfafda082bf1df5ec2463d46fa2">More...</a><br /></td></tr>
 <tr class="separator:ad9b63dfafda082bf1df5ec2463d46fa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a008fdc37bf6789d718ad6c683ae87a70"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowFluxes.html#a008fdc37bf6789d718ad6c683ae87a70">melt</a> = amrex::Real(0.0)</td></tr>
-<tr class="memdesc:a008fdc37bf6789d718ad6c683ae87a70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snow melted.  <a href="structForceRestoreSnowFluxes.html#a008fdc37bf6789d718ad6c683ae87a70">More...</a><br /></td></tr>
 <tr class="separator:a008fdc37bf6789d718ad6c683ae87a70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e431ba6615d725777a8c46facd55a8a"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowFluxes.html#a5e431ba6615d725777a8c46facd55a8a">sublimation_cooling</a> = amrex::Real(0.0)</td></tr>
+<tr class="memdesc:a5e431ba6615d725777a8c46facd55a8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cooling of T_s by the latent heat of fusion of the sublimated snow [K], &gt;= 0.  <a href="structForceRestoreSnowFluxes.html#a5e431ba6615d725777a8c46facd55a8a">More...</a><br /></td></tr>
+<tr class="separator:a5e431ba6615d725777a8c46facd55a8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>What one snow step moved in one column [kg/m^2]. </p>
@@ -130,8 +132,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Snow melted. </p>
+<p>Snow melted </p>
 
 <p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a26ee9ee59b97035a9028b2cac73a9167">force_restore_snow_step()</a>, and <a class="el" href="classForceRestoreSnow.html#a3d195fe64dff4af25b8ff22f8b5726ee">ForceRestoreSnow::step()</a>.</p>
 
@@ -170,6 +171,24 @@ Public Attributes</h2></td></tr>
 <p>Snow sublimated. </p>
 
 <p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a26ee9ee59b97035a9028b2cac73a9167">force_restore_snow_step()</a>, and <a class="el" href="classForceRestoreSnow.html#a3d195fe64dff4af25b8ff22f8b5726ee">ForceRestoreSnow::step()</a>.</p>
+
+</div>
+</div>
+<a id="a5e431ba6615d725777a8c46facd55a8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e431ba6615d725777a8c46facd55a8a">&#9670;&nbsp;</a></span>sublimation_cooling</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real ForceRestoreSnowFluxes::sublimation_cooling = amrex::Real(0.0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cooling of T_s by the latent heat of fusion of the sublimated snow [K], &gt;= 0. </p>
+
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a26ee9ee59b97035a9028b2cac73a9167">force_restore_snow_step()</a>.</p>
 
 </div>
 </div>

@@ -1,8 +1,8 @@
 var ERF__ActuatorSampling_8cpp =
 [
     [ "ColumnWork", "structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html", "structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork" ],
-    [ "centre_column_value", "ERF__ActuatorSampling_8cpp.html#abcd8d8d5b870727d474b4c1a7ccc00bb", null ],
-    [ "centre_height", "ERF__ActuatorSampling_8cpp.html#a694d2aa720161d4521b057921cac1953", null ],
+    [ "center_column_value", "ERF__ActuatorSampling_8cpp.html#af173e1e844ab3eec807f02ed479aa9a0", null ],
+    [ "center_height", "ERF__ActuatorSampling_8cpp.html#af3dd75ca6cf38fe248ecfe6a246da426", null ],
     [ "check_layout", "ERF__ActuatorSampling_8cpp.html#a9f81542b5b78481fd2894e748b7ded28", null ],
     [ "check_same_points_everywhere", "ERF__ActuatorSampling_8cpp.html#aeefb6d778f38fe1ccd90ae32e66778f8", null ],
     [ "column_cell_ranges", "ERF__ActuatorSampling_8cpp.html#abbc5f201790a4b9e16a85414e86d168d", null ],

@@ -11,7 +11,7 @@ var ERF__TwoStreamColumn_8H =
     [ "get_qc_from_state", "ERF__TwoStreamColumn_8H.html#a7d108b0e1c3ac4162060d8c227c09a5b", null ],
     [ "get_qv_from_state", "ERF__TwoStreamColumn_8H.html#a638005e72f06007c30963ada2c569163", null ],
     [ "get_temperature_from_rhotheta", "ERF__TwoStreamColumn_8H.html#ab3ec33c08b734aefe87ca450fa1ead0d", null ],
-    [ "grey_surface_lw_up", "ERF__TwoStreamColumn_8H.html#a8e54fd0d27e7c6e3c26f13c5b67f73ce", null ],
+    [ "gray_surface_lw_up", "ERF__TwoStreamColumn_8H.html#a8b20934513565e9a7c725a2652e20fe0", null ],
     [ "is_cloud_level", "ERF__TwoStreamColumn_8H.html#a937d803574166fc8580cd33905bec314", null ],
     [ "make_two_stream_params", "ERF__TwoStreamColumn_8H.html#a1008289521b9417c2e96145a7954912c", null ],
     [ "resolve_surface_albedo_sw", "ERF__TwoStreamColumn_8H.html#a3a848476441bae36e68525ab97df1252", null ],

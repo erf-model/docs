@@ -27,7 +27,7 @@ var ERF__SBMTransport_8cpp =
     [ "fill_coarse_parent_ghosts", "ERF__SBMTransport_8cpp.html#a7e6743b88fd584039b47aae0b48c9c0d", null ],
     [ "fill_physical_ghosts", "ERF__SBMTransport_8cpp.html#aeea3b51dbf30de14333ec3a87577b264", null ],
     [ "fill_side_open_mask", "ERF__SBMTransport_8cpp.html#a9941241871fdde135bb5b0de54cc6f69", null ],
-    [ "include_neighbourhood", "ERF__SBMTransport_8cpp.html#ab2d72f754fc8e1ea12203a5920952527", null ],
+    [ "include_neighborhood", "ERF__SBMTransport_8cpp.html#a3e9b2120ab31fd25b5071785d0d5ce8d", null ],
     [ "is_matched_coordinate", "ERF__SBMTransport_8cpp.html#a37f04bc5f39648685138933bb421f331", null ],
     [ "make_stage_mixing_inputs", "ERF__SBMTransport_8cpp.html#af5ab2a9e5b4afdfccd4a6771a641815b", null ],
     [ "open_face_ratio_ghosts", "ERF__SBMTransport_8cpp.html#a9da8f7671dd4b52a79338aa5d5a1c54a", null ],

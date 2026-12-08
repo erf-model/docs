@@ -1,5 +1,13 @@
 var NAVTREEINDEX65 =
 {
+"structWENO5.html#af15cadd1816d29f848158a5f56cadd0b":[2,0,299,0],
+"structWENO7.html":[2,0,300],
+"structWENO7.html#a24a37ccb069d1edf773fbf9f2686b866":[2,0,300,0],
+"structWENO7.html#a42198ea771144460fff2f08857fa52ee":[2,0,300,1],
+"structWENO7.html#a4e973458a5b3cfab8acf5b22b7617194":[2,0,300,4],
+"structWENO7.html#a51bb3b4aafa54396917073e91d53140b":[2,0,300,5],
+"structWENO7.html#a5bc057e9b0e1f937a32733802539acff":[2,0,300,9],
+"structWENO7.html#a6da9486392dffd024784b275584612b1":[2,0,300,8],
 "structWENO7.html#a6fd89490f6c6a0c209bf34e7fee67d6b":[2,0,300,7],
 "structWENO7.html#a7d4fbd627c2cf088cde83639058b631c":[2,0,300,2],
 "structWENO7.html#a847542024dd131b3455ac46c10969f57":[2,0,300,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX65 =
 "structerf__auxiliary_1_1ConstTimedFieldView.html#aed4f8414579a963e3f4f859d4caa2d0f":[2,0,1,11,0],
 "structerf__auxiliary_1_1HostCarrierFluxView.html":[2,0,1,13],
 "structerf__auxiliary_1_1HostCarrierFluxView.html#a1ca46bf4081b42a6e0d79cb3fc996624":[2,0,1,13,1],
-"structerf__auxiliary_1_1HostCarrierFluxView.html#a31e9322194b8f96026dd3324e496d88a":[2,0,1,13,0],
-"structerf__auxiliary_1_1HostCarrierFluxView.html#a8f8d471f837058048e93ab2fd9f711dd":[2,0,1,13,2],
-"structerf__auxiliary_1_1IntegratedMappedFaceFluxTag.html":[2,0,1,6],
-"structerf__auxiliary_1_1MappedDiffusionBoundary.html":[2,0,1,3],
-"structerf__auxiliary_1_1MappedDiffusionBoundary.html#a771871b0a0449f4f3ecd55c91b355551":[2,0,1,3,1],
-"structerf__auxiliary_1_1MappedDiffusionBoundary.html#a8ac58793d3f4276ab17003b0be790c1a":[2,0,1,3,0],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html":[2,0,1,2],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a4ea9450b0a03cb6e30e50d2e882d6247":[2,0,1,2,2],
-"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a7b1f1d786b8d5c80126cd6999d96f594":[2,0,1,2,1]
+"structerf__auxiliary_1_1HostCarrierFluxView.html#a31e9322194b8f96026dd3324e496d88a":[2,0,1,13,0]
 };

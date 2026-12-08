@@ -1,5 +1,10 @@
 var NAVTREEINDEX36 =
 {
+"classRadiation.html#a733f8e7791dc37aa6a97de6e46cac30e":[2,0,170,74],
+"classRadiation.html#a7667d05794fc1edaeb34849d0027e168":[2,0,170,39],
+"classRadiation.html#a780bfce31b369d84820012c69f39120f":[2,0,170,172],
+"classRadiation.html#a79cfa5ebc9ed29d780350d1a02158237":[2,0,170,136],
+"classRadiation.html#a7a79ee6c8ea28026e2623d9275b5b505":[2,0,170,51],
 "classRadiation.html#a7ec58b8b26858fe545d479e2aad5d9c4":[2,0,170,11],
 "classRadiation.html#a7fc8f574727681ce8b28296e7718f267":[2,0,170,105],
 "classRadiation.html#a7fd52924256648fd36c27b77add6f034":[2,0,170,23],
@@ -244,10 +249,5 @@ var NAVTREEINDEX36 =
 "classSBMNullMoist.html":[2,0,195],
 "classSBMNullMoist.html#a893cc2f1f3b78bbf3137b68bad0ae182":[2,0,195,0],
 "classSBMNullMoist.html#ab83fe9d5203d6194b9505844df4d7d2b":[2,0,195,1],
-"classSDInitProperties.html":[2,0,206],
-"classSDInitProperties.html#a01078c8e1f8a8867758c83337aaf4075":[2,0,206,37],
-"classSDInitProperties.html#a0f4e63b8a0b64e0b9644756795ee1785":[2,0,206,5],
-"classSDInitProperties.html#a10d91723eb4fe562fe4e9166d29c0db0":[2,0,206,22],
-"classSDInitProperties.html#a1360bc2697e6ec8be9a185e90a514f4b":[2,0,206,20],
-"classSDInitProperties.html#a1944935ef0226c4b3ec247f2d2419b09":[2,0,206,41]
+"classSDInitProperties.html":[2,0,206]
 };

@@ -183,6 +183,9 @@ Functions</h2></td></tr>
 <tr class="memitem:af429dd2fd00d3c78dc603dc755536881"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881">prognostic_dTs_dt</a> (amrex::Real seb_residual, amrex::Real t_s, amrex::Real t_deep, amrex::Real c_s, amrex::Real tau)</td></tr>
 <tr class="memdesc:af429dd2fd00d3c78dc603dc755536881"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute prognostic surface temperature tendency using force-restore formulation.  <a href="ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881">More...</a><br /></td></tr>
 <tr class="separator:af429dd2fd00d3c78dc603dc755536881"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac4c8ea51674481e753b5eba962427a12"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SimplifiedSEB_8H.html#ac4c8ea51674481e753b5eba962427a12">force_restore_ground_heat_flux</a> (amrex::Real t_s, amrex::Real t_deep, amrex::Real c_s, amrex::Real tau)</td></tr>
+<tr class="memdesc:ac4c8ea51674481e753b5eba962427a12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Heat the force-restore surface conducts into the deep soil [W/m^2], positive into the ground: the restoring term of <a class="el" href="ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881" title="Compute prognostic surface temperature tendency using force-restore formulation.">prognostic_dTs_dt()</a> times C_s,.  <a href="ERF__SimplifiedSEB_8H.html#ac4c8ea51674481e753b5eba962427a12">More...</a><br /></td></tr>
+<tr class="separator:ac4c8ea51674481e753b5eba962427a12"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf69965b0f37c75c0f74eea4a398e6d2"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SimplifiedSEB_8H.html#aaf69965b0f37c75c0f74eea4a398e6d2">prognostic_dqs_dt</a> (amrex::Real le, amrex::Real q_s, amrex::Real q_deep, amrex::Real d_s, amrex::Real tau_q)</td></tr>
 <tr class="memdesc:aaf69965b0f37c75c0f74eea4a398e6d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute prognostic surface moisture tendency using force-restore formulation.  <a href="ERF__SimplifiedSEB_8H.html#aaf69965b0f37c75c0f74eea4a398e6d2">More...</a><br /></td></tr>
 <tr class="separator:aaf69965b0f37c75c0f74eea4a398e6d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -320,6 +323,81 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ac4c8ea51674481e753b5eba962427a12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4c8ea51674481e753b5eba962427a12">&#9670;&nbsp;</a></span>force_restore_ground_heat_flux()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real force_restore_ground_heat_flux </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>t_s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>t_deep</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>c_s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>tau</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Heat the force-restore surface conducts into the deep soil [W/m^2], positive into the ground: the restoring term of <a class="el" href="ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881" title="Compute prognostic surface temperature tendency using force-restore formulation.">prognostic_dTs_dt()</a> times C_s,. </p>
+<p>G_fr = C_s * (2*pi/tau) * (T_s - T_deep).</p>
+<p>In the force-restore method this term plays the part of the ground heat flux in the balance. It is the heat leaving the bottom of the surface layer, not the flux through the surface (R_net - H - LE, the G of Deardorff 1978 and Noilhan and Planton 1989): the two differ by the storage C_s dT_s/dt. A diagnostic only: the update uses <a class="el" href="ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881" title="Compute prognostic surface temperature tendency using force-restore formulation.">prognostic_dTs_dt()</a>. Returns 0.0 where that function returns a zero tendency (a non-finite input, or C_s &lt;= 0 or tau &lt;= 0).</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t_s</td><td>surface temperature [K] </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">t_deep</td><td>deep soil temperature [K] </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">c_s</td><td>effective surface heat capacity [J/(m^2*K)] </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tau</td><td>force-restore timescale [s] </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;{</div>
+<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(t_s) || !amrex::Math::isfinite(t_deep) ||</div>
+<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;        !amrex::Math::isfinite(c_s) || !amrex::Math::isfinite(tau)) {</div>
+<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        <span class="keywordflow">return</span> amrex::Real(0.0);</div>
+<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;    }</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;    <span class="keywordflow">if</span> (c_s &lt;= amrex::Real(0.0) || tau &lt;= amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        <span class="keywordflow">return</span> amrex::Real(0.0);</div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;    }</div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    <span class="keywordflow">return</span> c_s * (amrex::Real(2.0) * <a class="code" href="ERF__NumericalConstants_8H.html#a988c4efd6fd0d855e241e77a73191428">PI</a> / tau) * (t_s - t_deep);</div>
+<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;}</div>
+<div class="ttc" id="aERF__NumericalConstants_8H_html_a988c4efd6fd0d855e241e77a73191428"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a988c4efd6fd0d855e241e77a73191428">PI</a></div><div class="ttdeci">constexpr amrex::Real PI</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:46</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20">ForceRestoreLand::step()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__SimplifiedSEB_8H_ac4c8ea51674481e753b5eba962427a12_icgraph.png" border="0" usemap="#aERF__SimplifiedSEB_8H_ac4c8ea51674481e753b5eba962427a12_icgraph" alt=""/></div>
+<map name="aERF__SimplifiedSEB_8H_ac4c8ea51674481e753b5eba962427a12_icgraph" id="aERF__SimplifiedSEB_8H_ac4c8ea51674481e753b5eba962427a12_icgraph">
+<area shape="rect" title="Heat the force&#45;restore surface conducts into the deep soil [W/m^2], positive into the ground: the res..." alt="" coords="228,5,388,47"/>
+<area shape="rect" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20" title="Advance the force&#45;restore state of lev by dt_step: the balance, then the snow layer and the hydrology..." alt="" coords="5,13,180,39"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="aaf69965b0f37c75c0f74eea4a398e6d2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaf69965b0f37c75c0f74eea4a398e6d2">&#9670;&nbsp;</a></span>prognostic_dqs_dt()</h2>
 
@@ -388,28 +466,28 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Moisture tendency dq_s/dt [1/s, in q_s's units] Returns 0.0 if any input is non-finite or any parameter is non-positive </dd></dl>
-<div class="fragment"><div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;{</div>
-<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    <span class="comment">// Guard all inputs against non-finite values</span></div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(le) || !amrex::Math::isfinite(q_s) ||</div>
-<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;        !amrex::Math::isfinite(q_deep) || !amrex::Math::isfinite(d_s) || !amrex::Math::isfinite(tau_q)) {</div>
-<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;        <span class="keywordflow">return</span> 0.0;  <span class="comment">// Safe no-op</span></div>
-<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;    }</div>
-<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160; </div>
-<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;    <span class="comment">// Validate parameter ranges</span></div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;    <span class="keywordflow">if</span> (d_s &lt;= 0.0 || tau_q &lt;= 0.0) {</div>
-<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;        <span class="keywordflow">return</span> 0.0;  <span class="comment">// Safe no-op for invalid parameters</span></div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;    }</div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160; </div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;    <span class="comment">// L_v comes from ERF_Constants.H and rhor from ERF_MicrophysicsConstants.H. A local L_v here shadowed</span></div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;    <span class="comment">// the global one, and a local water density duplicated rhor.</span></div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160; </div>
-<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;    <span class="comment">// Compute tendency: -(LE / (L_v * rhor * d_s)) - (1/tau_q) * (q_s - q_deep)</span></div>
-<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;    amrex::Real le_term = -(le / (<a class="code" href="ERF__Constants_8H.html#aee80ef06f62b6528b776d02de062cdd5">L_v</a> * <a class="code" href="ERF__MicrophysicsConstants_8H.html#ad6e28022b74cd595f282e2cc97c2c0d8">rhor</a> * d_s));</div>
-<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;    amrex::Real restore_term = (1.0 / tau_q) * (q_s - q_deep);</div>
-<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;    amrex::Real dq_s_dt = le_term - restore_term;</div>
-<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160; </div>
-<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;    <span class="keywordflow">return</span> dq_s_dt;</div>
-<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;{</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;    <span class="comment">// Guard all inputs against non-finite values</span></div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(le) || !amrex::Math::isfinite(q_s) ||</div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;        !amrex::Math::isfinite(q_deep) || !amrex::Math::isfinite(d_s) || !amrex::Math::isfinite(tau_q)) {</div>
+<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;        <span class="keywordflow">return</span> 0.0;  <span class="comment">// Safe no-op</span></div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;    }</div>
+<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160; </div>
+<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;    <span class="comment">// Validate parameter ranges</span></div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;    <span class="keywordflow">if</span> (d_s &lt;= 0.0 || tau_q &lt;= 0.0) {</div>
+<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;        <span class="keywordflow">return</span> 0.0;  <span class="comment">// Safe no-op for invalid parameters</span></div>
+<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    }</div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160; </div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    <span class="comment">// L_v comes from ERF_Constants.H and rhor from ERF_MicrophysicsConstants.H. A local L_v here shadowed</span></div>
+<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;    <span class="comment">// the global one, and a local water density duplicated rhor.</span></div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160; </div>
+<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;    <span class="comment">// Compute tendency: -(LE / (L_v * rhor * d_s)) - (1/tau_q) * (q_s - q_deep)</span></div>
+<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;    amrex::Real le_term = -(le / (<a class="code" href="ERF__Constants_8H.html#aee80ef06f62b6528b776d02de062cdd5">L_v</a> * <a class="code" href="ERF__MicrophysicsConstants_8H.html#ad6e28022b74cd595f282e2cc97c2c0d8">rhor</a> * d_s));</div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;    amrex::Real restore_term = (1.0 / tau_q) * (q_s - q_deep);</div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    amrex::Real dq_s_dt = le_term - restore_term;</div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160; </div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    <span class="keywordflow">return</span> dq_s_dt;</div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;}</div>
 <div class="ttc" id="aERF__Constants_8H_html_aee80ef06f62b6528b776d02de062cdd5"><div class="ttname"><a href="ERF__Constants_8H.html#aee80ef06f62b6528b776d02de062cdd5">L_v</a></div><div class="ttdeci">constexpr amrex::Real L_v</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:62</div></div>
 <div class="ttc" id="aERF__MicrophysicsConstants_8H_html_ad6e28022b74cd595f282e2cc97c2c0d8"><div class="ttname"><a href="ERF__MicrophysicsConstants_8H.html#ad6e28022b74cd595f282e2cc97c2c0d8">rhor</a></div><div class="ttdeci">constexpr amrex::Real rhor</div><div class="ttdef"><b>Definition:</b> ERF_MicrophysicsConstants.H:39</div></div>
 </div><!-- fragment -->
@@ -509,7 +587,6 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160; </div>
 <div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    <span class="keywordflow">return</span> dt_s_dt;</div>
 <div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;}</div>
-<div class="ttc" id="aERF__NumericalConstants_8H_html_a988c4efd6fd0d855e241e77a73191428"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a988c4efd6fd0d855e241e77a73191428">PI</a></div><div class="ttdeci">constexpr amrex::Real PI</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:46</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20">ForceRestoreLand::step()</a>.</p>
 <div class="dynheader">
@@ -591,23 +668,23 @@ Here is the caller graph for this function:</div>
 <p>r_c = RS / (LAI * F_sw * F_T * F_vpd * F_soil), F_sw = (f + RS/RSMAX) / (1 + f), f = 0.55 * 2 SW_down / (RGL * LAI), F_T = 1 - 0.0016 (TOPT - T)^2,</p>
 <p>F_soil the soil-water factor (seb_moisture_availability) and F_vpd the vapor-deficit factor, which needs the air's humidity and is applied by the surface layer (<a class="el" href="namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31">erf_surface_moisture::vapor_deficit_factor</a>); this returns r_c * F_vpd. F_sw and F_T are floored at 1e-4 as in Noah-MP, F_soil at 1e-6 (Noah-MP's MinThr).</p>
 <dl class="section return"><dt>Returns</dt><dd>r_c * F_vpd [s/m], capped at 1e6 (no transpiration), which is also the value without leaves or for a non-finite input. The surface layer divides by F_vpd and caps the result at 1e6 again (<a class="el" href="namespaceerf__surface__moisture.html#a5f903861ac3af3cfbc90e09e950f4cb6">erf_surface_moisture::canopy_resistance</a>). </dd></dl>
-<div class="fragment"><div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;{</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    constexpr amrex::Real no_transpiration = amrex::Real(1.0e6);</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(rs_min) || !amrex::Math::isfinite(rs_max) ||</div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;        !amrex::Math::isfinite(rgl) || !amrex::Math::isfinite(t_opt) ||</div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;        !amrex::Math::isfinite(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a>) || !amrex::Math::isfinite(sw_down) ||</div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;        !amrex::Math::isfinite(t_canopy) || !amrex::Math::isfinite(soil_factor) ||</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;        !(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a> &gt; amrex::Real(0.0)) || !(rgl &gt; amrex::Real(0.0)) || !(rs_max &gt; amrex::Real(0.0))) {</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;        <span class="keywordflow">return</span> no_transpiration;</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    }</div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::Real(0.55) * amrex::Real(2.0) *</div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;                          amrex::max(amrex::Real(0.0), sw_down) / (rgl * <a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a>);</div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;    <span class="keyword">const</span> amrex::Real f_sw = amrex::max(amrex::Real(1.0e-4), (f + rs_min / rs_max) / (amrex::Real(1.0) + f));</div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;    <span class="keyword">const</span> amrex::Real dt = t_opt - t_canopy;</div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;    <span class="keyword">const</span> amrex::Real f_t = amrex::max(amrex::Real(1.0e-4), amrex::Real(1.0) - amrex::Real(0.0016) * dt * dt);</div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;    <span class="keyword">const</span> amrex::Real f_soil = amrex::max(amrex::Real(1.0e-6), soil_factor);</div>
-<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;    <span class="keywordflow">return</span> amrex::min(no_transpiration, rs_min / (<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a> * f_sw * f_t * f_soil));</div>
-<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;{</div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    constexpr amrex::Real no_transpiration = amrex::Real(1.0e6);</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(rs_min) || !amrex::Math::isfinite(rs_max) ||</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        !amrex::Math::isfinite(rgl) || !amrex::Math::isfinite(t_opt) ||</div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;        !amrex::Math::isfinite(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a>) || !amrex::Math::isfinite(sw_down) ||</div>
+<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;        !amrex::Math::isfinite(t_canopy) || !amrex::Math::isfinite(soil_factor) ||</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;        !(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a> &gt; amrex::Real(0.0)) || !(rgl &gt; amrex::Real(0.0)) || !(rs_max &gt; amrex::Real(0.0))) {</div>
+<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;        <span class="keywordflow">return</span> no_transpiration;</div>
+<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;    }</div>
+<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::Real(0.55) * amrex::Real(2.0) *</div>
+<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;                          amrex::max(amrex::Real(0.0), sw_down) / (rgl * <a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a>);</div>
+<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;    <span class="keyword">const</span> amrex::Real f_sw = amrex::max(amrex::Real(1.0e-4), (f + rs_min / rs_max) / (amrex::Real(1.0) + f));</div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;    <span class="keyword">const</span> amrex::Real dt = t_opt - t_canopy;</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;    <span class="keyword">const</span> amrex::Real f_t = amrex::max(amrex::Real(1.0e-4), amrex::Real(1.0) - amrex::Real(0.0016) * dt * dt);</div>
+<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;    <span class="keyword">const</span> amrex::Real f_soil = amrex::max(amrex::Real(1.0e-6), soil_factor);</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    <span class="keywordflow">return</span> amrex::min(no_transpiration, rs_min / (<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">lai</a> * f_sw * f_t * f_soil));</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;}</div>
 <div class="ttc" id="anamespaceLsmVar__SLM_html_aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2"><div class="ttname"><a href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4ad906bc218149194fbe1804b5be5ef2a2">LsmVar_SLM::lai</a></div><div class="ttdeci">@ lai</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:78</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
@@ -656,9 +733,9 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Surface heat capacity [J/m^2/K] of the force-restore balance for a soil of volumetric heat capacity c and conductivity lambda: the heat capacity of the layer the diurnal wave penetrates, c d / (2 sqrt(pi)) with d = sqrt(lambda tau / c) (Deardorff 1978), i.e. sqrt(lambda c tau / pi) / 2 for a restore period tau [s]. </p>
-<div class="fragment"><div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;{</div>
-<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;    <span class="keywordflow">return</span> amrex::Real(0.5) * std::sqrt(lambda * c * tau / amrex::Real(3.14159265358979323846));</div>
-<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160;{</div>
+<div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;    <span class="keywordflow">return</span> amrex::Real(0.5) * std::sqrt(lambda * c * tau / amrex::Real(3.14159265358979323846));</div>
+<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structRadChoice.html#aac6efefd76f77cbe35e00e21e33e29c3">RadChoice::read_seb_params()</a>.</p>
 <div class="dynheader">
@@ -720,14 +797,14 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>beta in [0, 1]; 0 for any non-finite input or q_fc &lt;= q_wilt </dd></dl>
-<div class="fragment"><div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;{</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(q_s) || !amrex::Math::isfinite(q_wilt) ||</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;        !amrex::Math::isfinite(q_fc) || !(q_fc &gt; q_wilt)) {</div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;        <span class="keywordflow">return</span> amrex::Real(0.0);</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;    }</div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a> = (q_s - q_wilt) / (q_fc - q_wilt);</div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;    <span class="keywordflow">return</span> amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>));</div>
-<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;{</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(q_s) || !amrex::Math::isfinite(q_wilt) ||</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        !amrex::Math::isfinite(q_fc) || !(q_fc &gt; q_wilt)) {</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;        <span class="keywordflow">return</span> amrex::Real(0.0);</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    }</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a> = (q_s - q_wilt) / (q_fc - q_wilt);</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    <span class="keywordflow">return</span> amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>));</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;}</div>
 <div class="ttc" id="anamespaceSLM__DST_html_ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7"><div class="ttname"><a href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">SLM_DST::beta</a></div><div class="ttdeci">@ beta</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:154</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
@@ -796,20 +873,20 @@ Here is the caller graph for this function:</div>
 <p>Resistance of bare soil to evaporation [s/m], Noah-MP's ground-evaporation option 1 (Sakaguchi and Zeng 2009; ResistanceGroundEvaporationMod): vapor diffuses through a dry surface layer whose thickness grows as the top soil dries,. </p>
 <p>d_dry = d1 (exp((1 - min(1, theta/theta_sat))^p) - 1) / (e - 1), D = 2.2e-5 theta_sat^2 (1 - theta_wilt/theta_sat)^(2 + 3/b), r = d_dry / D,</p>
 <p>with d1 the top layer's thickness and p = RSURF_EXP; 1e6 below theta = 0.01, as in Noah-MP. </p>
-<div class="fragment"><div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;{</div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;    constexpr amrex::Real no_evaporation = amrex::Real(1.0e6);</div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) || !(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> &gt;= amrex::Real(0.01)) ||</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(b &gt; amrex::Real(0.0)) || !(d1 &gt; amrex::Real(0.0)) ||</div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        !(theta_wilt &lt; theta_sat)) {</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;        <span class="keywordflow">return</span> no_evaporation;</div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;    }</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;    <span class="keyword">const</span> amrex::Real dry = amrex::Real(1.0) - amrex::min(amrex::Real(1.0), <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> / theta_sat);</div>
-<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;    <span class="keyword">const</span> amrex::Real d_dry = d1 * (std::exp(std::pow(dry, <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>)) - amrex::Real(1.0)) /</div>
-<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;                              (amrex::Real(2.71828) - amrex::Real(1.0));</div>
-<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;    <span class="keyword">const</span> amrex::Real diffusivity = amrex::Real(2.2e-5) * theta_sat * theta_sat *</div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;        std::pow(amrex::Real(1.0) - theta_wilt / theta_sat, amrex::Real(2.0) + amrex::Real(3.0) / b);</div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;    <span class="keywordflow">return</span> amrex::min(no_evaporation, d_dry / diffusivity);</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;{</div>
+<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;    constexpr amrex::Real no_evaporation = amrex::Real(1.0e6);</div>
+<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) || !(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> &gt;= amrex::Real(0.01)) ||</div>
+<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(b &gt; amrex::Real(0.0)) || !(d1 &gt; amrex::Real(0.0)) ||</div>
+<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;        !(theta_wilt &lt; theta_sat)) {</div>
+<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;        <span class="keywordflow">return</span> no_evaporation;</div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;    }</div>
+<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;    <span class="keyword">const</span> amrex::Real dry = amrex::Real(1.0) - amrex::min(amrex::Real(1.0), <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> / theta_sat);</div>
+<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <span class="keyword">const</span> amrex::Real d_dry = d1 * (std::exp(std::pow(dry, <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>)) - amrex::Real(1.0)) /</div>
+<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;                              (amrex::Real(2.71828) - amrex::Real(1.0));</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    <span class="keyword">const</span> amrex::Real diffusivity = amrex::Real(2.2e-5) * theta_sat * theta_sat *</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;        std::pow(amrex::Real(1.0) - theta_wilt / theta_sat, amrex::Real(2.0) + amrex::Real(3.0) / b);</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    <span class="keywordflow">return</span> amrex::min(no_evaporation, d_dry / diffusivity);</div>
+<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;}</div>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">MicVar_Kess::theta</a></div><div class="ttdeci">@ theta</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:26</div></div>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
 </div><!-- fragment -->
@@ -859,10 +936,10 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Volumetric heat capacity of unfrozen soil [J/m^3/K], as Noah-MP forms it (SoilThermalPropertyMod): water theta * 4.188e6, solids (1 - theta_sat) * c_soil, and the air in the remaining pores (theta_sat - theta) * 1004.64 (Noah-MP's constant, applied per unit volume as Noah-MP does). </p>
-<div class="fragment"><div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;{</div>
-<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> * amrex::Real(4.188e6) + (amrex::Real(1.0) - theta_sat) * c_soil +</div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;           amrex::max(amrex::Real(0.0), theta_sat - <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) * amrex::Real(1004.64);</div>
-<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;{</div>
+<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> * amrex::Real(4.188e6) + (amrex::Real(1.0) - theta_sat) * c_soil +</div>
+<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;           amrex::max(amrex::Real(0.0), theta_sat - <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) * amrex::Real(1004.64);</div>
+<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structRadChoice.html#aac6efefd76f77cbe35e00e21e33e29c3">RadChoice::read_seb_params()</a>.</p>
 <div class="dynheader">
@@ -926,15 +1003,15 @@ Here is the caller graph for this function:</div>
 <p>Relative humidity of the air in the top soil's pores, Noah-MP's for bare ground (ResistanceGroundEvaporationMod), so that bare soil evaporates from RH * q_sat(T): </p>
 <p>psi = -psi_sat (max(0.01, theta) / theta_sat)^(-b), RH = exp(psi g / (R_v T)),</p>
 <p>with Noah-MP's g = 9.80616 m/s^2 and R_v = 461.269 J/kg/K. Near 1 in moist soil, and near 0 at the wilting point (about 0.005 for silty clay loam at 325 K). Returns 1 (no reduction) for a non-finite or non-positive parameter or temperature. </p>
-<div class="fragment"><div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;{</div>
-<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) || !amrex::Math::isfinite(t_ground) ||</div>
-<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(psi_sat &gt; amrex::Real(0.0)) ||</div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;        !(b &gt; amrex::Real(0.0)) || !(t_ground &gt; amrex::Real(0.0))) {</div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;    }</div>
-<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;    <span class="keyword">const</span> amrex::Real psi = -psi_sat * std::pow(amrex::max(amrex::Real(0.01), <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) / theta_sat, -b);</div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;    <span class="keywordflow">return</span> std::exp(psi * amrex::Real(9.80616) / (amrex::Real(461.269) * t_ground));</div>
-<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;{</div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) || !amrex::Math::isfinite(t_ground) ||</div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(psi_sat &gt; amrex::Real(0.0)) ||</div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;        !(b &gt; amrex::Real(0.0)) || !(t_ground &gt; amrex::Real(0.0))) {</div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;    }</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    <span class="keyword">const</span> amrex::Real psi = -psi_sat * std::pow(amrex::max(amrex::Real(0.01), <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) / theta_sat, -b);</div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;    <span class="keywordflow">return</span> std::exp(psi * amrex::Real(9.80616) / (amrex::Real(461.269) * t_ground));</div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
 <div class="dynheader">
@@ -982,19 +1059,19 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Thermal conductivity of unfrozen soil [W/m/K], Noah-MP's Johansen form (SoilThermalPropertyMod): solids 7.7^q 2^(1-q) for quartz fraction q, saturated lambda_solid^(1-theta_sat) 0.57^theta_sat, dry (0.135 g + 64.7)/(2700 - 0.947 g) with g = 2700 (1 - theta_sat), blended by the Kersten number log10(theta/theta_sat) + 1 (0 below a saturation of 0.1). </p>
-<div class="fragment"><div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;{</div>
-<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;    <span class="keyword">const</span> amrex::Real lambda_solid = std::pow(amrex::Real(7.7), quartz) *</div>
-<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;                                     std::pow(amrex::Real(2.0), amrex::Real(1.0) - quartz);</div>
-<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    <span class="keyword">const</span> amrex::Real lambda_sat = std::pow(lambda_solid, amrex::Real(1.0) - theta_sat) *</div>
-<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;                                   std::pow(amrex::Real(0.57), theta_sat);</div>
-<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a> = (amrex::Real(1.0) - theta_sat) * amrex::Real(2700.0);</div>
-<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;    <span class="keyword">const</span> amrex::Real lambda_dry = (amrex::Real(0.135) * <a class="code" href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a> + amrex::Real(64.7)) /</div>
-<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;                                   (amrex::Real(2700.0) - amrex::Real(0.947) * <a class="code" href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a>);</div>
-<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    <span class="keyword">const</span> amrex::Real sat_ratio = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> / theta_sat;</div>
-<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;    <span class="keyword">const</span> amrex::Real kersten = (sat_ratio &gt; amrex::Real(0.1))</div>
-<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;                              ? std::log10(sat_ratio) + amrex::Real(1.0) : <a class="code" href="namespaceamrex.html">amrex</a>::Real(0.0);</div>
-<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;    <span class="keywordflow">return</span> kersten * (lambda_sat - lambda_dry) + lambda_dry;</div>
-<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;{</div>
+<div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;    <span class="keyword">const</span> amrex::Real lambda_solid = std::pow(amrex::Real(7.7), quartz) *</div>
+<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;                                     std::pow(amrex::Real(2.0), amrex::Real(1.0) - quartz);</div>
+<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;    <span class="keyword">const</span> amrex::Real lambda_sat = std::pow(lambda_solid, amrex::Real(1.0) - theta_sat) *</div>
+<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;                                   std::pow(amrex::Real(0.57), theta_sat);</div>
+<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a> = (amrex::Real(1.0) - theta_sat) * amrex::Real(2700.0);</div>
+<div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;    <span class="keyword">const</span> amrex::Real lambda_dry = (amrex::Real(0.135) * <a class="code" href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a> + amrex::Real(64.7)) /</div>
+<div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;                                   (amrex::Real(2700.0) - amrex::Real(0.947) * <a class="code" href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a>);</div>
+<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;    <span class="keyword">const</span> amrex::Real sat_ratio = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> / theta_sat;</div>
+<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;    <span class="keyword">const</span> amrex::Real kersten = (sat_ratio &gt; amrex::Real(0.1))</div>
+<div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;                              ? std::log10(sat_ratio) + amrex::Real(1.0) : <a class="code" href="namespaceamrex.html">amrex</a>::Real(0.0);</div>
+<div class="line"><a name="l00398"></a><span class="lineno">  398</span>&#160;    <span class="keywordflow">return</span> kersten * (lambda_sat - lambda_dry) + lambda_dry;</div>
+<div class="line"><a name="l00399"></a><span class="lineno">  399</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__DataAssimilation__ISV_8H_html_a0b6c95d9cbe21c8a94590c64b1459844"><div class="ttname"><a href="ERF__InitCustomPert__DataAssimilation__ISV_8H.html#a0b6c95d9cbe21c8a94590c64b1459844">gamma</a></div><div class="ttdeci">amrex::Real gamma</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_DataAssimilation_ISV.H:9</div></div>
 <div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
 </div><!-- fragment -->

@@ -111,10 +111,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a9c1d8aaf000af54f3d23b8d27c641126"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a57047fb185e6a68911010add2b5340a4"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top</a> (int ci, int cj) const noexcept</td></tr>
 <tr class="separator:a57047fb185e6a68911010add2b5340a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a721ff8d47f63b6a9af3805ccf91614b5"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a721ff8d47f63b6a9af3805ccf91614b5">centre_x</a> (int ci) const noexcept</td></tr>
-<tr class="separator:a721ff8d47f63b6a9af3805ccf91614b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5f68790a5960b564a33e4e22fbd0397b"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a5f68790a5960b564a33e4e22fbd0397b">centre_y</a> (int cj) const noexcept</td></tr>
-<tr class="separator:a5f68790a5960b564a33e4e22fbd0397b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6192db7e0689b8e37112b7d373ddfda"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#aa6192db7e0689b8e37112b7d373ddfda">center_x</a> (int ci) const noexcept</td></tr>
+<tr class="separator:aa6192db7e0689b8e37112b7d373ddfda"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0db6b254472fc0b7651b27d4e723a725"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a0db6b254472fc0b7651b27d4e723a725">center_y</a> (int cj) const noexcept</td></tr>
+<tr class="separator:a0db6b254472fc0b7651b27d4e723a725"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -166,8 +166,8 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The column tops a ray cast on one rank sees: a k-collapsed map over this rank's patch of the level (its boxes grown by the halo of <a class="el" href="classIBFaceSet.html#a631a8490a3788791c5e1ff5cafd3144f">IBFaceSet::build_ray_map()</a>), with the domain and the grid it is drawn on. An entry is the domain-relative k of the highest solid cell of its column, -1 where the column is fluid; <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a> turns it into a height. The patch holds the columns of other ranks and the periodic images within the halo, so the walk needs no communication. Where <code>wrap_x</code> (<code>wrap_y</code>) is set the patch spans the whole periodic domain in x (y) and a ray that leaves it comes back in on the other side; otherwise a ray that leaves the patch has left the map: the far field is open ground (see <a class="el" href="structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126">locate()</a>). A ray is followed for as many columns as the halo's reach holds (<code>max_steps</code>), which is every column a ray no shallower than the map's floor can cross before it clears the tallest column or reaches the ground; a shallower ray stops there too, so a building beyond the halo's reach never shades, whether the map wraps or not. A level ray is followed for two rounds of the map and then counts as sky. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a721ff8d47f63b6a9af3805ccf91614b5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a721ff8d47f63b6a9af3805ccf91614b5">&#9670;&nbsp;</a></span>centre_x()</h2>
+<a id="aa6192db7e0689b8e37112b7d373ddfda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6192db7e0689b8e37112b7d373ddfda">&#9670;&nbsp;</a></span>center_x()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -176,7 +176,7 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ibseb::RayMap::centre_x </td>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ibseb::RayMap::center_x </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>ci</em></td><td>)</td>
@@ -200,8 +200,8 @@ Public Attributes</h2></td></tr>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="structibseb_1_1RayMap_a721ff8d47f63b6a9af3805ccf91614b5_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_a721ff8d47f63b6a9af3805ccf91614b5_icgraph" alt=""/></div>
-<map name="astructibseb_1_1RayMap_a721ff8d47f63b6a9af3805ccf91614b5_icgraph" id="astructibseb_1_1RayMap_a721ff8d47f63b6a9af3805ccf91614b5_icgraph">
+<div class="center"><img src="structibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph" alt=""/></div>
+<map name="astructibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph" id="astructibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph">
 <area shape="rect" title=" " alt="" coords="876,42,1059,69"/>
 <area shape="rect" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66" title=" " alt="" coords="663,5,814,47"/>
 <area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="649,71,828,98"/>
@@ -213,8 +213,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a5f68790a5960b564a33e4e22fbd0397b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f68790a5960b564a33e4e22fbd0397b">&#9670;&nbsp;</a></span>centre_y()</h2>
+<a id="a0db6b254472fc0b7651b27d4e723a725"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0db6b254472fc0b7651b27d4e723a725">&#9670;&nbsp;</a></span>center_y()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223,7 +223,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ibseb::RayMap::centre_y </td>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ibseb::RayMap::center_y </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>cj</em></td><td>)</td>
@@ -245,8 +245,8 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="structibseb_1_1RayMap_a5f68790a5960b564a33e4e22fbd0397b_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_a5f68790a5960b564a33e4e22fbd0397b_icgraph" alt=""/></div>
-<map name="astructibseb_1_1RayMap_a5f68790a5960b564a33e4e22fbd0397b_icgraph" id="astructibseb_1_1RayMap_a5f68790a5960b564a33e4e22fbd0397b_icgraph">
+<div class="center"><img src="structibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph" alt=""/></div>
+<map name="astructibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph" id="astructibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph">
 <area shape="rect" title=" " alt="" coords="876,42,1059,69"/>
 <area shape="rect" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66" title=" " alt="" coords="663,5,814,47"/>
 <area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="649,71,828,98"/>
@@ -414,7 +414,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a721ff8d47f63b6a9af3805ccf91614b5">centre_x()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#aa6192db7e0689b8e37112b7d373ddfda">center_x()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>
@@ -430,7 +430,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a5f68790a5960b564a33e4e22fbd0397b">centre_y()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a0db6b254472fc0b7651b27d4e723a725">center_y()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>
@@ -464,7 +464,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a721ff8d47f63b6a9af3805ccf91614b5">centre_x()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#aa6192db7e0689b8e37112b7d373ddfda">center_x()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>
@@ -482,7 +482,7 @@ Here is the caller graph for this function:</div>
 
 <p>Low corner of the domain, in cells. </p>
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a5f68790a5960b564a33e4e22fbd0397b">centre_y()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a0db6b254472fc0b7651b27d4e723a725">center_y()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>
@@ -636,7 +636,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a721ff8d47f63b6a9af3805ccf91614b5">centre_x()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#aa6192db7e0689b8e37112b7d373ddfda">center_x()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>
@@ -654,7 +654,7 @@ Here is the caller graph for this function:</div>
 
 <p>Physical position of the domain's low corner [m]. </p>
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a5f68790a5960b564a33e4e22fbd0397b">centre_y()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a0db6b254472fc0b7651b27d4e723a725">center_y()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>

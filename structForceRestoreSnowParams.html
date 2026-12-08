@@ -99,7 +99,7 @@ Collaboration diagram for ForceRestoreSnowParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structForceRestoreSnowParams__coll__graph.png" border="0" usemap="#aForceRestoreSnowParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aForceRestoreSnowParams_coll__map" id="aForceRestoreSnowParams_coll__map">
-<area shape="rect" title="Parameters of one snow step (from erf.radiation.seb_*)." alt="" coords="5,153,196,180"/>
+<area shape="rect" title="Parameters of one snow step (from erf.radiation.seb_*)." alt="" coords="5,168,196,195"/>
 <area shape="rect" title=" " alt="" coords="75,5,126,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
@@ -117,6 +117,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:afa52ffb92a9eb833e6f6760a151863dd"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#afa52ffb92a9eb833e6f6760a151863dd">t_max</a> = std::numeric_limits&lt;amrex::Real&gt;::max()</td></tr>
 <tr class="memdesc:afa52ffb92a9eb833e6f6760a151863dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upper bound of T_s after the melt [K] (seb_prognostic_t_max_k); no bound by default.  <a href="structForceRestoreSnowParams.html#afa52ffb92a9eb833e6f6760a151863dd">More...</a><br /></td></tr>
 <tr class="separator:afa52ffb92a9eb833e6f6760a151863dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d97237ff774e53fe2d0b76cf627e333"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#a1d97237ff774e53fe2d0b76cf627e333">t_min</a> = std::numeric_limits&lt;amrex::Real&gt;::lowest()</td></tr>
+<tr class="memdesc:a1d97237ff774e53fe2d0b76cf627e333"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lower bound of T_s after the heat of sublimation [K] (seb_prognostic_t_min_k); no bound by default.  <a href="structForceRestoreSnowParams.html#a1d97237ff774e53fe2d0b76cf627e333">More...</a><br /></td></tr>
+<tr class="separator:a1d97237ff774e53fe2d0b76cf627e333"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aab32e9392f34667445b73c5232b9bc4b"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#aab32e9392f34667445b73c5232b9bc4b">z0n</a> = amrex::Real(1.0e-3)</td></tr>
 <tr class="memdesc:aab32e9392f34667445b73c5232b9bc4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snow roughness length z_0n [m] (seb_snow_roughness_length_m)  <a href="structForceRestoreSnowParams.html#aab32e9392f34667445b73c5232b9bc4b">More...</a><br /></td></tr>
 <tr class="separator:aab32e9392f34667445b73c5232b9bc4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -168,6 +171,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Upper bound of T_s after the melt [K] (seb_prognostic_t_max_k); no bound by default. </p>
+
+</div>
+</div>
+<a id="a1d97237ff774e53fe2d0b76cf627e333"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d97237ff774e53fe2d0b76cf627e333">&#9670;&nbsp;</a></span>t_min</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real ForceRestoreSnowParams::t_min = std::numeric_limits&lt;amrex::Real&gt;::lowest()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lower bound of T_s after the heat of sublimation [K] (seb_prognostic_t_min_k); no bound by default. </p>
 
 </div>
 </div>

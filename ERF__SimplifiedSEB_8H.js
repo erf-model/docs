@@ -1,6 +1,7 @@
 var ERF__SimplifiedSEB_8H =
 [
     [ "diagnose_seb_residual", "ERF__SimplifiedSEB_8H.html#a9ed064493453798d60ce8542cbcf62e9", null ],
+    [ "force_restore_ground_heat_flux", "ERF__SimplifiedSEB_8H.html#ac4c8ea51674481e753b5eba962427a12", null ],
     [ "prognostic_dqs_dt", "ERF__SimplifiedSEB_8H.html#aaf69965b0f37c75c0f74eea4a398e6d2", null ],
     [ "prognostic_dTs_dt", "ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881", null ],
     [ "seb_canopy_resistance_without_vpd", "ERF__SimplifiedSEB_8H.html#ac810996cd7ae8cc41718884011c1b61b", null ],

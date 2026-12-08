@@ -1,5 +1,10 @@
 var NAVTREEINDEX49 =
 {
+"namespaceerf__interval__means.html":[1,0,47],
+"namespaceerf__interval__means.html#a251a854f83d6e1f54fdb17a522270ab7":[1,0,47,6],
+"namespaceerf__interval__means.html#a4f09d1ecb9002eb43e2cd12d260387ad":[1,0,47,4],
+"namespaceerf__interval__means.html#a50a8064aba2ff56d31c10d9cb12e15db":[1,0,47,5],
+"namespaceerf__interval__means.html#a5328b25e0f175c2b7395c6db05d881a9":[1,0,47,8],
 "namespaceerf__interval__means.html#aaf1932402d007895b1d2a45d34473800":[1,0,47,7],
 "namespaceerf__interval__means.html#af20159b05841202fe7d8ec71a7f82ccb":[1,0,47,3],
 "namespaceerf__interval__means_1_1detail.html":[1,0,47,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX49 =
 "namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3524ff0fd57315a0db2d5e80a35c3601":[1,0,57,1,11],
 "namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a37f04bc5f39648685138933bb421f331":[1,0,57,1,26],
 "namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3ddda0680a81f9ffe37254934f3caab6":[1,0,57,1,13],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a40f26073464cb6a37dbda43333e26c14":[1,0,57,1,17],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a4be1e625977c2ecfc20409b6bc07ba28":[1,0,57,1,21],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a53eb1c2f0defb3cfb9e93ac8a77ed312":[1,0,57,1,10],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a5fa1ede22373e2cd801619f238ea2de7":[1,0,57,1,4],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a633932aa47076dee2e854250eab9d217":[1,0,57,1,28],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a666b7ad648f3e78aeac0e80bb09e8aca":[1,0,57,1,16]
+"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3e9b2120ab31fd25b5071785d0d5ce8d":[1,0,57,1,25]
 };
