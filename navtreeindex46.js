@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"globals_j.html":[3,1,0,9],
 "globals_k.html":[3,1,0,10],
 "globals_l.html":[3,1,0,11],
 "globals_m.html":[3,1,0,12],
@@ -13,8 +14,8 @@ var NAVTREEINDEX46 =
 "globals_type.html":[3,1,3],
 "globals_u.html":[3,1,0,20],
 "globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2,0],
 "globals_vars.html":[3,1,2],
+"globals_vars.html":[3,1,2,0],
 "globals_vars_b.html":[3,1,2,1],
 "globals_vars_c.html":[3,1,2,2],
 "globals_vars_d.html":[3,1,2,3],
@@ -60,8 +61,8 @@ var NAVTREEINDEX46 =
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,23,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
-"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
 "interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,3],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,23,1,2],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,1,46,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "namespacederived.html#ac149fb421d49cbdb1804fbbe2472a307":[1,0,7,18],
 "namespacederived.html#ac1f7a8081649073a58ff89c1f542324b":[1,0,7,23],
 "namespacederived.html#ac2d2ebac30723dca1d6cac4d24137fe4":[1,0,7,34],
-"namespacederived.html#ad03a3bd2f99f29c605c4c8332620e0b2":[1,0,7,40],
-"namespacederived.html#ad2a98426b3ae7eccfb19578dd593c7aa":[1,0,7,12]
+"namespacederived.html#ad03a3bd2f99f29c605c4c8332620e0b2":[1,0,7,40]
 };

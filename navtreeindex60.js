@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structRadChoice.html#ae4a3d13b30ef493983b4333825e1a996":[2,0,169,53],
 "structRadChoice.html#ae8f8ae4005701f5444df43dded1f7e2a":[2,0,169,30],
 "structRadChoice.html#aecf4a87c9294c67baeb533ba76e9dcbf":[2,0,169,73],
 "structRadChoice.html#aefa1cf57b04965274185d53d4dd66493":[2,0,169,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structSEBVegetationColumnParams.html#afc0f68d2f4c28e621e68de9efd4b9c7d":[2,0,221,7],
 "structSatVaporPressure.html":[2,0,194],
 "structSatVaporPressure.html#a183efa92b3882c5b92254644ba10d898":[2,0,194,0],
-"structSatVaporPressure.html#a2d0075598ad0eac50a9d0bfc496a5b62":[2,0,194,1],
-"structScalarDiffusionCoefficientMode.html":[2,0,196]
+"structSatVaporPressure.html#a2d0075598ad0eac50a9d0bfc496a5b62":[2,0,194,1]
 };

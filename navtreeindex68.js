@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structerf__sbm_1_1SBMAMRStageGhostProbe.html#a7a2570c3d59ea441cf8a0ce9c0707ce5":[2,0,14,41,11],
 "structerf__sbm_1_1SBMAMRStageGhostProbe.html#a7eb9d71be54351428ab32749f770d9d1":[2,0,14,41,9],
 "structerf__sbm_1_1SBMAMRStageGhostProbe.html#a7ec8ddf0d6c0f3e459c1c78fb9d61406":[2,0,14,41,23],
 "structerf__sbm_1_1SBMAMRStageGhostProbe.html#a7f3d9026344665bf710d06a1802cb063":[2,0,14,41,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structerf__wall__scalar__bc_1_1WallFaceParseResult.html#a697bcbb1f3c8c27b12d7f05b92c81c03":[2,0,18,2,0],
 "structerf__wall__scalar__bc_1_1WallFaceParseResult.html#ad18b31ad3d5171192fad9afbbaecb7ca":[2,0,18,2,2],
 "structerf__wall__scalar__bc_1_1WallFaceParseResult.html#ae9e2c0c7984b235826f7bbd76c234b81":[2,0,18,2,1],
-"structerf__wall__thermodynamics_1_1FaceWall.html":[2,0,19,5],
-"structerf__wall__thermodynamics_1_1FaceWall.html#a012cb82f655e74dc5487708beb374734":[2,0,19,5,1]
+"structerf__wall__thermodynamics_1_1FaceWall.html":[2,0,19,5]
 };

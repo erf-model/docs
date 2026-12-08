@@ -1,5 +1,6 @@
 var NAVTREEINDEX49 =
 {
+"namespaceerf__inputs__detail.html#a7ab2387433381161914b1d2d85878d33":[1,0,46,4],
 "namespaceerf__interval__means.html":[1,0,47],
 "namespaceerf__interval__means.html#a251a854f83d6e1f54fdb17a522270ab7":[1,0,47,6],
 "namespaceerf__interval__means.html#a4f09d1ecb9002eb43e2cd12d260387ad":[1,0,47,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX49 =
 "namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a345b57525590e9cdfe55a4d59c6f14ee":[1,0,57,1,29],
 "namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3524ff0fd57315a0db2d5e80a35c3601":[1,0,57,1,11],
 "namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a37f04bc5f39648685138933bb421f331":[1,0,57,1,26],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3ddda0680a81f9ffe37254934f3caab6":[1,0,57,1,13],
-"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3e9b2120ab31fd25b5071785d0d5ce8d":[1,0,57,1,25]
+"namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a3ddda0680a81f9ffe37254934f3caab6":[1,0,57,1,13]
 };

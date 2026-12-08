@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classSDInitProperties.html":[2,0,206],
 "classSDInitProperties.html#a01078c8e1f8a8867758c83337aaf4075":[2,0,206,37],
 "classSDInitProperties.html#a0f4e63b8a0b64e0b9644756795ee1785":[2,0,206,5],
 "classSDInitProperties.html#a10d91723eb4fe562fe4e9166d29c0db0":[2,0,206,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classSLM.html#a900ca60e28871a22974a9f9267c8a4ab":[2,0,238,36],
 "classSLM.html#a91eb05c26ae66d2de8e9254b96eb6583":[2,0,238,155],
 "classSLM.html#a91ee89f72b1053120babf0de93accaef":[2,0,238,33],
-"classSLM.html#a9268019334d439ef64720dd52fe70a46":[2,0,238,189],
-"classSLM.html#a95fac4c76ae0989d3600791a824532c2":[2,0,238,176]
+"classSLM.html#a9268019334d439ef64720dd52fe70a46":[2,0,238,189]
 };

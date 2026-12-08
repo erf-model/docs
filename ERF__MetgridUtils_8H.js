@@ -11,5 +11,6 @@ var ERF__MetgridUtils_8H =
     [ "lagrange_setup", "ERF__MetgridUtils_8H.html#aa3a35c7cf0e168734baa6d9622f91bc5", null ],
     [ "metgrid_surface_pressure", "ERF__MetgridUtils_8H.html#a661fe97509099ebc789885c5c277b44c", null ],
     [ "read_from_metgrid", "ERF__MetgridUtils_8H.html#a5cd5c639130330c84498074dd648d867", null ],
-    [ "rh_to_mxrat", "ERF__MetgridUtils_8H.html#ad0cbcecb05dcb14699d027804c6b12fe", null ]
+    [ "rh_to_mxrat", "ERF__MetgridUtils_8H.html#ad0cbcecb05dcb14699d027804c6b12fe", null ],
+    [ "METGRID_MAX_LEVELS", "ERF__MetgridUtils_8H.html#a90401daf2982f0cae2ca8abe6888c687", null ]
 ];

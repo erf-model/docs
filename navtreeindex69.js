@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structerf__wall__thermodynamics_1_1FaceWall.html#a012cb82f655e74dc5487708beb374734":[2,0,19,5,1],
 "structerf__wall__thermodynamics_1_1FaceWall.html#a11885e6e1b22a344cae3d21264f37a7a":[2,0,19,5,15],
 "structerf__wall__thermodynamics_1_1FaceWall.html#a20eda26801b71a8dd6e2da33ca5552e8":[2,0,19,5,14],
 "structerf__wall__thermodynamics_1_1FaceWall.html#a44987de6f313c4a10c6f690591ba9809":[2,0,19,5,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structobs__nudging_1_1ObsNudgingView.html#a6215c78a15c1f2588d4a739f822d43e4":[2,0,27,0,11],
 "structobs__nudging_1_1ObsNudgingView.html#a640fa97dd0051a757da5065e5e992f2a":[2,0,27,0,13],
 "structobs__nudging_1_1ObsNudgingView.html#a73e8313e811e5a84e1232d66c5d48062":[2,0,27,0,0],
-"structobs__nudging_1_1ObsNudgingView.html#a782ac4c7c98a09ed7f7da8bc41bb5de0":[2,0,27,0,7],
-"structobs__nudging_1_1ObsNudgingView.html#a7b0e81d43ed3824d1a0e42344e3cc7f1":[2,0,27,0,10]
+"structobs__nudging_1_1ObsNudgingView.html#a782ac4c7c98a09ed7f7da8bc41bb5de0":[2,0,27,0,7]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX43 =
 {
+"classWindFarm.html#aa029a9a7efa768d39849b4fb27ab5eeb":[2,0,305,2],
 "classWindFarm.html#aa343945a1afadc5a3f2c56b0dfe54a5d":[2,0,305,9],
 "classWindFarm.html#aa542d50137f25dcb568fafc483a83178":[2,0,305,38],
 "classWindFarm.html#aa96d62f2d3d93c79e318ed0e321973fa":[2,0,305,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX43 =
 "classerf__auxiliary_1_1CompletedStepFluxLedger.html#a2ab3390c6e8d5aae39e76f0c3bcd688d":[2,0,1,16,3],
 "classerf__auxiliary_1_1CompletedStepFluxLedger.html#a45d510aee0adb290173cc997599484c6":[2,0,1,16,8],
 "classerf__auxiliary_1_1CompletedStepFluxLedger.html#a4a60526f28033a10284cb94447897ed1":[2,0,1,16,18],
-"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a4b0e6b9da6eef63621d8d7ed03462af8":[2,0,1,16,21],
-"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a5121f200413652a501912f8d8c8308cd":[2,0,1,16,16]
+"classerf__auxiliary_1_1CompletedStepFluxLedger.html#a4b0e6b9da6eef63621d8d7ed03462af8":[2,0,1,16,21]
 };
