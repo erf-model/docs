@@ -1,5 +1,9 @@
 var NAVTREEINDEX45 =
 {
+"classerf__sbm_1_1SpectralGrid.html#a2868f9105a679eaab5e8bcc48b38d60c":[2,0,14,49,8],
+"classerf__sbm_1_1SpectralGrid.html#a32323f8af1038026a31b46c1bfb7f09b":[2,0,14,49,7],
+"classerf__sbm_1_1SpectralGrid.html#a3a6bf953cc53af6c0426697d50802f4e":[2,0,14,49,9],
+"classerf__sbm_1_1SpectralGrid.html#a3f4931e7137f29dbf4aa998190064e04":[2,0,14,49,0],
 "classerf__sbm_1_1SpectralGrid.html#a6c2ead9f3fd31174d1a9e7c4a3370217":[2,0,14,49,4],
 "classerf__sbm_1_1SpectralGrid.html#a74d63908d01cdc8d63e6159856e91906":[2,0,14,49,1],
 "classerf__sbm_1_1SpectralGrid.html#a8bcdf6beaf406565aa75fb218fd63ee9":[2,0,14,49,12],
@@ -223,8 +227,8 @@ var NAVTREEINDEX45 =
 "globals_enum.html":[3,1,4],
 "globals_eval.html":[3,1,5],
 "globals_f.html":[3,1,0,5],
-"globals_func.html":[3,1,1,0],
 "globals_func.html":[3,1,1],
+"globals_func.html":[3,1,1,0],
 "globals_func_b.html":[3,1,1,1],
 "globals_func_c.html":[3,1,1,2],
 "globals_func_d.html":[3,1,1,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX45 =
 "globals_func_s.html":[3,1,1,18],
 "globals_func_t.html":[3,1,1,19],
 "globals_func_u.html":[3,1,1,20],
-"globals_func_v.html":[3,1,1,21],
-"globals_func_w.html":[3,1,1,22],
-"globals_g.html":[3,1,0,6],
-"globals_h.html":[3,1,0,7],
-"globals_i.html":[3,1,0,8]
+"globals_func_v.html":[3,1,1,21]
 };

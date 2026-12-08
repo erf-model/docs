@@ -86,7 +86,8 @@ $(document).ready(function(){initNavTree('ERF__SLM_8H.html',''); initResizable()
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
-<a href="#enum-members">Enumerations</a>  </div>
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle">
 <div class="title">ERF_SLM.H File Reference</div>  </div>
 </div><!--header-->
@@ -98,6 +99,7 @@ $(document).ready(function(){initNavTree('ERF__SLM_8H.html',''); initResizable()
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;ctime&gt;</code><br />
 <code>#include &lt;AMReX_FArrayBox.H&gt;</code><br />
+<code>#include &lt;AMReX_GpuAtomic.H&gt;</code><br />
 <code>#include &lt;AMReX_Geometry.H&gt;</code><br />
 <code>#include &lt;AMReX_MultiFabUtil.H&gt;</code><br />
 <code>#include &lt;AMReX_iMultiFab.H&gt;</code><br />
@@ -114,56 +116,56 @@ Include dependency graph for ERF_SLM.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__SLM_8H__incl.png" border="0" usemap="#aSource_2LandSurfaceModel_2SLM_2ERF__SLM_8H" alt=""/></div>
 <map name="aSource_2LandSurfaceModel_2SLM_2ERF__SLM_8H" id="aSource_2LandSurfaceModel_2SLM_2ERF__SLM_8H">
-<area shape="rect" title=" " alt="" coords="2184,5,2375,47"/>
-<area shape="rect" title=" " alt="" coords="549,95,591,121"/>
-<area shape="rect" title=" " alt="" coords="615,95,730,121"/>
-<area shape="rect" title=" " alt="" coords="791,319,850,345"/>
-<area shape="rect" title=" " alt="" coords="2516,319,2579,345"/>
-<area shape="rect" title=" " alt="" coords="1743,95,1821,121"/>
-<area shape="rect" title=" " alt="" coords="1845,95,1903,121"/>
-<area shape="rect" title=" " alt="" coords="1928,95,2084,121"/>
-<area shape="rect" title=" " alt="" coords="2745,319,2899,345"/>
-<area shape="rect" title=" " alt="" coords="3131,319,3299,345"/>
-<area shape="rect" title=" " alt="" coords="2261,95,2410,121"/>
-<area shape="rect" title=" " alt="" coords="2434,95,2589,121"/>
-<area shape="rect" title=" " alt="" coords="959,319,1117,345"/>
-<area shape="rect" href="ERF__NullSurf_8H.html" title=" " alt="" coords="2836,95,2955,121"/>
-<area shape="rect" href="ERF__DataStruct_8H.html" title=" " alt="" coords="1512,169,1649,196"/>
-<area shape="rect" href="ERF__IndexDefines_8H.html" title=" " alt="" coords="1576,319,1729,345"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html" title=" " alt="" coords="3058,244,3218,271"/>
-<area shape="rect" href="ERF__LSM__Types_8H.html" title=" " alt="" coords="3343,95,3482,121"/>
-<area shape="rect" href="ERF__NCInterface_8H.html" title=" " alt="" coords="3507,95,3652,121"/>
-<area shape="rect" title=" " alt="" coords="2800,169,2932,196"/>
-<area shape="rect" href="ERF__SurfacePrecipitation_8H.html" title=" " alt="" coords="3408,244,3607,271"/>
-<area shape="rect" title=" " alt="" coords="351,319,431,345"/>
-<area shape="rect" title=" " alt="" coords="1960,393,2023,420"/>
-<area shape="rect" title=" " alt="" coords="597,319,717,345"/>
-<area shape="rect" title=" " alt="" coords="2058,244,2186,271"/>
-<area shape="rect" title=" " alt="" coords="456,319,572,345"/>
-<area shape="rect" href="ERF__Constants_8H.html" title=" " alt="" coords="2007,319,2141,345"/>
-<area shape="rect" href="ERF__LengthScaleCellSize_8H.html" title=" " alt="" coords="2684,244,2883,271"/>
-<area shape="rect" href="ERF__AdvStruct_8H.html" title=" " alt="" coords="1282,244,1413,271"/>
-<area shape="rect" href="ERF__DampingStruct_8H.html" title=" " alt="" coords="213,244,378,271"/>
-<area shape="rect" href="ERF__DiffStruct_8H.html" title=" " alt="" coords="600,244,729,271"/>
-<area shape="rect" href="ERF__EBStruct_8H.html" title=" " alt="" coords="453,244,575,271"/>
-<area shape="rect" href="ERF__SpongeStruct_8H.html" title=" " alt="" coords="34,244,189,271"/>
-<area shape="rect" href="ERF__TurbStruct_8H.html" title=" " alt="" coords="1151,319,1285,345"/>
-<area shape="rect" href="ERF__TurbPertStruct_8H.html" title=" " alt="" coords="2451,244,2609,271"/>
-<area shape="rect" href="ERF__RadStruct_8H.html" title="Radiation model type and control parameters." alt="" coords="855,244,986,271"/>
-<area shape="rect" href="ERF__ShocTransportStruct_8H.html" title=" " alt="" coords="1061,244,1258,271"/>
-<area shape="rect" href="ERF__CanopyTurbStruct_8H.html" title=" " alt="" coords="1648,244,1831,271"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html" title=" " alt="" coords="1487,244,1623,271"/>
-<area shape="rect" href="ERF__SaturationUtils_8H.html" title=" " alt="" coords="2261,244,2426,271"/>
-<area shape="rect" title=" " alt="" coords="1598,468,1657,495"/>
-<area shape="rect" title=" " alt="" coords="2050,468,2173,495"/>
-<area shape="rect" title=" " alt="" coords="2149,393,2327,420"/>
-<area shape="rect" title=" " alt="" coords="1762,393,1885,420"/>
-<area shape="rect" href="ERF__NumericalConstants_8H.html" title="Dimensionless numeric literals and pure mathematical constants." alt="" coords="1157,393,1357,420"/>
-<area shape="rect" title=" " alt="" coords="1559,393,1687,420"/>
-<area shape="rect" title=" " alt="" coords="1381,393,1535,420"/>
-<area shape="rect" title=" " alt="" coords="3324,319,3469,345"/>
-<area shape="rect" title=" " alt="" coords="3595,319,3726,345"/>
-<area shape="rect" title=" " alt="" coords="3025,319,3107,345"/>
+<area shape="rect" title=" " alt="" coords="2980,5,3171,47"/>
+<area shape="rect" title=" " alt="" coords="22,95,65,121"/>
+<area shape="rect" title=" " alt="" coords="89,95,203,121"/>
+<area shape="rect" title=" " alt="" coords="1865,319,1923,345"/>
+<area shape="rect" title=" " alt="" coords="3569,319,3632,345"/>
+<area shape="rect" title=" " alt="" coords="3163,95,3241,121"/>
+<area shape="rect" title=" " alt="" coords="3265,95,3323,121"/>
+<area shape="rect" title=" " alt="" coords="3348,95,3504,121"/>
+<area shape="rect" title=" " alt="" coords="3529,95,3691,121"/>
+<area shape="rect" title=" " alt="" coords="487,319,640,345"/>
+<area shape="rect" title=" " alt="" coords="3377,319,3545,345"/>
+<area shape="rect" title=" " alt="" coords="3715,95,3865,121"/>
+<area shape="rect" title=" " alt="" coords="3889,95,4043,121"/>
+<area shape="rect" title=" " alt="" coords="1948,319,2107,345"/>
+<area shape="rect" href="ERF__NullSurf_8H.html" title=" " alt="" coords="1823,95,1941,121"/>
+<area shape="rect" href="ERF__DataStruct_8H.html" title=" " alt="" coords="1892,169,2029,196"/>
+<area shape="rect" href="ERF__IndexDefines_8H.html" title=" " alt="" coords="873,319,1027,345"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html" title=" " alt="" coords="601,244,761,271"/>
+<area shape="rect" href="ERF__LSM__Types_8H.html" title=" " alt="" coords="4067,95,4206,121"/>
+<area shape="rect" href="ERF__NCInterface_8H.html" title=" " alt="" coords="4231,95,4376,121"/>
+<area shape="rect" title=" " alt="" coords="1736,169,1868,196"/>
+<area shape="rect" href="ERF__SurfacePrecipitation_8H.html" title=" " alt="" coords="5,244,204,271"/>
+<area shape="rect" title=" " alt="" coords="1310,319,1390,345"/>
+<area shape="rect" title=" " alt="" coords="2749,393,2812,420"/>
+<area shape="rect" title=" " alt="" coords="1606,319,1726,345"/>
+<area shape="rect" title=" " alt="" coords="2758,244,2886,271"/>
+<area shape="rect" title=" " alt="" coords="1415,319,1531,345"/>
+<area shape="rect" href="ERF__Constants_8H.html" title=" " alt="" coords="2943,319,3077,345"/>
+<area shape="rect" href="ERF__LengthScaleCellSize_8H.html" title=" " alt="" coords="277,244,476,271"/>
+<area shape="rect" href="ERF__AdvStruct_8H.html" title=" " alt="" coords="987,244,1118,271"/>
+<area shape="rect" href="ERF__DampingStruct_8H.html" title=" " alt="" coords="1878,244,2043,271"/>
+<area shape="rect" href="ERF__DiffStruct_8H.html" title=" " alt="" coords="1348,244,1477,271"/>
+<area shape="rect" href="ERF__EBStruct_8H.html" title=" " alt="" coords="1731,244,1854,271"/>
+<area shape="rect" href="ERF__SpongeStruct_8H.html" title=" " alt="" coords="1553,244,1707,271"/>
+<area shape="rect" href="ERF__TurbStruct_8H.html" title=" " alt="" coords="1051,319,1185,345"/>
+<area shape="rect" href="ERF__TurbPertStruct_8H.html" title=" " alt="" coords="3303,244,3461,271"/>
+<area shape="rect" href="ERF__RadStruct_8H.html" title="Radiation model type and control parameters." alt="" coords="1142,244,1273,271"/>
+<area shape="rect" href="ERF__ShocTransportStruct_8H.html" title=" " alt="" coords="2118,244,2315,271"/>
+<area shape="rect" href="ERF__CanopyTurbStruct_8H.html" title=" " alt="" coords="2551,244,2733,271"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html" title=" " alt="" coords="2339,244,2475,271"/>
+<area shape="rect" href="ERF__SaturationUtils_8H.html" title=" " alt="" coords="3062,244,3227,271"/>
+<area shape="rect" title=" " alt="" coords="2293,468,2351,495"/>
+<area shape="rect" title=" " alt="" coords="1507,468,1630,495"/>
+<area shape="rect" title=" " alt="" coords="1254,393,1433,420"/>
+<area shape="rect" href="ERF__NumericalConstants_8H.html" title="Dimensionless numeric literals and pure mathematical constants." alt="" coords="1469,393,1669,420"/>
+<area shape="rect" title=" " alt="" coords="899,393,1027,420"/>
+<area shape="rect" title=" " alt="" coords="1051,393,1206,420"/>
+<area shape="rect" title=" " alt="" coords="317,319,463,345"/>
+<area shape="rect" title=" " alt="" coords="61,319,191,345"/>
+<area shape="rect" title=" " alt="" coords="665,319,747,345"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -228,6 +230,8 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSLMCellFailure.html">SLMCellFailure</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSLM.html">SLM</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -405,6 +409,11 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:ad759b39c0654de7def5aa982a483edd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:abf3251e64c0e35994c5008785afb31ee"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SLM_8H.html#abf3251e64c0e35994c5008785afb31ee">slm_record_failure</a> (<a class="el" href="structSLMCellFailure.html">SLMCellFailure</a> *fail, const int <a class="el" href="ERF__InputPreflight_8cpp.html#a40036ceeca10849cabe2f0d92ffda83d">code</a>, const int i, const int j, const amrex::Real value0, const amrex::Real value1, const int k=0) noexcept</td></tr>
+<tr class="separator:abf3251e64c0e35994c5008785afb31ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Typedef Documentation</h2>
 <a id="a6b38318ab101c9844a79d051c7176b01"></a>
@@ -418,6 +427,105 @@ Enumerations</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="abf3251e64c0e35994c5008785afb31ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf3251e64c0e35994c5008785afb31ee">&#9670;&nbsp;</a></span>slm_record_failure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void slm_record_failure </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structSLMCellFailure.html">SLMCellFailure</a> *&#160;</td>
+          <td class="paramname"><em>fail</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>code</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>j</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>value0</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>value1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>k</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Records a failure at (i, j, k) unless another cell has already been recorded. </p>
+<div class="fragment"><div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;{</div>
+<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;    <span class="keywordflow">if</span> (amrex::Gpu::Atomic::CAS(&amp;fail-&gt;<a class="code" href="structSLMCellFailure.html#ac79a073c41239854de52ede8acdf40a8">code</a>, <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="structSLMCellFailure.html#a75f4dd203d03406de2339cf5f4432350a4946e64addc9760a166480704bf76615">SLMCellFailure::none</a>), <a class="code" href="ERF__InputPreflight_8cpp.html#a40036ceeca10849cabe2f0d92ffda83d">code</a>)</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;        == <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="structSLMCellFailure.html#a75f4dd203d03406de2339cf5f4432350a4946e64addc9760a166480704bf76615">SLMCellFailure::none</a>)) {</div>
+<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        fail-&gt;<a class="code" href="structSLMCellFailure.html#ac81164151cb4aa73f36882bd5a41ae4d">i</a> = i;</div>
+<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;        fail-&gt;<a class="code" href="structSLMCellFailure.html#aa7494c99dfa57389dc702e4a7185e600">j</a> = j;</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        fail-&gt;<a class="code" href="structSLMCellFailure.html#a39d51bd85daae8814bb212b7ff1ad742">k</a> = k;</div>
+<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        fail-&gt;<a class="code" href="structSLMCellFailure.html#a5908f3bd5f4c4d972de6ee80d1de62f1">value0</a> = value0;</div>
+<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        fail-&gt;<a class="code" href="structSLMCellFailure.html#a3e20ec7bfbd67dd1698457a4f1b47ca1">value1</a> = value1;</div>
+<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;    }</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;}</div>
+<div class="ttc" id="aERF__InputPreflight_8cpp_html_a40036ceeca10849cabe2f0d92ffda83d"><div class="ttname"><a href="ERF__InputPreflight_8cpp.html#a40036ceeca10849cabe2f0d92ffda83d">code</a></div><div class="ttdeci">std::string code</div><div class="ttdef"><b>Definition:</b> ERF_InputPreflight.cpp:25</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_a39d51bd85daae8814bb212b7ff1ad742"><div class="ttname"><a href="structSLMCellFailure.html#a39d51bd85daae8814bb212b7ff1ad742">SLMCellFailure::k</a></div><div class="ttdeci">int k</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:188</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_a3e20ec7bfbd67dd1698457a4f1b47ca1"><div class="ttname"><a href="structSLMCellFailure.html#a3e20ec7bfbd67dd1698457a4f1b47ca1">SLMCellFailure::value1</a></div><div class="ttdeci">amrex::Real value1</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:190</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_a5908f3bd5f4c4d972de6ee80d1de62f1"><div class="ttname"><a href="structSLMCellFailure.html#a5908f3bd5f4c4d972de6ee80d1de62f1">SLMCellFailure::value0</a></div><div class="ttdeci">amrex::Real value0</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:189</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_a75f4dd203d03406de2339cf5f4432350a4946e64addc9760a166480704bf76615"><div class="ttname"><a href="structSLMCellFailure.html#a75f4dd203d03406de2339cf5f4432350a4946e64addc9760a166480704bf76615">SLMCellFailure::none</a></div><div class="ttdeci">@ none</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:180</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_aa7494c99dfa57389dc702e4a7185e600"><div class="ttname"><a href="structSLMCellFailure.html#aa7494c99dfa57389dc702e4a7185e600">SLMCellFailure::j</a></div><div class="ttdeci">int j</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:187</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_ac79a073c41239854de52ede8acdf40a8"><div class="ttname"><a href="structSLMCellFailure.html#ac79a073c41239854de52ede8acdf40a8">SLMCellFailure::code</a></div><div class="ttdeci">int code</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:185</div></div>
+<div class="ttc" id="astructSLMCellFailure_html_ac81164151cb4aa73f36882bd5a41ae4d"><div class="ttname"><a href="structSLMCellFailure.html#ac81164151cb4aa73f36882bd5a41ae4d">SLMCellFailure::i</a></div><div class="ttdeci">int i</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:186</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classSLM.html#a9cb589de30a41979affa68ccd68c0608">SLM::check_soil_state_finite()</a>, <a class="el" href="classSLM.html#ad23bcf2cd8d24c31612d4796fe1fc5f8">SLM::solve_ground_skin_temperature()</a>, and <a class="el" href="classSLM.html#a31d81ee75533f9d3060869c4b48058a0">SLM::transfer_coeff()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__SLM_8H_abf3251e64c0e35994c5008785afb31ee_icgraph.png" border="0" usemap="#aERF__SLM_8H_abf3251e64c0e35994c5008785afb31ee_icgraph" alt=""/></div>
+<map name="aERF__SLM_8H_abf3251e64c0e35994c5008785afb31ee_icgraph" id="aERF__SLM_8H_abf3251e64c0e35994c5008785afb31ee_icgraph">
+<area shape="rect" title=" " alt="" coords="232,78,375,105"/>
+<area shape="rect" href="classSLM.html#a9cb589de30a41979affa68ccd68c0608" title=" " alt="" coords="12,5,177,47"/>
+<area shape="rect" href="classSLM.html#ad23bcf2cd8d24c31612d4796fe1fc5f8" title=" " alt="" coords="5,71,184,112"/>
+<area shape="rect" href="classSLM.html#a31d81ee75533f9d3060869c4b48058a0" title=" " alt="" coords="21,137,168,163"/>
+</map>
+</div>
 
 </div>
 </div>

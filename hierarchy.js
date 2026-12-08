@@ -436,6 +436,7 @@ var hierarchy =
     [ "erf_sbm::SBMAMRFluxRegister::SideState", "structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html", null ],
     [ "erf_cloud_chamber::SidewallTemperatureBands", "classerf__cloud__chamber_1_1SidewallTemperatureBands.html", null ],
     [ "similarity_funs", "structsimilarity__funs.html", null ],
+    [ "SLMCellFailure", "structSLMCellFailure.html", null ],
     [ "SolveInfo", "structSolveInfo.html", null ],
     [ "SolverChoice", "structSolverChoice.html", null ],
     [ "near_surface_diagnostics::Sources", "structnear__surface__diagnostics_1_1Sources.html", null ],

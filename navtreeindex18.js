@@ -105,7 +105,8 @@ var NAVTREEINDEX18 =
 "ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211":[3,0,1,14,0,27,1],
 "ERF__SEBTypeMaps_8cpp.html#aaf7b2ea7a244872b3d714e3f5411fb4c":[3,0,1,14,0,27,3],
 "ERF__SLM_8H.html":[3,0,1,14,3,1],
-"ERF__SLM_8H.html#a6b38318ab101c9844a79d051c7176b01":[3,0,1,14,3,1,1],
+"ERF__SLM_8H.html#a6b38318ab101c9844a79d051c7176b01":[3,0,1,14,3,1,2],
+"ERF__SLM_8H.html#abf3251e64c0e35994c5008785afb31ee":[3,0,1,14,3,1,3],
 "ERF__SLM_8H_source.html":[3,0,1,14,3,1],
 "ERF__SLM_8cpp.html":[3,0,1,14,3,0],
 "ERF__SLM__DefaultParams_8H.html":[3,0,1,14,3,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "ERF__SeaLevelPressure_8H.html#a6a1682d34e14ac6da6758e420f97026f":[3,0,1,5,3,2],
 "ERF__SeaLevelPressure_8H.html#a6d0476adac51852c88e0a52078a4f6e9":[3,0,1,5,3,4],
 "ERF__SeaLevelPressure_8H.html#a7182f3ca49cd8040b55b84ad03de57c3":[3,0,1,5,3,5],
-"ERF__SeaLevelPressure_8H.html#aa3e64cc189ab3a3018433c0685987e23":[3,0,1,5,3,11],
-"ERF__SeaLevelPressure_8H.html#aeb56fd8051445953315558cb7e76ec1b":[3,0,1,5,3,3]
+"ERF__SeaLevelPressure_8H.html#aa3e64cc189ab3a3018433c0685987e23":[3,0,1,5,3,11]
 };

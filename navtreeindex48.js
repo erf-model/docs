@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"namespaceerf__cloud__chamber__wall__flux.html#a1f529920cd92920ef9aedc006d8149db":[1,0,18,52],
+"namespaceerf__cloud__chamber__wall__flux.html#a22cd746f2b3719f4aef9e3f796323c65":[1,0,18,35],
+"namespaceerf__cloud__chamber__wall__flux.html#a2a902928ca3c278cc65fdf50c1bb97bb":[1,0,18,22],
+"namespaceerf__cloud__chamber__wall__flux.html#a35470ccca989645d830418c11cc2c322":[1,0,18,42],
 "namespaceerf__cloud__chamber__wall__flux.html#a3cf8c4a625f384e564122c3d7ffa5ce7":[1,0,18,21],
 "namespaceerf__cloud__chamber__wall__flux.html#a4409efb69c9886c7b26b04f5bb750606":[1,0,18,18],
 "namespaceerf__cloud__chamber__wall__flux.html#a5d3858514cbadcd0c2228103d96e6bda":[1,0,18,26],
@@ -245,9 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__hash__rng.html#a28b9b3e5eaa04319db16c9f57a0bc2ec":[1,0,45,0],
 "namespaceerf__hash__rng.html#a31caeafc4db5b971c471833037829e04":[1,0,45,1],
 "namespaceerf__hash__rng.html#a3c58b34f95b150cc36eabdca82d7b4a8":[1,0,45,3],
-"namespaceerf__hash__rng.html#ae89d02b60008a0c8afdd38b3f1728da1":[1,0,45,2],
-"namespaceerf__inputs__detail.html":[1,0,46],
-"namespaceerf__inputs__detail.html#a074ba375de2722b044717fe2d29a30d4":[1,0,46,3],
-"namespaceerf__inputs__detail.html#a13dd6b39ed7cdcc126549869796c553f":[1,0,46,2],
-"namespaceerf__inputs__detail.html#a4056cedb921fb38fe307329edc2c226f":[1,0,46,5]
+"namespaceerf__hash__rng.html#ae89d02b60008a0c8afdd38b3f1728da1":[1,0,45,2]
 };

@@ -470,6 +470,7 @@ var annotated_dup =
     [ "similarity_funs", "structsimilarity__funs.html", "structsimilarity__funs" ],
     [ "SimpleAD", "classSimpleAD.html", "classSimpleAD" ],
     [ "SLM", "classSLM.html", "classSLM" ],
+    [ "SLMCellFailure", "structSLMCellFailure.html", "structSLMCellFailure" ],
     [ "SolveInfo", "structSolveInfo.html", "structSolveInfo" ],
     [ "SolverChoice", "structSolverChoice.html", "structSolverChoice" ],
     [ "SpongeChoice", "structSpongeChoice.html", "structSpongeChoice" ],
