@@ -2,6 +2,7 @@ var structRadChoice =
 [
     [ "check_seb_hydrology", "structRadChoice.html#a045c5bf73435f93c5e2e7a97f296705a", null ],
     [ "check_seb_snow", "structRadChoice.html#ab1ec97d7b209747ada0cc86b045f4e30", null ],
+    [ "check_seb_soil_freezing", "structRadChoice.html#a7030da08248d3553c3501feee31c963f", null ],
     [ "clamp_high", "structRadChoice.html#a2a8a519f944e5d3ee43b1a55702970d6", null ],
     [ "clamp_low", "structRadChoice.html#a9f0a6c09f68870ec3155711e48281ba4", null ],
     [ "init_params", "structRadChoice.html#a5b4802ff474fd5f0ef18261ee8163bd0", null ],
@@ -85,6 +86,9 @@ var structRadChoice =
     [ "seb_snow_initial_swe_kg_m2", "structRadChoice.html#ab7febedaeff28879b19075d5bd99fcde", null ],
     [ "seb_snow_roughness", "structRadChoice.html#a0cd5877ba3805077d4de3e78f725e4fd", null ],
     [ "seb_snow_roughness_length_m", "structRadChoice.html#a2672c47e000373efc5cbf888b293e08c", null ],
+    [ "seb_soil_freezing_enable", "structRadChoice.html#a60b474af1f58b97ba26b60a593b3e452", null ],
+    [ "seb_soil_ice_deep_default", "structRadChoice.html#a3d9c1950fa3b0a3496a6d5e71e84165a", null ],
+    [ "seb_soil_ice_sfc_default", "structRadChoice.html#a94f0874ffc0ea8bcdffb1a349fbb9e0d", null ],
     [ "seb_soil_moisture_fc", "structRadChoice.html#ab61594db1c73a65d868814fe88a8f26e", null ],
     [ "seb_soil_moisture_wilt", "structRadChoice.html#a9a8c2fd125b38a9573f243041bef1579", null ],
     [ "seb_soil_porosity", "structRadChoice.html#a7c45dc6685c5750ad01362a1f99186fd", null ],

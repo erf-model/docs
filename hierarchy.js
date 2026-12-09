@@ -143,6 +143,9 @@ var hierarchy =
     [ "ForceRestoreSnowFluxes", "structForceRestoreSnowFluxes.html", null ],
     [ "ForceRestoreSnowParams", "structForceRestoreSnowParams.html", null ],
     [ "ForceRestoreSoil", "structForceRestoreSoil.html", null ],
+    [ "ForceRestoreSoilIce", "classForceRestoreSoilIce.html", null ],
+    [ "ForceRestoreSoilIceFluxes", "structForceRestoreSoilIceFluxes.html", null ],
+    [ "ForceRestoreSoilIceParams", "structForceRestoreSoilIceParams.html", null ],
     [ "ForestDrag", "classForestDrag.html", null ],
     [ "erf_grid_utils::GeometricStretch", "structerf__grid__utils_1_1GeometricStretch.html", null ],
     [ "amrex::GPUable", null, [
@@ -458,6 +461,7 @@ var hierarchy =
     [ "ForceRestoreLand::StepStats", "structForceRestoreLand_1_1StepStats.html", null ],
     [ "ForceRestoreHydrology::StepSums", "structForceRestoreHydrology_1_1StepSums.html", null ],
     [ "ForceRestoreSnow::StepSums", "structForceRestoreSnow_1_1StepSums.html", null ],
+    [ "ForceRestoreSoilIce::StepSums", "structForceRestoreSoilIce_1_1StepSums.html", null ],
     [ "StrainArrays", "structStrainArrays.html", null ],
     [ "StretchedDiffusionBoundaryWeights", "structStretchedDiffusionBoundaryWeights.html", null ],
     [ "StructureFire", "structStructureFire.html", null ],

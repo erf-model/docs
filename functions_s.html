@@ -621,6 +621,15 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 <li>seb_snow_roughness_length_m
 : <a class="el" href="structRadChoice.html#a2672c47e000373efc5cbf888b293e08c">RadChoice</a>
 </li>
+<li>seb_soil_freezing_enable
+: <a class="el" href="structRadChoice.html#a60b474af1f58b97ba26b60a593b3e452">RadChoice</a>
+</li>
+<li>seb_soil_ice_deep_default
+: <a class="el" href="structRadChoice.html#a3d9c1950fa3b0a3496a6d5e71e84165a">RadChoice</a>
+</li>
+<li>seb_soil_ice_sfc_default
+: <a class="el" href="structRadChoice.html#a94f0874ffc0ea8bcdffb1a349fbb9e0d">RadChoice</a>
+</li>
 <li>seb_soil_moisture_fc
 : <a class="el" href="structRadChoice.html#ab61594db1c73a65d868814fe88a8f26e">RadChoice</a>
 </li>
@@ -1292,6 +1301,17 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 : <a class="el" href="classRadiation.html#affb1ae6f9a1ab0bebf3b60eb81592666">Radiation</a>
 , <a class="el" href="structrrtmgp_1_1SWOutputs.html#a45f1f8141fc54514b0a64e338b3d8f19">rrtmgp::SWOutputs</a>
 </li>
+<li>sfc_freeze
+: <a class="el" href="structForceRestoreSoilIce_1_1StepSums.html#a974a50f3e206a48045a541fa8d1f19f4">ForceRestoreSoilIce::StepSums</a>
+, <a class="el" href="structForceRestoreSoilIceFluxes.html#a342ecb0e9ea3814086ed6255e884a192">ForceRestoreSoilIceFluxes</a>
+</li>
+<li>sfc_ice
+: <a class="el" href="structForceRestoreSoilIce_1_1StepSums.html#a3d72231e4beb5fe31fafdae1d6fef627">ForceRestoreSoilIce::StepSums</a>
+</li>
+<li>sfc_melt
+: <a class="el" href="structForceRestoreSoilIce_1_1StepSums.html#a93d1d192aa8f1ee8bc23920a29003a08">ForceRestoreSoilIce::StepSums</a>
+, <a class="el" href="structForceRestoreSoilIceFluxes.html#a7deaf9208f47b4adf045ec28a32bc4f4">ForceRestoreSoilIceFluxes</a>
+</li>
 <li>sfc_qflux
 : <a class="el" href="classSurfaceLayer.html#a295989b7f0f979c5f74856e7f0cd82ee">SurfaceLayer</a>
 </li>
@@ -1650,6 +1670,12 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 : <a class="el" href="structWRFSurfaceFields_1_1HeaderLevel.html#ade3a0d110c1cfbfcf7c13870f37abbbf">WRFSurfaceFields::HeaderLevel</a>
 , <a class="el" href="classWRFSurfaceFields.html#ab9e59b7efde346aa6fd3abf5ec1f0912">WRFSurfaceFields</a>
 </li>
+<li>soil_ice()
+: <a class="el" href="classForceRestoreLand.html#ad810cc300f0b7b4ae2a121ddf57f245f">ForceRestoreLand</a>
+</li>
+<li>soil_ice_totals()
+: <a class="el" href="classForceRestoreLand.html#ae66ed2b9814179e4d09afd612266a9ad">ForceRestoreLand</a>
+</li>
 <li>soil_nudging()
 : <a class="el" href="classSLM.html#a5a666c4d0e6f7686e08a8706e435bf33">SLM</a>
 </li>
@@ -1996,9 +2022,10 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 <li>step
 : <a class="el" href="structDustInit.html#acde0bdee0ddcee6a67fb7db2ea07e2a8">DustInit</a>
 , <a class="el" href="structDustStep.html#a3c00f2d078dca5c74ce19ba76149834c">DustStep</a>
-, <a class="el" href="classForceRestoreHydrology.html#a65b61bfa9e5f2af8ca0d2fd574fa87d1">ForceRestoreHydrology</a>
+, <a class="el" href="classForceRestoreHydrology.html#af06898770f3f2c9a3d4bc9ba6c7b8598">ForceRestoreHydrology</a>
 , <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20">ForceRestoreLand</a>
 , <a class="el" href="classForceRestoreSnow.html#a3d195fe64dff4af25b8ff22f8b5726ee">ForceRestoreSnow</a>
+, <a class="el" href="classForceRestoreSoilIce.html#ae09b690114d413f657ebbf5a9a19ae3a">ForceRestoreSoilIce</a>
 </li>
 <li>step_accepted
 : <a class="el" href="structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a88c4834a3729792f5f1c7bb95b587596">erf_sbm::SBMAMRFluxRegister::SideState</a>
@@ -2193,6 +2220,9 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 <li>surf_vars
 : <a class="el" href="classSLM.html#a140c578c2dafb94f9e87b1f2ebf5da30">SLM</a>
 </li>
+<li>Surface
+: <a class="el" href="classForceRestoreSoilIce.html#a0412f8385d663b82ed4f7e22ec6ad8f6a340094f2470e435d9f236343d25c7922">ForceRestoreSoilIce</a>
+</li>
 <li>surface()
 : <a class="el" href="classObsNudging.html#ac03fcc76024e00abf5d6305d5dc16d98">ObsNudging</a>
 , <a class="el" href="structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986">ScalarDiffusionFluxPolicy</a>
@@ -2301,8 +2331,14 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 <li>SurfaceDataInterpolation()
 : <a class="el" href="classERF.html#a25668248019890075dbdce242df5d547">ERF</a>
 </li>
+<li>SurfaceFreeze
+: <a class="el" href="classForceRestoreSoilIce.html#a702d473fd25a07f1b55b518aeb8b721bab2ee2138b58d39615641a8332ca2ba82">ForceRestoreSoilIce</a>
+</li>
 <li>SurfaceLayer()
 : <a class="el" href="classSurfaceLayer.html#abedbc84c644efd0076ac7ad74dd609ef">SurfaceLayer</a>
+</li>
+<li>SurfaceMelt
+: <a class="el" href="classForceRestoreSoilIce.html#a702d473fd25a07f1b55b518aeb8b721ba666ec040db51e805f3614c1e2aa8cd9a">ForceRestoreSoilIce</a>
 </li>
 <li>SurfaceModel()
 : <a class="el" href="classSurfaceModel.html#a577594babd7e0c297f8fbad697cba976">SurfaceModel</a>

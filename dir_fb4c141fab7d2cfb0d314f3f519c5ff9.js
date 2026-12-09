@@ -29,6 +29,12 @@ var dir_fb4c141fab7d2cfb0d314f3f519c5ff9 =
       [ "ForceRestoreSnow", "classForceRestoreSnow.html", "classForceRestoreSnow" ],
       [ "StepSums", "structForceRestoreSnow_1_1StepSums.html", "structForceRestoreSnow_1_1StepSums" ]
     ] ],
+    [ "ERF_ForceRestoreSoilIce.H", "ERF__ForceRestoreSoilIce_8H.html", "ERF__ForceRestoreSoilIce_8H" ],
+    [ "ERF_ForceRestoreSoilIceState.cpp", "ERF__ForceRestoreSoilIceState_8cpp.html", null ],
+    [ "ERF_ForceRestoreSoilIceState.H", "ERF__ForceRestoreSoilIceState_8H.html", [
+      [ "ForceRestoreSoilIce", "classForceRestoreSoilIce.html", "classForceRestoreSoilIce" ],
+      [ "StepSums", "structForceRestoreSoilIce_1_1StepSums.html", "structForceRestoreSoilIce_1_1StepSums" ]
+    ] ],
     [ "ERF_NoahMPSoilTable.H", "ERF__NoahMPSoilTable_8H.html", "ERF__NoahMPSoilTable_8H" ],
     [ "ERF_NoahMPVegetationTable.H", "ERF__NoahMPVegetationTable_8H.html", "ERF__NoahMPVegetationTable_8H" ],
     [ "ERF_SEBLandAverageDown.H", "ERF__SEBLandAverageDown_8H.html", "ERF__SEBLandAverageDown_8H" ],
