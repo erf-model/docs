@@ -1,14 +1,5 @@
 var NAVTREEINDEX58 =
 {
-"structERF_1_1CFFluxHistory.html":[2,0,68,0],
-"structERF_1_1CFFluxHistory.html#a24582e733935385eaeab6d223e35fc01":[2,0,68,0,11],
-"structERF_1_1CFFluxHistory.html#a3569cf7fe581e13812ea184ef9c6a23e":[2,0,68,0,3],
-"structERF_1_1CFFluxHistory.html#a3ce6189e1a2afc059bcfbfa314bd2036":[2,0,68,0,0],
-"structERF_1_1CFFluxHistory.html#a4ae0431c431d201fb150b481d457389c":[2,0,68,0,7],
-"structERF_1_1CFFluxHistory.html#a65a01bd3a72ef337b017288d0a18ef33":[2,0,68,0,2],
-"structERF_1_1CFFluxHistory.html#a7278d4a67322851585ea3bbae389886f":[2,0,68,0,4],
-"structERF_1_1CFFluxHistory.html#a72b639ddeb8ff5792984773a8e86f57e":[2,0,68,0,5],
-"structERF_1_1CFFluxHistory.html#a7f60da8d305a257f0702feb0e6bdcfef":[2,0,68,0,9],
 "structERF_1_1CFFluxHistory.html#a90ce81ac671f3866804e849c8f7cf2e1":[2,0,68,0,1],
 "structERF_1_1CFFluxHistory.html#a9bc063da1c1da363ca1f5a6ac954f52f":[2,0,68,0,8],
 "structERF_1_1CFFluxHistory.html#aa234027ead1d879d0fa137660a439740":[2,0,68,0,10],
@@ -249,5 +240,14 @@ var NAVTREEINDEX58 =
 "structIBSEBParams.html#a3a4654b54c55012a061c4575fde04ecb":[2,0,113,31],
 "structIBSEBParams.html#a3c5ba2d79d55680bc832eddf79111582":[2,0,113,23],
 "structIBSEBParams.html#a3d1f5f46cefdbf0bcbc12726dce48ac2":[2,0,113,55],
-"structIBSEBParams.html#a43eb110334673d307ceeeae99eedb2ef":[2,0,113,28]
+"structIBSEBParams.html#a43eb110334673d307ceeeae99eedb2ef":[2,0,113,28],
+"structIBSEBParams.html#a49db1dc346224e652de4f0791e03282d":[2,0,113,29],
+"structIBSEBParams.html#a4b8d6abd6738c70b020fd4cf6608e4eb":[2,0,113,60],
+"structIBSEBParams.html#a4c77f5c5bb56b7e2016746135bd84c5d":[2,0,113,17],
+"structIBSEBParams.html#a4cf8bc9dc90f7b5ed33ea1e995bae637":[2,0,113,47],
+"structIBSEBParams.html#a4d11c028b061ef8128ae420143943701":[2,0,113,14],
+"structIBSEBParams.html#a4d48920fa52573eb83854270e3f4832a":[2,0,113,25],
+"structIBSEBParams.html#a4e9c0126c4da23ca61e3ea072edb2f2c":[2,0,113,34],
+"structIBSEBParams.html#a51efea067d676c085a071055be72f39c":[2,0,113,63],
+"structIBSEBParams.html#a5397a16842ff2aef5cf6375411a6836c":[2,0,113,53]
 };

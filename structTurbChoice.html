@@ -142,13 +142,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab28a44aa98246cc06c5c2834c6b396d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme suppresses microphysics condensation.  <a href="structTurbChoice.html#ab28a44aa98246cc06c5c2834c6b396d9">More...</a><br /></td></tr>
 <tr class="separator:ab28a44aa98246cc06c5c2834c6b396d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ace555e0b0f2e40207c89e0e873ca5b1d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTurbChoice.html#ace555e0b0f2e40207c89e0e873ca5b1d">uses_theta_countergradient</a> () const noexcept</td></tr>
-<tr class="memdesc:ace555e0b0f2e40207c89e0e873ca5b1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme adds nonlocal countergradient heat fluxes (HGAMT_v) to the implicit vertical theta solve.  <a href="structTurbChoice.html#ace555e0b0f2e40207c89e0e873ca5b1d">More...</a><br /></td></tr>
+<tr class="memdesc:ace555e0b0f2e40207c89e0e873ca5b1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme adds nonlocal countergradient heat fluxes (HGAMT_v) to vertical theta diffusion.  <a href="structTurbChoice.html#ace555e0b0f2e40207c89e0e873ca5b1d">More...</a><br /></td></tr>
 <tr class="separator:ace555e0b0f2e40207c89e0e873ca5b1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a45b834d869965fce09178c939f9e3397"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTurbChoice.html#a45b834d869965fce09178c939f9e3397">uses_moisture_countergradient</a> () const noexcept</td></tr>
-<tr class="memdesc:a45b834d869965fce09178c939f9e3397"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme adds nonlocal countergradient moisture fluxes (HGAMQ_v) to the implicit vertical water-vapor solve.  <a href="structTurbChoice.html#a45b834d869965fce09178c939f9e3397">More...</a><br /></td></tr>
+<tr class="memdesc:a45b834d869965fce09178c939f9e3397"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme adds nonlocal countergradient moisture fluxes (HGAMQ_v) to vertical water-vapor diffusion.  <a href="structTurbChoice.html#a45b834d869965fce09178c939f9e3397">More...</a><br /></td></tr>
 <tr class="separator:a45b834d869965fce09178c939f9e3397"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad70d0884700737df2bc3d9379f2dcebf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTurbChoice.html#ad70d0884700737df2bc3d9379f2dcebf">uses_momentum_countergradient</a> () const noexcept</td></tr>
-<tr class="memdesc:ad70d0884700737df2bc3d9379f2dcebf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme adds nonlocal countergradient momentum fluxes (HGAMU_v, HGAMV_v) to the implicit vertical momentum solves.  <a href="structTurbChoice.html#ad70d0884700737df2bc3d9379f2dcebf">More...</a><br /></td></tr>
+<tr class="memdesc:ad70d0884700737df2bc3d9379f2dcebf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query whether the selected PBL scheme adds nonlocal countergradient momentum fluxes (HGAMU_v, HGAMV_v) to vertical horizontal-momentum diffusion.  <a href="structTurbChoice.html#ad70d0884700737df2bc3d9379f2dcebf">More...</a><br /></td></tr>
 <tr class="separator:ad70d0884700737df2bc3d9379f2dcebf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
@@ -1691,7 +1691,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Query whether the selected PBL scheme adds nonlocal countergradient moisture fluxes (HGAMQ_v) to the implicit vertical water-vapor solve. </p>
+<p>Query whether the selected PBL scheme adds nonlocal countergradient moisture fluxes (HGAMQ_v) to vertical water-vapor diffusion. </p>
 <dl class="section return"><dt>Returns</dt><dd>True when MRF is selected with enable_mrf_countergradient (WRF's YSU uses HGAMQ only in VPERT for PBL height diagnosis, not in qv diffusion). </dd></dl>
 <div class="fragment"><div class="line"><a name="l01125"></a><span class="lineno"> 1125</span>&#160;  {</div>
 <div class="line"><a name="l01126"></a><span class="lineno"> 1126</span>&#160;      <span class="keywordflow">return</span> <a class="code" href="structTurbChoice.html#a72c0ff54e4264fd71a3cec44fb42eb22">enable_mrf_countergradient</a> &amp;&amp; (<a class="code" href="structTurbChoice.html#ae8b6f0251bcc3adc880a2ebd553a8905">pbl_type</a> == PBLType::MRF);</div>
@@ -1722,12 +1722,24 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Query whether the selected PBL scheme adds nonlocal countergradient momentum fluxes (HGAMU_v, HGAMV_v) to the implicit vertical momentum solves. </p>
+<p>Query whether the selected PBL scheme adds nonlocal countergradient momentum fluxes (HGAMU_v, HGAMV_v) to vertical horizontal-momentum diffusion. </p>
 <dl class="section return"><dt>Returns</dt><dd>True when YSU is selected with enable_ysu_countergradient. </dd></dl>
 <div class="fragment"><div class="line"><a name="l01135"></a><span class="lineno"> 1135</span>&#160;  {</div>
 <div class="line"><a name="l01136"></a><span class="lineno"> 1136</span>&#160;      <span class="keywordflow">return</span> <a class="code" href="structTurbChoice.html#a72d8052d9fd6d2c73c8867ed18b5117b">enable_ysu_countergradient</a> &amp;&amp; (<a class="code" href="structTurbChoice.html#ae8b6f0251bcc3adc880a2ebd553a8905">pbl_type</a> == PBLType::YSU);</div>
 <div class="line"><a name="l01137"></a><span class="lineno"> 1137</span>&#160;  }</div>
 </div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForMom_8cpp.html#a8bcd5c5d7861ba14761691c11fbb17ed">AddMomCountergradientSrc()</a>, and <a class="el" href="ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456">erf_slow_rhs_pre()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structTurbChoice_ad70d0884700737df2bc3d9379f2dcebf_icgraph.png" border="0" usemap="#astructTurbChoice_ad70d0884700737df2bc3d9379f2dcebf_icgraph" alt=""/></div>
+<map name="astructTurbChoice_ad70d0884700737df2bc3d9379f2dcebf_icgraph" id="astructTurbChoice_ad70d0884700737df2bc3d9379f2dcebf_icgraph">
+<area shape="rect" title="Query whether the selected PBL scheme adds nonlocal countergradient momentum fluxes (HGAMU_v,..." alt="" coords="259,23,473,65"/>
+<area shape="rect" href="ERF__DiffusionSrcForMom_8cpp.html#a8bcd5c5d7861ba14761691c11fbb17ed" title=" " alt="" coords="5,5,211,32"/>
+<area shape="rect" href="ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456" title=" " alt="" coords="42,56,174,83"/>
+</map>
+</div>
+
 </div>
 </div>
 <a id="a7588911507d5b592f8f3d24e048130c6"></a>
@@ -1856,7 +1868,7 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Query whether the selected PBL scheme adds nonlocal countergradient heat fluxes (HGAMT_v) to the implicit vertical theta solve. </p>
+<p>Query whether the selected PBL scheme adds nonlocal countergradient heat fluxes (HGAMT_v) to vertical theta diffusion. </p>
 <dl class="section return"><dt>Returns</dt><dd>True when MRF or YSU is selected with its countergradient switch enabled. </dd></dl>
 <div class="fragment"><div class="line"><a name="l01113"></a><span class="lineno"> 1113</span>&#160;  {</div>
 <div class="line"><a name="l01114"></a><span class="lineno"> 1114</span>&#160;      <span class="keywordflow">return</span> (<a class="code" href="structTurbChoice.html#a72c0ff54e4264fd71a3cec44fb42eb22">enable_mrf_countergradient</a> &amp;&amp; (<a class="code" href="structTurbChoice.html#ae8b6f0251bcc3adc880a2ebd553a8905">pbl_type</a> == PBLType::MRF)) ||</div>
@@ -3341,7 +3353,7 @@ Here is the caller graph for this function:</div>
 
 <p>Whether any turbulence model is active. </p>
 
-<p class="reference">Referenced by <a class="el" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc">ERF::advance_dycore()</a>, <a class="el" href="classERF.html#aa28a8e298a32bdb72b81865c3b0dfeab">ERF::ComputeDt()</a>, <a class="el" href="ERF__MakeTauTerms_8cpp.html#ad548cf38adcef782c0f1f90833f5d449">erf_make_tau_terms()</a>, <a class="el" href="ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c">erf_slow_rhs_post()</a>, <a class="el" href="ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456">erf_slow_rhs_pre()</a>, <a class="el" href="ERF__ImplicitDiff__N_8cpp.html#a21ba6a35255c709df408423be66ddf7c">ImplicitDiffForMomLU_N()</a>, <a class="el" href="ERF__ImplicitDiff__S_8cpp.html#a64ee36aebb9bdc6541292ca94064f747">ImplicitDiffForMomLU_S()</a>, <a class="el" href="ERF__ImplicitDiff__T_8cpp.html#a96c8315e4d00aeb1b0579e1c7701fb3e">ImplicitDiffForMomLU_T()</a>, <a class="el" href="structTurbChoice.html#a89c67d846d361c898cf2ebda8620e422">init_params()</a>, and <a class="el" href="classERF.html#aa8b243c093bd872b6f7592603ff97792">ERF::InitData_post()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForMom_8cpp.html#a8bcd5c5d7861ba14761691c11fbb17ed">AddMomCountergradientSrc()</a>, <a class="el" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc">ERF::advance_dycore()</a>, <a class="el" href="classERF.html#aa28a8e298a32bdb72b81865c3b0dfeab">ERF::ComputeDt()</a>, <a class="el" href="ERF__MakeTauTerms_8cpp.html#ad548cf38adcef782c0f1f90833f5d449">erf_make_tau_terms()</a>, <a class="el" href="ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c">erf_slow_rhs_post()</a>, <a class="el" href="ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456">erf_slow_rhs_pre()</a>, <a class="el" href="ERF__ImplicitDiff__N_8cpp.html#a23da651e54b551fd7eea2d6503ce6967">ImplicitDiffForMomLU_N()</a>, <a class="el" href="ERF__ImplicitDiff__S_8cpp.html#a92f0f7ed7f067c5ee5515deba4ba5d9e">ImplicitDiffForMomLU_S()</a>, <a class="el" href="ERF__ImplicitDiff__T_8cpp.html#af058d74b9c92b02b4ac18c3a36e3b478">ImplicitDiffForMomLU_T()</a>, <a class="el" href="structTurbChoice.html#a89c67d846d361c898cf2ebda8620e422">init_params()</a>, and <a class="el" href="classERF.html#aa8b243c093bd872b6f7592603ff97792">ERF::InitData_post()</a>.</p>
 
 </div>
 </div>

@@ -1,14 +1,5 @@
 var NAVTREEINDEX47 =
 {
-"globals_type.html":[3,1,3],
-"globals_u.html":[3,1,0,20],
-"globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2],
-"globals_vars.html":[3,1,2,0],
-"globals_vars_b.html":[3,1,2,1],
-"globals_vars_c.html":[3,1,2,2],
-"globals_vars_d.html":[3,1,2,3],
-"globals_vars_e.html":[3,1,2,4],
 "globals_vars_f.html":[3,1,2,5],
 "globals_vars_g.html":[3,1,2,6],
 "globals_vars_h.html":[3,1,2,7],
@@ -45,8 +36,8 @@ var NAVTREEINDEX47 =
 "interfacemodule__libmassv_1_1vrec.html":[2,0,23,0],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,23,0,2],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,23,0,3],
-"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,1],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,0],
+"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,23,0,1],
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,23,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,0],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,23,1,1],
@@ -249,5 +240,14 @@ var NAVTREEINDEX47 =
 "namespacederived.html#af1d55daa7759e72f93563e6ce899d375":[1,0,7,13],
 "namespacederived.html#af7605ac50148a29eecebcc9233d5c0cf":[1,0,7,26],
 "namespaceerf__actuator.html":[1,0,10],
-"namespaceerf__actuator.html#a00e7c348945c299a5a37a5da2e69f85c":[1,0,10,12]
+"namespaceerf__actuator.html#a00e7c348945c299a5a37a5da2e69f85c":[1,0,10,12],
+"namespaceerf__actuator.html#a01c6a310f96ba146741c09a9bd439b79":[1,0,10,42],
+"namespaceerf__actuator.html#a06b44de01e958d41ce098e3fa9cac35c":[1,0,10,23],
+"namespaceerf__actuator.html#a12830997f2634d658b2dff5423cc4e07":[1,0,10,16],
+"namespaceerf__actuator.html#a1bbaa762f6a9af2bc9618b5137f3ba13":[1,0,10,11],
+"namespaceerf__actuator.html#a255451f35eb863025a88ece75bf98d60":[1,0,10,40],
+"namespaceerf__actuator.html#a2c4d7f413fbc372cb393c5c892ad82c3":[1,0,10,22],
+"namespaceerf__actuator.html#a32a7cb38468fd65319c6891d6da98827":[1,0,10,38],
+"namespaceerf__actuator.html#a346f549b5c08d67498fbb4efa0ae4427":[1,0,10,49],
+"namespaceerf__actuator.html#a367d7077b3970dbdc95e4bf75d3a4f51":[1,0,10,15]
 };

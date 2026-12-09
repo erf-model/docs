@@ -218,6 +218,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a261f5ab5cec018d4266bc1d833150fd4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a261f5ab5cec018d4266bc1d833150fd4">DiffusionSrcForMom</a> (const amrex::Box &amp;bxx, const amrex::Box &amp;bxy, const amrex::Box &amp;bxz, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_u_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_v_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_w_rhs, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248baab4c45b861caaf89b0842306117db7bc">tau11</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba822e4f59780df9310afede8535eac286">tau22</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba1edaba247488baa9858b879f19ea09b7">tau33</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba0a0d169ca6b3a0da988c65f1c284ba99">tau12</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248bad6968d5de54faf0f6a42e5629f76f391">tau21</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248baf5fa13cfd781cde0d363f337d7e76d7e">tau13</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248bacec8728fd270452c9985e46f971d6935">tau31</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba181b302bd0f99081c3c22fa38e1f8b73">tau23</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248babcbe024a60f6921af0060fd096ac8307">tau32</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ_arr, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;<a class="el" href="ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_ux, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_uy, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vy, const bool use_stretched_dz, const bool use_variable_dz)</td></tr>
 <tr class="memdesc:a261f5ab5cec018d4266bc1d833150fd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add stress-divergence diffusion source terms to the momentum RHS.  <a href="ERF__Diffusion_8H.html#a261f5ab5cec018d4266bc1d833150fd4">More...</a><br /></td></tr>
 <tr class="separator:a261f5ab5cec018d4266bc1d833150fd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9325f4a3a81d76ff379084efa730d9c6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a9325f4a3a81d76ff379084efa730d9c6">AddMomCountergradientSrc</a> (const amrex::Box &amp;bxx, const amrex::Box &amp;bxy, const amrex::Box &amp;domain, const int level, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_u_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_v_rhs, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;<a class="el" href="ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const bool use_stretched_dz, const bool use_variable_dz, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face13=amrex::Array4&lt; const amrex::Real &gt;{}, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face23=amrex::Array4&lt; const amrex::Real &gt;{})</td></tr>
+<tr class="memdesc:a9325f4a3a81d76ff379084efa730d9c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add the nonlocal PBL countergradient source to horizontal momentum RHS.  <a href="ERF__Diffusion_8H.html#a9325f4a3a81d76ff379084efa730d9c6">More...</a><br /></td></tr>
+<tr class="separator:a9325f4a3a81d76ff379084efa730d9c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac499b1951c84b7f5d9bd01cb0463cad8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#ac499b1951c84b7f5d9bd01cb0463cad8">DiffusionSrcForMom_EB</a> (const amrex::MFIter &amp;mfi, [[maybe_unused]] const amrex::Box &amp;domain, const amrex::Box &amp;bxx, const amrex::Box &amp;bxy, const amrex::Box &amp;bxz, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_u_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_v_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;rho_w_rhs, const amrex::Array4&lt; const amrex::Real &gt; &amp;u_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;v_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;w_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248baab4c45b861caaf89b0842306117db7bc">tau11</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba822e4f59780df9310afede8535eac286">tau22</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba1edaba247488baa9858b879f19ea09b7">tau33</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba0a0d169ca6b3a0da988c65f1c284ba99">tau12</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248baf5fa13cfd781cde0d363f337d7e76d7e">tau13</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba181b302bd0f99081c3c22fa38e1f8b73">tau23</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;u_tau_eb13, const amrex::Array4&lt; const amrex::Real &gt; &amp;u_tau_eb23, const amrex::Array4&lt; const amrex::Real &gt; &amp;v_tau_eb13, const amrex::Array4&lt; const amrex::Real &gt; &amp;v_tau_eb23, const amrex::Array4&lt; const amrex::Real &gt; &amp;w_tau_eb13, const amrex::Array4&lt; const amrex::Real &gt; &amp;w_tau_eb23, const amrex::Real *dx_arr, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;<a class="el" href="ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_ux, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_uy, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vy, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, [[maybe_unused]] const amrex::BCRec *bc_ptr)</td></tr>
 <tr class="memdesc:ac499b1951c84b7f5d9bd01cb0463cad8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add embedded-boundary stress-divergence diffusion source terms to the momentum RHS.  <a href="ERF__Diffusion_8H.html#ac499b1951c84b7f5d9bd01cb0463cad8">More...</a><br /></td></tr>
 <tr class="separator:ac499b1951c84b7f5d9bd01cb0463cad8"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -230,15 +233,15 @@ Functions</h2></td></tr>
 <tr class="memitem:afa8f58397dc1a6184d100f924eb2c60e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#afa8f58397dc1a6184d100f924eb2c60e">DiffusionSrcForState_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, int start_comp, int num_comp, const bool &amp;rotate, const amrex::Array4&lt; const amrex::Real &gt; &amp;u, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_prim, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;xflux, const amrex::Array4&lt; amrex::Real &gt; &amp;yflux, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_cc, const amrex::Array4&lt; const amrex::Real &gt; &amp;ax, const amrex::Array4&lt; const amrex::Real &gt; &amp;ay, const amrex::Array4&lt; const amrex::Real &gt; &amp;az, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;<a class="el" href="ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_ux, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_uy, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vy, amrex::Array4&lt; amrex::Real &gt; &amp;hfx_x, amrex::Array4&lt; amrex::Real &gt; &amp;hfx_y, amrex::Array4&lt; amrex::Real &gt; &amp;hfx_z, amrex::Array4&lt; amrex::Real &gt; &amp;qfx1_x, amrex::Array4&lt; amrex::Real &gt; &amp;qfx1_y, amrex::Array4&lt; amrex::Real &gt; &amp;qfx1_z, amrex::Array4&lt; amrex::Real &gt; &amp;qfx2_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const int level, const amrex::BCRec *bc_ptr, const amrex::BCRec *bc_ptr_h, const bool use_SurfLayer, const amrex::Vector&lt; std::unique_ptr&lt; <a class="el" href="classSurfaceLayer.html">SurfaceLayer</a> &gt;&gt; &amp;SurfLayer, const amrex::Real implicit_fac, const <a class="el" href="ERF__ScalarDiffusion_8H.html#a66a33436ba2e16acef28ad82c4ad176e">ScalarDiffusionRefluxViews</a> *reflux_flx=nullptr)</td></tr>
 <tr class="memdesc:afa8f58397dc1a6184d100f924eb2c60e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Native adapter for regular scalar diffusion on terrain-following coordinates.  <a href="ERF__Diffusion_8H.html#afa8f58397dc1a6184d100f924eb2c60e">More...</a><br /></td></tr>
 <tr class="separator:afa8f58397dc1a6184d100f924eb2c60e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72fa46b842320fe52c9ab05a898db914"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a72fa46b842320fe52c9ab05a898db914">ImplicitVerticalFluxForReflux_N</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const bool use_scalar_countergradient, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux)</td></tr>
-<tr class="memdesc:a72fa46b842320fe52c9ab05a898db914"><td class="mdescLeft">&#160;</td><td class="mdescRight">The implicit part of the vertical diffusive flux of one component, for refluxing (flat mesh).  <a href="ERF__Diffusion_8H.html#a72fa46b842320fe52c9ab05a898db914">More...</a><br /></td></tr>
-<tr class="separator:a72fa46b842320fe52c9ab05a898db914"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad630434d3eba96bdb785cbc9ba48a180"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#ad630434d3eba96bdb785cbc9ba48a180">ImplicitVerticalFluxForReflux_S</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const bool use_scalar_countergradient, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux)</td></tr>
-<tr class="memdesc:ad630434d3eba96bdb785cbc9ba48a180"><td class="mdescLeft">&#160;</td><td class="mdescRight">As ImplicitVerticalFluxForReflux_N, on a vertically stretched mesh.  <a href="ERF__Diffusion_8H.html#ad630434d3eba96bdb785cbc9ba48a180">More...</a><br /></td></tr>
-<tr class="separator:ad630434d3eba96bdb785cbc9ba48a180"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab8695cca2cc196b3aaf6ad61b9321fdc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#ab8695cca2cc196b3aaf6ad61b9321fdc">ImplicitVerticalFluxForReflux_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const bool implicit_metric, const bool use_scalar_countergradient, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux)</td></tr>
-<tr class="memdesc:ab8695cca2cc196b3aaf6ad61b9321fdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">As ImplicitVerticalFluxForReflux_N, on a terrain-following mesh.  <a href="ERF__Diffusion_8H.html#ab8695cca2cc196b3aaf6ad61b9321fdc">More...</a><br /></td></tr>
-<tr class="separator:ab8695cca2cc196b3aaf6ad61b9321fdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca09c9a3cff0aeb6465fce364c5d47e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#aca09c9a3cff0aeb6465fce364c5d47e1">ImplicitVerticalFluxForReflux_N</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux)</td></tr>
+<tr class="memdesc:aca09c9a3cff0aeb6465fce364c5d47e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The implicit part of the vertical diffusive flux of one component, for refluxing (flat mesh).  <a href="ERF__Diffusion_8H.html#aca09c9a3cff0aeb6465fce364c5d47e1">More...</a><br /></td></tr>
+<tr class="separator:aca09c9a3cff0aeb6465fce364c5d47e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e3dc76303b9b03511da93c3056e5674"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a7e3dc76303b9b03511da93c3056e5674">ImplicitVerticalFluxForReflux_S</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux)</td></tr>
+<tr class="memdesc:a7e3dc76303b9b03511da93c3056e5674"><td class="mdescLeft">&#160;</td><td class="mdescRight">As ImplicitVerticalFluxForReflux_N, on a vertically stretched mesh.  <a href="ERF__Diffusion_8H.html#a7e3dc76303b9b03511da93c3056e5674">More...</a><br /></td></tr>
+<tr class="separator:a7e3dc76303b9b03511da93c3056e5674"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb49ea0ff3e92d89893332794a78ce2d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#adb49ea0ff3e92d89893332794a78ce2d">ImplicitVerticalFluxForReflux_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const bool implicit_metric, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux)</td></tr>
+<tr class="memdesc:adb49ea0ff3e92d89893332794a78ce2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">As ImplicitVerticalFluxForReflux_N, on a terrain-following mesh.  <a href="ERF__Diffusion_8H.html#adb49ea0ff3e92d89893332794a78ce2d">More...</a><br /></td></tr>
+<tr class="separator:adb49ea0ff3e92d89893332794a78ce2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4da037f38e4bc009278d40a7362a8260"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a4da037f38e4bc009278d40a7362a8260">DiffusionSrcForState_EB</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, int start_comp, int num_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;u, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_prim, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_rhs, const amrex::Array4&lt; amrex::Real &gt; &amp;xflux, const amrex::Array4&lt; amrex::Real &gt; &amp;yflux, const amrex::Array4&lt; amrex::Real &gt; &amp;zflux, const amrex::Array4&lt; const amrex::EBCellFlag &gt; &amp;cfg_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;ax_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;ay_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;az_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::Array4&lt; const amrex::Real &gt; &amp;barea_arr, const amrex::Array4&lt; const amrex::Real &gt; &amp;bcent_arr, const amrex::Real *dx_arr, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, amrex::Array4&lt; amrex::Real &gt; &amp;hfx_z, amrex::Array4&lt; amrex::Real &gt; &amp;qfx1_z, amrex::Array4&lt; amrex::Real &gt; &amp;qfx2_z, amrex::Array4&lt; amrex::Real &gt; &amp;hfx_EB, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const int level, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Vector&lt; std::unique_ptr&lt; <a class="el" href="classSurfaceLayer.html">SurfaceLayer</a> &gt;&gt; &amp;SurfLayer)</td></tr>
 <tr class="memdesc:a4da037f38e4bc009278d40a7362a8260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add state diffusion source terms for embedded-boundary cells.  <a href="ERF__Diffusion_8H.html#a4da037f38e4bc009278d40a7362a8260">More...</a><br /></td></tr>
 <tr class="separator:a4da037f38e4bc009278d40a7362a8260"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -278,29 +281,154 @@ Functions</h2></td></tr>
 <tr class="memitem:a5dd0e3aa8c02b9938516d6d4427e4d72"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a5dd0e3aa8c02b9938516d6d4427e4d72">ComputeStrain_T</a> (amrex::Box bxcc, amrex::Box tbxxy, amrex::Box tbxxz, amrex::Box tbxyz, amrex::Box domain, const amrex::Array4&lt; const amrex::Real &gt; &amp;u, const amrex::Array4&lt; const amrex::Real &gt; &amp;<a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;w, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248baab4c45b861caaf89b0842306117db7bc">tau11</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba822e4f59780df9310afede8535eac286">tau22</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba1edaba247488baa9858b879f19ea09b7">tau33</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba0a0d169ca6b3a0da988c65f1c284ba99">tau12</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248bad6968d5de54faf0f6a42e5629f76f391">tau21</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248baf5fa13cfd781cde0d363f337d7e76d7e">tau13</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248bacec8728fd270452c9985e46f971d6935">tau31</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248ba181b302bd0f99081c3c22fa38e1f8b73">tau23</a>, amrex::Array4&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__DataStruct_8H.html#a09df0fe8e0778d7f1052a97aa214248babcbe024a60f6921af0060fd096ac8307">tau32</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;<a class="el" href="ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_ux, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_uy, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_vy, const amrex::BCRec *bc_ptr, amrex::Array4&lt; amrex::Real &gt; &amp;tau13i, amrex::Array4&lt; amrex::Real &gt; &amp;tau23i)</td></tr>
 <tr class="memdesc:a5dd0e3aa8c02b9938516d6d4427e4d72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute strain-rate components on terrain-following coordinates.  <a href="ERF__Diffusion_8H.html#a5dd0e3aa8c02b9938516d6d4427e4d72">More...</a><br /></td></tr>
 <tr class="separator:a5dd0e3aa8c02b9938516d6d4427e4d72"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9d7b078b9f104f9b1eff837b23dfb69a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a9d7b078b9f104f9b1eff837b23dfb69a">ImplicitDiffForStateLU_N</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const double dt, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM *2 &gt; &amp;bc_neumann_vals, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_data, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;hfx_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const bool use_scalar_countergradient=false, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face=amrex::Array4&lt; const amrex::Real &gt;{}, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_pin=amrex::Array4&lt; const amrex::Real &gt;{})</td></tr>
-<tr class="memdesc:a9d7b078b9f104f9b1eff837b23dfb69a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical state diffusion on a uniform grid without terrain.  <a href="ERF__Diffusion_8H.html#a9d7b078b9f104f9b1eff837b23dfb69a">More...</a><br /></td></tr>
-<tr class="separator:a9d7b078b9f104f9b1eff837b23dfb69a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a08abf8b24d8cccd6354cb6c9b53fd763"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a08abf8b24d8cccd6354cb6c9b53fd763">ImplicitDiffForStateLU_S</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const double dt, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM *2 &gt; &amp;bc_neumann_vals, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_data, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::Array4&lt; const amrex::Real &gt; &amp;hfx_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const bool use_scalar_countergradient=false)</td></tr>
-<tr class="memdesc:a08abf8b24d8cccd6354cb6c9b53fd763"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical state diffusion on a vertically stretched grid.  <a href="ERF__Diffusion_8H.html#a08abf8b24d8cccd6354cb6c9b53fd763">More...</a><br /></td></tr>
-<tr class="separator:a08abf8b24d8cccd6354cb6c9b53fd763"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ace9f634b3730c971183d48a6b9baa2b0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#ace9f634b3730c971183d48a6b9baa2b0">ImplicitDiffForStateLU_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const double dt, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM *2 &gt; &amp;bc_neumann_vals, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;hfx_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const bool use_scalar_countergradient=false, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx={}, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my={}, const bool implicit_metric=false)</td></tr>
-<tr class="memdesc:ace9f634b3730c971183d48a6b9baa2b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical state diffusion on terrain-following coordinates.  <a href="ERF__Diffusion_8H.html#ace9f634b3730c971183d48a6b9baa2b0">More...</a><br /></td></tr>
-<tr class="separator:ace9f634b3730c971183d48a6b9baa2b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a143c7bbd7a5157dbe9139a298650e9d3"><td class="memTemplParams" colspan="2">template&lt;int stagdir&gt; </td></tr>
-<tr class="memitem:a143c7bbd7a5157dbe9139a298650e9d3"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a143c7bbd7a5157dbe9139a298650e9d3">ImplicitDiffForMomLU_N</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const double dt, const amrex::Array4&lt; const int &gt; &amp;col_kext, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; amrex::Real &gt; &amp;face_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau_corr, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const bool use_ysu_mom_countergradient, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face=amrex::Array4&lt; const amrex::Real &gt;{})</td></tr>
-<tr class="memdesc:a143c7bbd7a5157dbe9139a298650e9d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical momentum diffusion on a uniform grid without terrain.  <a href="ERF__Diffusion_8H.html#a143c7bbd7a5157dbe9139a298650e9d3">More...</a><br /></td></tr>
-<tr class="separator:a143c7bbd7a5157dbe9139a298650e9d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9f66933a68c4ca05b5aae2ead3b76a2d"><td class="memTemplParams" colspan="2">template&lt;int stagdir&gt; </td></tr>
-<tr class="memitem:a9f66933a68c4ca05b5aae2ead3b76a2d"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a9f66933a68c4ca05b5aae2ead3b76a2d">ImplicitDiffForMomLU_S</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const double dt, const amrex::Array4&lt; const int &gt; &amp;col_kext, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; amrex::Real &gt; &amp;face_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau_corr, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const bool use_ysu_mom_countergradient)</td></tr>
-<tr class="memdesc:a9f66933a68c4ca05b5aae2ead3b76a2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical momentum diffusion on a vertically stretched grid.  <a href="ERF__Diffusion_8H.html#a9f66933a68c4ca05b5aae2ead3b76a2d">More...</a><br /></td></tr>
-<tr class="separator:a9f66933a68c4ca05b5aae2ead3b76a2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab8a9603ffa3fe1771150a92a31b6c72b"><td class="memTemplParams" colspan="2">template&lt;int stagdir&gt; </td></tr>
-<tr class="memitem:ab8a9603ffa3fe1771150a92a31b6c72b"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#ab8a9603ffa3fe1771150a92a31b6c72b">ImplicitDiffForMomLU_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const double dt, const amrex::Array4&lt; const int &gt; &amp;col_kext, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; amrex::Real &gt; &amp;face_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau_corr, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const bool use_ysu_mom_countergradient, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_x, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_y, const bool implicit_metric)</td></tr>
-<tr class="memdesc:ab8a9603ffa3fe1771150a92a31b6c72b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical momentum diffusion on terrain-following coordinates.  <a href="ERF__Diffusion_8H.html#ab8a9603ffa3fe1771150a92a31b6c72b">More...</a><br /></td></tr>
-<tr class="separator:ab8a9603ffa3fe1771150a92a31b6c72b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accdb28a22acb948d9a0c1408f8120baf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#accdb28a22acb948d9a0c1408f8120baf">ImplicitDiffForStateLU_N</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const double dt, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM *2 &gt; &amp;bc_neumann_vals, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_data, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;hfx_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face=amrex::Array4&lt; const amrex::Real &gt;{}, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_pin=amrex::Array4&lt; const amrex::Real &gt;{})</td></tr>
+<tr class="memdesc:accdb28a22acb948d9a0c1408f8120baf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical state diffusion on a uniform grid without terrain.  <a href="ERF__Diffusion_8H.html#accdb28a22acb948d9a0c1408f8120baf">More...</a><br /></td></tr>
+<tr class="separator:accdb28a22acb948d9a0c1408f8120baf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a382d7df883134cc998ab91b2f8d95fd4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a382d7df883134cc998ab91b2f8d95fd4">ImplicitDiffForStateLU_S</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const double dt, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM *2 &gt; &amp;bc_neumann_vals, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_data, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::Array4&lt; const amrex::Real &gt; &amp;hfx_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac)</td></tr>
+<tr class="memdesc:a382d7df883134cc998ab91b2f8d95fd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical state diffusion on a vertically stretched grid.  <a href="ERF__Diffusion_8H.html#a382d7df883134cc998ab91b2f8d95fd4">More...</a><br /></td></tr>
+<tr class="separator:a382d7df883134cc998ab91b2f8d95fd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40d70d8dd8fd8fb0ddade872472c0b03"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a40d70d8dd8fd8fb0ddade872472c0b03">ImplicitDiffForStateLU_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const double dt, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM *2 &gt; &amp;bc_neumann_vals, const amrex::Array4&lt; amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;hfx_z, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx={}, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my={}, const bool implicit_metric=false)</td></tr>
+<tr class="memdesc:a40d70d8dd8fd8fb0ddade872472c0b03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical state diffusion on terrain-following coordinates.  <a href="ERF__Diffusion_8H.html#a40d70d8dd8fd8fb0ddade872472c0b03">More...</a><br /></td></tr>
+<tr class="separator:a40d70d8dd8fd8fb0ddade872472c0b03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50f19de0d8033e0916fe7eb3da2dab6d"><td class="memTemplParams" colspan="2">template&lt;int stagdir&gt; </td></tr>
+<tr class="memitem:a50f19de0d8033e0916fe7eb3da2dab6d"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a50f19de0d8033e0916fe7eb3da2dab6d">ImplicitDiffForMomLU_N</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const double dt, const amrex::Array4&lt; const int &gt; &amp;col_kext, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; amrex::Real &gt; &amp;face_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau_corr, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face=amrex::Array4&lt; const amrex::Real &gt;{})</td></tr>
+<tr class="memdesc:a50f19de0d8033e0916fe7eb3da2dab6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical momentum diffusion on a uniform grid without terrain.  <a href="ERF__Diffusion_8H.html#a50f19de0d8033e0916fe7eb3da2dab6d">More...</a><br /></td></tr>
+<tr class="separator:a50f19de0d8033e0916fe7eb3da2dab6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09e296599ffa04b75966ded284e3921e"><td class="memTemplParams" colspan="2">template&lt;int stagdir&gt; </td></tr>
+<tr class="memitem:a09e296599ffa04b75966ded284e3921e"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#a09e296599ffa04b75966ded284e3921e">ImplicitDiffForMomLU_S</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const double dt, const amrex::Array4&lt; const int &gt; &amp;col_kext, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; amrex::Real &gt; &amp;face_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau_corr, const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;stretched_dz_d, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac)</td></tr>
+<tr class="memdesc:a09e296599ffa04b75966ded284e3921e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical momentum diffusion on a vertically stretched grid.  <a href="ERF__Diffusion_8H.html#a09e296599ffa04b75966ded284e3921e">More...</a><br /></td></tr>
+<tr class="separator:a09e296599ffa04b75966ded284e3921e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adeba896739f44397c5a7e277803b6ac3"><td class="memTemplParams" colspan="2">template&lt;int stagdir&gt; </td></tr>
+<tr class="memitem:adeba896739f44397c5a7e277803b6ac3"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__Diffusion_8H.html#adeba896739f44397c5a7e277803b6ac3">ImplicitDiffForMomLU_T</a> (const amrex::Box &amp;bx, const amrex::Box &amp;domain, const int level, const double dt, const amrex::Array4&lt; const int &gt; &amp;col_kext, const amrex::Array4&lt; const amrex::Real &gt; &amp;cell_data, const amrex::Array4&lt; amrex::Real &gt; &amp;face_data, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau, const amrex::Array4&lt; const amrex::Real &gt; &amp;tau_corr, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::Array4&lt; const amrex::Real &gt; &amp;detJ, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::BCRec *bc_ptr, const bool use_SurfLayer, const amrex::Real implicit_fac, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_x, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_y, const bool implicit_metric)</td></tr>
+<tr class="memdesc:adeba896739f44397c5a7e277803b6ac3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply implicit vertical momentum diffusion on terrain-following coordinates.  <a href="ERF__Diffusion_8H.html#adeba896739f44397c5a7e277803b6ac3">More...</a><br /></td></tr>
+<tr class="separator:adeba896739f44397c5a7e277803b6ac3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a9325f4a3a81d76ff379084efa730d9c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9325f4a3a81d76ff379084efa730d9c6">&#9670;&nbsp;</a></span>AddMomCountergradientSrc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AddMomCountergradientSrc </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>bxx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>bxy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>domain</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>level</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rho_u_rhs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rho_v_rhs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>cell_data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>mu_turb</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>detJ</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>stretched_dz_d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;&#160;</td>
+          <td class="paramname"><em>dxInv</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;&#160;</td>
+          <td class="paramname"><em>solverChoice</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>use_stretched_dz</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool&#160;</td>
+          <td class="paramname"><em>use_variable_dz</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>wall_face13</em> = <code>amrex::Array4&lt;&#160;const&#160;amrex::Real&#160;&gt;{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>wall_face23</em> = <code>amrex::Array4&lt;&#160;const&#160;amrex::Real&#160;&gt;{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add the nonlocal PBL countergradient source to horizontal momentum RHS. </p>
+
+<p class="reference">Referenced by <a class="el" href="ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456">erf_slow_rhs_pre()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__Diffusion_8H_a9325f4a3a81d76ff379084efa730d9c6_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_a9325f4a3a81d76ff379084efa730d9c6_icgraph" alt=""/></div>
+<map name="aERF__Diffusion_8H_a9325f4a3a81d76ff379084efa730d9c6_icgraph" id="aERF__Diffusion_8H_a9325f4a3a81d76ff379084efa730d9c6_icgraph">
+<area shape="rect" title="Add the nonlocal PBL countergradient source to horizontal momentum RHS." alt="" coords="185,5,391,32"/>
+<area shape="rect" href="ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456" title=" " alt="" coords="5,5,137,32"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a5c66f922ff54147e8cbea3fb916ffb55"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5c66f922ff54147e8cbea3fb916ffb55">&#9670;&nbsp;</a></span>ComputeStrain_EB()</h2>
 
@@ -3529,8 +3657,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a143c7bbd7a5157dbe9139a298650e9d3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a143c7bbd7a5157dbe9139a298650e9d3">&#9670;&nbsp;</a></span>ImplicitDiffForMomLU_N()</h2>
+<a id="a50f19de0d8033e0916fe7eb3da2dab6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50f19de0d8033e0916fe7eb3da2dab6d">&#9670;&nbsp;</a></span>ImplicitDiffForMomLU_N()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3630,12 +3758,6 @@ template&lt;int stagdir&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_ysu_mom_countergradient</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
           <td class="paramname"><em>wall_face</em> = <code>amrex::Array4&lt;&#160;const&#160;amrex::Real&#160;&gt;{}</code>&#160;</td>
         </tr>
@@ -3652,8 +3774,8 @@ template&lt;int stagdir&gt; </div>
 
 </div>
 </div>
-<a id="a9f66933a68c4ca05b5aae2ead3b76a2d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f66933a68c4ca05b5aae2ead3b76a2d">&#9670;&nbsp;</a></span>ImplicitDiffForMomLU_S()</h2>
+<a id="a09e296599ffa04b75966ded284e3921e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09e296599ffa04b75966ded284e3921e">&#9670;&nbsp;</a></span>ImplicitDiffForMomLU_S()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3748,13 +3870,7 @@ template&lt;int stagdir&gt; </div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const amrex::Real&#160;</td>
-          <td class="paramname"><em>implicit_fac</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_ysu_mom_countergradient</em>&#160;</td>
+          <td class="paramname"><em>implicit_fac</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -3768,8 +3884,8 @@ template&lt;int stagdir&gt; </div>
 
 </div>
 </div>
-<a id="ab8a9603ffa3fe1771150a92a31b6c72b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab8a9603ffa3fe1771150a92a31b6c72b">&#9670;&nbsp;</a></span>ImplicitDiffForMomLU_T()</h2>
+<a id="adeba896739f44397c5a7e277803b6ac3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adeba896739f44397c5a7e277803b6ac3">&#9670;&nbsp;</a></span>ImplicitDiffForMomLU_T()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3881,12 +3997,6 @@ template&lt;int stagdir&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_ysu_mom_countergradient</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
           <td class="paramname"><em>mf_x</em>, </td>
         </tr>
@@ -3914,8 +4024,8 @@ template&lt;int stagdir&gt; </div>
 
 </div>
 </div>
-<a id="a9d7b078b9f104f9b1eff837b23dfb69a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9d7b078b9f104f9b1eff837b23dfb69a">&#9670;&nbsp;</a></span>ImplicitDiffForStateLU_N()</h2>
+<a id="accdb28a22acb948d9a0c1408f8120baf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accdb28a22acb948d9a0c1408f8120baf">&#9670;&nbsp;</a></span>ImplicitDiffForStateLU_N()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4007,12 +4117,6 @@ template&lt;int stagdir&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_scalar_countergradient</em> = <code>false</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
           <td class="paramname"><em>wall_face</em> = <code>amrex::Array4&lt;&#160;const&#160;amrex::Real&#160;&gt;{}</code>, </td>
         </tr>
@@ -4036,8 +4140,8 @@ template&lt;int stagdir&gt; </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="ERF__Diffusion_8H_a9d7b078b9f104f9b1eff837b23dfb69a_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_a9d7b078b9f104f9b1eff837b23dfb69a_icgraph" alt=""/></div>
-<map name="aERF__Diffusion_8H_a9d7b078b9f104f9b1eff837b23dfb69a_icgraph" id="aERF__Diffusion_8H_a9d7b078b9f104f9b1eff837b23dfb69a_icgraph">
+<div class="center"><img src="ERF__Diffusion_8H_accdb28a22acb948d9a0c1408f8120baf_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_accdb28a22acb948d9a0c1408f8120baf_icgraph" alt=""/></div>
+<map name="aERF__Diffusion_8H_accdb28a22acb948d9a0c1408f8120baf_icgraph" id="aERF__Diffusion_8H_accdb28a22acb948d9a0c1408f8120baf_icgraph">
 <area shape="rect" title="Apply implicit vertical state diffusion on a uniform grid without terrain." alt="" coords="92,5,275,32"/>
 <area shape="rect" href="ERF__ImplicitPost_8H.html#acf3fb84d95857390f34255bb2ae57eea" title=" " alt="" coords="5,5,44,32"/>
 </map>
@@ -4045,8 +4149,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a08abf8b24d8cccd6354cb6c9b53fd763"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a08abf8b24d8cccd6354cb6c9b53fd763">&#9670;&nbsp;</a></span>ImplicitDiffForStateLU_S()</h2>
+<a id="a382d7df883134cc998ab91b2f8d95fd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a382d7df883134cc998ab91b2f8d95fd4">&#9670;&nbsp;</a></span>ImplicitDiffForStateLU_S()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4133,13 +4237,7 @@ Here is the caller graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const amrex::Real&#160;</td>
-          <td class="paramname"><em>implicit_fac</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_scalar_countergradient</em> = <code>false</code>&#160;</td>
+          <td class="paramname"><em>implicit_fac</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -4155,8 +4253,8 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="ERF__Diffusion_8H_a08abf8b24d8cccd6354cb6c9b53fd763_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_a08abf8b24d8cccd6354cb6c9b53fd763_icgraph" alt=""/></div>
-<map name="aERF__Diffusion_8H_a08abf8b24d8cccd6354cb6c9b53fd763_icgraph" id="aERF__Diffusion_8H_a08abf8b24d8cccd6354cb6c9b53fd763_icgraph">
+<div class="center"><img src="ERF__Diffusion_8H_a382d7df883134cc998ab91b2f8d95fd4_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_a382d7df883134cc998ab91b2f8d95fd4_icgraph" alt=""/></div>
+<map name="aERF__Diffusion_8H_a382d7df883134cc998ab91b2f8d95fd4_icgraph" id="aERF__Diffusion_8H_a382d7df883134cc998ab91b2f8d95fd4_icgraph">
 <area shape="rect" title="Apply implicit vertical state diffusion on a vertically stretched grid." alt="" coords="92,5,272,32"/>
 <area shape="rect" href="ERF__ImplicitPost_8H.html#acf3fb84d95857390f34255bb2ae57eea" title=" " alt="" coords="5,5,44,32"/>
 </map>
@@ -4164,8 +4262,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="ace9f634b3730c971183d48a6b9baa2b0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace9f634b3730c971183d48a6b9baa2b0">&#9670;&nbsp;</a></span>ImplicitDiffForStateLU_T()</h2>
+<a id="a40d70d8dd8fd8fb0ddade872472c0b03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40d70d8dd8fd8fb0ddade872472c0b03">&#9670;&nbsp;</a></span>ImplicitDiffForStateLU_T()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4269,12 +4367,6 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_scalar_countergradient</em> = <code>false</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
           <td class="paramname"><em>mf_mx</em> = <code>{}</code>, </td>
         </tr>
@@ -4304,8 +4396,8 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="ERF__Diffusion_8H_ace9f634b3730c971183d48a6b9baa2b0_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_ace9f634b3730c971183d48a6b9baa2b0_icgraph" alt=""/></div>
-<map name="aERF__Diffusion_8H_ace9f634b3730c971183d48a6b9baa2b0_icgraph" id="aERF__Diffusion_8H_ace9f634b3730c971183d48a6b9baa2b0_icgraph">
+<div class="center"><img src="ERF__Diffusion_8H_a40d70d8dd8fd8fb0ddade872472c0b03_icgraph.png" border="0" usemap="#aERF__Diffusion_8H_a40d70d8dd8fd8fb0ddade872472c0b03_icgraph" alt=""/></div>
+<map name="aERF__Diffusion_8H_a40d70d8dd8fd8fb0ddade872472c0b03_icgraph" id="aERF__Diffusion_8H_a40d70d8dd8fd8fb0ddade872472c0b03_icgraph">
 <area shape="rect" title="Apply implicit vertical state diffusion on terrain&#45;following coordinates." alt="" coords="92,5,272,32"/>
 <area shape="rect" href="ERF__ImplicitPost_8H.html#acf3fb84d95857390f34255bb2ae57eea" title=" " alt="" coords="5,5,44,32"/>
 </map>
@@ -4313,8 +4405,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a72fa46b842320fe52c9ab05a898db914"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72fa46b842320fe52c9ab05a898db914">&#9670;&nbsp;</a></span>ImplicitVerticalFluxForReflux_N()</h2>
+<a id="aca09c9a3cff0aeb6465fce364c5d47e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca09c9a3cff0aeb6465fce364c5d47e1">&#9670;&nbsp;</a></span>ImplicitVerticalFluxForReflux_N()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4388,12 +4480,6 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_scalar_countergradient</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const amrex::Array4&lt; amrex::Real &gt; &amp;&#160;</td>
           <td class="paramname"><em>zflux</em>&#160;</td>
         </tr>
@@ -4409,8 +4495,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="ad630434d3eba96bdb785cbc9ba48a180"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad630434d3eba96bdb785cbc9ba48a180">&#9670;&nbsp;</a></span>ImplicitVerticalFluxForReflux_S()</h2>
+<a id="a7e3dc76303b9b03511da93c3056e5674"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e3dc76303b9b03511da93c3056e5674">&#9670;&nbsp;</a></span>ImplicitVerticalFluxForReflux_S()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4484,12 +4570,6 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_scalar_countergradient</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const amrex::Array4&lt; amrex::Real &gt; &amp;&#160;</td>
           <td class="paramname"><em>zflux</em>&#160;</td>
         </tr>
@@ -4505,8 +4585,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="ab8695cca2cc196b3aaf6ad61b9321fdc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab8695cca2cc196b3aaf6ad61b9321fdc">&#9670;&nbsp;</a></span>ImplicitVerticalFluxForReflux_T()</h2>
+<a id="adb49ea0ff3e92d89893332794a78ce2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb49ea0ff3e92d89893332794a78ce2d">&#9670;&nbsp;</a></span>ImplicitVerticalFluxForReflux_T()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -4588,12 +4668,6 @@ Here is the caller graph for this function:</div>
           <td></td>
           <td class="paramtype">const bool&#160;</td>
           <td class="paramname"><em>implicit_metric</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const bool&#160;</td>
-          <td class="paramname"><em>use_scalar_countergradient</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

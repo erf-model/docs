@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"ERF__RadiationInterface_8H_source.html":[3,0,1,24,4],
 "ERF__RadiationModels_8H.html":[3,0,1,24,5],
 "ERF__RadiationModels_8H_source.html":[3,0,1,24,5],
 "ERF__RadiationSimple_8H.html":[3,0,1,24,1,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "ERF__SBMOwnership_8H.html#a10d359268234c0d8706f5a89a54b284eac9fc4714730359980e89007f327c5b7d":[3,0,1,17,6,20,0,1],
 "ERF__SBMOwnership_8H.html#a10d359268234c0d8706f5a89a54b284eae234de581c9c5ef91322f1469a585f9e":[3,0,1,17,6,20,0,6],
 "ERF__SBMOwnership_8H.html#a10d359268234c0d8706f5a89a54b284eaeb633ae831f05ff0ad42ce6bfa01e499":[3,0,1,17,6,20,0,3],
-"ERF__SBMOwnership_8H.html#a10d359268234c0d8706f5a89a54b284eaf31bbdd1b3e85bccd652680e16935819":[3,0,1,17,6,20,0,2],
-"ERF__SBMOwnership_8H.html#a181e3d55ad4eb4f53244a260bbd2d2a8":[3,0,1,17,6,20,3]
+"ERF__SBMOwnership_8H.html#a10d359268234c0d8706f5a89a54b284eaf31bbdd1b3e85bccd652680e16935819":[3,0,1,17,6,20,0,2]
 };

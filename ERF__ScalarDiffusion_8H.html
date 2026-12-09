@@ -304,6 +304,11 @@ Functions</h2></td></tr>
 <tr class="separator:a911c760f89d72f988de90fd6f7b87603"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a595a7b5d07cc6fbb8768dd760d0c3ebe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__ScalarDiffusion_8H.html#a595a7b5d07cc6fbb8768dd760d0c3ebe">ScaleScalarDiffusionVerticalFlux</a> (const amrex::Box &amp;zbx, const amrex::Array4&lt; amrex::Real &gt; &amp;raw_Fz, const int flux_comp, const amrex::Real explicit_fac)</td></tr>
 <tr class="separator:a595a7b5d07cc6fbb8768dd760d0c3ebe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abed42e29dc782f3479cd2630e793e69a"><td class="memTemplParams" colspan="2">template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </td></tr>
+<tr class="memitem:abed42e29dc782f3479cd2630e793e69a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="ERF__ScalarDiffusion_8H.html#abed42e29dc782f3479cd2630e793e69a">AddScalarCountergradientVerticalFlux_Impl</a> (const amrex::Box &amp;zbx, const amrex::Box &amp;domain, const <a class="el" href="structScalarDiffusionFieldViews.html">ScalarDiffusionFieldViews</a> &amp;field, const <a class="el" href="structScalarDiffusionCoefficients.html">ScalarDiffusionCoefficients</a> &amp;coefficients, const int eddy_cg_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face)</td></tr>
+<tr class="separator:abed42e29dc782f3479cd2630e793e69a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa29e3452dde238164706d961d62a9bbf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__ScalarDiffusion_8H.html#aa29e3452dde238164706d961d62a9bbf">AddScalarCountergradientVerticalFlux</a> (const amrex::Box &amp;zbx, const amrex::Box &amp;domain, const <a class="el" href="structScalarDiffusionFieldViews.html">ScalarDiffusionFieldViews</a> &amp;field, const <a class="el" href="structScalarDiffusionFluxPolicy.html">ScalarDiffusionFluxPolicy</a> &amp;policy, const int eddy_cg_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;wall_face={})</td></tr>
+<tr class="separator:aa29e3452dde238164706d961d62a9bbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a667bbc85d2d12d46686e4c139131222c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__ScalarDiffusion_8H.html#a667bbc85d2d12d46686e4c139131222c">AddScalarDiffusionRefluxFluxes_N</a> (const amrex::Box &amp;bx, const amrex::Array4&lt; const amrex::Real &gt; &amp;xflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;yflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;zflux, const int flux_comp, const <a class="el" href="ERF__ScalarDiffusion_8H.html#a66a33436ba2e16acef28ad82c4ad176e">ScalarDiffusionRefluxViews</a> &amp;reflux, const int state_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my)</td></tr>
 <tr class="separator:a667bbc85d2d12d46686e4c139131222c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abaddec2e5729a48d717922b9354b2716"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__ScalarDiffusion_8H.html#abaddec2e5729a48d717922b9354b2716">AddScalarDiffusionRefluxFluxes_S</a> (const amrex::Box &amp;bx, const amrex::Array4&lt; const amrex::Real &gt; &amp;xflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;yflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;zflux, const int flux_comp, const <a class="el" href="ERF__ScalarDiffusion_8H.html#a66a33436ba2e16acef28ad82c4ad176e">ScalarDiffusionRefluxViews</a> &amp;reflux, const int state_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my, const amrex::Real *<a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a8df85b10e897a77f1f0516906934529b">dz</a>, const amrex::Real dz_inv)</td></tr>
@@ -328,6 +333,207 @@ Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="aa29e3452dde238164706d961d62a9bbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa29e3452dde238164706d961d62a9bbf">&#9670;&nbsp;</a></span>AddScalarCountergradientVerticalFlux()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AddScalarCountergradientVerticalFlux </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>zbx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>domain</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structScalarDiffusionFieldViews.html">ScalarDiffusionFieldViews</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structScalarDiffusionFluxPolicy.html">ScalarDiffusionFluxPolicy</a> &amp;&#160;</td>
+          <td class="paramname"><em>policy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>eddy_cg_comp</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>wall_face</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Dispatch AddScalarCountergradientVerticalFlux_Impl on the coefficient mode. </p>
+<div class="fragment"><div class="line"><a name="l01796"></a><span class="lineno"> 1796</span>&#160;                                                  {})</div>
+<div class="line"><a name="l01797"></a><span class="lineno"> 1797</span>&#160;{</div>
+<div class="line"><a name="l01798"></a><span class="lineno"> 1798</span>&#160;  <span class="keywordflow">if</span> (!<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mu_turb) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l01799"></a><span class="lineno"> 1799</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mode = policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#aa77bdb5e377f21bf69c0dbcd59eaf33b">coefficient_mode</a>;</div>
+<div class="line"><a name="l01800"></a><span class="lineno"> 1800</span>&#160;  <span class="keywordflow">if</span> (mode.molecular_is_kinematic) {</div>
+<div class="line"><a name="l01801"></a><span class="lineno"> 1801</span>&#160;    <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
+<div class="line"><a name="l01802"></a><span class="lineno"> 1802</span>&#160;      AddScalarCountergradientVerticalFlux_Impl&lt;true, true&gt;(</div>
+<div class="line"><a name="l01803"></a><span class="lineno"> 1803</span>&#160;        zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, eddy_cg_comp, wall_face);</div>
+<div class="line"><a name="l01804"></a><span class="lineno"> 1804</span>&#160;    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l01805"></a><span class="lineno"> 1805</span>&#160;      AddScalarCountergradientVerticalFlux_Impl&lt;true, false&gt;(</div>
+<div class="line"><a name="l01806"></a><span class="lineno"> 1806</span>&#160;        zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, eddy_cg_comp, wall_face);</div>
+<div class="line"><a name="l01807"></a><span class="lineno"> 1807</span>&#160;    }</div>
+<div class="line"><a name="l01808"></a><span class="lineno"> 1808</span>&#160;  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (mode.add_turbulence) {</div>
+<div class="line"><a name="l01809"></a><span class="lineno"> 1809</span>&#160;    AddScalarCountergradientVerticalFlux_Impl&lt;false, true&gt;(</div>
+<div class="line"><a name="l01810"></a><span class="lineno"> 1810</span>&#160;      zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, eddy_cg_comp, wall_face);</div>
+<div class="line"><a name="l01811"></a><span class="lineno"> 1811</span>&#160;  } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l01812"></a><span class="lineno"> 1812</span>&#160;    AddScalarCountergradientVerticalFlux_Impl&lt;false, false&gt;(</div>
+<div class="line"><a name="l01813"></a><span class="lineno"> 1813</span>&#160;      zbx, domain, <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>, policy.<a class="code" href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">coefficients</a>, eddy_cg_comp, wall_face);</div>
+<div class="line"><a name="l01814"></a><span class="lineno"> 1814</span>&#160;  }</div>
+<div class="line"><a name="l01815"></a><span class="lineno"> 1815</span>&#160;}</div>
+<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
+<div class="ttc" id="astructScalarDiffusionFluxPolicy_html_aa77bdb5e377f21bf69c0dbcd59eaf33b"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#aa77bdb5e377f21bf69c0dbcd59eaf33b">ScalarDiffusionFluxPolicy::coefficient_mode</a></div><div class="ttdeci">ScalarDiffusionCoefficientMode coefficient_mode</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:95</div></div>
+<div class="ttc" id="astructScalarDiffusionFluxPolicy_html_af305b4dcec253dbb8c7029b2ef8b31df"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">ScalarDiffusionFluxPolicy::coefficients</a></div><div class="ttdeci">ScalarDiffusionCoefficients coefficients</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:94</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForState__N_8cpp.html#a4a8312a72246b1cc9c8b20ec722fb5e1">DiffusionSrcForState_N()</a>, <a class="el" href="ERF__DiffusionSrcForState__S_8cpp.html#a3836af3970afdfd401ef57d0c17bfb56">DiffusionSrcForState_S()</a>, and <a class="el" href="ERF__DiffusionSrcForState__T_8cpp.html#a17130efb12bffcbb232713c9539074bb">DiffusionSrcForState_T()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__ScalarDiffusion_8H_aa29e3452dde238164706d961d62a9bbf_icgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_aa29e3452dde238164706d961d62a9bbf_icgraph" alt=""/></div>
+<map name="aERF__ScalarDiffusion_8H_aa29e3452dde238164706d961d62a9bbf_icgraph" id="aERF__ScalarDiffusion_8H_aa29e3452dde238164706d961d62a9bbf_icgraph">
+<area shape="rect" title=" " alt="" coords="224,49,416,90"/>
+<area shape="rect" href="ERF__DiffusionSrcForState__N_8cpp.html#a4a8312a72246b1cc9c8b20ec722fb5e1" title=" " alt="" coords="5,5,176,32"/>
+<area shape="rect" href="ERF__DiffusionSrcForState__S_8cpp.html#a3836af3970afdfd401ef57d0c17bfb56" title=" " alt="" coords="6,56,175,83"/>
+<area shape="rect" href="ERF__DiffusionSrcForState__T_8cpp.html#a17130efb12bffcbb232713c9539074bb" title=" " alt="" coords="6,107,175,133"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="abed42e29dc782f3479cd2630e793e69a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abed42e29dc782f3479cd2630e793e69a">&#9670;&nbsp;</a></span>AddScalarCountergradientVerticalFlux_Impl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AddScalarCountergradientVerticalFlux_Impl </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>zbx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>domain</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structScalarDiffusionFieldViews.html">ScalarDiffusionFieldViews</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structScalarDiffusionCoefficients.html">ScalarDiffusionCoefficients</a> &amp;&#160;</td>
+          <td class="paramname"><em>coefficients</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>eddy_cg_comp</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Array4&lt; const amrex::Real &gt; &amp;&#160;</td>
+          <td class="paramname"><em>wall_face</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Add the nonlocal PBL countergradient flux +rhoAlpha * gamma to raw F_z on interior z/zeta faces (dom_klo &lt; k &lt;= dom_khi). Because gamma does not depend on the unknown scalar, the full flux (factor 1) is added here in the explicit vertical flux rather than split across the implicit vertical solve and reflux reconstruction.</p>
+<p>Domain bottom and top faces carry no countergradient flux (surface layer / BC below, lid above), and a closed immersed wall face (wall_face == 0) carries none either; nonzero wall_face values on the face above a partial wall cell are finite-difference derivative spacing factors (dz/dz_eff) and do not scale this non-derivative flux. </p>
+<div class="fragment"><div class="line"><a name="l01764"></a><span class="lineno"> 1764</span>&#160;{</div>
+<div class="line"><a name="l01765"></a><span class="lineno"> 1765</span>&#160;  <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l01766"></a><span class="lineno"> 1766</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_klo = domain.smallEnd(2);</div>
+<div class="line"><a name="l01767"></a><span class="lineno"> 1767</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_khi = domain.bigEnd(2);</div>
+<div class="line"><a name="l01768"></a><span class="lineno"> 1768</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> density = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.density;</div>
+<div class="line"><a name="l01769"></a><span class="lineno"> 1769</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> mu_turb = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.mu_turb;</div>
+<div class="line"><a name="l01770"></a><span class="lineno"> 1770</span>&#160;  <span class="keyword">const</span> <span class="keyword">auto</span> zflux = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.zflux;</div>
+<div class="line"><a name="l01771"></a><span class="lineno"> 1771</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> rho_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.rho_comp;</div>
+<div class="line"><a name="l01772"></a><span class="lineno"> 1772</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> flux_comp = <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.flux_comp;</div>
+<div class="line"><a name="l01773"></a><span class="lineno"> 1773</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(zbx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01774"></a><span class="lineno"> 1774</span>&#160;    <span class="keywordflow">if</span> (k &lt;= dom_klo || k &gt; dom_khi) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l01775"></a><span class="lineno"> 1775</span>&#160;    <span class="keywordflow">if</span> (wall_face &amp;&amp; wall_face.contains(i, j, k) &amp;&amp; wall_face(i, j, k) == Real(0.0)) {</div>
+<div class="line"><a name="l01776"></a><span class="lineno"> 1776</span>&#160;      <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l01777"></a><span class="lineno"> 1777</span>&#160;    }</div>
+<div class="line"><a name="l01778"></a><span class="lineno"> 1778</span>&#160;    <span class="keyword">const</span> Real rhoAlpha = <a class="code" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a>&lt;</div>
+<div class="line"><a name="l01779"></a><span class="lineno"> 1779</span>&#160;      MultiplyMolecularByDensity, AddTurbulence&gt;(</div>
+<div class="line"><a name="l01780"></a><span class="lineno"> 1780</span>&#160;      density, rho_comp, mu_turb, coefficients, i, j, k, 0, 0, 1,</div>
+<div class="line"><a name="l01781"></a><span class="lineno"> 1781</span>&#160;      coefficients.<a class="code" href="structScalarDiffusionCoefficients.html#a68d807422cceeca31984a89b987c5966">eddy_v_comp</a>);</div>
+<div class="line"><a name="l01782"></a><span class="lineno"> 1782</span>&#160;    <span class="keyword">const</span> Real gam_face = Real(0.5) *</div>
+<div class="line"><a name="l01783"></a><span class="lineno"> 1783</span>&#160;      (mu_turb(i, j, k, eddy_cg_comp) + mu_turb(i, j, k - 1, eddy_cg_comp));</div>
+<div class="line"><a name="l01784"></a><span class="lineno"> 1784</span>&#160;    zflux(i, j, k, flux_comp) += rhoAlpha * gam_face;</div>
+<div class="line"><a name="l01785"></a><span class="lineno"> 1785</span>&#160;  });</div>
+<div class="line"><a name="l01786"></a><span class="lineno"> 1786</span>&#160;}</div>
+<div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
+<div class="ttc" id="aERF__ScalarDiffusion_8H_html_a37c463d68fc60f09935f0a180dea7b02"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ScalarDiffusionFaceCoefficient(const amrex::Array4&lt; const amrex::Real &gt; &amp;rho, const int rho_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const ScalarDiffusionCoefficients &amp;coefficients, const int i, const int j, const int k, const int di, const int dj, const int dk, const int eddy_comp) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:114</div></div>
+<div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
+<div class="ttc" id="astructScalarDiffusionCoefficients_html_a68d807422cceeca31984a89b987c5966"><div class="ttname"><a href="structScalarDiffusionCoefficients.html#a68d807422cceeca31984a89b987c5966">ScalarDiffusionCoefficients::eddy_v_comp</a></div><div class="ttdeci">int eddy_v_comp</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:27</div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__ScalarDiffusion_8H_abed42e29dc782f3479cd2630e793e69a_cgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_abed42e29dc782f3479cd2630e793e69a_cgraph" alt=""/></div>
+<map name="aERF__ScalarDiffusion_8H_abed42e29dc782f3479cd2630e793e69a_cgraph" id="aERF__ScalarDiffusion_8H_abed42e29dc782f3479cd2630e793e69a_cgraph">
+<area shape="rect" title=" " alt="" coords="5,82,197,123"/>
+<area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="281,23,428,65"/>
+<area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="309,89,400,116"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02" title=" " alt="" coords="245,140,464,167"/>
+<area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="512,5,708,32"/>
+<area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="515,56,705,83"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a667bbc85d2d12d46686e4c139131222c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a667bbc85d2d12d46686e4c139131222c">&#9670;&nbsp;</a></span>AddScalarDiffusionRefluxFluxes_N()</h2>
 
@@ -404,20 +610,19 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Add the diffusive face fluxes of one component on a flat mesh to the reflux face views. ApplyScalarDiffusionFluxDivergence_N applies -(m^2 (dFx/dx + dFy/dy) + dFz/dz), so in the advective convention the fluxes are Fx, Fy and Fz / m^2 (m^2 is per column, so it is the same on both sides of a z face). </p>
-<div class="fragment"><div class="line"><a name="l01769"></a><span class="lineno"> 1769</span>&#160;{</div>
-<div class="line"><a name="l01770"></a><span class="lineno"> 1770</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(amrex::surroundingNodes(bx, 0), amrex::surroundingNodes(bx, 1),</div>
-<div class="line"><a name="l01771"></a><span class="lineno"> 1771</span>&#160;                     amrex::surroundingNodes(bx, 2),</div>
-<div class="line"><a name="l01772"></a><span class="lineno"> 1772</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01773"></a><span class="lineno"> 1773</span>&#160;      reflux[0](i, j, k, state_comp) += xflux(i, j, k, flux_comp);</div>
-<div class="line"><a name="l01774"></a><span class="lineno"> 1774</span>&#160;    },</div>
-<div class="line"><a name="l01775"></a><span class="lineno"> 1775</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01776"></a><span class="lineno"> 1776</span>&#160;      reflux[1](i, j, k, state_comp) += yflux(i, j, k, flux_comp);</div>
-<div class="line"><a name="l01777"></a><span class="lineno"> 1777</span>&#160;    },</div>
-<div class="line"><a name="l01778"></a><span class="lineno"> 1778</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01779"></a><span class="lineno"> 1779</span>&#160;      reflux[2](i, j, k, state_comp) += zflux(i, j, k, flux_comp) / (mf_mx(i, j, 0) * mf_my(i, j, 0));</div>
-<div class="line"><a name="l01780"></a><span class="lineno"> 1780</span>&#160;    });</div>
-<div class="line"><a name="l01781"></a><span class="lineno"> 1781</span>&#160;}</div>
-<div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
+<div class="fragment"><div class="line"><a name="l01842"></a><span class="lineno"> 1842</span>&#160;{</div>
+<div class="line"><a name="l01843"></a><span class="lineno"> 1843</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(amrex::surroundingNodes(bx, 0), amrex::surroundingNodes(bx, 1),</div>
+<div class="line"><a name="l01844"></a><span class="lineno"> 1844</span>&#160;                     amrex::surroundingNodes(bx, 2),</div>
+<div class="line"><a name="l01845"></a><span class="lineno"> 1845</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01846"></a><span class="lineno"> 1846</span>&#160;      reflux[0](i, j, k, state_comp) += xflux(i, j, k, flux_comp);</div>
+<div class="line"><a name="l01847"></a><span class="lineno"> 1847</span>&#160;    },</div>
+<div class="line"><a name="l01848"></a><span class="lineno"> 1848</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01849"></a><span class="lineno"> 1849</span>&#160;      reflux[1](i, j, k, state_comp) += yflux(i, j, k, flux_comp);</div>
+<div class="line"><a name="l01850"></a><span class="lineno"> 1850</span>&#160;    },</div>
+<div class="line"><a name="l01851"></a><span class="lineno"> 1851</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01852"></a><span class="lineno"> 1852</span>&#160;      reflux[2](i, j, k, state_comp) += zflux(i, j, k, flux_comp) / (mf_mx(i, j, 0) * mf_my(i, j, 0));</div>
+<div class="line"><a name="l01853"></a><span class="lineno"> 1853</span>&#160;    });</div>
+<div class="line"><a name="l01854"></a><span class="lineno"> 1854</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForState__N_8cpp.html#a4a8312a72246b1cc9c8b20ec722fb5e1">DiffusionSrcForState_N()</a>.</p>
 <div class="dynheader">
@@ -529,19 +734,19 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>As AddScalarDiffusionRefluxFluxes_N, on a vertically stretched mesh: there detJ = dz[k] / dz, and ApplyScalarDiffusionFluxDivergence_S applies -(m^2 (dFx/dx + dFy/dy) + dFz/dz[k]), so the fluxes are detJ Fx, detJ Fy and Fz / m^2. </p>
-<div class="fragment"><div class="line"><a name="l01801"></a><span class="lineno"> 1801</span>&#160;{</div>
-<div class="line"><a name="l01802"></a><span class="lineno"> 1802</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(amrex::surroundingNodes(bx, 0), amrex::surroundingNodes(bx, 1),</div>
-<div class="line"><a name="l01803"></a><span class="lineno"> 1803</span>&#160;                     amrex::surroundingNodes(bx, 2),</div>
-<div class="line"><a name="l01804"></a><span class="lineno"> 1804</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01805"></a><span class="lineno"> 1805</span>&#160;      reflux[0](i, j, k, state_comp) += <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>[k] * dz_inv * xflux(i, j, k, flux_comp);</div>
-<div class="line"><a name="l01806"></a><span class="lineno"> 1806</span>&#160;    },</div>
-<div class="line"><a name="l01807"></a><span class="lineno"> 1807</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01808"></a><span class="lineno"> 1808</span>&#160;      reflux[1](i, j, k, state_comp) += <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>[k] * dz_inv * yflux(i, j, k, flux_comp);</div>
-<div class="line"><a name="l01809"></a><span class="lineno"> 1809</span>&#160;    },</div>
-<div class="line"><a name="l01810"></a><span class="lineno"> 1810</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01811"></a><span class="lineno"> 1811</span>&#160;      reflux[2](i, j, k, state_comp) += zflux(i, j, k, flux_comp) / (mf_mx(i, j, 0) * mf_my(i, j, 0));</div>
-<div class="line"><a name="l01812"></a><span class="lineno"> 1812</span>&#160;    });</div>
-<div class="line"><a name="l01813"></a><span class="lineno"> 1813</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l01874"></a><span class="lineno"> 1874</span>&#160;{</div>
+<div class="line"><a name="l01875"></a><span class="lineno"> 1875</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(amrex::surroundingNodes(bx, 0), amrex::surroundingNodes(bx, 1),</div>
+<div class="line"><a name="l01876"></a><span class="lineno"> 1876</span>&#160;                     amrex::surroundingNodes(bx, 2),</div>
+<div class="line"><a name="l01877"></a><span class="lineno"> 1877</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01878"></a><span class="lineno"> 1878</span>&#160;      reflux[0](i, j, k, state_comp) += <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>[k] * dz_inv * xflux(i, j, k, flux_comp);</div>
+<div class="line"><a name="l01879"></a><span class="lineno"> 1879</span>&#160;    },</div>
+<div class="line"><a name="l01880"></a><span class="lineno"> 1880</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01881"></a><span class="lineno"> 1881</span>&#160;      reflux[1](i, j, k, state_comp) += <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>[k] * dz_inv * yflux(i, j, k, flux_comp);</div>
+<div class="line"><a name="l01882"></a><span class="lineno"> 1882</span>&#160;    },</div>
+<div class="line"><a name="l01883"></a><span class="lineno"> 1883</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01884"></a><span class="lineno"> 1884</span>&#160;      reflux[2](i, j, k, state_comp) += zflux(i, j, k, flux_comp) / (mf_mx(i, j, 0) * mf_my(i, j, 0));</div>
+<div class="line"><a name="l01885"></a><span class="lineno"> 1885</span>&#160;    });</div>
+<div class="line"><a name="l01886"></a><span class="lineno"> 1886</span>&#160;}</div>
 <div class="ttc" id="anamespaceWDM6SedCellScratch_html_a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">WDM6SedCellScratch::dz</a></div><div class="ttdeci">@ dz</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:273</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForState__S_8cpp.html#a3836af3970afdfd401ef57d0c17bfb56">DiffusionSrcForState_S()</a>.</p>
@@ -696,29 +901,29 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>As AddScalarDiffusionRefluxFluxes_N, on a terrain-following mesh: ApplyScalarDiffusionMappedDivergence_T applies -(1/detJ)(m^2 (dTx/dx + dTy/dy) + dGz/dzeta) with the mapped transfers Tx, Ty and the vertical transfer Gz, so the fluxes are Tx, Ty and Gz / m^2. suppress_lower_z_flux and suppress_upper_z_flux must be what that divergence was given. </p>
-<div class="fragment"><div class="line"><a name="l01842"></a><span class="lineno"> 1842</span>&#160;{</div>
-<div class="line"><a name="l01843"></a><span class="lineno"> 1843</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_klo = domain.smallEnd(2);</div>
-<div class="line"><a name="l01844"></a><span class="lineno"> 1844</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_khi = domain.bigEnd(2);</div>
-<div class="line"><a name="l01845"></a><span class="lineno"> 1845</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(amrex::surroundingNodes(bx, 0), amrex::surroundingNodes(bx, 1),</div>
-<div class="line"><a name="l01846"></a><span class="lineno"> 1846</span>&#160;                     amrex::surroundingNodes(bx, 2),</div>
-<div class="line"><a name="l01847"></a><span class="lineno"> 1847</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01848"></a><span class="lineno"> 1848</span>&#160;      reflux[0](i, j, k, state_comp) +=</div>
-<div class="line"><a name="l01849"></a><span class="lineno"> 1849</span>&#160;        <a class="code" href="ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd">TerrainDiffusionMappedTx</a>(xflux(i, j, k, flux_comp), ax(i, j, k), mf_uy(i, j, 0));</div>
-<div class="line"><a name="l01850"></a><span class="lineno"> 1850</span>&#160;    },</div>
-<div class="line"><a name="l01851"></a><span class="lineno"> 1851</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01852"></a><span class="lineno"> 1852</span>&#160;      reflux[1](i, j, k, state_comp) +=</div>
-<div class="line"><a name="l01853"></a><span class="lineno"> 1853</span>&#160;        <a class="code" href="ERF__ScalarDiffusion_8H.html#adc99877243e2308fcf9123b4e23b7238">TerrainDiffusionMappedTy</a>(yflux(i, j, k, flux_comp), ay(i, j, k), mf_vx(i, j, 0));</div>
-<div class="line"><a name="l01854"></a><span class="lineno"> 1854</span>&#160;    },</div>
-<div class="line"><a name="l01855"></a><span class="lineno"> 1855</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
-<div class="line"><a name="l01856"></a><span class="lineno"> 1856</span>&#160;      <span class="keyword">const</span> amrex::Real Gz = ((suppress_lower_z_flux &amp;&amp; k == dom_klo) ||</div>
-<div class="line"><a name="l01857"></a><span class="lineno"> 1857</span>&#160;                              (suppress_upper_z_flux &amp;&amp; k == dom_khi + 1))</div>
-<div class="line"><a name="l01858"></a><span class="lineno"> 1858</span>&#160;                           ? amrex::Real(0.0)</div>
-<div class="line"><a name="l01859"></a><span class="lineno"> 1859</span>&#160;                           : <a class="code" href="ERF__ScalarDiffusion_8H.html#ae49ce136a07e91fb73405cfd56357591">TerrainScalarDiffusionGzAtKFace</a>(i, j, k, domain, xflux, yflux, zflux,</div>
-<div class="line"><a name="l01860"></a><span class="lineno"> 1860</span>&#160;                                                             flux_comp, z_nd, cellSizeInv,</div>
-<div class="line"><a name="l01861"></a><span class="lineno"> 1861</span>&#160;                                                             mf_mx, mf_my);</div>
-<div class="line"><a name="l01862"></a><span class="lineno"> 1862</span>&#160;      reflux[2](i, j, k, state_comp) += Gz / (mf_mx(i, j, 0) * mf_my(i, j, 0));</div>
-<div class="line"><a name="l01863"></a><span class="lineno"> 1863</span>&#160;    });</div>
-<div class="line"><a name="l01864"></a><span class="lineno"> 1864</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l01915"></a><span class="lineno"> 1915</span>&#160;{</div>
+<div class="line"><a name="l01916"></a><span class="lineno"> 1916</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_klo = domain.smallEnd(2);</div>
+<div class="line"><a name="l01917"></a><span class="lineno"> 1917</span>&#160;  <span class="keyword">const</span> <span class="keywordtype">int</span> dom_khi = domain.bigEnd(2);</div>
+<div class="line"><a name="l01918"></a><span class="lineno"> 1918</span>&#160;  <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(amrex::surroundingNodes(bx, 0), amrex::surroundingNodes(bx, 1),</div>
+<div class="line"><a name="l01919"></a><span class="lineno"> 1919</span>&#160;                     amrex::surroundingNodes(bx, 2),</div>
+<div class="line"><a name="l01920"></a><span class="lineno"> 1920</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01921"></a><span class="lineno"> 1921</span>&#160;      reflux[0](i, j, k, state_comp) +=</div>
+<div class="line"><a name="l01922"></a><span class="lineno"> 1922</span>&#160;        <a class="code" href="ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd">TerrainDiffusionMappedTx</a>(xflux(i, j, k, flux_comp), ax(i, j, k), mf_uy(i, j, 0));</div>
+<div class="line"><a name="l01923"></a><span class="lineno"> 1923</span>&#160;    },</div>
+<div class="line"><a name="l01924"></a><span class="lineno"> 1924</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01925"></a><span class="lineno"> 1925</span>&#160;      reflux[1](i, j, k, state_comp) +=</div>
+<div class="line"><a name="l01926"></a><span class="lineno"> 1926</span>&#160;        <a class="code" href="ERF__ScalarDiffusion_8H.html#adc99877243e2308fcf9123b4e23b7238">TerrainDiffusionMappedTy</a>(yflux(i, j, k, flux_comp), ay(i, j, k), mf_vx(i, j, 0));</div>
+<div class="line"><a name="l01927"></a><span class="lineno"> 1927</span>&#160;    },</div>
+<div class="line"><a name="l01928"></a><span class="lineno"> 1928</span>&#160;    [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept {</div>
+<div class="line"><a name="l01929"></a><span class="lineno"> 1929</span>&#160;      <span class="keyword">const</span> amrex::Real Gz = ((suppress_lower_z_flux &amp;&amp; k == dom_klo) ||</div>
+<div class="line"><a name="l01930"></a><span class="lineno"> 1930</span>&#160;                              (suppress_upper_z_flux &amp;&amp; k == dom_khi + 1))</div>
+<div class="line"><a name="l01931"></a><span class="lineno"> 1931</span>&#160;                           ? amrex::Real(0.0)</div>
+<div class="line"><a name="l01932"></a><span class="lineno"> 1932</span>&#160;                           : <a class="code" href="ERF__ScalarDiffusion_8H.html#ae49ce136a07e91fb73405cfd56357591">TerrainScalarDiffusionGzAtKFace</a>(i, j, k, domain, xflux, yflux, zflux,</div>
+<div class="line"><a name="l01933"></a><span class="lineno"> 1933</span>&#160;                                                             flux_comp, z_nd, cellSizeInv,</div>
+<div class="line"><a name="l01934"></a><span class="lineno"> 1934</span>&#160;                                                             mf_mx, mf_my);</div>
+<div class="line"><a name="l01935"></a><span class="lineno"> 1935</span>&#160;      reflux[2](i, j, k, state_comp) += Gz / (mf_mx(i, j, 0) * mf_my(i, j, 0));</div>
+<div class="line"><a name="l01936"></a><span class="lineno"> 1936</span>&#160;    });</div>
+<div class="line"><a name="l01937"></a><span class="lineno"> 1937</span>&#160;}</div>
 <div class="ttc" id="aERF__ScalarDiffusion_8H_html_adc99877243e2308fcf9123b4e23b7238"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#adc99877243e2308fcf9123b4e23b7238">TerrainDiffusionMappedTy</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real TerrainDiffusionMappedTy(const amrex::Real raw_Fy, const amrex::Real h_zeta, const amrex::Real mx) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:595</div></div>
 <div class="ttc" id="aERF__ScalarDiffusion_8H_html_ae49ce136a07e91fb73405cfd56357591"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#ae49ce136a07e91fb73405cfd56357591">TerrainScalarDiffusionGzAtKFace</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real TerrainScalarDiffusionGzAtKFace(const int i, const int j, const int kface, const amrex::Box &amp;domain, const amrex::Array4&lt; const amrex::Real &gt; &amp;raw_xflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;raw_yflux, const amrex::Array4&lt; const amrex::Real &gt; &amp;raw_zflux, const int flux_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, const amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_mx, const amrex::Array4&lt; const amrex::Real &gt; &amp;mf_my) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:632</div></div>
 <div class="ttc" id="aERF__ScalarDiffusion_8H_html_af0d482c8c9b9fc47157c28724bfa4edd"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd">TerrainDiffusionMappedTx</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real TerrainDiffusionMappedTx(const amrex::Real raw_Fx, const amrex::Real h_zeta, const amrex::Real my) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:586</div></div>
@@ -1147,8 +1352,6 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01588"></a><span class="lineno"> 1588</span>&#160;  });</div>
 <div class="line"><a name="l01589"></a><span class="lineno"> 1589</span>&#160;}</div>
 <div class="ttc" id="aERF__ScalarDiffusion_8H_html_aa5b5e166d65331c31207d7bb541b99ce"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#aa5b5e166d65331c31207d7bb541b99ce">TerrainDiffusionDivergence_T</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real TerrainDiffusionDivergence_T(const amrex::Real mapped_Fx_hi, const amrex::Real mapped_Fx_lo, const amrex::Real mapped_Fy_hi, const amrex::Real mapped_Fy_lo, const amrex::Real Gz_hi, const amrex::Real Gz_lo, const amrex::Real dx_inv, const amrex::Real dy_inv, const amrex::Real dz_inv, const amrex::Real mfsq, const amrex::Real detJ_cell) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:757</div></div>
-<div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
-<div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__DiffusionSrcForState__T_8cpp.html#a17130efb12bffcbb232713c9539074bb">DiffusionSrcForState_T()</a>.</p>
 <div class="dynheader">
@@ -1437,7 +1640,6 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00958"></a><span class="lineno">  958</span>&#160;  }</div>
 <div class="line"><a name="l00959"></a><span class="lineno">  959</span>&#160;}</div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_ae6e3b1d3fc5690e515f0001a1891fa5d"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a></div><div class="ttdeci">std::vector&lt; T &gt; v</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:24</div></div>
-<div class="ttc" id="astructScalarDiffusionFluxPolicy_html_aa77bdb5e377f21bf69c0dbcd59eaf33b"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#aa77bdb5e377f21bf69c0dbcd59eaf33b">ScalarDiffusionFluxPolicy::coefficient_mode</a></div><div class="ttdeci">ScalarDiffusionCoefficientMode coefficient_mode</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:95</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__sbm_1_1erf__detail__SBMTransport.html#a015a474401c1135c4359fee02b6577ed">erf_sbm::erf_detail_SBMTransport::add_high_order_mixing()</a>, and <a class="el" href="ERF__DiffusionSrcForState__N_8cpp.html#a4a8312a72246b1cc9c8b20ec722fb5e1">DiffusionSrcForState_N()</a>.</p>
 <div class="dynheader">
@@ -1693,14 +1895,12 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;}</div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
-<div class="ttc" id="aERF__ScalarDiffusion_8H_html_a37c463d68fc60f09935f0a180dea7b02"><div class="ttname"><a href="ERF__ScalarDiffusion_8H.html#a37c463d68fc60f09935f0a180dea7b02">ScalarDiffusionFaceCoefficient</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ScalarDiffusionFaceCoefficient(const amrex::Array4&lt; const amrex::Real &gt; &amp;rho, const int rho_comp, const amrex::Array4&lt; const amrex::Real &gt; &amp;mu_turb, const ScalarDiffusionCoefficients &amp;coefficients, const int i, const int j, const int k, const int di, const int dj, const int dk, const int eddy_comp) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:114</div></div>
 <div class="ttc" id="anamespaceERFBCType_html_a40fbdd5a379a92debb4bcaaccac6e01ca4b16988b22c277c9f812ddb5fb1539af"><div class="ttname"><a href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4b16988b22c277c9f812ddb5fb1539af">ERFBCType::ext_dir</a></div><div class="ttdeci">@ ext_dir</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:317</div></div>
 <div class="ttc" id="anamespaceERFBCType_html_a40fbdd5a379a92debb4bcaaccac6e01ca52a76d5c6aeb74655f726be3ae8a1eab"><div class="ttname"><a href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca52a76d5c6aeb74655f726be3ae8a1eab">ERFBCType::ext_dir_prim</a></div><div class="ttdeci">@ ext_dir_prim</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:320</div></div>
 <div class="ttc" id="anamespaceerf__surface__temperature_html_aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae"><div class="ttname"><a href="namespaceerf__surface__temperature.html#aafd9a55e6cc17f85025da0fb034cb715a4ccc1a73ee7610fd67682f74941b06ae">erf_surface_temperature::SurfaceTemperatureSource::prescribed</a></div><div class="ttdeci">@ prescribed</div><div class="ttdoc">the prescribed land surface potential temperature (most.pot_surf_temp)</div></div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_a07116a20dd0a510711de8936c44b6dab"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab">ScalarDiffusionFluxPolicy::diagnostic</a></div><div class="ttdeci">ScalarDiffusionRawFluxDiagnostic diagnostic</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:97</div></div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_aa54afe4678e3cf864789f68a51c7a709"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709">ScalarDiffusionFluxPolicy::prescribed</a></div><div class="ttdeci">ScalarDiffusionPrescribedFluxes prescribed</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:96</div></div>
 <div class="ttc" id="astructScalarDiffusionFluxPolicy_html_ac9250124c0b53f86cc23bb0d874f6986"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986">ScalarDiffusionFluxPolicy::surface</a></div><div class="ttdeci">ScalarDiffusionSurfaceFaces surface</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:98</div></div>
-<div class="ttc" id="astructScalarDiffusionFluxPolicy_html_af305b4dcec253dbb8c7029b2ef8b31df"><div class="ttname"><a href="structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df">ScalarDiffusionFluxPolicy::coefficients</a></div><div class="ttdeci">ScalarDiffusionCoefficients coefficients</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:94</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -3344,18 +3544,19 @@ template&lt;bool MultiplyMolecularByDensity, bool AddTurbulence&gt; </div>
 <div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_af40ac9cec1030364aec22c7d21109401"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#af40ac9cec1030364aec22c7d21109401">module_mp_morr_two_moment::di</a></div><div class="ttdeci">real(c_double), private di</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:203</div></div>
 <div class="ttc" id="astructScalarDiffusionCoefficients_html_af6ab185c488d6e9f41562df57498a81b"><div class="ttname"><a href="structScalarDiffusionCoefficients.html#af6ab185c488d6e9f41562df57498a81b">ScalarDiffusionCoefficients::molecular_coeff</a></div><div class="ttdeci">amrex::Real molecular_coeff</div><div class="ttdef"><b>Definition:</b> ERF_ScalarDiffusion.H:25</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__ScalarDiffusion_8H.html#aa4f6d41e7620dec56d3236fcac1920d3">BuildScalarDiffusionFluxes_N_Impl()</a>, <a class="el" href="ERF__ScalarDiffusion_8H.html#a91b7a09734861dadd0b7fd6690e67536">BuildScalarDiffusionFluxes_S_Impl()</a>, <a class="el" href="ERF__ScalarDiffusion_8H.html#a55737636e1b75d20fca8ee93f3b28d1a">BuildScalarDiffusionFluxes_T_Impl()</a>, <a class="el" href="namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html#a5af141a31ec9f597301c3fbb5b9cfaed">erf_auxiliary::erf_detail_AuxiliaryDiffusion::fill_transmissibility()</a>, and <a class="el" href="ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477">SubtractTerrainMetricImplicitPart_T_Impl()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ScalarDiffusion_8H.html#abed42e29dc782f3479cd2630e793e69a">AddScalarCountergradientVerticalFlux_Impl()</a>, <a class="el" href="ERF__ScalarDiffusion_8H.html#aa4f6d41e7620dec56d3236fcac1920d3">BuildScalarDiffusionFluxes_N_Impl()</a>, <a class="el" href="ERF__ScalarDiffusion_8H.html#a91b7a09734861dadd0b7fd6690e67536">BuildScalarDiffusionFluxes_S_Impl()</a>, <a class="el" href="ERF__ScalarDiffusion_8H.html#a55737636e1b75d20fca8ee93f3b28d1a">BuildScalarDiffusionFluxes_T_Impl()</a>, <a class="el" href="namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html#a5af141a31ec9f597301c3fbb5b9cfaed">erf_auxiliary::erf_detail_AuxiliaryDiffusion::fill_transmissibility()</a>, and <a class="el" href="ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477">SubtractTerrainMetricImplicitPart_T_Impl()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ScalarDiffusion_8H_a37c463d68fc60f09935f0a180dea7b02_icgraph.png" border="0" usemap="#aERF__ScalarDiffusion_8H_a37c463d68fc60f09935f0a180dea7b02_icgraph" alt=""/></div>
 <map name="aERF__ScalarDiffusion_8H_a37c463d68fc60f09935f0a180dea7b02_icgraph" id="aERF__ScalarDiffusion_8H_a37c463d68fc60f09935f0a180dea7b02_icgraph">
-<area shape="rect" title=" " alt="" coords="264,143,483,170"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#aa4f6d41e7620dec56d3236fcac1920d3" title=" " alt="" coords="13,5,208,47"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a91b7a09734861dadd0b7fd6690e67536" title=" " alt="" coords="13,71,208,112"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a55737636e1b75d20fca8ee93f3b28d1a" title=" " alt="" coords="13,136,208,177"/>
-<area shape="rect" href="namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html#a5af141a31ec9f597301c3fbb5b9cfaed" title=" " alt="" coords="16,202,205,258"/>
-<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477" title=" " alt="" coords="5,283,216,324"/>
+<area shape="rect" title=" " alt="" coords="264,177,483,203"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#abed42e29dc782f3479cd2630e793e69a" title=" " alt="" coords="15,5,207,47"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#aa4f6d41e7620dec56d3236fcac1920d3" title=" " alt="" coords="13,71,208,112"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a91b7a09734861dadd0b7fd6690e67536" title=" " alt="" coords="13,136,208,177"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a55737636e1b75d20fca8ee93f3b28d1a" title=" " alt="" coords="13,201,208,243"/>
+<area shape="rect" href="namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html#a5af141a31ec9f597301c3fbb5b9cfaed" title=" " alt="" coords="16,267,205,323"/>
+<area shape="rect" href="ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477" title=" " alt="" coords="5,348,216,389"/>
 </map>
 </div>
 

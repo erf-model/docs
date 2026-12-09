@@ -1,12 +1,5 @@
 var NAVTREEINDEX61 =
 {
-"structPlaneSampler.html#a609fd49ffe44b73cc1f8aa13eb48ccdc":[2,0,169,8],
-"structPlaneSampler.html#a817771a435a9c0f798dd4455aa83ef5c":[2,0,169,9],
-"structPlaneSampler.html#a85e5bf3ef37f89b54d88bba6e2334a24":[2,0,169,4],
-"structPlaneSampler.html#ab91f2108cf2f8dfb8e96e3a4607c25ca":[2,0,169,0],
-"structPlaneSampler.html#aba5c1bc221aa7f01fa2c38c659aba9f7":[2,0,169,10],
-"structPlaneSampler.html#aee3fbd4f1d9d51e77a7448402ce446b2":[2,0,169,1],
-"structProbParmDefaults.html":[2,0,172],
 "structProbParmDefaults.html#a16db7fa78b123f2a956bacbce26f32c6":[2,0,172,1],
 "structProbParmDefaults.html#af75997d9e4a94ab3b221657799ef720f":[2,0,172,0],
 "structRRTMGPSolarChoice.html":[2,0,183],
@@ -249,5 +242,12 @@ var NAVTREEINDEX61 =
 "structSAMPrecipSources.html#a1b4023951fd2d53fbbca6e5b60dc9d08":[2,0,194,0],
 "structSAMPrecipSources.html#a47aed92133370513538f3e48a99dc2cf":[2,0,194,6],
 "structSAMPrecipSources.html#a4988b5cb0d7110bbbdd75304a49bab9c":[2,0,194,12],
-"structSAMPrecipSources.html#a4e5438d6c28c172990172bd8ef2c8995":[2,0,194,9]
+"structSAMPrecipSources.html#a4e5438d6c28c172990172bd8ef2c8995":[2,0,194,9],
+"structSAMPrecipSources.html#a74f6b91534125b3b8cc57cb3fc013f6f":[2,0,194,5],
+"structSAMPrecipSources.html#a8411d7df249f8f189e0071db6a840c9b":[2,0,194,3],
+"structSAMPrecipSources.html#a8dd1a3b48268d0fbcc4f74db7c49d01c":[2,0,194,1],
+"structSAMPrecipSources.html#aae8e45439b5297547b8e3cc388372dd8":[2,0,194,2],
+"structSAMPrecipSources.html#aaf501cffd5851f4e84089e30400c9200":[2,0,194,8],
+"structSAMPrecipSources.html#ad88ceacfc55cc485214770d52018607a":[2,0,194,11],
+"structSAMPrecipSources.html#aeacc066d8f3f5762bc988f4a51ebdc2a":[2,0,194,4]
 };

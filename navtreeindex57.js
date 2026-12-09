@@ -1,14 +1,5 @@
 var NAVTREEINDEX57 =
 {
-"namespacesea__level__pressure__diagnostics.html#a52e9ef39acd68fc7f5f1a15467581a96":[1,0,115,10],
-"namespacesea__level__pressure__diagnostics.html#a658c60a9d9f3913c0391139a728558a2":[1,0,115,7],
-"namespacesea__level__pressure__diagnostics.html#a6a1682d34e14ac6da6758e420f97026f":[1,0,115,2],
-"namespacesea__level__pressure__diagnostics.html#a6d0476adac51852c88e0a52078a4f6e9":[1,0,115,5],
-"namespacesea__level__pressure__diagnostics.html#a7182f3ca49cd8040b55b84ad03de57c3":[1,0,115,6],
-"namespacesea__level__pressure__diagnostics.html#aa3e64cc189ab3a3018433c0685987e23":[1,0,115,12],
-"namespacesea__level__pressure__diagnostics.html#aeb56fd8051445953315558cb7e76ec1b":[1,0,115,4],
-"namespacesea__level__pressure__diagnostics.html#aec4fb27f0083d746f76c7942f6247649":[1,0,115,8],
-"namespacesea__level__pressure__diagnostics.html#af58b20b1a6675aed4a5d01200e3eeb7e":[1,0,115,1],
 "namespaceshoc.html":[1,0,116],
 "namespaceshoc.html#a0fd3544e2e21f10cd9d621c81fd419db":[1,0,116,2],
 "namespaceshoc.html#a0fd3544e2e21f10cd9d621c81fd419dbac2ca16d048ec66e04bca283eab048ec2":[1,0,116,2,0],
@@ -249,5 +240,14 @@ var NAVTREEINDEX57 =
 "structERFPhysBCFunct__cons_1_1PertExtrapFaces.html":[2,0,72,0],
 "structERFPhysBCFunct__cons_1_1PertExtrapFaces.html#a2ac50e2f4d1f733c754156aadae5024e":[2,0,72,0,2],
 "structERFPhysBCFunct__cons_1_1PertExtrapFaces.html#a68ce67d01a7043df2b994e16fd543c3e":[2,0,72,0,1],
-"structERFPhysBCFunct__cons_1_1PertExtrapFaces.html#afb9e8c526639ce744b05a862a1be4bfb":[2,0,72,0,0]
+"structERFPhysBCFunct__cons_1_1PertExtrapFaces.html#afb9e8c526639ce744b05a862a1be4bfb":[2,0,72,0,0],
+"structERF_1_1CFFluxHistory.html":[2,0,68,0],
+"structERF_1_1CFFluxHistory.html#a24582e733935385eaeab6d223e35fc01":[2,0,68,0,11],
+"structERF_1_1CFFluxHistory.html#a3569cf7fe581e13812ea184ef9c6a23e":[2,0,68,0,3],
+"structERF_1_1CFFluxHistory.html#a3ce6189e1a2afc059bcfbfa314bd2036":[2,0,68,0,0],
+"structERF_1_1CFFluxHistory.html#a4ae0431c431d201fb150b481d457389c":[2,0,68,0,7],
+"structERF_1_1CFFluxHistory.html#a65a01bd3a72ef337b017288d0a18ef33":[2,0,68,0,2],
+"structERF_1_1CFFluxHistory.html#a7278d4a67322851585ea3bbae389886f":[2,0,68,0,4],
+"structERF_1_1CFFluxHistory.html#a72b639ddeb8ff5792984773a8e86f57e":[2,0,68,0,5],
+"structERF_1_1CFFluxHistory.html#a7f60da8d305a257f0702feb0e6bdcfef":[2,0,68,0,9]
 };

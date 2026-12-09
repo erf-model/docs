@@ -1,12 +1,5 @@
 var NAVTREEINDEX70 =
 {
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a1b93d45fb0e44cf61cd22fb1e57c1bf4":[2,0,14,40,0,3],
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a4fcb50cb17a0079d8eddca6fd74faee4":[2,0,14,40,0,2],
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a66d2aadbecb17504737d7184a1ecdd64":[2,0,14,40,0,1],
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a7058dc6fd524bede4e6c7d1546a566bb":[2,0,14,40,0,5],
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#ad9fc5b79ad5dfdec9597aedfb63d82a3":[2,0,14,40,0,6],
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#af6bc0259489cd0aa0ad98bf2c895d479":[2,0,14,40,0,4],
-"structerf__sbm_1_1SBMTransferAllocationCensus.html":[2,0,14,5],
 "structerf__sbm_1_1SBMTransferAllocationCensus.html#a09aaca8defcd961cee287bcc703ea24e":[2,0,14,5,4],
 "structerf__sbm_1_1SBMTransferAllocationCensus.html#a503de10af0b36904802a48a891624eef":[2,0,14,5,6],
 "structerf__sbm_1_1SBMTransferAllocationCensus.html#a9a32349f4e2a60e5f3d5d0c8dc8fd75a":[2,0,14,5,1],
@@ -249,5 +242,12 @@ var NAVTREEINDEX70 =
 "structif__bld_1_1HorizFace.html":[2,0,22,0],
 "structif__bld_1_1HorizFace.html#a01d0f6465a6cd0459e97cd419b37a9fa":[2,0,22,0,6],
 "structif__bld_1_1HorizFace.html#a8e57f88f2955ac05caf44976b7c2e738":[2,0,22,0,4],
-"structif__bld_1_1HorizFace.html#a981fd3fc36208a86484e08cba57c9caa":[2,0,22,0,5]
+"structif__bld_1_1HorizFace.html#a981fd3fc36208a86484e08cba57c9caa":[2,0,22,0,5],
+"structif__bld_1_1HorizFace.html#aa8bd1ad17cb4f8a7d85242c857b62c3d":[2,0,22,0,1],
+"structif__bld_1_1HorizFace.html#ab855305edf2572944fd9073e02548da4":[2,0,22,0,3],
+"structif__bld_1_1HorizFace.html#ae0d155dab47591994c2c2fcd74a544b2":[2,0,22,0,2],
+"structif__bld_1_1HorizFace.html#af0bbeeca4100039469dbf5514af3fcdd":[2,0,22,0,0],
+"structif__bld_1_1HorizMasks.html":[2,0,22,2],
+"structif__bld_1_1HorizMasks.html#a0a4a8b6dc9fe9b3ada636a9b17e4b147":[2,0,22,2,4],
+"structif__bld_1_1HorizMasks.html#a0a9a2594b80770a99f6bbd5cbff03c2f":[2,0,22,2,2]
 };

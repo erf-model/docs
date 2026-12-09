@@ -9,6 +9,8 @@ var ERF__ScalarDiffusion_8H =
     [ "ScalarDiffusionFluxPolicy", "structScalarDiffusionFluxPolicy.html", "structScalarDiffusionFluxPolicy" ],
     [ "StretchedDiffusionBoundaryWeights", "structStretchedDiffusionBoundaryWeights.html", "structStretchedDiffusionBoundaryWeights" ],
     [ "ScalarDiffusionRefluxViews", "ERF__ScalarDiffusion_8H.html#a66a33436ba2e16acef28ad82c4ad176e", null ],
+    [ "AddScalarCountergradientVerticalFlux", "ERF__ScalarDiffusion_8H.html#aa29e3452dde238164706d961d62a9bbf", null ],
+    [ "AddScalarCountergradientVerticalFlux_Impl", "ERF__ScalarDiffusion_8H.html#abed42e29dc782f3479cd2630e793e69a", null ],
     [ "AddScalarDiffusionRefluxFluxes_N", "ERF__ScalarDiffusion_8H.html#a667bbc85d2d12d46686e4c139131222c", null ],
     [ "AddScalarDiffusionRefluxFluxes_S", "ERF__ScalarDiffusion_8H.html#abaddec2e5729a48d717922b9354b2716", null ],
     [ "AddScalarDiffusionRefluxFluxes_T", "ERF__ScalarDiffusion_8H.html#af01b6f61ff452faf636e4ea3d7c93144", null ],

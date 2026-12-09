@@ -1,5 +1,6 @@
 var ERF__Diffusion_8H =
 [
+    [ "AddMomCountergradientSrc", "ERF__Diffusion_8H.html#a9325f4a3a81d76ff379084efa730d9c6", null ],
     [ "ComputeStrain_EB", "ERF__Diffusion_8H.html#a5c66f922ff54147e8cbea3fb916ffb55", null ],
     [ "ComputeStrain_N", "ERF__Diffusion_8H.html#aa82238e32cce9f203e827f2adbbc63a9", null ],
     [ "ComputeStrain_S", "ERF__Diffusion_8H.html#afe5ea4ee1403bb03e2541b9ecbb6a060", null ],
@@ -18,13 +19,13 @@ var ERF__Diffusion_8H =
     [ "DiffusionSrcForState_N", "ERF__Diffusion_8H.html#af333f6fcd96640351f97127823d969f8", null ],
     [ "DiffusionSrcForState_S", "ERF__Diffusion_8H.html#a893ef990e2ce3a30458e9781f5cbad79", null ],
     [ "DiffusionSrcForState_T", "ERF__Diffusion_8H.html#afa8f58397dc1a6184d100f924eb2c60e", null ],
-    [ "ImplicitDiffForMomLU_N", "ERF__Diffusion_8H.html#a143c7bbd7a5157dbe9139a298650e9d3", null ],
-    [ "ImplicitDiffForMomLU_S", "ERF__Diffusion_8H.html#a9f66933a68c4ca05b5aae2ead3b76a2d", null ],
-    [ "ImplicitDiffForMomLU_T", "ERF__Diffusion_8H.html#ab8a9603ffa3fe1771150a92a31b6c72b", null ],
-    [ "ImplicitDiffForStateLU_N", "ERF__Diffusion_8H.html#a9d7b078b9f104f9b1eff837b23dfb69a", null ],
-    [ "ImplicitDiffForStateLU_S", "ERF__Diffusion_8H.html#a08abf8b24d8cccd6354cb6c9b53fd763", null ],
-    [ "ImplicitDiffForStateLU_T", "ERF__Diffusion_8H.html#ace9f634b3730c971183d48a6b9baa2b0", null ],
-    [ "ImplicitVerticalFluxForReflux_N", "ERF__Diffusion_8H.html#a72fa46b842320fe52c9ab05a898db914", null ],
-    [ "ImplicitVerticalFluxForReflux_S", "ERF__Diffusion_8H.html#ad630434d3eba96bdb785cbc9ba48a180", null ],
-    [ "ImplicitVerticalFluxForReflux_T", "ERF__Diffusion_8H.html#ab8695cca2cc196b3aaf6ad61b9321fdc", null ]
+    [ "ImplicitDiffForMomLU_N", "ERF__Diffusion_8H.html#a50f19de0d8033e0916fe7eb3da2dab6d", null ],
+    [ "ImplicitDiffForMomLU_S", "ERF__Diffusion_8H.html#a09e296599ffa04b75966ded284e3921e", null ],
+    [ "ImplicitDiffForMomLU_T", "ERF__Diffusion_8H.html#adeba896739f44397c5a7e277803b6ac3", null ],
+    [ "ImplicitDiffForStateLU_N", "ERF__Diffusion_8H.html#accdb28a22acb948d9a0c1408f8120baf", null ],
+    [ "ImplicitDiffForStateLU_S", "ERF__Diffusion_8H.html#a382d7df883134cc998ab91b2f8d95fd4", null ],
+    [ "ImplicitDiffForStateLU_T", "ERF__Diffusion_8H.html#a40d70d8dd8fd8fb0ddade872472c0b03", null ],
+    [ "ImplicitVerticalFluxForReflux_N", "ERF__Diffusion_8H.html#aca09c9a3cff0aeb6465fce364c5d47e1", null ],
+    [ "ImplicitVerticalFluxForReflux_S", "ERF__Diffusion_8H.html#a7e3dc76303b9b03511da93c3056e5674", null ],
+    [ "ImplicitVerticalFluxForReflux_T", "ERF__Diffusion_8H.html#adb49ea0ff3e92d89893332794a78ce2d", null ]
 ];
