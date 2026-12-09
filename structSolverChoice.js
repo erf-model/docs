@@ -180,7 +180,6 @@ var structSolverChoice =
     [ "rad_type", "structSolverChoice.html#ad8e65555bce92330a083a11abb25cab5", null ],
     [ "radChoice", "structSolverChoice.html#a781dfe73231106628ee1a9a7610b06ab", null ],
     [ "rdOcp", "structSolverChoice.html#a589f19d02c6d96671671759c59eca579", null ],
-    [ "rebalance_wrf_input", "structSolverChoice.html#a7ff5867d5187a7b5b12432efaddddf86", null ],
     [ "rrtmgpSolarChoice", "structSolverChoice.html#a652006451a434a807f85006a92d802e1", null ],
     [ "sampling_distance_by_D", "structSolverChoice.html#a374db0eb81659d002467822f432be670", null ],
     [ "saturation_method", "structSolverChoice.html#ac31ab037881eda3ff4d7eeb8dd90eb80", null ],

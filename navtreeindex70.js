@@ -1,6 +1,5 @@
 var NAVTREEINDEX70 =
 {
-"structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a01f055bff306b36481ff2f239564eb8f":[2,0,14,40,0,0],
 "structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a1b93d45fb0e44cf61cd22fb1e57c1bf4":[2,0,14,40,0,3],
 "structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a4fcb50cb17a0079d8eddca6fd74faee4":[2,0,14,40,0,2],
 "structerf__sbm_1_1SBMStateManager_1_1LevelState.html#a66d2aadbecb17504737d7184a1ecdd64":[2,0,14,40,0,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX70 =
 "structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb":[2,0,21,0,13],
 "structif__bld_1_1HorizFace.html":[2,0,22,0],
 "structif__bld_1_1HorizFace.html#a01d0f6465a6cd0459e97cd419b37a9fa":[2,0,22,0,6],
-"structif__bld_1_1HorizFace.html#a8e57f88f2955ac05caf44976b7c2e738":[2,0,22,0,4]
+"structif__bld_1_1HorizFace.html#a8e57f88f2955ac05caf44976b7c2e738":[2,0,22,0,4],
+"structif__bld_1_1HorizFace.html#a981fd3fc36208a86484e08cba57c9caa":[2,0,22,0,5]
 };
