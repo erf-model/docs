@@ -97,11 +97,12 @@ Collaboration diagram for ibseb::RayMap:</div>
 <div class="dyncontent">
 <div class="center"><img src="structibseb_1_1RayMap__coll__graph.png" border="0" usemap="#aibseb_1_1RayMap_coll__map" alt="Collaboration graph"/></div>
 <map name="aibseb_1_1RayMap_coll__map" id="aibseb_1_1RayMap_coll__map">
-<area shape="rect" title=" " alt="" coords="121,183,240,209"/>
-<area shape="rect" title=" " alt="" coords="5,5,44,32"/>
-<area shape="rect" title=" " alt="" coords="85,5,135,32"/>
-<area shape="rect" title=" " alt="" coords="160,5,311,32"/>
-<area shape="rect" title=" " alt="" coords="335,5,386,32"/>
+<area shape="rect" title=" " alt="" coords="181,197,300,224"/>
+<area shape="rect" title=" " alt="" coords="5,13,44,39"/>
+<area shape="rect" title=" " alt="" coords="85,13,135,39"/>
+<area shape="rect" title=" " alt="" coords="160,5,321,47"/>
+<area shape="rect" title=" " alt="" coords="345,13,496,39"/>
+<area shape="rect" title=" " alt="" coords="521,13,571,39"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -115,12 +116,19 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:aa6192db7e0689b8e37112b7d373ddfda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0db6b254472fc0b7651b27d4e723a725"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a0db6b254472fc0b7651b27d4e723a725">center_y</a> (int cj) const noexcept</td></tr>
 <tr class="separator:a0db6b254472fc0b7651b27d4e723a725"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3443db353e207f70ece7e587415cc20"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#ac3443db353e207f70ece7e587415cc20">ground</a> (int ci, int cj) const noexcept</td></tr>
+<tr class="separator:ac3443db353e207f70ece7e587415cc20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2f1f3e7619a441da68b336313c14500"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#ae2f1f3e7619a441da68b336313c14500">solid</a> (int ci, int cj) const noexcept</td></tr>
+<tr class="separator:ae2f1f3e7619a441da68b336313c14500"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a1d30cb1bd2e553cf03aa9d9ead2f7fa0"><td class="memItemLeft" align="right" valign="top">amrex::Array4&lt; const int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a></td></tr>
 <tr class="memdesc:a1d30cb1bd2e553cf03aa9d9ead2f7fa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Column tops over the patch (any k index; use <code>top.begin[2]</code>)  <a href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">More...</a><br /></td></tr>
 <tr class="separator:a1d30cb1bd2e553cf03aa9d9ead2f7fa0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a625264874e5e63f666edd93bfac6db1e"><td class="memItemLeft" align="right" valign="top">amrex::Array4&lt; const amrex::Real &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">heights</a></td></tr>
+<tr class="memdesc:a625264874e5e63f666edd93bfac6db1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Physical ground (comp 0) and roof (comp 1) heights, when available.  <a href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">More...</a><br /></td></tr>
+<tr class="separator:a625264874e5e63f666edd93bfac6db1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a43b059a09dc425ecd216a6363c34243f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f">ilo</a> = 0</td></tr>
 <tr class="separator:a43b059a09dc425ecd216a6363c34243f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad0625353d487f77d3ea87968e5575d03"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#ad0625353d487f77d3ea87968e5575d03">jlo</a> = 0</td></tr>
@@ -149,7 +157,7 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:ab6f4a6b9209e26cc25e2f2b4a9c24342"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cell sizes [m].  <a href="structibseb_1_1RayMap.html#ab6f4a6b9209e26cc25e2f2b4a9c24342">More...</a><br /></td></tr>
 <tr class="separator:ab6f4a6b9209e26cc25e2f2b4a9c24342"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8874a6dcd93c297c38776a3e6c6b287a"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">z_ground</a> = 0.0</td></tr>
-<tr class="memdesc:a8874a6dcd93c297c38776a3e6c6b287a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ground height [m].  <a href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">More...</a><br /></td></tr>
+<tr class="memdesc:a8874a6dcd93c297c38776a3e6c6b287a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lowest ground height in the map [m], for a conservative ray range.  <a href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">More...</a><br /></td></tr>
 <tr class="separator:a8874a6dcd93c297c38776a3e6c6b287a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a8ba01cd1f0acb70f52a03202e4a4a4"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structibseb_1_1RayMap.html#a5a8ba01cd1f0acb70f52a03202e4a4a4">z_max</a> = 0.0</td></tr>
 <tr class="memdesc:a5a8ba01cd1f0acb70f52a03202e4a4a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tallest column the map holds [m]; a ray above it meets nothing.  <a href="structibseb_1_1RayMap.html#a5a8ba01cd1f0acb70f52a03202e4a4a4">More...</a><br /></td></tr>
@@ -164,7 +172,7 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ad09638331f2132150b0dac559c060f4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The column tops a ray cast on one rank sees: a k-collapsed map over this rank's patch of the level (its boxes grown by the halo of <a class="el" href="classIBFaceSet.html#a631a8490a3788791c5e1ff5cafd3144f">IBFaceSet::build_ray_map()</a>), with the domain and the grid it is drawn on. An entry is the domain-relative k of the highest solid cell of its column, -1 where the column is fluid; <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a> turns it into a height. The patch holds the columns of other ranks and the periodic images within the halo, so the walk needs no communication. Where <code>wrap_x</code> (<code>wrap_y</code>) is set the patch spans the whole periodic domain in x (y) and a ray that leaves it comes back in on the other side; otherwise a ray that leaves the patch has left the map: the far field is open ground (see <a class="el" href="structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126">locate()</a>). A ray is followed for as many columns as the halo's reach holds (<code>max_steps</code>), which is every column a ray no shallower than the map's floor can cross before it clears the tallest column or reaches the ground; a shallower ray stops there too, so a building beyond the halo's reach never shades, whether the map wraps or not. A level ray is followed for two rounds of the map and then counts as sky. </p>
+<div class="textblock"><p>The column tops a ray cast on one rank sees: a k-collapsed map over this rank's patch of the level (its boxes grown by the halo of <a class="el" href="classIBFaceSet.html#a631a8490a3788791c5e1ff5cafd3144f">IBFaceSet::build_ray_map()</a>), with the domain and the grid it is drawn on. An entry is the domain-relative k of the highest solid cell of its column, -1 where the column is fluid; <code>heights</code> supplies its physical top and ground where available, with the uniform-grid formula as a fallback. The patch holds the columns of other ranks and the periodic images within the halo, so the walk needs no communication. Where <code>wrap_x</code> (<code>wrap_y</code>) is set the patch spans the whole periodic domain in x (y) and a ray that leaves it comes back in on the other side; otherwise a ray that leaves the patch has left the map: the far field is open ground (see <a class="el" href="structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126">locate()</a>). A ray is followed for as many columns as the halo's reach holds (<code>max_steps</code>), which is every column a ray no shallower than the map's floor can cross before it clears the tallest column or reaches the ground; a shallower ray stops there too, so a building beyond the halo's reach never shades, whether the map wraps or not. A level ray is followed for two rounds of the map and then counts as sky. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aa6192db7e0689b8e37112b7d373ddfda"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa6192db7e0689b8e37112b7d373ddfda">&#9670;&nbsp;</a></span>center_x()</h2>
@@ -190,24 +198,24 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Center of column <code>ci</code> in x (<code>cj</code> in y) [m]; the column is counted from the domain's low corner and may lie outside it. </p>
-<div class="fragment"><div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a1ca4a39a522cb5859dc1618a60c40d08">x_lo</a> + (<span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> - <a class="code" href="structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f">ilo</a>) + amrex::Real(0.5)) * <a class="code" href="structibseb_1_1RayMap.html#a72d6536f37cb7ec4037a32e9089f87b1">dx</a>; }</div>
+<div class="fragment"><div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a1ca4a39a522cb5859dc1618a60c40d08">x_lo</a> + (<span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> - <a class="code" href="structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f">ilo</a>) + amrex::Real(0.5)) * <a class="code" href="structibseb_1_1RayMap.html#a72d6536f37cb7ec4037a32e9089f87b1">dx</a>; }</div>
 <div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_aa6b2f51de400108034e1e7e360b2c156"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">module_mp_morr_two_moment::ci</a></div><div class="ttdeci">real(c_double), private ci</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:203</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a1ca4a39a522cb5859dc1618a60c40d08"><div class="ttname"><a href="structibseb_1_1RayMap.html#a1ca4a39a522cb5859dc1618a60c40d08">ibseb::RayMap::x_lo</a></div><div class="ttdeci">amrex::Real x_lo</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:224</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a43b059a09dc425ecd216a6363c34243f"><div class="ttname"><a href="structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f">ibseb::RayMap::ilo</a></div><div class="ttdeci">int ilo</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:221</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a72d6536f37cb7ec4037a32e9089f87b1"><div class="ttname"><a href="structibseb_1_1RayMap.html#a72d6536f37cb7ec4037a32e9089f87b1">ibseb::RayMap::dx</a></div><div class="ttdeci">amrex::Real dx</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:225</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a1ca4a39a522cb5859dc1618a60c40d08"><div class="ttname"><a href="structibseb_1_1RayMap.html#a1ca4a39a522cb5859dc1618a60c40d08">ibseb::RayMap::x_lo</a></div><div class="ttdeci">amrex::Real x_lo</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:241</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a43b059a09dc425ecd216a6363c34243f"><div class="ttname"><a href="structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f">ibseb::RayMap::ilo</a></div><div class="ttdeci">int ilo</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:238</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a72d6536f37cb7ec4037a32e9089f87b1"><div class="ttname"><a href="structibseb_1_1RayMap.html#a72d6536f37cb7ec4037a32e9089f87b1">ibseb::RayMap::dx</a></div><div class="ttdeci">amrex::Real dx</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:242</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66">IBFaceSet::compute_ground_shadow()</a>, and <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3">IBFaceSet::compute_ground_shadow()</a>, and <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph" alt=""/></div>
 <map name="astructibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph" id="astructibseb_1_1RayMap_aa6192db7e0689b8e37112b7d373ddfda_icgraph">
-<area shape="rect" title=" " alt="" coords="876,42,1059,69"/>
-<area shape="rect" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66" title=" " alt="" coords="663,5,814,47"/>
-<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="649,71,828,98"/>
-<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="433,71,601,98"/>
-<area shape="rect" href="classIBFaceSet.html#ae9ee23c94d32ee5afd75f3cde4905a1c" title=" " alt="" coords="5,64,156,105"/>
-<area shape="rect" href="classIBFaceSet.html#a61dc0dd37b559642370dc5328412c091" title=" " alt="" coords="204,93,385,135"/>
+<area shape="rect" title=" " alt="" coords="677,42,860,69"/>
+<area shape="rect" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3" title=" " alt="" coords="465,5,615,47"/>
+<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="451,71,629,98"/>
+<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="235,71,403,98"/>
+<area shape="rect" href="classIBFaceSet.html#abbda80d22badfb5cd4cb7f4b2cb1a9ae" title=" " alt="" coords="21,31,171,72"/>
+<area shape="rect" href="classIBFaceSet.html#a51059505b68122a7a6f2970aefd86ed9" title=" " alt="" coords="5,96,187,137"/>
 </map>
 </div>
 
@@ -236,23 +244,23 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a596cbe679d09404e233ac62d424deeac">y_lo</a> + (<span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(cj - <a class="code" href="structibseb_1_1RayMap.html#ad0625353d487f77d3ea87968e5575d03">jlo</a>) + amrex::Real(0.5)) * <a class="code" href="structibseb_1_1RayMap.html#aa8bf1167bda842c56b104dacf6ffaccf">dy</a>; }</div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a596cbe679d09404e233ac62d424deeac"><div class="ttname"><a href="structibseb_1_1RayMap.html#a596cbe679d09404e233ac62d424deeac">ibseb::RayMap::y_lo</a></div><div class="ttdeci">amrex::Real y_lo</div><div class="ttdoc">Physical position of the domain's low corner [m].</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:224</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_aa8bf1167bda842c56b104dacf6ffaccf"><div class="ttname"><a href="structibseb_1_1RayMap.html#aa8bf1167bda842c56b104dacf6ffaccf">ibseb::RayMap::dy</a></div><div class="ttdeci">amrex::Real dy</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:225</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_ad0625353d487f77d3ea87968e5575d03"><div class="ttname"><a href="structibseb_1_1RayMap.html#ad0625353d487f77d3ea87968e5575d03">ibseb::RayMap::jlo</a></div><div class="ttdeci">int jlo</div><div class="ttdoc">Low corner of the domain, in cells.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:221</div></div>
+<div class="fragment"><div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a596cbe679d09404e233ac62d424deeac">y_lo</a> + (<span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(cj - <a class="code" href="structibseb_1_1RayMap.html#ad0625353d487f77d3ea87968e5575d03">jlo</a>) + amrex::Real(0.5)) * <a class="code" href="structibseb_1_1RayMap.html#aa8bf1167bda842c56b104dacf6ffaccf">dy</a>; }</div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a596cbe679d09404e233ac62d424deeac"><div class="ttname"><a href="structibseb_1_1RayMap.html#a596cbe679d09404e233ac62d424deeac">ibseb::RayMap::y_lo</a></div><div class="ttdeci">amrex::Real y_lo</div><div class="ttdoc">Physical position of the domain's low corner [m].</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:241</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_aa8bf1167bda842c56b104dacf6ffaccf"><div class="ttname"><a href="structibseb_1_1RayMap.html#aa8bf1167bda842c56b104dacf6ffaccf">ibseb::RayMap::dy</a></div><div class="ttdeci">amrex::Real dy</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:242</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_ad0625353d487f77d3ea87968e5575d03"><div class="ttname"><a href="structibseb_1_1RayMap.html#ad0625353d487f77d3ea87968e5575d03">ibseb::RayMap::jlo</a></div><div class="ttdeci">int jlo</div><div class="ttdoc">Low corner of the domain, in cells.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:238</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66">IBFaceSet::compute_ground_shadow()</a>, and <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3">IBFaceSet::compute_ground_shadow()</a>, and <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph" alt=""/></div>
 <map name="astructibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph" id="astructibseb_1_1RayMap_a0db6b254472fc0b7651b27d4e723a725_icgraph">
-<area shape="rect" title=" " alt="" coords="876,42,1059,69"/>
-<area shape="rect" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66" title=" " alt="" coords="663,5,814,47"/>
-<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="649,71,828,98"/>
-<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="433,71,601,98"/>
-<area shape="rect" href="classIBFaceSet.html#ae9ee23c94d32ee5afd75f3cde4905a1c" title=" " alt="" coords="5,64,156,105"/>
-<area shape="rect" href="classIBFaceSet.html#a61dc0dd37b559642370dc5328412c091" title=" " alt="" coords="204,93,385,135"/>
+<area shape="rect" title=" " alt="" coords="677,42,860,69"/>
+<area shape="rect" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3" title=" " alt="" coords="465,5,615,47"/>
+<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="451,71,629,98"/>
+<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="235,71,403,98"/>
+<area shape="rect" href="classIBFaceSet.html#abbda80d22badfb5cd4cb7f4b2cb1a9ae" title=" " alt="" coords="21,31,171,72"/>
+<area shape="rect" href="classIBFaceSet.html#a51059505b68122a7a6f2970aefd86ed9" title=" " alt="" coords="5,96,187,137"/>
 </map>
 </div>
 
@@ -292,13 +300,15 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>Top height of column <code>(ci, cj)</code> of the map (the ground where it is fluid). </p>
-<div class="fragment"><div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;    {</div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> kt = <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a>, cj, <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[2]);</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;        <span class="keywordflow">return</span> (kt &lt; 0) ? <a class="code" href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">z_ground</a> : <a class="code" href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">z_ground</a> + (kt + 1) * <a class="code" href="structibseb_1_1RayMap.html#ab6f4a6b9209e26cc25e2f2b4a9c24342">dz</a>;</div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;    }</div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a1d30cb1bd2e553cf03aa9d9ead2f7fa0"><div class="ttname"><a href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">ibseb::RayMap::top</a></div><div class="ttdeci">amrex::Array4&lt; const int &gt; top</div><div class="ttdoc">Column tops over the patch (any k index; use top.begin[2])</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:220</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a8874a6dcd93c297c38776a3e6c6b287a"><div class="ttname"><a href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">ibseb::RayMap::z_ground</a></div><div class="ttdeci">amrex::Real z_ground</div><div class="ttdoc">Ground height [m].</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:226</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_ab6f4a6b9209e26cc25e2f2b4a9c24342"><div class="ttname"><a href="structibseb_1_1RayMap.html#ab6f4a6b9209e26cc25e2f2b4a9c24342">ibseb::RayMap::dz</a></div><div class="ttdeci">amrex::Real dz</div><div class="ttdoc">Cell sizes [m].</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:225</div></div>
+<div class="fragment"><div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    {</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">heights</a>) { <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">heights</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a>, cj, <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[2], 1); }</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> kt = <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a>, cj, <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[2]);</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;        <span class="keywordflow">return</span> (kt &lt; 0) ? <a class="code" href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">z_ground</a> : <a class="code" href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">z_ground</a> + (kt + 1) * <a class="code" href="structibseb_1_1RayMap.html#ab6f4a6b9209e26cc25e2f2b4a9c24342">dz</a>;</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;    }</div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a1d30cb1bd2e553cf03aa9d9ead2f7fa0"><div class="ttname"><a href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">ibseb::RayMap::top</a></div><div class="ttdeci">amrex::Array4&lt; const int &gt; top</div><div class="ttdoc">Column tops over the patch (any k index; use top.begin[2])</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:236</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a625264874e5e63f666edd93bfac6db1e"><div class="ttname"><a href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">ibseb::RayMap::heights</a></div><div class="ttdeci">amrex::Array4&lt; const amrex::Real &gt; heights</div><div class="ttdoc">Physical ground (comp 0) and roof (comp 1) heights, when available.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:237</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a8874a6dcd93c297c38776a3e6c6b287a"><div class="ttname"><a href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">ibseb::RayMap::z_ground</a></div><div class="ttdeci">amrex::Real z_ground</div><div class="ttdoc">Lowest ground height in the map [m], for a conservative ray range.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:243</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_ab6f4a6b9209e26cc25e2f2b4a9c24342"><div class="ttname"><a href="structibseb_1_1RayMap.html#ab6f4a6b9209e26cc25e2f2b4a9c24342">ibseb::RayMap::dz</a></div><div class="ttdeci">amrex::Real dz</div><div class="ttdoc">Cell sizes [m].</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:242</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, and <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>.</p>
 <div class="dynheader">
@@ -306,20 +316,79 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structibseb_1_1RayMap_a57047fb185e6a68911010add2b5340a4_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_a57047fb185e6a68911010add2b5340a4_icgraph" alt=""/></div>
 <map name="astructibseb_1_1RayMap_a57047fb185e6a68911010add2b5340a4_icgraph" id="astructibseb_1_1RayMap_a57047fb185e6a68911010add2b5340a4_icgraph">
-<area shape="rect" title=" " alt="" coords="1116,210,1319,237"/>
-<area shape="rect" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f" title=" " alt="" coords="887,181,1068,207"/>
-<area shape="rect" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503" title=" " alt="" coords="895,239,1060,266"/>
-<area shape="rect" href="namespaceibseb.html#ad57393ea9cb57e0e9ef59027908c6e3b" title=" " alt="" coords="451,122,593,149"/>
-<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="659,181,838,207"/>
-<area shape="rect" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66" title=" " alt="" coords="219,5,370,47"/>
-<area shape="rect" href="classIBFaceSet.html#ae9ee23c94d32ee5afd75f3cde4905a1c" title=" " alt="" coords="5,173,156,215"/>
-<area shape="rect" href="classIBFaceSet.html#a61dc0dd37b559642370dc5328412c091" title=" " alt="" coords="204,173,385,215"/>
-<area shape="rect" href="classIBFaceSet.html#a68f1f8fb3745e77312c3cf12564f6ad7" title=" " alt="" coords="220,122,369,149"/>
-<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="438,181,606,207"/>
-<area shape="rect" href="namespaceibseb.html#a0bfc47e100bb3c19199868c0e5abd6d8" title=" " alt="" coords="693,239,804,266"/>
-<area shape="rect" href="namespaceibseb.html#a29052b8aad06ff18808e2f190d718533" title=" " alt="" coords="659,297,839,323"/>
-<area shape="rect" href="classIBFaceSet.html#a47e4c255de46242953937aba7cb880df" title=" " alt="" coords="447,232,597,273"/>
-<area shape="rect" href="classIBFaceSet.html#ae323b28a0a9d77809e1fac8798ff3e34" title=" " alt="" coords="433,297,611,339"/>
+<area shape="rect" title=" " alt="" coords="917,185,1120,211"/>
+<area shape="rect" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f" title=" " alt="" coords="688,155,869,182"/>
+<area shape="rect" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503" title=" " alt="" coords="696,214,861,241"/>
+<area shape="rect" href="namespaceibseb.html#ad57393ea9cb57e0e9ef59027908c6e3b" title=" " alt="" coords="252,105,395,131"/>
+<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="461,155,639,182"/>
+<area shape="rect" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3" title=" " alt="" coords="21,5,171,47"/>
+<area shape="rect" href="classIBFaceSet.html#abbda80d22badfb5cd4cb7f4b2cb1a9ae" title=" " alt="" coords="21,123,171,164"/>
+<area shape="rect" href="classIBFaceSet.html#a51059505b68122a7a6f2970aefd86ed9" title=" " alt="" coords="5,188,187,229"/>
+<area shape="rect" href="classIBFaceSet.html#a68f1f8fb3745e77312c3cf12564f6ad7" title=" " alt="" coords="21,71,171,98"/>
+<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="239,155,407,182"/>
+<area shape="rect" href="namespaceibseb.html#a0bfc47e100bb3c19199868c0e5abd6d8" title=" " alt="" coords="495,214,605,241"/>
+<area shape="rect" href="namespaceibseb.html#a29052b8aad06ff18808e2f190d718533" title=" " alt="" coords="460,271,640,298"/>
+<area shape="rect" href="classIBFaceSet.html#a47e4c255de46242953937aba7cb880df" title=" " alt="" coords="248,207,399,248"/>
+<area shape="rect" href="classIBFaceSet.html#ae323b28a0a9d77809e1fac8798ff3e34" title=" " alt="" coords="235,272,412,313"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac3443db353e207f70ece7e587415cc20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3443db353e207f70ece7e587415cc20">&#9670;&nbsp;</a></span>ground()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ibseb::RayMap::ground </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ci</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>cj</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;    {</div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">heights</a> ? <a class="code" href="structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e">heights</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a>, cj, <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[2], 0) : <a class="code" href="structibseb_1_1RayMap.html#a8874a6dcd93c297c38776a3e6c6b287a">z_ground</a>;</div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;    }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3">IBFaceSet::compute_ground_shadow()</a>, <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>, and <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structibseb_1_1RayMap_ac3443db353e207f70ece7e587415cc20_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_ac3443db353e207f70ece7e587415cc20_icgraph" alt=""/></div>
+<map name="astructibseb_1_1RayMap_ac3443db353e207f70ece7e587415cc20_icgraph" id="astructibseb_1_1RayMap_ac3443db353e207f70ece7e587415cc20_icgraph">
+<area shape="rect" title=" " alt="" coords="689,86,860,113"/>
+<area shape="rect" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3" title=" " alt="" coords="477,20,627,61"/>
+<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="463,86,641,113"/>
+<area shape="rect" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503" title=" " alt="" coords="469,143,635,170"/>
+<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="241,78,409,105"/>
+<area shape="rect" href="classIBFaceSet.html#abbda80d22badfb5cd4cb7f4b2cb1a9ae" title=" " alt="" coords="21,5,171,47"/>
+<area shape="rect" href="classIBFaceSet.html#a51059505b68122a7a6f2970aefd86ed9" title=" " alt="" coords="5,71,187,112"/>
+<area shape="rect" href="namespaceibseb.html#a0bfc47e100bb3c19199868c0e5abd6d8" title=" " alt="" coords="269,143,380,170"/>
+<area shape="rect" href="namespaceibseb.html#a29052b8aad06ff18808e2f190d718533" title=" " alt="" coords="235,201,415,227"/>
+<area shape="rect" href="classIBFaceSet.html#a47e4c255de46242953937aba7cb880df" title=" " alt="" coords="21,136,171,177"/>
+<area shape="rect" href="classIBFaceSet.html#ae323b28a0a9d77809e1fac8798ff3e34" title=" " alt="" coords="7,201,185,243"/>
 </map>
 </div>
 
@@ -359,43 +428,97 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>Whether the map holds column <code>(ci, cj)</code> (wrapped into the patch where the patch spans the domain). </p>
-<div class="fragment"><div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;    {</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> &lt; <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[0] || <a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> &gt;= <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.end[0]) {</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;            <span class="keywordflow">if</span> (!<a class="code" href="structibseb_1_1RayMap.html#a6599969e993f06e150bcbd87097a399e">wrap_x</a>) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;            <a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> = <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[0] + ((<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> - <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[0]) % <a class="code" href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">nx</a> + <a class="code" href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">nx</a>) % <a class="code" href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">nx</a>;</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;        }</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;        <span class="keywordflow">if</span> (cj &lt; <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[1] || cj &gt;= <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.end[1]) {</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;            <span class="keywordflow">if</span> (!<a class="code" href="structibseb_1_1RayMap.html#a8c6eaea30dc4f96dc0cbb04132465576">wrap_y</a>) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;            cj = <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[1] + ((cj - <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[1]) % <a class="code" href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ny</a> + <a class="code" href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ny</a>) % <a class="code" href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ny</a>;</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;        }</div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    }</div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a6599969e993f06e150bcbd87097a399e"><div class="ttname"><a href="structibseb_1_1RayMap.html#a6599969e993f06e150bcbd87097a399e">ibseb::RayMap::wrap_x</a></div><div class="ttdeci">bool wrap_x</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:223</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a6b704a421c6aeecef4cbeb7444577a47"><div class="ttname"><a href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ibseb::RayMap::ny</a></div><div class="ttdeci">int ny</div><div class="ttdoc">Columns of the domain in x and y.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:222</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_a8c6eaea30dc4f96dc0cbb04132465576"><div class="ttname"><a href="structibseb_1_1RayMap.html#a8c6eaea30dc4f96dc0cbb04132465576">ibseb::RayMap::wrap_y</a></div><div class="ttdeci">bool wrap_y</div><div class="ttdoc">The patch spans the periodic domain in x / y.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:223</div></div>
-<div class="ttc" id="astructibseb_1_1RayMap_html_ae6ad433361d8d9660dd98ec8793695fb"><div class="ttname"><a href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">ibseb::RayMap::nx</a></div><div class="ttdeci">int nx</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:222</div></div>
+<div class="fragment"><div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;    {</div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> &lt; <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[0] || <a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> &gt;= <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.end[0]) {</div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;            <span class="keywordflow">if</span> (!<a class="code" href="structibseb_1_1RayMap.html#a6599969e993f06e150bcbd87097a399e">wrap_x</a>) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;            <a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> = <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[0] + ((<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a> - <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[0]) % <a class="code" href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">nx</a> + <a class="code" href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">nx</a>) % <a class="code" href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">nx</a>;</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;        }</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;        <span class="keywordflow">if</span> (cj &lt; <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[1] || cj &gt;= <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.end[1]) {</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;            <span class="keywordflow">if</span> (!<a class="code" href="structibseb_1_1RayMap.html#a8c6eaea30dc4f96dc0cbb04132465576">wrap_y</a>) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            cj = <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[1] + ((cj - <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[1]) % <a class="code" href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ny</a> + <a class="code" href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ny</a>) % <a class="code" href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ny</a>;</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;        }</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    }</div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a6599969e993f06e150bcbd87097a399e"><div class="ttname"><a href="structibseb_1_1RayMap.html#a6599969e993f06e150bcbd87097a399e">ibseb::RayMap::wrap_x</a></div><div class="ttdeci">bool wrap_x</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:240</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a6b704a421c6aeecef4cbeb7444577a47"><div class="ttname"><a href="structibseb_1_1RayMap.html#a6b704a421c6aeecef4cbeb7444577a47">ibseb::RayMap::ny</a></div><div class="ttdeci">int ny</div><div class="ttdoc">Columns of the domain in x and y.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:239</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_a8c6eaea30dc4f96dc0cbb04132465576"><div class="ttname"><a href="structibseb_1_1RayMap.html#a8c6eaea30dc4f96dc0cbb04132465576">ibseb::RayMap::wrap_y</a></div><div class="ttdeci">bool wrap_y</div><div class="ttdoc">The patch spans the periodic domain in x / y.</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:240</div></div>
+<div class="ttc" id="astructibseb_1_1RayMap_html_ae6ad433361d8d9660dd98ec8793695fb"><div class="ttname"><a href="structibseb_1_1RayMap.html#ae6ad433361d8d9660dd98ec8793695fb">ibseb::RayMap::nx</a></div><div class="ttdeci">int nx</div><div class="ttdef"><b>Definition:</b> ERF_IBSEBSolar.H:239</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#ab68767910306b4a7765ec506dc7e9810">IBFaceSet::compute_ground_walls()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, and <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classIBFaceSet.html#ab68767910306b4a7765ec506dc7e9810">IBFaceSet::compute_ground_walls()</a>, <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>, <a class="el" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f">ibseb::ray_blocked_walk()</a>, and <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structibseb_1_1RayMap_a9c1d8aaf000af54f3d23b8d27c641126_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_a9c1d8aaf000af54f3d23b8d27c641126_icgraph" alt=""/></div>
 <map name="astructibseb_1_1RayMap_a9c1d8aaf000af54f3d23b8d27c641126_icgraph" id="astructibseb_1_1RayMap_a9c1d8aaf000af54f3d23b8d27c641126_icgraph">
-<area shape="rect" title=" " alt="" coords="1116,181,1283,207"/>
-<area shape="rect" href="classIBFaceSet.html#ab68767910306b4a7765ec506dc7e9810" title=" " alt="" coords="902,115,1053,156"/>
-<area shape="rect" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f" title=" " alt="" coords="887,181,1068,207"/>
-<area shape="rect" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503" title=" " alt="" coords="895,239,1060,266"/>
-<area shape="rect" href="namespaceibseb.html#ad57393ea9cb57e0e9ef59027908c6e3b" title=" " alt="" coords="451,122,593,149"/>
-<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="659,181,838,207"/>
-<area shape="rect" href="classIBFaceSet.html#a698c3b36cc3c9a4d16958389b405ad66" title=" " alt="" coords="219,5,370,47"/>
-<area shape="rect" href="classIBFaceSet.html#ae9ee23c94d32ee5afd75f3cde4905a1c" title=" " alt="" coords="5,173,156,215"/>
-<area shape="rect" href="classIBFaceSet.html#a61dc0dd37b559642370dc5328412c091" title=" " alt="" coords="204,173,385,215"/>
-<area shape="rect" href="classIBFaceSet.html#a68f1f8fb3745e77312c3cf12564f6ad7" title=" " alt="" coords="220,122,369,149"/>
-<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="438,181,606,207"/>
-<area shape="rect" href="namespaceibseb.html#a0bfc47e100bb3c19199868c0e5abd6d8" title=" " alt="" coords="693,239,804,266"/>
-<area shape="rect" href="namespaceibseb.html#a29052b8aad06ff18808e2f190d718533" title=" " alt="" coords="659,297,839,323"/>
-<area shape="rect" href="classIBFaceSet.html#a47e4c255de46242953937aba7cb880df" title=" " alt="" coords="447,232,597,273"/>
-<area shape="rect" href="classIBFaceSet.html#ae323b28a0a9d77809e1fac8798ff3e34" title=" " alt="" coords="433,297,611,339"/>
+<area shape="rect" title=" " alt="" coords="917,97,1084,123"/>
+<area shape="rect" href="classIBFaceSet.html#ab68767910306b4a7765ec506dc7e9810" title=" " alt="" coords="703,5,854,47"/>
+<area shape="rect" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff" title=" " alt="" coords="461,71,639,98"/>
+<area shape="rect" href="namespaceibseb.html#a2c26b6b7dcbd774d1127524ced18dc6f" title=" " alt="" coords="688,122,869,149"/>
+<area shape="rect" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503" title=" " alt="" coords="696,181,861,207"/>
+<area shape="rect" href="namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be" title=" " alt="" coords="239,71,407,98"/>
+<area shape="rect" href="classIBFaceSet.html#abbda80d22badfb5cd4cb7f4b2cb1a9ae" title=" " alt="" coords="21,24,171,65"/>
+<area shape="rect" href="classIBFaceSet.html#a51059505b68122a7a6f2970aefd86ed9" title=" " alt="" coords="5,89,187,131"/>
+<area shape="rect" href="namespaceibseb.html#ad57393ea9cb57e0e9ef59027908c6e3b" title=" " alt="" coords="252,122,395,149"/>
+<area shape="rect" href="classIBFaceSet.html#a21b7acabd16e5a1782eea00d4548cac3" title=" " alt="" coords="21,155,171,196"/>
+<area shape="rect" href="classIBFaceSet.html#a68f1f8fb3745e77312c3cf12564f6ad7" title=" " alt="" coords="21,221,171,247"/>
+<area shape="rect" href="namespaceibseb.html#a0bfc47e100bb3c19199868c0e5abd6d8" title=" " alt="" coords="495,181,605,207"/>
+<area shape="rect" href="namespaceibseb.html#a29052b8aad06ff18808e2f190d718533" title=" " alt="" coords="460,238,640,265"/>
+<area shape="rect" href="classIBFaceSet.html#a47e4c255de46242953937aba7cb880df" title=" " alt="" coords="248,173,399,215"/>
+<area shape="rect" href="classIBFaceSet.html#ae323b28a0a9d77809e1fac8798ff3e34" title=" " alt="" coords="235,239,412,280"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae2f1f3e7619a441da68b336313c14500"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2f1f3e7619a441da68b336313c14500">&#9670;&nbsp;</a></span>solid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool ibseb::RayMap::solid </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ci</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>cj</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;    {</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#aa6b2f51de400108034e1e7e360b2c156">ci</a>, cj, <a class="code" href="structibseb_1_1RayMap.html#a1d30cb1bd2e553cf03aa9d9ead2f7fa0">top</a>.begin[2]) &gt;= 0;</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;    }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structibseb_1_1RayMap_ae2f1f3e7619a441da68b336313c14500_icgraph.png" border="0" usemap="#astructibseb_1_1RayMap_ae2f1f3e7619a441da68b336313c14500_icgraph" alt=""/></div>
+<map name="astructibseb_1_1RayMap_ae2f1f3e7619a441da68b336313c14500_icgraph" id="astructibseb_1_1RayMap_ae2f1f3e7619a441da68b336313c14500_icgraph">
+<area shape="rect" title=" " alt="" coords="672,46,829,73"/>
+<area shape="rect" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503" title=" " alt="" coords="459,46,624,73"/>
+<area shape="rect" href="namespaceibseb.html#a0bfc47e100bb3c19199868c0e5abd6d8" title=" " alt="" coords="265,17,376,43"/>
+<area shape="rect" href="namespaceibseb.html#a29052b8aad06ff18808e2f190d718533" title=" " alt="" coords="231,71,411,98"/>
+<area shape="rect" href="classIBFaceSet.html#a47e4c255de46242953937aba7cb880df" title=" " alt="" coords="19,5,169,47"/>
+<area shape="rect" href="classIBFaceSet.html#ae323b28a0a9d77809e1fac8798ff3e34" title=" " alt="" coords="5,71,183,112"/>
 </map>
 </div>
 
@@ -449,6 +572,24 @@ Here is the caller graph for this function:</div>
 <p>Cell sizes [m]. </p>
 
 <p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+
+</div>
+</div>
+<a id="a625264874e5e63f666edd93bfac6db1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a625264874e5e63f666edd93bfac6db1e">&#9670;&nbsp;</a></span>heights</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Array4&lt;const amrex::Real&gt; ibseb::RayMap::heights</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Physical ground (comp 0) and roof (comp 1) heights, when available. </p>
+
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a>, <a class="el" href="structibseb_1_1RayMap.html#ac3443db353e207f70ece7e587415cc20">ground()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>
@@ -586,7 +727,7 @@ Here is the caller graph for this function:</div>
 
 <p>Column tops over the patch (any k index; use <code>top.begin[2]</code>) </p>
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a>, <a class="el" href="structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126">locate()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a>, <a class="el" href="structibseb_1_1RayMap.html#ac3443db353e207f70ece7e587415cc20">ground()</a>, <a class="el" href="structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126">locate()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>, and <a class="el" href="structibseb_1_1RayMap.html#ae2f1f3e7619a441da68b336313c14500">solid()</a>.</p>
 
 </div>
 </div>
@@ -670,9 +811,9 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Ground height [m]. </p>
+<p>Lowest ground height in the map [m], for a conservative ray range. </p>
 
-<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a>, <a class="el" href="namespaceibseb.html#a25fe888b3e6feffe1bdc862abf5979ff">ibseb::ray_blocked_near()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4">column_top()</a>, <a class="el" href="structibseb_1_1RayMap.html#ac3443db353e207f70ece7e587415cc20">ground()</a>, <a class="el" href="namespaceibseb.html#a2cefe291d11c4543832d4ed93d743503">ibseb::ray_hit_landing()</a>, and <a class="el" href="classIBFaceSet.html#a0246b27d875c9c3e98d8c4e320b6da05">IBFaceSet::ray_map()</a>.</p>
 
 </div>
 </div>

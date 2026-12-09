@@ -784,7 +784,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l00775"></a><span class="lineno">  775</span>&#160;    constexpr <span class="keywordtype">double</span> t0c = 273.15;</div>
 <div class="line"><a name="l00776"></a><span class="lineno">  776</span>&#160;    [[maybe_unused]] constexpr <span class="keywordtype">double</span> ep1 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__Constants_8H.html#a0ab59ff21ef0b178fde0843394f5674a">R_v</a> / <a class="code" href="ERF__Constants_8H.html#aeb133d0ac46d639050313ce36187e870">R_d</a> - <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>);</div>
 <div class="line"><a name="l00777"></a><span class="lineno">  777</span>&#160;    constexpr <span class="keywordtype">double</span> ep2 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__Constants_8H.html#aeb133d0ac46d639050313ce36187e870">R_d</a> / <a class="code" href="ERF__Constants_8H.html#a0ab59ff21ef0b178fde0843394f5674a">R_v</a>);</div>
-<div class="line"><a name="l00778"></a><span class="lineno">  778</span>&#160;    constexpr <span class="keywordtype">double</span> qmin = 1.0e-12;</div>
+<div class="line"><a name="l00778"></a><span class="lineno">  778</span>&#160;    constexpr <span class="keywordtype">double</span> <a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a> = 1.0e-12;</div>
 <div class="line"><a name="l00779"></a><span class="lineno">  779</span>&#160;    constexpr <span class="keywordtype">double</span> <a class="code" href="namespacemodule__model__constants.html#ab0fb95ff697a4980150de9ebe54cf32e">xls</a> = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__MicrophysicsConstants_8H.html#a3ab435b88eae71bef826cb01254ff33d">lsub</a>);</div>
 <div class="line"><a name="l00780"></a><span class="lineno">  780</span>&#160;    constexpr <span class="keywordtype">double</span> <a class="code" href="namespacemodule__model__constants.html#a397586a07abf0189e6f7a989b8aa2348">xlv0</a> = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__MicrophysicsConstants_8H.html#a1a4a1b5aaf1d37a8a175a7b7177e9e2c">lat_vap</a>);</div>
 <div class="line"><a name="l00781"></a><span class="lineno">  781</span>&#160;    constexpr <span class="keywordtype">double</span> xlf0 = <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__MicrophysicsConstants_8H.html#ab9605510ecc8468f94a0ba1842a0bf13">lat_ice</a>);</div>
@@ -963,7 +963,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l00954"></a><span class="lineno">  954</span>&#160;            qr_arr.dataPtr(), qs_arr.dataPtr(), qg_arr.dataPtr(),</div>
 <div class="line"><a name="l00955"></a><span class="lineno">  955</span>&#160;            nn_arr.dataPtr(), nc_arr.dataPtr(), nr_arr.dataPtr(),  <span class="comment">// WDM6 number concentrations</span></div>
 <div class="line"><a name="l00956"></a><span class="lineno">  956</span>&#160;            den_arr.dataPtr(), p_arr.dataPtr(), delz_arr.dataPtr(),</div>
-<div class="line"><a name="l00957"></a><span class="lineno">  957</span>&#160;            <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(dt_advance), <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>, cpd, <a class="code" href="namespacemodule__model__constants.html#a9373ccf0bebbd8f1d7eb57fdd47715a1">cpv</a>, rd, rv, t0c, ep1, ep2, qmin,</div>
+<div class="line"><a name="l00957"></a><span class="lineno">  957</span>&#160;            <span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(dt_advance), <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>, cpd, <a class="code" href="namespacemodule__model__constants.html#a9373ccf0bebbd8f1d7eb57fdd47715a1">cpv</a>, rd, rv, t0c, ep1, ep2, <a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>,</div>
 <div class="line"><a name="l00958"></a><span class="lineno">  958</span>&#160;            <a class="code" href="namespacemodule__model__constants.html#ab0fb95ff697a4980150de9ebe54cf32e">xls</a>, <a class="code" href="namespacemodule__model__constants.html#a397586a07abf0189e6f7a989b8aa2348">xlv0</a>, xlf0, den0, denr, <a class="code" href="namespacemodule__model__constants.html#a2e8a3a2056dd58dd0f20ebaa13b06053">cliq</a>, <a class="code" href="namespacemodule__model__constants.html#a00368b9ce5c58c66771670d6503119de">cice</a>, <a class="code" href="namespacemodule__model__constants.html#ac7df746202dcbf75aa1e625fe7264b96">psat</a>,</div>
 <div class="line"><a name="l00959"></a><span class="lineno">  959</span>&#160;            ccn0, xland_arr.dataPtr(),  <span class="comment">// WDM6 parameters</span></div>
 <div class="line"><a name="l00960"></a><span class="lineno">  960</span>&#160;            rainacc_arr.dataPtr(), rainncv_arr.dataPtr(), sr_arr.dataPtr(),</div>
@@ -1229,7 +1229,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l01220"></a><span class="lineno"> 1220</span>&#160;        <span class="comment">// Compute cpm and xl once from initial state</span></div>
 <div class="line"><a name="l01221"></a><span class="lineno"> 1221</span>&#160;        <span class="keyword">const</span> Real xlv1_loc = <a class="code" href="classWDM6.html#ac62e13d2ced7105d7001941d3babd486">m_xlv1</a>;</div>
 <div class="line"><a name="l01222"></a><span class="lineno"> 1222</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l01223"></a><span class="lineno"> 1223</span>&#160;            cpm_arr(i,j,k) = <a class="code" href="ERF__AdvanceWDM6_8cpp.html#aa3c691cfc4753f9ca210aba0366a1ab3">wdm6_cpmcal</a>(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(qmin), Real(cpd), Real(<a class="code" href="namespacemodule__model__constants.html#a9373ccf0bebbd8f1d7eb57fdd47715a1">cpv</a>));</div>
+<div class="line"><a name="l01223"></a><span class="lineno"> 1223</span>&#160;            cpm_arr(i,j,k) = <a class="code" href="ERF__AdvanceWDM6_8cpp.html#aa3c691cfc4753f9ca210aba0366a1ab3">wdm6_cpmcal</a>(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>), Real(cpd), Real(<a class="code" href="namespacemodule__model__constants.html#a9373ccf0bebbd8f1d7eb57fdd47715a1">cpv</a>));</div>
 <div class="line"><a name="l01224"></a><span class="lineno"> 1224</span>&#160;            xl_arr(i,j,k) = <a class="code" href="ERF__AdvanceWDM6_8cpp.html#a31ad928435e697bc747894d2f613ea44">wdm6_xlcal</a>(t_arr(i,j,k), Real(<a class="code" href="namespacemodule__model__constants.html#a397586a07abf0189e6f7a989b8aa2348">xlv0</a>), xlv1_loc, Real(t0c));</div>
 <div class="line"><a name="l01225"></a><span class="lineno"> 1225</span>&#160;        });</div>
 <div class="line"><a name="l01226"></a><span class="lineno"> 1226</span>&#160; </div>
@@ -1354,9 +1354,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l01345"></a><span class="lineno"> 1345</span>&#160;                        : Real(<a class="code" href="namespacemodule__model__constants.html#ac7df746202dcbf75aa1e625fe7264b96">psat</a>) * std::exp(std::log(tr) * xa) * std::exp(xb * (Real(1.0) - tr));</div>
 <div class="line"><a name="l01346"></a><span class="lineno"> 1346</span>&#160;                    qsw = amrex::min(qsw, <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(0.99) * p_arr(i,j,k));</div>
 <div class="line"><a name="l01347"></a><span class="lineno"> 1347</span>&#160;                    qsw = Real(ep2) * qsw / (p_arr(i,j,k) - qsw);</div>
-<div class="line"><a name="l01348"></a><span class="lineno"> 1348</span>&#160;                    qsw = amrex::max(qsw, Real(qmin));</div>
+<div class="line"><a name="l01348"></a><span class="lineno"> 1348</span>&#160;                    qsw = amrex::max(qsw, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l01349"></a><span class="lineno"> 1349</span>&#160;                    qsatw_arr(i,j,k) = qsw;</div>
-<div class="line"><a name="l01350"></a><span class="lineno"> 1350</span>&#160;                    rhw_arr(i,j,k) = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k) / qsw, Real(qmin));</div>
+<div class="line"><a name="l01350"></a><span class="lineno"> 1350</span>&#160;                    rhw_arr(i,j,k) = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k) / qsw, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l01351"></a><span class="lineno"> 1351</span>&#160; </div>
 <div class="line"><a name="l01352"></a><span class="lineno"> 1352</span>&#160;                    <span class="comment">// Saturation over ice</span></div>
 <div class="line"><a name="l01353"></a><span class="lineno"> 1353</span>&#160;                    Real qsi = use_shared_sat</div>
@@ -1366,9 +1366,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l01357"></a><span class="lineno"> 1357</span>&#160;                        : Real(<a class="code" href="namespacemodule__model__constants.html#ac7df746202dcbf75aa1e625fe7264b96">psat</a>) * std::exp(std::log(tr) * xa) * std::exp(xb * (Real(1.0) - tr));</div>
 <div class="line"><a name="l01358"></a><span class="lineno"> 1358</span>&#160;                    qsi = amrex::min(qsi, <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(0.99) * p_arr(i,j,k));</div>
 <div class="line"><a name="l01359"></a><span class="lineno"> 1359</span>&#160;                    qsi = Real(ep2) * qsi / (p_arr(i,j,k) - qsi);</div>
-<div class="line"><a name="l01360"></a><span class="lineno"> 1360</span>&#160;                    qsi = amrex::max(qsi, Real(qmin));</div>
+<div class="line"><a name="l01360"></a><span class="lineno"> 1360</span>&#160;                    qsi = amrex::max(qsi, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l01361"></a><span class="lineno"> 1361</span>&#160;                    qsati_arr(i,j,k) = qsi;</div>
-<div class="line"><a name="l01362"></a><span class="lineno"> 1362</span>&#160;                    rhi_arr(i,j,k) = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k) / qsi, Real(qmin));</div>
+<div class="line"><a name="l01362"></a><span class="lineno"> 1362</span>&#160;                    rhi_arr(i,j,k) = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k) / qsi, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l01363"></a><span class="lineno"> 1363</span>&#160;                });</div>
 <div class="line"><a name="l01364"></a><span class="lineno"> 1364</span>&#160;            }</div>
 <div class="line"><a name="l01365"></a><span class="lineno"> 1365</span>&#160; </div>
@@ -1434,7 +1434,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l01425"></a><span class="lineno"> 1425</span>&#160;            <span class="comment">//   - ice number concentration xni</span></div>
 <div class="line"><a name="l01426"></a><span class="lineno"> 1426</span>&#160;            <span class="comment">// ============================================================</span></div>
 <div class="line"><a name="l01427"></a><span class="lineno"> 1427</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l01428"></a><span class="lineno"> 1428</span>&#160;                <span class="keywordflow">if</span> (qc_arr(i,j,k) &lt;= Real(qmin) || nc_arr(i,j,k) &lt;= Real(1.e1)) {</div>
+<div class="line"><a name="l01428"></a><span class="lineno"> 1428</span>&#160;                <span class="keywordflow">if</span> (qc_arr(i,j,k) &lt;= Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>) || nc_arr(i,j,k) &lt;= Real(1.e1)) {</div>
 <div class="line"><a name="l01429"></a><span class="lineno"> 1429</span>&#160;                    rslopec_arr(i,j,k)  = rslopecmax_loc;</div>
 <div class="line"><a name="l01430"></a><span class="lineno"> 1430</span>&#160;                    rslopec2_arr(i,j,k) = rslopec2max_loc;</div>
 <div class="line"><a name="l01431"></a><span class="lineno"> 1431</span>&#160;                    rslopec3_arr(i,j,k) = rslopec3max_loc;</div>
@@ -1444,7 +1444,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l01435"></a><span class="lineno"> 1435</span>&#160;                    rslopec2_arr(i,j,k) = rslopec_arr(i,j,k) * rslopec_arr(i,j,k);</div>
 <div class="line"><a name="l01436"></a><span class="lineno"> 1436</span>&#160;                    rslopec3_arr(i,j,k) = rslopec2_arr(i,j,k) * rslopec_arr(i,j,k);</div>
 <div class="line"><a name="l01437"></a><span class="lineno"> 1437</span>&#160;                }</div>
-<div class="line"><a name="l01438"></a><span class="lineno"> 1438</span>&#160;                xni_arr(i,j,k) = <a class="code" href="ERF__AdvanceWDM6_8cpp.html#ab18edee708b6c19a54ebb6fb7268f0d6">wdm6_xni_exact</a>(qi_arr(i,j,k), den_arr(i,j,k), Real(qmin));</div>
+<div class="line"><a name="l01438"></a><span class="lineno"> 1438</span>&#160;                xni_arr(i,j,k) = <a class="code" href="ERF__AdvanceWDM6_8cpp.html#ab18edee708b6c19a54ebb6fb7268f0d6">wdm6_xni_exact</a>(qi_arr(i,j,k), den_arr(i,j,k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l01439"></a><span class="lineno"> 1439</span>&#160;            });</div>
 <div class="line"><a name="l01440"></a><span class="lineno"> 1440</span>&#160; </div>
 <div class="line"><a name="l01441"></a><span class="lineno"> 1441</span>&#160; </div>
@@ -2031,7 +2031,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02022"></a><span class="lineno"> 2022</span>&#160;                    <span class="keyword">const</span> Real qim = qi_arr(i,j,k);  <span class="comment">// preserve old ice amount</span></div>
 <div class="line"><a name="l02023"></a><span class="lineno"> 2023</span>&#160; </div>
 <div class="line"><a name="l02024"></a><span class="lineno"> 2024</span>&#160;                    qc_arr(i,j,k)   += qim;                           <span class="comment">// qci(:,:,1) += qci(:,:,2)</span></div>
-<div class="line"><a name="l02025"></a><span class="lineno"> 2025</span>&#160;                    <span class="keywordflow">if</span> (qim &gt; Real(qmin)) {</div>
+<div class="line"><a name="l02025"></a><span class="lineno"> 2025</span>&#160;                    <span class="keywordflow">if</span> (qim &gt; Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) {</div>
 <div class="line"><a name="l02026"></a><span class="lineno"> 2026</span>&#160;                        nc_arr(i,j,k) += xni_arr(i,j,k);               <span class="comment">// ncr(:,:,2) += xni</span></div>
 <div class="line"><a name="l02027"></a><span class="lineno"> 2027</span>&#160;                    }</div>
 <div class="line"><a name="l02028"></a><span class="lineno"> 2028</span>&#160;                    t_arr(i,j,k)    -= <a class="code" href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4cac789221474886a6e17e68eaded671f7d">xlf</a> / cpm_arr(i,j,k) * qim;    <span class="comment">// latent heat release</span></div>
@@ -2072,7 +2072,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02063"></a><span class="lineno"> 2063</span>&#160; </div>
 <div class="line"><a name="l02064"></a><span class="lineno"> 2064</span>&#160;                <span class="comment">// Heterogeneous freezing (Biggs, contact/immersion): 0 &gt; T &gt; -40C</span></div>
 <div class="line"><a name="l02065"></a><span class="lineno"> 2065</span>&#160;                <span class="comment">// Trigger: supcol &gt; 0 (T &lt; T0c) AND qc &gt; qmin</span></div>
-<div class="line"><a name="l02066"></a><span class="lineno"> 2066</span>&#160;                <span class="keywordflow">if</span> (supcol &gt; Real(0.0) &amp;&amp; qc_arr(i,j,k) &gt; Real(qmin)) {</div>
+<div class="line"><a name="l02066"></a><span class="lineno"> 2066</span>&#160;                <span class="keywordflow">if</span> (supcol &gt; Real(0.0) &amp;&amp; qc_arr(i,j,k) &gt; Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) {</div>
 <div class="line"><a name="l02067"></a><span class="lineno"> 2067</span>&#160;                    <span class="keyword">const</span> Real supcolt = amrex::min(supcol, Real(70.0));</div>
 <div class="line"><a name="l02068"></a><span class="lineno"> 2068</span>&#160;                    <span class="keyword">const</span> Real expterm = std::exp(pfrz2_loc * supcolt) - Real(1.0);</div>
 <div class="line"><a name="l02069"></a><span class="lineno"> 2069</span>&#160; </div>
@@ -2233,7 +2233,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02224"></a><span class="lineno"> 2224</span>&#160;                <span class="keyword">const</span> Real qci_for_lamdac = qc_arr(i,j,k);</div>
 <div class="line"><a name="l02225"></a><span class="lineno"> 2225</span>&#160;                <span class="keyword">const</span> Real nc_for_lamdac  = nc_arr(i,j,k);</div>
 <div class="line"><a name="l02226"></a><span class="lineno"> 2226</span>&#160; </div>
-<div class="line"><a name="l02227"></a><span class="lineno"> 2227</span>&#160;                <span class="keywordflow">if</span> (qci_for_lamdac &lt;= Real(qmin) || nc_for_lamdac &lt;= Real(<a class="code" href="classWDM6.html#a010fbf749a7b1a83d8f59a0998e028da">ncmin</a>)) {</div>
+<div class="line"><a name="l02227"></a><span class="lineno"> 2227</span>&#160;                <span class="keywordflow">if</span> (qci_for_lamdac &lt;= Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>) || nc_for_lamdac &lt;= Real(<a class="code" href="classWDM6.html#a010fbf749a7b1a83d8f59a0998e028da">ncmin</a>)) {</div>
 <div class="line"><a name="l02228"></a><span class="lineno"> 2228</span>&#160;                    rslopec_arr(i,j,k)  = rslopecmax_loc;</div>
 <div class="line"><a name="l02229"></a><span class="lineno"> 2229</span>&#160;                    rslopec2_arr(i,j,k) = rslopec2max_loc;</div>
 <div class="line"><a name="l02230"></a><span class="lineno"> 2230</span>&#160;                    rslopec3_arr(i,j,k) = rslopec3max_loc;</div>
@@ -2281,7 +2281,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02272"></a><span class="lineno"> 2272</span>&#160; </div>
 <div class="line"><a name="l02273"></a><span class="lineno"> 2273</span>&#160; </div>
 <div class="line"><a name="l02274"></a><span class="lineno"> 2274</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l02275"></a><span class="lineno"> 2275</span>&#160;                <span class="keyword">const</span> Real supsat = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(qmin)) - qsatw_arr(i,j,k);</div>
+<div class="line"><a name="l02275"></a><span class="lineno"> 2275</span>&#160;                <span class="keyword">const</span> Real supsat = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) - qsatw_arr(i,j,k);</div>
 <div class="line"><a name="l02276"></a><span class="lineno"> 2276</span>&#160;                <span class="keyword">const</span> Real satdt = supsat / dtcld;</div>
 <div class="line"><a name="l02277"></a><span class="lineno"> 2277</span>&#160;                <span class="keyword">const</span> Real lencon = <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(2.7e-2) * den_arr(i,j,k) * qc_arr(i,j,k)</div>
 <div class="line"><a name="l02278"></a><span class="lineno"> 2278</span>&#160;                    * (<a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(1.0e20/16.0) * rslopec2_arr(i,j,k) * rslopec2_arr(i,j,k)</div>
@@ -2392,17 +2392,17 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02383"></a><span class="lineno"> 2383</span>&#160;                    amrex::min(std::exp(Real(<a class="code" href="classWDM6.html#a4af0491a3ff17ea516e3c114d6192d7c">alpha_wdm6</a>) * supcol),</div>
 <div class="line"><a name="l02384"></a><span class="lineno"> 2384</span>&#160;                               Real(<a class="code" href="classWDM6.html#af8871bf8f74d49d76c66cbcd234bd1ea">n0smax</a>) / Real(<a class="code" href="classWDM6.html#a61b38ade3a641305619756fb2052b4f6">n0s</a>)),</div>
 <div class="line"><a name="l02385"></a><span class="lineno"> 2385</span>&#160;                    Real(1.0));</div>
-<div class="line"><a name="l02386"></a><span class="lineno"> 2386</span>&#160;                <span class="keyword">const</span> Real supsat = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(qmin)) - qsati_arr(i,j,k);</div>
+<div class="line"><a name="l02386"></a><span class="lineno"> 2386</span>&#160;                <span class="keyword">const</span> Real supsat = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) - qsati_arr(i,j,k);</div>
 <div class="line"><a name="l02387"></a><span class="lineno"> 2387</span>&#160;                amrex::ignore_unused(supsat);</div>
 <div class="line"><a name="l02388"></a><span class="lineno"> 2388</span>&#160;                <span class="keyword">const</span> Real satdt = supsat / dtcld;</div>
 <div class="line"><a name="l02389"></a><span class="lineno"> 2389</span>&#160;                amrex::ignore_unused(satdt);</div>
 <div class="line"><a name="l02390"></a><span class="lineno"> 2390</span>&#160; </div>
 <div class="line"><a name="l02391"></a><span class="lineno"> 2391</span>&#160;                <span class="keyword">const</span> Real qi_val = qi_arr(i,j,k);</div>
-<div class="line"><a name="l02392"></a><span class="lineno"> 2392</span>&#160;                <span class="keywordflow">if</span> (!(supcol &gt; Real(0.0) &amp;&amp; qi_val &gt; Real(qmin))) {</div>
+<div class="line"><a name="l02392"></a><span class="lineno"> 2392</span>&#160;                <span class="keywordflow">if</span> (!(supcol &gt; Real(0.0) &amp;&amp; qi_val &gt; Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>))) {</div>
 <div class="line"><a name="l02393"></a><span class="lineno"> 2393</span>&#160;                    <span class="keywordflow">return</span>;</div>
 <div class="line"><a name="l02394"></a><span class="lineno"> 2394</span>&#160;                }</div>
 <div class="line"><a name="l02395"></a><span class="lineno"> 2395</span>&#160; </div>
-<div class="line"><a name="l02396"></a><span class="lineno"> 2396</span>&#160;                Real temp = den_arr(i,j,k) * amrex::max(qi_val, Real(qmin));</div>
+<div class="line"><a name="l02396"></a><span class="lineno"> 2396</span>&#160;                Real temp = den_arr(i,j,k) * amrex::max(qi_val, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l02397"></a><span class="lineno"> 2397</span>&#160;                temp = std::sqrt(std::sqrt(temp * temp * temp));</div>
 <div class="line"><a name="l02398"></a><span class="lineno"> 2398</span>&#160;                xni_arr(i,j,k) = amrex::min(amrex::max(Real(5.38e7) * temp, Real(1.e3)), Real(1.e6));</div>
 <div class="line"><a name="l02399"></a><span class="lineno"> 2399</span>&#160; </div>
@@ -2554,7 +2554,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02545"></a><span class="lineno"> 2545</span>&#160;                    ? amrex::min(amrex::max(Real(0.0), qg_val / qc_div), Real(1.0))</div>
 <div class="line"><a name="l02546"></a><span class="lineno"> 2546</span>&#160;                    : (qg_val &gt; Real(0.0) ? Real(1.0) : Real(0.0));</div>
 <div class="line"><a name="l02547"></a><span class="lineno"> 2547</span>&#160; </div>
-<div class="line"><a name="l02548"></a><span class="lineno"> 2548</span>&#160;                <span class="keywordflow">if</span> (qs_val &gt; Real(<a class="code" href="classWDM6.html#a0117306bc11446ae32fdc5256527d4f8">qcrmin</a>) &amp;&amp; qc_val &gt; Real(qmin)) {</div>
+<div class="line"><a name="l02548"></a><span class="lineno"> 2548</span>&#160;                <span class="keywordflow">if</span> (qs_val &gt; Real(<a class="code" href="classWDM6.html#a0117306bc11446ae32fdc5256527d4f8">qcrmin</a>) &amp;&amp; qc_val &gt; Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) {</div>
 <div class="line"><a name="l02549"></a><span class="lineno"> 2549</span>&#160;                    psacw_arr(i,j,k) = amrex::min(</div>
 <div class="line"><a name="l02550"></a><span class="lineno"> 2550</span>&#160;                        pacrc_loc * <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ee165a3b4e3267a0c5e6bfa5c207df3">n0sfac</a> * rslope3_arr(i,j,k,1) * rslopeb_arr(i,j,k,1)</div>
 <div class="line"><a name="l02551"></a><span class="lineno"> 2551</span>&#160;                            * ratio_s * ratio_s * qc_val * denfac_arr(i,j,k),</div>
@@ -2566,7 +2566,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02557"></a><span class="lineno"> 2557</span>&#160;                            * ratio_s * ratio_s * nc_val * denfac_arr(i,j,k),</div>
 <div class="line"><a name="l02558"></a><span class="lineno"> 2558</span>&#160;                        nc_val / dtcld);</div>
 <div class="line"><a name="l02559"></a><span class="lineno"> 2559</span>&#160;                }</div>
-<div class="line"><a name="l02560"></a><span class="lineno"> 2560</span>&#160;                <span class="keywordflow">if</span> (qg_val &gt; Real(<a class="code" href="classWDM6.html#a0117306bc11446ae32fdc5256527d4f8">qcrmin</a>) &amp;&amp; qc_val &gt; Real(qmin)) {</div>
+<div class="line"><a name="l02560"></a><span class="lineno"> 2560</span>&#160;                <span class="keywordflow">if</span> (qg_val &gt; Real(<a class="code" href="classWDM6.html#a0117306bc11446ae32fdc5256527d4f8">qcrmin</a>) &amp;&amp; qc_val &gt; Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) {</div>
 <div class="line"><a name="l02561"></a><span class="lineno"> 2561</span>&#160;                    pgacw_arr(i,j,k) = amrex::min(</div>
 <div class="line"><a name="l02562"></a><span class="lineno"> 2562</span>&#160;                        pacrg_loc * rslope3_arr(i,j,k,2) * rslopeb_arr(i,j,k,2)</div>
 <div class="line"><a name="l02563"></a><span class="lineno"> 2563</span>&#160;                            * qc_val * ratio_g * ratio_g * denfac_arr(i,j,k),</div>
@@ -2727,7 +2727,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02718"></a><span class="lineno"> 2718</span>&#160;                               Real(<a class="code" href="classWDM6.html#af8871bf8f74d49d76c66cbcd234bd1ea">n0smax</a>) / Real(<a class="code" href="classWDM6.html#a61b38ade3a641305619756fb2052b4f6">n0s</a>)),</div>
 <div class="line"><a name="l02719"></a><span class="lineno"> 2719</span>&#160;                    Real(1.0));</div>
 <div class="line"><a name="l02720"></a><span class="lineno"> 2720</span>&#160;                <span class="keyword">const</span> Real supsat =</div>
-<div class="line"><a name="l02721"></a><span class="lineno"> 2721</span>&#160;                    amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(qmin)) - qsati_arr(i,j,k);</div>
+<div class="line"><a name="l02721"></a><span class="lineno"> 2721</span>&#160;                    amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) - qsati_arr(i,j,k);</div>
 <div class="line"><a name="l02722"></a><span class="lineno"> 2722</span>&#160;                <span class="keyword">const</span> Real satdt = supsat / dtcld;</div>
 <div class="line"><a name="l02723"></a><span class="lineno"> 2723</span>&#160;                <span class="keywordtype">int</span> ifsat = 0;</div>
 <div class="line"><a name="l02724"></a><span class="lineno"> 2724</span>&#160; </div>
@@ -2906,7 +2906,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l02897"></a><span class="lineno"> 2897</span>&#160; </div>
 <div class="line"><a name="l02898"></a><span class="lineno"> 2898</span>&#160; </div>
 <div class="line"><a name="l02899"></a><span class="lineno"> 2899</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l02900"></a><span class="lineno"> 2900</span>&#160;                <span class="keyword">const</span> Real qmin_l   = Real(qmin);</div>
+<div class="line"><a name="l02900"></a><span class="lineno"> 2900</span>&#160;                <span class="keyword">const</span> Real qmin_l   = Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>);</div>
 <div class="line"><a name="l02901"></a><span class="lineno"> 2901</span>&#160;                <span class="keyword">const</span> Real qcrmin_l = Real(<a class="code" href="classWDM6.html#a0117306bc11446ae32fdc5256527d4f8">qcrmin</a>);</div>
 <div class="line"><a name="l02902"></a><span class="lineno"> 2902</span>&#160;                <span class="keyword">const</span> Real ncmin_l  = Real(<a class="code" href="classWDM6.html#a010fbf749a7b1a83d8f59a0998e028da">ncmin</a>);</div>
 <div class="line"><a name="l02903"></a><span class="lineno"> 2903</span>&#160;                <span class="keyword">const</span> Real nrmin_l  = Real(<a class="code" href="classWDM6.html#a1093d45d249821d1487a4127dc756e72">nrmin</a>);</div>
@@ -3220,7 +3220,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03211"></a><span class="lineno"> 3211</span>&#160;                                     * std::exp(xb * (Real(1.) - tr));</div>
 <div class="line"><a name="l03212"></a><span class="lineno"> 3212</span>&#160;                qsw = amrex::min(qsw, <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(0.99) * p_arr(i,j,k));</div>
 <div class="line"><a name="l03213"></a><span class="lineno"> 3213</span>&#160;                qsw = Real(ep2) * qsw / (p_arr(i,j,k) - qsw);</div>
-<div class="line"><a name="l03214"></a><span class="lineno"> 3214</span>&#160;                qsw = amrex::max(qsw, Real(qmin));</div>
+<div class="line"><a name="l03214"></a><span class="lineno"> 3214</span>&#160;                qsw = amrex::max(qsw, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l03215"></a><span class="lineno"> 3215</span>&#160;                qsatw_arr(i,j,k) = qsw;</div>
 <div class="line"><a name="l03216"></a><span class="lineno"> 3216</span>&#160; </div>
 <div class="line"><a name="l03217"></a><span class="lineno"> 3217</span>&#160;                Real qsi;</div>
@@ -3235,10 +3235,10 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03226"></a><span class="lineno"> 3226</span>&#160;                }</div>
 <div class="line"><a name="l03227"></a><span class="lineno"> 3227</span>&#160;                qsi = amrex::min(qsi, <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(0.99) * p_arr(i,j,k));</div>
 <div class="line"><a name="l03228"></a><span class="lineno"> 3228</span>&#160;                qsi = Real(ep2) * qsi / (p_arr(i,j,k) - qsi);</div>
-<div class="line"><a name="l03229"></a><span class="lineno"> 3229</span>&#160;                qsi = amrex::max(qsi, Real(qmin));</div>
+<div class="line"><a name="l03229"></a><span class="lineno"> 3229</span>&#160;                qsi = amrex::max(qsi, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l03230"></a><span class="lineno"> 3230</span>&#160;                qsati_arr(i,j,k) = qsi;</div>
 <div class="line"><a name="l03231"></a><span class="lineno"> 3231</span>&#160; </div>
-<div class="line"><a name="l03232"></a><span class="lineno"> 3232</span>&#160;                rhw_arr(i,j,k) = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k) / qsw, Real(qmin));</div>
+<div class="line"><a name="l03232"></a><span class="lineno"> 3232</span>&#160;                rhw_arr(i,j,k) = amrex::max(<a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k) / qsw, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l03233"></a><span class="lineno"> 3233</span>&#160;            });</div>
 <div class="line"><a name="l03234"></a><span class="lineno"> 3234</span>&#160; </div>
 <div class="line"><a name="l03235"></a><span class="lineno"> 3235</span>&#160; </div>
@@ -3315,7 +3315,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03306"></a><span class="lineno"> 3306</span>&#160;            <span class="comment">// SHOC has made cloud water, so nc never runs ahead of qc.</span></div>
 <div class="line"><a name="l03307"></a><span class="lineno"> 3307</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> do_cond = <a class="code" href="classWDM6.html#aec425ec24180a35b41e023b04f521591">m_do_cond</a>;</div>
 <div class="line"><a name="l03308"></a><span class="lineno"> 3308</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l03309"></a><span class="lineno"> 3309</span>&#160;                <span class="keywordflow">if</span> (rhw_arr(i,j,k) &gt; Real(1.0) &amp;&amp; (do_cond || qc_arr(i,j,k) &gt; Real(qmin))) {</div>
+<div class="line"><a name="l03309"></a><span class="lineno"> 3309</span>&#160;                <span class="keywordflow">if</span> (rhw_arr(i,j,k) &gt; Real(1.0) &amp;&amp; (do_cond || qc_arr(i,j,k) &gt; Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>))) {</div>
 <div class="line"><a name="l03310"></a><span class="lineno"> 3310</span>&#160;                    <span class="keyword">const</span> Real ratio = rhw_arr(i,j,k) / Real(<a class="code" href="classWDM6.html#af5910a3b2513958e8c20285e6e06fa81">satmax</a>);</div>
 <div class="line"><a name="l03311"></a><span class="lineno"> 3311</span>&#160;                    <span class="keyword">const</span> Real fraction = amrex::min(Real(1.0),</div>
 <div class="line"><a name="l03312"></a><span class="lineno"> 3312</span>&#160;                        std::exp(std::log(ratio) * Real(<a class="code" href="classWDM6.html#af30495d48e9138cb161db921ac9b36dd">actk</a>)));</div>
@@ -3353,7 +3353,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03344"></a><span class="lineno"> 3344</span>&#160;                                     * std::exp(xb * (Real(1.0) - tr));</div>
 <div class="line"><a name="l03345"></a><span class="lineno"> 3345</span>&#160;                qsw = amrex::min(qsw, <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(0.99) * p_arr(i,j,k));</div>
 <div class="line"><a name="l03346"></a><span class="lineno"> 3346</span>&#160;                qsw = Real(ep2) * qsw / (p_arr(i,j,k) - qsw);</div>
-<div class="line"><a name="l03347"></a><span class="lineno"> 3347</span>&#160;                qsw = amrex::max(qsw, Real(qmin));</div>
+<div class="line"><a name="l03347"></a><span class="lineno"> 3347</span>&#160;                qsw = amrex::max(qsw, Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>));</div>
 <div class="line"><a name="l03348"></a><span class="lineno"> 3348</span>&#160;                qsatw_arr(i,j,k) = qsw;</div>
 <div class="line"><a name="l03349"></a><span class="lineno"> 3349</span>&#160;            });</div>
 <div class="line"><a name="l03350"></a><span class="lineno"> 3350</span>&#160; </div>
@@ -3364,7 +3364,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03355"></a><span class="lineno"> 3355</span>&#160;                <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
 <div class="line"><a name="l03356"></a><span class="lineno"> 3356</span>&#160;                    work1_arr(i,j,k,0) = <a class="code" href="ERF__AdvanceWDM6_8cpp.html#ae2899a10ad0e007857fd232b0231f92f">wdm6_conden</a>(</div>
 <div class="line"><a name="l03357"></a><span class="lineno"> 3357</span>&#160;                        t_arr(i,j,k), <a class="code" href="ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a7273a950bb1ec56806b23066b09df921">qv_arr</a>(i,j,k), qsatw_arr(i,j,k), xl_arr(i,j,k), cpm_arr(i,j,k),</div>
-<div class="line"><a name="l03358"></a><span class="lineno"> 3358</span>&#160;                        Real(qmin), Real(rv));</div>
+<div class="line"><a name="l03358"></a><span class="lineno"> 3358</span>&#160;                        Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>), Real(rv));</div>
 <div class="line"><a name="l03359"></a><span class="lineno"> 3359</span>&#160;                    work2_arr(i,j,k) = qc_arr(i,j,k) + work1_arr(i,j,k,0);</div>
 <div class="line"><a name="l03360"></a><span class="lineno"> 3360</span>&#160; </div>
 <div class="line"><a name="l03361"></a><span class="lineno"> 3361</span>&#160;                    Real <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4aa1c0f23fee144f45e66c2ca9729329a0">pcond</a> = amrex::min(</div>
@@ -3388,7 +3388,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03379"></a><span class="lineno"> 3379</span>&#160;                <span class="comment">// Without the adjustment above, droplets whose cloud water SHOC</span></div>
 <div class="line"><a name="l03380"></a><span class="lineno"> 3380</span>&#160;                <span class="comment">// has evaporated would never return their number to the CCN pool.</span></div>
 <div class="line"><a name="l03381"></a><span class="lineno"> 3381</span>&#160;                <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l03382"></a><span class="lineno"> 3382</span>&#160;                    <span class="keywordflow">if</span> (qc_arr(i,j,k) &lt;= Real(qmin)) {</div>
+<div class="line"><a name="l03382"></a><span class="lineno"> 3382</span>&#160;                    <span class="keywordflow">if</span> (qc_arr(i,j,k) &lt;= Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) {</div>
 <div class="line"><a name="l03383"></a><span class="lineno"> 3383</span>&#160;                        nn_arr(i,j,k) += nc_arr(i,j,k);</div>
 <div class="line"><a name="l03384"></a><span class="lineno"> 3384</span>&#160;                        nc_arr(i,j,k) = Real(0.0);</div>
 <div class="line"><a name="l03385"></a><span class="lineno"> 3385</span>&#160;                    }</div>
@@ -3401,8 +3401,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03392"></a><span class="lineno"> 3392</span>&#160; </div>
 <div class="line"><a name="l03393"></a><span class="lineno"> 3393</span>&#160; </div>
 <div class="line"><a name="l03394"></a><span class="lineno"> 3394</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(box, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l03395"></a><span class="lineno"> 3395</span>&#160;                <span class="keywordflow">if</span> (qc_arr(i,j,k) &lt;= Real(qmin)) qc_arr(i,j,k) = Real(0.0);</div>
-<div class="line"><a name="l03396"></a><span class="lineno"> 3396</span>&#160;                <span class="keywordflow">if</span> (qi_arr(i,j,k) &lt;= Real(qmin)) qi_arr(i,j,k) = Real(0.0);</div>
+<div class="line"><a name="l03395"></a><span class="lineno"> 3395</span>&#160;                <span class="keywordflow">if</span> (qc_arr(i,j,k) &lt;= Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) qc_arr(i,j,k) = Real(0.0);</div>
+<div class="line"><a name="l03396"></a><span class="lineno"> 3396</span>&#160;                <span class="keywordflow">if</span> (qi_arr(i,j,k) &lt;= Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>)) qi_arr(i,j,k) = Real(0.0);</div>
 <div class="line"><a name="l03397"></a><span class="lineno"> 3397</span>&#160; </div>
 <div class="line"><a name="l03398"></a><span class="lineno"> 3398</span>&#160;                <span class="keywordflow">if</span> (qr_arr(i,j,k) &gt;= Real(<a class="code" href="classWDM6.html#a0117306bc11446ae32fdc5256527d4f8">qcrmin</a>) &amp;&amp; nr_arr(i,j,k) &gt;= Real(<a class="code" href="classWDM6.html#a1093d45d249821d1487a4127dc756e72">nrmin</a>)) {</div>
 <div class="line"><a name="l03399"></a><span class="lineno"> 3399</span>&#160;                    Real lamdr = std::exp(std::log(</div>
@@ -3419,7 +3419,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l03410"></a><span class="lineno"> 3410</span>&#160;                    }</div>
 <div class="line"><a name="l03411"></a><span class="lineno"> 3411</span>&#160;                }</div>
 <div class="line"><a name="l03412"></a><span class="lineno"> 3412</span>&#160; </div>
-<div class="line"><a name="l03413"></a><span class="lineno"> 3413</span>&#160;                <span class="keywordflow">if</span> (qc_arr(i,j,k) &gt;= Real(qmin) &amp;&amp; nc_arr(i,j,k) &gt;= Real(<a class="code" href="classWDM6.html#a010fbf749a7b1a83d8f59a0998e028da">ncmin</a>)) {</div>
+<div class="line"><a name="l03413"></a><span class="lineno"> 3413</span>&#160;                <span class="keywordflow">if</span> (qc_arr(i,j,k) &gt;= Real(<a class="code" href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">qmin</a>) &amp;&amp; nc_arr(i,j,k) &gt;= Real(<a class="code" href="classWDM6.html#a010fbf749a7b1a83d8f59a0998e028da">ncmin</a>)) {</div>
 <div class="line"><a name="l03414"></a><span class="lineno"> 3414</span>&#160;                    Real lamdc = std::exp(std::log(</div>
 <div class="line"><a name="l03415"></a><span class="lineno"> 3415</span>&#160;                        (g17_pidnc * nc_arr(i,j,k)) / (den_arr(i,j,k) * qc_arr(i,j,k))</div>
 <div class="line"><a name="l03416"></a><span class="lineno"> 3416</span>&#160;                    ) * <a class="code" href="ERF__WDM6_8H.html#a8412e642f4bdba3c5ef09bd0d3fbbd48">wdm6_literal</a>(0.33333333));</div>
@@ -3638,6 +3638,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="anamespacemodule__model__constants_html_ab0fb95ff697a4980150de9ebe54cf32e"><div class="ttname"><a href="namespacemodule__model__constants.html#ab0fb95ff697a4980150de9ebe54cf32e">module_model_constants::xls</a></div><div class="ttdeci">real(c_double), parameter xls</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:56</div></div>
 <div class="ttc" id="anamespacemodule__model__constants_html_ac7df746202dcbf75aa1e625fe7264b96"><div class="ttname"><a href="namespacemodule__model__constants.html#ac7df746202dcbf75aa1e625fe7264b96">module_model_constants::psat</a></div><div class="ttdeci">real(c_double), parameter psat</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:31</div></div>
 <div class="ttc" id="anamespacemp__wdm6_html_a9fc776e24e1d3b708b8300972def0cff"><div class="ttname"><a href="namespacemp__wdm6.html#a9fc776e24e1d3b708b8300972def0cff">mp_wdm6::dens</a></div><div class="ttdeci">real(kind=kind_phys), parameter, private dens</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_wdm6.F90:61</div></div>
+<div class="ttc" id="anamespacemynnedmf_1_1closure_html_ac69c8e1e119f441adfb94fca448ba44a"><div class="ttname"><a href="namespacemynnedmf_1_1closure.html#ac69c8e1e119f441adfb94fca448ba44a">mynnedmf::closure::qmin</a></div><div class="ttdeci">constexpr Real qmin</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFColumn.H:255</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -3911,10 +3912,10 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aclassNullMoist_html_ae7ad43016c86eeb9081d5c43e305146e"><div class="ttname"><a href="classNullMoist.html#ae7ad43016c86eeb9081d5c43e305146e">NullMoist::set_anelastic_reference_pressure_mode</a></div><div class="ttdeci">void set_anelastic_reference_pressure_mode(const SolverChoice &amp;sc)</div><div class="ttdef"><b>Definition:</b> ERF_NullMoist.H:171</div></div>
 <div class="ttc" id="aclassWDM6_html_a08735759b718ee26a4c0534e3994fba0"><div class="ttname"><a href="classWDM6.html#a08735759b718ee26a4c0534e3994fba0">WDM6::m_axis</a></div><div class="ttdeci">int m_axis</div><div class="ttdef"><b>Definition:</b> ERF_WDM6.H:300</div></div>
 <div class="ttc" id="aclassWDM6_html_a69dbe38e88f72827dbb1f9e8e021ada4"><div class="ttname"><a href="classWDM6.html#a69dbe38e88f72827dbb1f9e8e021ada4">WDM6::m_moisture_type</a></div><div class="ttdeci">MoistureType m_moisture_type</div><div class="ttdef"><b>Definition:</b> ERF_WDM6.H:303</div></div>
-<div class="ttc" id="astructSolverChoice_html_a1d8e70e8c6b75e93d5e0492f27c94aad"><div class="ttname"><a href="structSolverChoice.html#a1d8e70e8c6b75e93d5e0492f27c94aad">SolverChoice::moisture_type</a></div><div class="ttdeci">MoistureType moisture_type</div><div class="ttdoc">Moisture or microphysics model.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3581</div></div>
-<div class="ttc" id="astructSolverChoice_html_a2a8692be6bad4b699043f5b4f9d5343c"><div class="ttname"><a href="structSolverChoice.html#a2a8692be6bad4b699043f5b4f9d5343c">SolverChoice::ave_plane</a></div><div class="ttdeci">int ave_plane</div><div class="ttdoc">Averaging plane index used by diagnostics.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3649</div></div>
-<div class="ttc" id="astructSolverChoice_html_a589f19d02c6d96671671759c59eca579"><div class="ttname"><a href="structSolverChoice.html#a589f19d02c6d96671671759c59eca579">SolverChoice::rdOcp</a></div><div class="ttdeci">amrex::Real rdOcp</div><div class="ttdoc">Ratio of dry-air gas constant to c_p.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3298</div></div>
-<div class="ttc" id="astructSolverChoice_html_a8a7e37fdfc7a226a7c1428ad7dc1051c"><div class="ttname"><a href="structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c">SolverChoice::uses_shoc_family</a></div><div class="ttdeci">bool uses_shoc_family() const noexcept</div><div class="ttdoc">Query whether any SHOC-family PBL scheme is active.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3505</div></div>
+<div class="ttc" id="astructSolverChoice_html_a1d8e70e8c6b75e93d5e0492f27c94aad"><div class="ttname"><a href="structSolverChoice.html#a1d8e70e8c6b75e93d5e0492f27c94aad">SolverChoice::moisture_type</a></div><div class="ttdeci">MoistureType moisture_type</div><div class="ttdoc">Moisture or microphysics model.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3590</div></div>
+<div class="ttc" id="astructSolverChoice_html_a2a8692be6bad4b699043f5b4f9d5343c"><div class="ttname"><a href="structSolverChoice.html#a2a8692be6bad4b699043f5b4f9d5343c">SolverChoice::ave_plane</a></div><div class="ttdeci">int ave_plane</div><div class="ttdoc">Averaging plane index used by diagnostics.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3658</div></div>
+<div class="ttc" id="astructSolverChoice_html_a589f19d02c6d96671671759c59eca579"><div class="ttname"><a href="structSolverChoice.html#a589f19d02c6d96671671759c59eca579">SolverChoice::rdOcp</a></div><div class="ttdeci">amrex::Real rdOcp</div><div class="ttdoc">Ratio of dry-air gas constant to c_p.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3305</div></div>
+<div class="ttc" id="astructSolverChoice_html_a8a7e37fdfc7a226a7c1428ad7dc1051c"><div class="ttname"><a href="structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c">SolverChoice::uses_shoc_family</a></div><div class="ttdeci">bool uses_shoc_family() const noexcept</div><div class="ttdoc">Query whether any SHOC-family PBL scheme is active.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3513</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

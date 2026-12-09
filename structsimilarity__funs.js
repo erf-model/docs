@@ -1,12 +1,16 @@
 var structsimilarity__funs =
 [
     [ "calc_phi_h", "structsimilarity__funs.html#a162d7d1aa4113335a7d5ad9d0c184c75", null ],
+    [ "calc_phi_h2", "structsimilarity__funs.html#a2aa1af7e00574d46491c1df937939d41", null ],
     [ "calc_phi_m", "structsimilarity__funs.html#aac794cc508a1f13ae22b0a1320890f35", null ],
+    [ "calc_phi_m2", "structsimilarity__funs.html#ae9cdf25e3a9c43c0ea444899a2e63225", null ],
     [ "calc_psi_h", "structsimilarity__funs.html#a7dcb32f637eab66d2314902d03289bc2", null ],
     [ "calc_psi_h2", "structsimilarity__funs.html#a38b867a4d10be55d2329ff85040889d3", null ],
     [ "calc_psi_m", "structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2", null ],
     [ "calc_psi_m2", "structsimilarity__funs.html#af2d77e837d453feccf9d5de094e1653b", null ],
+    [ "calc_psi_m2_kansas", "structsimilarity__funs.html#ad92c1b217b38d0c292e0a5d665c1c9fd", null ],
     [ "calc_zeta_fold", "structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893", null ],
+    [ "phi_unstable_blend", "structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75", null ],
     [ "qnse_phi", "structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c", null ],
     [ "qnse_psi", "structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555", null ],
     [ "set_stable_functions", "structsimilarity__funs.html#a77be592d4474babc872a5de04cbf92ab", null ],

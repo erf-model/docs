@@ -84,6 +84,7 @@ $(document).ready(function(){initNavTree('structsimilarity__funs.html',''); init
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="structsimilarity__funs-members.html">List of all members</a>  </div>
@@ -110,6 +111,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:af2d77e837d453feccf9d5de094e1653b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a38b867a4d10be55d2329ff85040889d3"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#a38b867a4d10be55d2329ff85040889d3">calc_psi_h2</a> (amrex::Real zeta) const</td></tr>
 <tr class="separator:a38b867a4d10be55d2329ff85040889d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9cdf25e3a9c43c0ea444899a2e63225"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#ae9cdf25e3a9c43c0ea444899a2e63225">calc_phi_m2</a> (amrex::Real zeta) const</td></tr>
+<tr class="separator:ae9cdf25e3a9c43c0ea444899a2e63225"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2aa1af7e00574d46491c1df937939d41"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#a2aa1af7e00574d46491c1df937939d41">calc_phi_h2</a> (amrex::Real zeta) const</td></tr>
+<tr class="separator:a2aa1af7e00574d46491c1df937939d41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a21cb206b0dd78dc2ac7211de8dbcb8d2"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2">calc_psi_m</a> (amrex::Real zeta) const</td></tr>
 <tr class="separator:a21cb206b0dd78dc2ac7211de8dbcb8d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7dcb32f637eab66d2314902d03289bc2"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#a7dcb32f637eab66d2314902d03289bc2">calc_psi_h</a> (amrex::Real zeta) const</td></tr>
@@ -124,6 +129,13 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a77be592d4474babc872a5de04cbf92ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae1a0d9ec56c9f90e0aba3bcadc8a3d63"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#ae1a0d9ec56c9f90e0aba3bcadc8a3d63">uses_qnse</a> () const</td></tr>
 <tr class="separator:ae1a0d9ec56c9f90e0aba3bcadc8a3d63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ad92c1b217b38d0c292e0a5d665c1c9fd"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#ad92c1b217b38d0c292e0a5d665c1c9fd">calc_psi_m2_kansas</a> (amrex::Real zeta)</td></tr>
+<tr class="separator:ad92c1b217b38d0c292e0a5d665c1c9fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedfdf93ba993b300d4b8d252a5e8cd75"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75">phi_unstable_blend</a> (amrex::Real zeta, amrex::Real phi_k, amrex::Real psi_k, amrex::Real a)</td></tr>
+<tr class="separator:aedfdf93ba993b300d4b8d252a5e8cd75"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
@@ -195,20 +207,20 @@ Private Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    {</div>
-<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c">qnse_phi</a>(zeta, <a class="code" href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">m_qnse_ah</a>, <a class="code" href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">m_qnse_bh</a>) : <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4">beta_h</a> * zeta;</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> / std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#a6c53efd885ed922115193bc9a36cb0e6">gamma_h</a> * zeta);</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        }</div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;    {</div>
+<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c">qnse_phi</a>(zeta, <a class="code" href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">m_qnse_ah</a>, <a class="code" href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">m_qnse_bh</a>) : <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4">beta_h</a> * zeta;</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> / std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#a6c53efd885ed922115193bc9a36cb0e6">gamma_h</a> * zeta);</div>
+<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;        }</div>
+<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    }</div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a5254469dd7ec9856ed6d1e0034306cc4"><div class="ttname"><a href="structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4">similarity_funs::beta_h</a></div><div class="ttdeci">amrex::Real beta_h</div><div class="ttdoc">https://doi.org/amrex::Real(10.1007)/BF00240838</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:356</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a5ce91ca168db1b1f2419a6cdf10b6842"><div class="ttname"><a href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">similarity_funs::m_qnse_bh</a></div><div class="ttdeci">amrex::Real m_qnse_bh</div><div class="ttdoc">QNSE b_h.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:363</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a6187f69d2632fec928fa2c604c4af23c"><div class="ttname"><a href="structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c">similarity_funs::qnse_phi</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real qnse_phi(amrex::Real zeta, amrex::Real a, amrex::Real b)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:350</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a6c53efd885ed922115193bc9a36cb0e6"><div class="ttname"><a href="structsimilarity__funs.html#a6c53efd885ed922115193bc9a36cb0e6">similarity_funs::gamma_h</a></div><div class="ttdeci">amrex::Real gamma_h</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:358</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_af06ec68e3830caf8d168096f49f7fe58"><div class="ttname"><a href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">similarity_funs::m_qnse_ah</a></div><div class="ttdeci">amrex::Real m_qnse_ah</div><div class="ttdoc">QNSE a_h.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:362</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_af5408e8f3bea9ccdf4efe16d79dc783b"><div class="ttname"><a href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">similarity_funs::m_qnse</a></div><div class="ttdeci">bool m_qnse</div><div class="ttdoc">stable side QNSE instead of Businger-Dyer</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:359</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a5254469dd7ec9856ed6d1e0034306cc4"><div class="ttname"><a href="structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4">similarity_funs::beta_h</a></div><div class="ttdeci">amrex::Real beta_h</div><div class="ttdoc">https://doi.org/amrex::Real(10.1007)/BF00240838</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:441</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a5ce91ca168db1b1f2419a6cdf10b6842"><div class="ttname"><a href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">similarity_funs::m_qnse_bh</a></div><div class="ttdeci">amrex::Real m_qnse_bh</div><div class="ttdoc">QNSE b_h.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:448</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a6187f69d2632fec928fa2c604c4af23c"><div class="ttname"><a href="structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c">similarity_funs::qnse_phi</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real qnse_phi(amrex::Real zeta, amrex::Real a, amrex::Real b)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:435</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a6c53efd885ed922115193bc9a36cb0e6"><div class="ttname"><a href="structsimilarity__funs.html#a6c53efd885ed922115193bc9a36cb0e6">similarity_funs::gamma_h</a></div><div class="ttdeci">amrex::Real gamma_h</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:443</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_af06ec68e3830caf8d168096f49f7fe58"><div class="ttname"><a href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">similarity_funs::m_qnse_ah</a></div><div class="ttdeci">amrex::Real m_qnse_ah</div><div class="ttdoc">QNSE a_h.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:447</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_af5408e8f3bea9ccdf4efe16d79dc783b"><div class="ttname"><a href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">similarity_funs::m_qnse</a></div><div class="ttdeci">bool m_qnse</div><div class="ttdoc">stable side QNSE instead of Businger-Dyer</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:444</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359">ApplySurfaceLayerGradientsPBL()</a>.</p>
 <div class="dynheader">
@@ -225,14 +237,72 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structsimilarity__funs_a162d7d1aa4113335a7d5ad9d0c184c75_icgraph.png" border="0" usemap="#astructsimilarity__funs_a162d7d1aa4113335a7d5ad9d0c184c75_icgraph" alt=""/></div>
 <map name="astructsimilarity__funs_a162d7d1aa4113335a7d5ad9d0c184c75_icgraph" id="astructsimilarity__funs_a162d7d1aa4113335a7d5ad9d0c184c75_icgraph">
-<area shape="rect" title=" " alt="" coords="1015,74,1168,115"/>
-<area shape="rect" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359" title=" " alt="" coords="736,81,967,108"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYJ_8cpp.html#adada87eb7bda86a035c52160bf7e346d" title=" " alt="" coords="489,5,661,32"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYNN25_8cpp.html#a81b0ede22c83225eca46b7d6ada75794" title=" " alt="" coords="473,56,677,83"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYNNEDMF_8cpp.html#a090d80a8a25356617d50a07cd7e6e8d2" title="Compute eddy viscosity and diffusivity coefficients using the MYNN&#45;EDMF closure." alt="" coords="461,107,688,133"/>
-<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="487,157,662,184"/>
-<area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,56,413,83"/>
-<area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,56,165,83"/>
+<area shape="rect" title=" " alt="" coords="992,49,1145,90"/>
+<area shape="rect" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359" title=" " alt="" coords="713,56,944,83"/>
+<area shape="rect" href="ERF__ComputeDiffusivityMYJ_8cpp.html#adada87eb7bda86a035c52160bf7e346d" title=" " alt="" coords="477,5,649,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityMYNN25_8cpp.html#a81b0ede22c83225eca46b7d6ada75794" title=" " alt="" coords="461,56,665,83"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="476,107,651,133"/>
+<area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#af7bbfad3a74286b7b868dc8d271e1ff1" title=" " alt="" coords="213,31,413,57"/>
+<area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,31,165,57"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a2aa1af7e00574d46491c1df937939d41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2aa1af7e00574d46491c1df937939d41">&#9670;&nbsp;</a></span>calc_phi_h2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real similarity_funs::calc_phi_h2 </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>zeta</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Heat gradient function of the Jimenez (2012) pair, the exact companion of calc_psi_h2: phi_h2(zeta) = 1 - zeta dpsi_h2/dzeta (WRF MYNN's phih); see calc_phi_m2, with phi_k = (1 - 16 zeta)^(-1/2) and the coefficient 34.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">zeta</td><td>stability coordinate z/L </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    {</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <span class="keywordflow">if</span> (zeta &gt;= 0) {</div>
+<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>    = std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + std::pow(zeta, amrex::Real(1.1)), <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/amrex::Real(1.1));</div>
+<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;            <span class="keyword">const</span> amrex::Real dxdz = std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + std::pow(zeta, amrex::Real(1.1)), <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/amrex::Real(1.1) - <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>)</div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;                                   * std::pow(zeta, amrex::Real(0.1));</div>
+<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + amrex::Real(5.3)*zeta*(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + dxdz)/(zeta + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>);</div>
+<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - amrex::Real(16.0)*zeta);</div>
+<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;            <span class="keyword">const</span> amrex::Real phi_k = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>;</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            <span class="keyword">const</span> amrex::Real psi_k = <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>));</div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75">phi_unstable_blend</a>(zeta, phi_k, psi_k, amrex::Real(34.0));</div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;        }</div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;    }</div>
+<div class="ttc" id="aERF__DataStruct_8H_html_a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6"><div class="ttname"><a href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">Coord::x</a></div><div class="ttdeci">@ x</div></div>
+<div class="ttc" id="aERF__NumericalConstants_8H_html_a2d515b2cda500f9935528386cf6c707a"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a></div><div class="ttdeci">constexpr amrex::Real two</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:38</div></div>
+<div class="ttc" id="aERF__NumericalConstants_8H_html_a85c9f06fb84cd004c8d9e084b72855dd"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a></div><div class="ttdeci">constexpr amrex::Real myhalf</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:41</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_aedfdf93ba993b300d4b8d252a5e8cd75"><div class="ttname"><a href="structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75">similarity_funs::phi_unstable_blend</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real phi_unstable_blend(amrex::Real zeta, amrex::Real phi_k, amrex::Real psi_k, amrex::Real a)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:206</div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structsimilarity__funs_a2aa1af7e00574d46491c1df937939d41_cgraph.png" border="0" usemap="#astructsimilarity__funs_a2aa1af7e00574d46491c1df937939d41_cgraph" alt=""/></div>
+<map name="astructsimilarity__funs_a2aa1af7e00574d46491c1df937939d41_cgraph" id="astructsimilarity__funs_a2aa1af7e00574d46491c1df937939d41_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,159,47"/>
+<area shape="rect" href="structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75" title=" " alt="" coords="207,5,353,47"/>
 </map>
 </div>
 
@@ -270,17 +340,17 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;    {</div>
-<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c">qnse_phi</a>(zeta, <a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a>, <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>) : <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a> * zeta;</div>
-<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> / std::sqrt(std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#ae78007489e8da2bf08c6f999381b9512">gamma_m</a> * zeta));</div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        }</div>
-<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;    }</div>
-<div class="ttc" id="astructsimilarity__funs_html_a3658f855e05c54c9cbc27c8dfb3b0355"><div class="ttname"><a href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">similarity_funs::beta_m</a></div><div class="ttdeci">amrex::Real beta_m</div><div class="ttdoc">Constants from Dyer, BLM, 1974.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:355</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a588c0c9a1bc68ee6a686c8e20d936460"><div class="ttname"><a href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">similarity_funs::m_qnse_bm</a></div><div class="ttdeci">amrex::Real m_qnse_bm</div><div class="ttdoc">QNSE b_m.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:361</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a738bbb6546906489be12ad0eed6e7548"><div class="ttname"><a href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">similarity_funs::m_qnse_am</a></div><div class="ttdeci">amrex::Real m_qnse_am</div><div class="ttdoc">QNSE a_m (Sukoriansky et al. 2005)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:360</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_ae78007489e8da2bf08c6f999381b9512"><div class="ttname"><a href="structsimilarity__funs.html#ae78007489e8da2bf08c6f999381b9512">similarity_funs::gamma_m</a></div><div class="ttdeci">amrex::Real gamma_m</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:357</div></div>
+<div class="fragment"><div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;    {</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a6187f69d2632fec928fa2c604c4af23c">qnse_phi</a>(zeta, <a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a>, <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>) : <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a> * zeta;</div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> / std::sqrt(std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#ae78007489e8da2bf08c6f999381b9512">gamma_m</a> * zeta));</div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;        }</div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    }</div>
+<div class="ttc" id="astructsimilarity__funs_html_a3658f855e05c54c9cbc27c8dfb3b0355"><div class="ttname"><a href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">similarity_funs::beta_m</a></div><div class="ttdeci">amrex::Real beta_m</div><div class="ttdoc">Constants from Dyer, BLM, 1974.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:440</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a588c0c9a1bc68ee6a686c8e20d936460"><div class="ttname"><a href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">similarity_funs::m_qnse_bm</a></div><div class="ttdeci">amrex::Real m_qnse_bm</div><div class="ttdoc">QNSE b_m.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:446</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a738bbb6546906489be12ad0eed6e7548"><div class="ttname"><a href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">similarity_funs::m_qnse_am</a></div><div class="ttdeci">amrex::Real m_qnse_am</div><div class="ttdoc">QNSE a_m (Sukoriansky et al. 2005)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:445</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_ae78007489e8da2bf08c6f999381b9512"><div class="ttname"><a href="structsimilarity__funs.html#ae78007489e8da2bf08c6f999381b9512">similarity_funs::gamma_m</a></div><div class="ttdeci">amrex::Real gamma_m</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:442</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359">ApplySurfaceLayerGradientsPBL()</a>, and <a class="el" href="ERF__PBLModels_8H.html#a57320001ad368222f9304b2ba35f0a07">ComputeQKESourceTerms()</a>.</p>
 <div class="dynheader">
@@ -297,17 +367,73 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structsimilarity__funs_aac794cc508a1f13ae22b0a1320890f35_icgraph.png" border="0" usemap="#astructsimilarity__funs_aac794cc508a1f13ae22b0a1320890f35_icgraph" alt=""/></div>
 <map name="astructsimilarity__funs_aac794cc508a1f13ae22b0a1320890f35_icgraph" id="astructsimilarity__funs_aac794cc508a1f13ae22b0a1320890f35_icgraph">
-<area shape="rect" title=" " alt="" coords="1015,150,1168,191"/>
-<area shape="rect" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359" title=" " alt="" coords="736,107,967,133"/>
-<area shape="rect" href="ERF__PBLModels_8H.html#a57320001ad368222f9304b2ba35f0a07" title=" " alt="" coords="756,183,947,209"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYJ_8cpp.html#adada87eb7bda86a035c52160bf7e346d" title=" " alt="" coords="489,5,661,32"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYNN25_8cpp.html#a81b0ede22c83225eca46b7d6ada75794" title=" " alt="" coords="473,56,677,83"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYNNEDMF_8cpp.html#a090d80a8a25356617d50a07cd7e6e8d2" title="Compute eddy viscosity and diffusivity coefficients using the MYNN&#45;EDMF closure." alt="" coords="461,107,688,133"/>
-<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="487,157,662,184"/>
-<area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,56,413,83"/>
-<area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,56,165,83"/>
-<area shape="rect" href="ERF__TurbKESources_8H.html#a69958dda4f0fb004c97af1b191d89b23" title=" " alt="" coords="503,208,646,235"/>
-<area shape="rect" href="ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c" title=" " alt="" coords="244,208,383,235"/>
+<area shape="rect" title=" " alt="" coords="992,99,1145,141"/>
+<area shape="rect" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359" title=" " alt="" coords="713,69,944,96"/>
+<area shape="rect" href="ERF__PBLModels_8H.html#a57320001ad368222f9304b2ba35f0a07" title=" " alt="" coords="733,132,924,159"/>
+<area shape="rect" href="ERF__ComputeDiffusivityMYJ_8cpp.html#adada87eb7bda86a035c52160bf7e346d" title=" " alt="" coords="477,5,649,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityMYNN25_8cpp.html#a81b0ede22c83225eca46b7d6ada75794" title=" " alt="" coords="461,56,665,83"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="476,107,651,133"/>
+<area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#af7bbfad3a74286b7b868dc8d271e1ff1" title=" " alt="" coords="213,31,413,57"/>
+<area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,31,165,57"/>
+<area shape="rect" href="ERF__TurbKESources_8H.html#a69958dda4f0fb004c97af1b191d89b23" title=" " alt="" coords="492,157,635,184"/>
+<area shape="rect" href="ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c" title=" " alt="" coords="244,157,383,184"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae9cdf25e3a9c43c0ea444899a2e63225"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9cdf25e3a9c43c0ea444899a2e63225">&#9670;&nbsp;</a></span>calc_phi_m2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real similarity_funs::calc_phi_m2 </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>zeta</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Momentum gradient function of the Jimenez (2012) pair, the exact companion of calc_psi_m2: phi_m2(zeta) = 1 - zeta dpsi_m2/dzeta. This is the phim of WRF's MYNN (bl_mynn_stfunc = 1), up to the constants WRF truncates.</p>
+<p>Unstable side: with psi = (psi_k + zeta^2 psi_c)/(1 + zeta^2), psi_k' = (1 - phi_k)/zeta for the Kansas form phi_k = (1 - 16 zeta)^(-1/4), and, with y = (1 - 10 zeta)^(1/3), psi_c' = -10 / (y (y^2 + y + 1)).</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">zeta</td><td>stability coordinate z/L </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;    {</div>
+<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;        <span class="keywordflow">if</span> (zeta &gt;= 0) {</div>
+<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;            <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>    = std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + std::pow(zeta, amrex::Real(2.5)), <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/amrex::Real(2.5));</div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;            <span class="keyword">const</span> amrex::Real dxdz = std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + std::pow(zeta, amrex::Real(2.5)), <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/amrex::Real(2.5) - <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>)</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;                                   * std::pow(zeta, amrex::Real(1.5));</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + amrex::Real(6.1)*zeta*(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + dxdz)/(zeta + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>);</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;            <span class="keyword">const</span> amrex::Real phi_k = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - amrex::Real(16.0)*zeta, <a class="code" href="ERF__NumericalConstants_8H.html#a51fd20c46a81551dee3956734c5f7bcc">fourth</a>);</div>
+<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75">phi_unstable_blend</a>(zeta, phi_k, <a class="code" href="structsimilarity__funs.html#ad92c1b217b38d0c292e0a5d665c1c9fd">calc_psi_m2_kansas</a>(zeta), amrex::Real(10.0));</div>
+<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;        }</div>
+<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;    }</div>
+<div class="ttc" id="aERF__NumericalConstants_8H_html_a51fd20c46a81551dee3956734c5f7bcc"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a51fd20c46a81551dee3956734c5f7bcc">fourth</a></div><div class="ttdeci">constexpr amrex::Real fourth</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:42</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_ad92c1b217b38d0c292e0a5d665c1c9fd"><div class="ttname"><a href="structsimilarity__funs.html#ad92c1b217b38d0c292e0a5d665c1c9fd">similarity_funs::calc_psi_m2_kansas</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real calc_psi_m2_kansas(amrex::Real zeta)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:193</div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structsimilarity__funs_ae9cdf25e3a9c43c0ea444899a2e63225_cgraph.png" border="0" usemap="#astructsimilarity__funs_ae9cdf25e3a9c43c0ea444899a2e63225_cgraph" alt=""/></div>
+<map name="astructsimilarity__funs_ae9cdf25e3a9c43c0ea444899a2e63225_cgraph" id="astructsimilarity__funs_ae9cdf25e3a9c43c0ea444899a2e63225_cgraph">
+<area shape="rect" title=" " alt="" coords="5,39,159,80"/>
+<area shape="rect" href="structsimilarity__funs.html#ad92c1b217b38d0c292e0a5d665c1c9fd" title=" " alt="" coords="207,5,360,47"/>
+<area shape="rect" href="structsimilarity__funs.html#aedfdf93ba993b300d4b8d252a5e8cd75" title=" " alt="" coords="210,71,357,112"/>
 </map>
 </div>
 
@@ -343,20 +469,17 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;    {</div>
-<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
-<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555">qnse_psi</a>(zeta, <a class="code" href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">m_qnse_ah</a>, <a class="code" href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">m_qnse_bh</a>) : -<a class="code" href="structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4">beta_h</a> * zeta;</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;            amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#a6c53efd885ed922115193bc9a36cb0e6">gamma_h</a> * zeta);</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>));</div>
-<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;        }</div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    }</div>
-<div class="ttc" id="aERF__DataStruct_8H_html_a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6"><div class="ttname"><a href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">Coord::x</a></div><div class="ttdeci">@ x</div></div>
-<div class="ttc" id="aERF__NumericalConstants_8H_html_a2d515b2cda500f9935528386cf6c707a"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a></div><div class="ttdeci">constexpr amrex::Real two</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:38</div></div>
-<div class="ttc" id="aERF__NumericalConstants_8H_html_a85c9f06fb84cd004c8d9e084b72855dd"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a></div><div class="ttdeci">constexpr amrex::Real myhalf</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:41</div></div>
-<div class="ttc" id="astructsimilarity__funs_html_a2e7b6f6e771c53a23c39c630840b7555"><div class="ttname"><a href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555">similarity_funs::qnse_psi</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real qnse_psi(amrex::Real zeta, amrex::Real a, amrex::Real b)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:341</div></div>
+<div class="fragment"><div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    {</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555">qnse_psi</a>(zeta, <a class="code" href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">m_qnse_ah</a>, <a class="code" href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">m_qnse_bh</a>) : -<a class="code" href="structsimilarity__funs.html#a5254469dd7ec9856ed6d1e0034306cc4">beta_h</a> * zeta;</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#a6c53efd885ed922115193bc9a36cb0e6">gamma_h</a> * zeta);</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>));</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;        }</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    }</div>
+<div class="ttc" id="astructsimilarity__funs_html_a2e7b6f6e771c53a23c39c630840b7555"><div class="ttname"><a href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555">similarity_funs::qnse_psi</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real qnse_psi(amrex::Real zeta, amrex::Real a, amrex::Real b)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:426</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf">compute_if_most_target_vel()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc">ImmersedForcingBuildings_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7">ImmersedForcingTerrain_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4">ImmersedForcingTerrain_Xmom()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215">ImmersedForcingTerrain_Ymom()</a>, <a class="el" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710">surface_flux_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9">surface_flux_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7">surface_flux_donelan::iterate_flux()</a>, <a class="el" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285">surface_flux_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713">surface_flux::iterate_flux()</a>, <a class="el" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085">surface_flux_eb::iterate_flux()</a>, and <a class="el" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914">ib_wall::wall_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf">compute_if_most_target_vel()</a>, <a class="el" href="classIBFaceSet.html#a538f8e56b4c01844454213b32bbd6525">IBFaceSet::compute_sensible()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc">ImmersedForcingBuildings_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7">ImmersedForcingTerrain_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4">ImmersedForcingTerrain_Xmom()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215">ImmersedForcingTerrain_Ymom()</a>, <a class="el" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710">surface_flux_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9">surface_flux_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7">surface_flux_donelan::iterate_flux()</a>, <a class="el" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285">surface_flux_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713">surface_flux::iterate_flux()</a>, <a class="el" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085">surface_flux_eb::iterate_flux()</a>, and <a class="el" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914">ib_wall::wall_state()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -371,27 +494,28 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structsimilarity__funs_a7dcb32f637eab66d2314902d03289bc2_icgraph.png" border="0" usemap="#astructsimilarity__funs_a7dcb32f637eab66d2314902d03289bc2_icgraph" alt=""/></div>
 <map name="astructsimilarity__funs_a7dcb32f637eab66d2314902d03289bc2_icgraph" id="astructsimilarity__funs_a7dcb32f637eab66d2314902d03289bc2_icgraph">
-<area shape="rect" title=" " alt="" coords="759,410,912,451"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf" title=" " alt="" coords="503,81,711,108"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc" title=" " alt="" coords="235,617,429,658"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7" title=" " alt="" coords="517,259,696,301"/>
+<area shape="rect" title=" " alt="" coords="759,373,912,414"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf" title=" " alt="" coords="503,52,711,79"/>
+<area shape="rect" href="classIBFaceSet.html#a538f8e56b4c01844454213b32bbd6525" title=" " alt="" coords="531,103,682,145"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc" title=" " alt="" coords="235,615,429,657"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7" title=" " alt="" coords="243,259,421,301"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4" title=" " alt="" coords="217,157,447,184"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215" title=" " alt="" coords="218,208,446,235"/>
-<area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="523,377,690,418"/>
-<area shape="rect" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9" title=" " alt="" coords="505,442,708,483"/>
-<area shape="rect" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7" title=" " alt="" coords="527,507,687,549"/>
-<area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="506,573,707,614"/>
-<area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="515,639,698,665"/>
-<area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="503,689,710,716"/>
-<area shape="rect" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914" title=" " alt="" coords="535,325,678,352"/>
+<area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="523,373,690,414"/>
+<area shape="rect" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9" title=" " alt="" coords="505,438,708,479"/>
+<area shape="rect" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7" title=" " alt="" coords="527,503,687,545"/>
+<area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="506,569,707,610"/>
+<area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="515,635,698,661"/>
+<area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="503,685,710,712"/>
+<area shape="rect" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914" title=" " alt="" coords="535,321,678,348"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a5607647c26700221fdb6b965124063c8" title=" " alt="" coords="209,56,455,83"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a27b82e319c491d15ad1db85da366e39c" title=" " alt="" coords="210,107,454,133"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a57ce125c6f9493b1804a869591983941" title=" " alt="" coords="209,5,455,32"/>
 <area shape="rect" href="ERF__MakeMomSources_8cpp.html#a9160fdb669aa1370e3579991c5723b67" title=" " alt="" coords="5,107,161,133"/>
-<area shape="rect" href="ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e" title=" " alt="" coords="26,325,141,352"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a71956fb83a20cb6106177a08b2e3ed6e" title=" " alt="" coords="235,435,429,477"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#af23b2baede6017fd2581fb9742afd5fc" title=" " alt="" coords="243,318,421,359"/>
-<area shape="rect" href="namespaceib__wall.html#aa5769dca1ed0b8b8ea97e303dc86049f" title=" " alt="" coords="261,384,403,411"/>
+<area shape="rect" href="ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e" title=" " alt="" coords="26,332,141,359"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a71956fb83a20cb6106177a08b2e3ed6e" title=" " alt="" coords="235,442,429,483"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#af23b2baede6017fd2581fb9742afd5fc" title=" " alt="" coords="243,325,421,366"/>
+<area shape="rect" href="namespaceib__wall.html#aa5769dca1ed0b8b8ea97e303dc86049f" title=" " alt="" coords="261,391,403,417"/>
 </map>
 </div>
 
@@ -505,18 +629,18 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;    {</div>
-<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
-<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555">qnse_psi</a>(zeta, <a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a>, <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>) : -<a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a> * zeta;</div>
-<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;            amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = std::sqrt(std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#ae78007489e8da2bf08c6f999381b9512">gamma_m</a> * zeta));</div>
-<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>)) + std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>)) -</div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;                   <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::atan(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>) + <a class="code" href="ERF__NumericalConstants_8H.html#ad51e17db99d11b190b2b57a23a518f7e">PIoTwo</a>;</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;        }</div>
-<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    {</div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        <span class="keywordflow">if</span> (zeta &gt; 0) {</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a> ? <a class="code" href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555">qnse_psi</a>(zeta, <a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a>, <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>) : -<a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a> * zeta;</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;            amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = std::sqrt(std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - <a class="code" href="structsimilarity__funs.html#ae78007489e8da2bf08c6f999381b9512">gamma_m</a> * zeta));</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>)) + std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>)) -</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;                   <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::atan(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>) + <a class="code" href="ERF__NumericalConstants_8H.html#ad51e17db99d11b190b2b57a23a518f7e">PIoTwo</a>;</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;        }</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    }</div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_ad51e17db99d11b190b2b57a23a518f7e"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#ad51e17db99d11b190b2b57a23a518f7e">PIoTwo</a></div><div class="ttdeci">constexpr amrex::Real PIoTwo</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:47</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf">compute_if_most_target_vel()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc">ImmersedForcingBuildings_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7">ImmersedForcingTerrain_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4">ImmersedForcingTerrain_Xmom()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215">ImmersedForcingTerrain_Ymom()</a>, <a class="el" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710">surface_flux_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9">surface_flux_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7">surface_flux_donelan::iterate_flux()</a>, <a class="el" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285">surface_flux_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713">surface_flux::iterate_flux()</a>, <a class="el" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085">surface_flux_eb::iterate_flux()</a>, and <a class="el" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914">ib_wall::wall_state()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf">compute_if_most_target_vel()</a>, <a class="el" href="classIBFaceSet.html#a538f8e56b4c01844454213b32bbd6525">IBFaceSet::compute_sensible()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc">ImmersedForcingBuildings_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7">ImmersedForcingTerrain_Scalar()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4">ImmersedForcingTerrain_Xmom()</a>, <a class="el" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215">ImmersedForcingTerrain_Ymom()</a>, <a class="el" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710">surface_flux_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9">surface_flux_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7">surface_flux_donelan::iterate_flux()</a>, <a class="el" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285">surface_flux_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713">surface_flux::iterate_flux()</a>, <a class="el" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085">surface_flux_eb::iterate_flux()</a>, and <a class="el" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914">ib_wall::wall_state()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -531,27 +655,28 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structsimilarity__funs_a21cb206b0dd78dc2ac7211de8dbcb8d2_icgraph.png" border="0" usemap="#astructsimilarity__funs_a21cb206b0dd78dc2ac7211de8dbcb8d2_icgraph" alt=""/></div>
 <map name="astructsimilarity__funs_a21cb206b0dd78dc2ac7211de8dbcb8d2_icgraph" id="astructsimilarity__funs_a21cb206b0dd78dc2ac7211de8dbcb8d2_icgraph">
-<area shape="rect" title=" " alt="" coords="759,410,912,451"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf" title=" " alt="" coords="503,81,711,108"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc" title=" " alt="" coords="235,617,429,658"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7" title=" " alt="" coords="517,259,696,301"/>
+<area shape="rect" title=" " alt="" coords="759,373,912,414"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf" title=" " alt="" coords="503,52,711,79"/>
+<area shape="rect" href="classIBFaceSet.html#a538f8e56b4c01844454213b32bbd6525" title=" " alt="" coords="531,103,682,145"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc" title=" " alt="" coords="235,615,429,657"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7" title=" " alt="" coords="243,259,421,301"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4" title=" " alt="" coords="217,157,447,184"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215" title=" " alt="" coords="218,208,446,235"/>
-<area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="523,377,690,418"/>
-<area shape="rect" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9" title=" " alt="" coords="505,442,708,483"/>
-<area shape="rect" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7" title=" " alt="" coords="527,507,687,549"/>
-<area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="506,573,707,614"/>
-<area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="515,639,698,665"/>
-<area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="503,689,710,716"/>
-<area shape="rect" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914" title=" " alt="" coords="535,325,678,352"/>
+<area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="523,373,690,414"/>
+<area shape="rect" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9" title=" " alt="" coords="505,438,708,479"/>
+<area shape="rect" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7" title=" " alt="" coords="527,503,687,545"/>
+<area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="506,569,707,610"/>
+<area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="515,635,698,661"/>
+<area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="503,685,710,712"/>
+<area shape="rect" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914" title=" " alt="" coords="535,321,678,348"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a5607647c26700221fdb6b965124063c8" title=" " alt="" coords="209,56,455,83"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a27b82e319c491d15ad1db85da366e39c" title=" " alt="" coords="210,107,454,133"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a57ce125c6f9493b1804a869591983941" title=" " alt="" coords="209,5,455,32"/>
 <area shape="rect" href="ERF__MakeMomSources_8cpp.html#a9160fdb669aa1370e3579991c5723b67" title=" " alt="" coords="5,107,161,133"/>
-<area shape="rect" href="ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e" title=" " alt="" coords="26,325,141,352"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a71956fb83a20cb6106177a08b2e3ed6e" title=" " alt="" coords="235,435,429,477"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#af23b2baede6017fd2581fb9742afd5fc" title=" " alt="" coords="243,318,421,359"/>
-<area shape="rect" href="namespaceib__wall.html#aa5769dca1ed0b8b8ea97e303dc86049f" title=" " alt="" coords="261,384,403,411"/>
+<area shape="rect" href="ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e" title=" " alt="" coords="26,332,141,359"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a71956fb83a20cb6106177a08b2e3ed6e" title=" " alt="" coords="235,442,429,483"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#af23b2baede6017fd2581fb9742afd5fc" title=" " alt="" coords="243,325,421,366"/>
+<area shape="rect" href="namespaceib__wall.html#aa5769dca1ed0b8b8ea97e303dc86049f" title=" " alt="" coords="261,391,403,417"/>
 </map>
 </div>
 
@@ -602,7 +727,6 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;            <span class="keywordflow">return</span> ( (psi_k_m + zeta*zeta*psi_c_m) / (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + zeta*zeta) );</div>
 <div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        }</div>
 <div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    }</div>
-<div class="ttc" id="aERF__NumericalConstants_8H_html_a51fd20c46a81551dee3956734c5f7bcc"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a51fd20c46a81551dee3956734c5f7bcc">fourth</a></div><div class="ttdeci">constexpr amrex::Real fourth</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:42</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__MOSTUtils_8H.html#a607a0f83f082fa826a3dc5031798d5d7">Compute_roughness()</a>, <a class="el" href="structsurface__temp__charnock.html#a3501022e71af02c18494621bde2fb8be">surface_temp_charnock::iterate_flux()</a>, <a class="el" href="structsurface__temp__mod__charnock.html#ad46a3125a8d9e6c9cfd1c17d7d0a652f">surface_temp_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__temp__donelan.html#a3a47fedc36a9b7d3554c05fc0b836757">surface_temp_donelan::iterate_flux()</a>, <a class="el" href="structsurface__temp__wave__coupled.html#a99639bba8ffa55f8d545748906ceb842">surface_temp_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__temp.html#a6fd833a5fef6c1525bd328766209e3f8">surface_temp::iterate_flux()</a>, <a class="el" href="structsurface__temp__eb.html#a11f2d0a3cac42e5d728ad9eb3abf2ab4">surface_temp_eb::iterate_flux()</a>, <a class="el" href="ERF__MOSTUtils_8H.html#a6a459d91cb1838b829e09a3157c7e4cc">most_rib_resid()</a>, <a class="el" href="namespaceerf__cloud__chamber__wall__flux.html#a2a902928ca3c278cc65fdf50c1bb97bb">erf_cloud_chamber_wall_flux::most_stability_coordinate()</a>, and <a class="el" href="namespaceerf__cloud__chamber__wall__flux.html#a85172966d0ccf20e9236cd1d5bec6980">erf_cloud_chamber_wall_flux::most_wall_coefficients()</a>.</p>
 <div class="dynheader">
@@ -631,6 +755,48 @@ Here is the caller graph for this function:</div>
 <area shape="rect" href="namespaceerf__cloud__chamber__wall__stress.html#a6baf56adf9584584bb23376895b4256f" title=" " alt="" coords="15,525,195,581"/>
 <area shape="rect" href="namespaceerf__cloud__chamber__wall__flux.html#a6d008d1554b4c0857bdd80780fb73dd9" title=" " alt="" coords="5,605,204,661"/>
 <area shape="rect" href="classERF.html#a8f0e215ec5d3f4ea2fb949ef2704852f" title=" " alt="" coords="37,693,173,719"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad92c1b217b38d0c292e0a5d665c1c9fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad92c1b217b38d0c292e0a5d665c1c9fd">&#9670;&nbsp;</a></span>calc_psi_m2_kansas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real similarity_funs::calc_psi_m2_kansas </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>zeta</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;    {</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;        <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - amrex::Real(16.0)*zeta, <a class="code" href="ERF__NumericalConstants_8H.html#a51fd20c46a81551dee3956734c5f7bcc">fourth</a>);</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>)) + std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>)) -</div>
+<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;               <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * std::atan(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>) + <a class="code" href="ERF__NumericalConstants_8H.html#ad51e17db99d11b190b2b57a23a518f7e">PIoTwo</a>;</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;    }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="structsimilarity__funs.html#ae9cdf25e3a9c43c0ea444899a2e63225">calc_phi_m2()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structsimilarity__funs_ad92c1b217b38d0c292e0a5d665c1c9fd_icgraph.png" border="0" usemap="#astructsimilarity__funs_ad92c1b217b38d0c292e0a5d665c1c9fd_icgraph" alt=""/></div>
+<map name="astructsimilarity__funs_ad92c1b217b38d0c292e0a5d665c1c9fd_icgraph" id="astructsimilarity__funs_ad92c1b217b38d0c292e0a5d665c1c9fd_icgraph">
+<area shape="rect" title=" " alt="" coords="207,5,360,47"/>
+<area shape="rect" href="structsimilarity__funs.html#ae9cdf25e3a9c43c0ea444899a2e63225" title=" " alt="" coords="5,5,159,47"/>
 </map>
 </div>
 
@@ -669,47 +835,47 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    {</div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;        <span class="keywordflow">if</span> (!<a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a>) {</div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;            <span class="keywordflow">return</span> amrex::max(C / (<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * <a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a>), (<a class="code" href="ERF__MOSTUtils_8H.html#a346ecf6c2f47fea59f7620ded98e3668">most_bracket_floor</a>(C) - C) / <a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a>);</div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;        }</div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;        <span class="comment">// A non-finite C (bad zref or z0) is returned as it is, as most_rib_zeta_bracketed does,</span></div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;        <span class="comment">// so that it shows up in the kernel&#39;s results instead of a bisection artifact</span></div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;        <span class="keywordflow">if</span> (!amrex::Math::isfinite(C)) { <span class="keywordflow">return</span> C; }</div>
-<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;        <span class="keyword">const</span> amrex::Real b = <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>;</div>
-<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;        <span class="keyword">const</span> amrex::Real c = (<a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a> - <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>) / <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>;</div>
-<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;        <span class="keywordflow">if</span> (c &lt;= <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <span class="keywordflow">return</span> <a class="code" href="ERF__MOSTUtils_8H.html#a665236c605c2b99bc3dead0c83abb422">most_zeta_lim</a>; } <span class="comment">// a_m &lt;= b_m is refused by the reader; psi_m = 0 would have no fold</span></div>
-<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;        <span class="keyword">const</span> amrex::Real bf = <a class="code" href="ERF__MOSTUtils_8H.html#a346ecf6c2f47fea59f7620ded98e3668">most_bracket_floor</a>(C);</div>
-<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;        amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = (C &lt; bf) ? (std::exp((bf - C) / c) - <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>) / b : <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;        <span class="keyword">auto</span> f = [&amp;] (amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>) {</div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;            <span class="keyword">const</span> amrex::Real s = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>;</div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;            <span class="keywordflow">return</span> C + c * std::log(s) - <a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a> * c * b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> / s;</div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;        };</div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;        <span class="keyword">auto</span> df = [&amp;] (amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>) {</div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;            <span class="keyword">const</span> amrex::Real s = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>;</div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;            <span class="keywordflow">return</span> c * b * (b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> - <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>) / (s * s);</div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;        };</div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;        <span class="keyword">const</span> amrex::Real zlim = <a class="code" href="ERF__MOSTUtils_8H.html#a665236c605c2b99bc3dead0c83abb422">most_zeta_lim</a>; <span class="comment">// by value: a namespace constant must not bind to min&#39;s reference in device code</span></div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;        <span class="keywordflow">if</span> (f(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>) &lt;= <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <span class="keywordflow">return</span> amrex::min(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>, zlim); }</div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;        amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> / b;</div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> &gt;= <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> || f(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>) &gt;= <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <span class="keywordflow">return</span> zlim; }</div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;        <span class="comment">// Safeguarded Newton on [lo, hi]: f(lo) &gt; 0 &gt; f(hi), f convex and decreasing, so from</span></div>
-<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;        <span class="comment">// the second step on the iterates rise monotonically to the root; a step outside the</span></div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;        <span class="comment">// bracket (the first one can be, from the midpoint) falls back to the midpoint</span></div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;        amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>);</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;        constexpr amrex::Real rtol = amrex::Real(1.0e-10);</div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; 30; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;            <span class="keyword">const</span> amrex::Real fz = f(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>);</div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;            <span class="keywordflow">if</span> (fz &gt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>; } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (fz &lt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>; } <span class="keywordflow">else</span> { <span class="keywordflow">break</span>; }</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;            <span class="keyword">const</span> amrex::Real d = df(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>);</div>
-<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;            amrex::Real zn = (d &lt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) ? <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> - fz / d : <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>);</div>
-<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;            <span class="keywordflow">if</span> (!(zn &gt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> &amp;&amp; zn &lt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>)) { zn = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>); }</div>
-<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> done = std::abs(zn - <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>) &lt;= rtol * zn;</div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;            <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> = zn;</div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;            <span class="keywordflow">if</span> (done) { <span class="keywordflow">break</span>; }</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;        }</div>
-<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;        <span class="keywordflow">return</span> amrex::min(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>, zlim);</div>
-<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;    {</div>
+<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;        <span class="keywordflow">if</span> (!<a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a>) {</div>
+<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;            <span class="keywordflow">return</span> amrex::max(C / (<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> * <a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a>), (<a class="code" href="ERF__MOSTUtils_8H.html#a346ecf6c2f47fea59f7620ded98e3668">most_bracket_floor</a>(C) - C) / <a class="code" href="structsimilarity__funs.html#a3658f855e05c54c9cbc27c8dfb3b0355">beta_m</a>);</div>
+<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;        }</div>
+<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;        <span class="comment">// A non-finite C (bad zref or z0) is returned as it is, as most_rib_zeta_bracketed does,</span></div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;        <span class="comment">// so that it shows up in the kernel&#39;s results instead of a bisection artifact</span></div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;        <span class="keywordflow">if</span> (!amrex::Math::isfinite(C)) { <span class="keywordflow">return</span> C; }</div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;        <span class="keyword">const</span> amrex::Real b = <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>;</div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;        <span class="keyword">const</span> amrex::Real c = (<a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a> - <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>) / <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a>;</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;        <span class="keywordflow">if</span> (c &lt;= <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <span class="keywordflow">return</span> <a class="code" href="ERF__MOSTUtils_8H.html#a665236c605c2b99bc3dead0c83abb422">most_zeta_lim</a>; } <span class="comment">// a_m &lt;= b_m is refused by the reader; psi_m = 0 would have no fold</span></div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;        <span class="keyword">const</span> amrex::Real bf = <a class="code" href="ERF__MOSTUtils_8H.html#a346ecf6c2f47fea59f7620ded98e3668">most_bracket_floor</a>(C);</div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;        amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = (C &lt; bf) ? (std::exp((bf - C) / c) - <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>) / b : <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;        <span class="keyword">auto</span> f = [&amp;] (amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>) {</div>
+<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;            <span class="keyword">const</span> amrex::Real s = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>;</div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;            <span class="keywordflow">return</span> C + c * std::log(s) - <a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a> * c * b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> / s;</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;        };</div>
+<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;        <span class="keyword">auto</span> df = [&amp;] (amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>) {</div>
+<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;            <span class="keyword">const</span> amrex::Real s = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>;</div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;            <span class="keywordflow">return</span> c * b * (b * <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> - <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>) / (s * s);</div>
+<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;        };</div>
+<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;        <span class="keyword">const</span> amrex::Real zlim = <a class="code" href="ERF__MOSTUtils_8H.html#a665236c605c2b99bc3dead0c83abb422">most_zeta_lim</a>; <span class="comment">// by value: a namespace constant must not bind to min&#39;s reference in device code</span></div>
+<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;        <span class="keywordflow">if</span> (f(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>) &lt;= <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <span class="keywordflow">return</span> amrex::min(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>, zlim); }</div>
+<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;        amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a> / b;</div>
+<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> &gt;= <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> || f(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>) &gt;= <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <span class="keywordflow">return</span> zlim; }</div>
+<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;        <span class="comment">// Safeguarded Newton on [lo, hi]: f(lo) &gt; 0 &gt; f(hi), f convex and decreasing, so from</span></div>
+<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;        <span class="comment">// the second step on the iterates rise monotonically to the root; a step outside the</span></div>
+<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;        <span class="comment">// bracket (the first one can be, from the midpoint) falls back to the midpoint</span></div>
+<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;        amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>);</div>
+<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;        constexpr amrex::Real rtol = amrex::Real(1.0e-10);</div>
+<div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; 30; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;            <span class="keyword">const</span> amrex::Real fz = f(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>);</div>
+<div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;            <span class="keywordflow">if</span> (fz &gt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>; } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (fz &lt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) { <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>; } <span class="keywordflow">else</span> { <span class="keywordflow">break</span>; }</div>
+<div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;            <span class="keyword">const</span> amrex::Real d = df(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>);</div>
+<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;            amrex::Real zn = (d &lt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) ? <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> - fz / d : <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>);</div>
+<div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;            <span class="keywordflow">if</span> (!(zn &gt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> &amp;&amp; zn &lt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>)) { zn = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>); }</div>
+<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">bool</span> done = std::abs(zn - <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>) &lt;= rtol * zn;</div>
+<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;            <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a> = zn;</div>
+<div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;            <span class="keywordflow">if</span> (done) { <span class="keywordflow">break</span>; }</div>
+<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;        }</div>
+<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;        <span class="keywordflow">return</span> amrex::min(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">z</a>, zlim);</div>
+<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;    }</div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
 <div class="ttc" id="aERF__DataStruct_8H_html_a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7"><div class="ttname"><a href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">Coord::z</a></div><div class="ttdeci">@ z</div></div>
@@ -740,6 +906,81 @@ Here is the caller graph for this function:</div>
 <area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="8,201,209,243"/>
 <area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="17,267,200,294"/>
 <area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="5,318,212,345"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aedfdf93ba993b300d4b8d252a5e8cd75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedfdf93ba993b300d4b8d252a5e8cd75">&#9670;&nbsp;</a></span>phi_unstable_blend()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE static AMREX_FORCE_INLINE amrex::Real similarity_funs::phi_unstable_blend </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>zeta</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>phi_k</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>psi_k</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>a</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;    {</div>
+<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;        <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a>     = std::pow(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - a*zeta, <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>/<a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a>);</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;        <span class="keyword">const</span> amrex::Real yy    = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a>*<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a> + <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a> + <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;        <span class="keyword">const</span> amrex::Real psi_c = (<a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a>/<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>)*std::log(yy/<a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a>)</div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;                                - std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a>)*std::atan((<a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>*<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a> + <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>)/std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a>))</div>
+<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;                                + <a class="code" href="ERF__NumericalConstants_8H.html#a988c4efd6fd0d855e241e77a73191428">PI</a>/std::sqrt(<a class="code" href="ERF__NumericalConstants_8H.html#a0aec04a101a1a92c2f32ff394b510bfd">three</a>);</div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;        <span class="keyword">const</span> amrex::Real dpsi_k = (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - phi_k)/zeta;</div>
+<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;        <span class="keyword">const</span> amrex::Real dpsi_c = -a/(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a>*yy);</div>
+<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;        <span class="keyword">const</span> amrex::Real z2     = zeta*zeta;</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;        <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>    = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + z2;</div>
+<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;        <span class="keyword">const</span> amrex::Real dpsi   = (dpsi_k + <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>*zeta*psi_c + z2*dpsi_c)/<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a></div>
+<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;                                 - <a class="code" href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a>*zeta*(psi_k + z2*psi_c)/(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>*<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>);</div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - zeta*dpsi;</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    }</div>
+<div class="ttc" id="anamespaceSLMDefaultParams_html_a86ce9524d36af5c77685da73721ceb5f"><div class="ttname"><a href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">SLMDefaultParams::den</a></div><div class="ttdeci">constexpr std::array&lt; amrex::Real, num_veg_params &gt; den</div><div class="ttdef"><b>Definition:</b> ERF_SLM_DefaultParams.H:16</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="structsimilarity__funs.html#a2aa1af7e00574d46491c1df937939d41">calc_phi_h2()</a>, and <a class="el" href="structsimilarity__funs.html#ae9cdf25e3a9c43c0ea444899a2e63225">calc_phi_m2()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="structsimilarity__funs_aedfdf93ba993b300d4b8d252a5e8cd75_icgraph.png" border="0" usemap="#astructsimilarity__funs_aedfdf93ba993b300d4b8d252a5e8cd75_icgraph" alt=""/></div>
+<map name="astructsimilarity__funs_aedfdf93ba993b300d4b8d252a5e8cd75_icgraph" id="astructsimilarity__funs_aedfdf93ba993b300d4b8d252a5e8cd75_icgraph">
+<area shape="rect" title=" " alt="" coords="207,39,353,80"/>
+<area shape="rect" href="structsimilarity__funs.html#a2aa1af7e00574d46491c1df937939d41" title=" " alt="" coords="5,5,159,47"/>
+<area shape="rect" href="structsimilarity__funs.html#ae9cdf25e3a9c43c0ea444899a2e63225" title=" " alt="" coords="5,71,159,112"/>
 </map>
 </div>
 
@@ -785,9 +1026,9 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>QNSE gradient function, phi = (1 + a zeta)/(1 + b zeta), zeta &gt; 0. </p>
-<div class="fragment"><div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;    {</div>
-<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;        <span class="keywordflow">return</span> (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + a * zeta) / (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * zeta);</div>
-<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00436"></a><span class="lineno">  436</span>&#160;    {</div>
+<div class="line"><a name="l00437"></a><span class="lineno">  437</span>&#160;        <span class="keywordflow">return</span> (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + a * zeta) / (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * zeta);</div>
+<div class="line"><a name="l00438"></a><span class="lineno">  438</span>&#160;    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structsimilarity__funs.html#a162d7d1aa4113335a7d5ad9d0c184c75">calc_phi_h()</a>, and <a class="el" href="structsimilarity__funs.html#aac794cc508a1f13ae22b0a1320890f35">calc_phi_m()</a>.</p>
 <div class="dynheader">
@@ -795,19 +1036,18 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structsimilarity__funs_a6187f69d2632fec928fa2c604c4af23c_icgraph.png" border="0" usemap="#astructsimilarity__funs_a6187f69d2632fec928fa2c604c4af23c_icgraph" alt=""/></div>
 <map name="astructsimilarity__funs_a6187f69d2632fec928fa2c604c4af23c_icgraph" id="astructsimilarity__funs_a6187f69d2632fec928fa2c604c4af23c_icgraph">
-<area shape="rect" title=" " alt="" coords="1216,140,1401,167"/>
-<area shape="rect" href="structsimilarity__funs.html#a162d7d1aa4113335a7d5ad9d0c184c75" title=" " alt="" coords="1015,99,1168,141"/>
-<area shape="rect" href="structsimilarity__funs.html#aac794cc508a1f13ae22b0a1320890f35" title=" " alt="" coords="1015,165,1168,206"/>
-<area shape="rect" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359" title=" " alt="" coords="736,107,967,133"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYJ_8cpp.html#adada87eb7bda86a035c52160bf7e346d" title=" " alt="" coords="489,5,661,32"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYNN25_8cpp.html#a81b0ede22c83225eca46b7d6ada75794" title=" " alt="" coords="473,56,677,83"/>
-<area shape="rect" href="ERF__ComputeDiffusivityMYNNEDMF_8cpp.html#a090d80a8a25356617d50a07cd7e6e8d2" title="Compute eddy viscosity and diffusivity coefficients using the MYNN&#45;EDMF closure." alt="" coords="461,107,688,133"/>
-<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="487,157,662,184"/>
-<area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,56,413,83"/>
-<area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,56,165,83"/>
-<area shape="rect" href="ERF__PBLModels_8H.html#a57320001ad368222f9304b2ba35f0a07" title=" " alt="" coords="756,189,947,216"/>
-<area shape="rect" href="ERF__TurbKESources_8H.html#a69958dda4f0fb004c97af1b191d89b23" title=" " alt="" coords="503,208,646,235"/>
-<area shape="rect" href="ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c" title=" " alt="" coords="244,208,383,235"/>
+<area shape="rect" title=" " alt="" coords="1193,99,1379,125"/>
+<area shape="rect" href="structsimilarity__funs.html#a162d7d1aa4113335a7d5ad9d0c184c75" title=" " alt="" coords="992,58,1145,99"/>
+<area shape="rect" href="structsimilarity__funs.html#aac794cc508a1f13ae22b0a1320890f35" title=" " alt="" coords="992,123,1145,165"/>
+<area shape="rect" href="ERF__PBLModels_8H.html#ac04971c6468b20690d6d49ca68c72359" title=" " alt="" coords="713,65,944,92"/>
+<area shape="rect" href="ERF__ComputeDiffusivityMYJ_8cpp.html#adada87eb7bda86a035c52160bf7e346d" title=" " alt="" coords="477,5,649,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityMYNN25_8cpp.html#a81b0ede22c83225eca46b7d6ada75794" title=" " alt="" coords="461,56,665,83"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="476,107,651,133"/>
+<area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#af7bbfad3a74286b7b868dc8d271e1ff1" title=" " alt="" coords="213,31,413,57"/>
+<area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,31,165,57"/>
+<area shape="rect" href="ERF__PBLModels_8H.html#a57320001ad368222f9304b2ba35f0a07" title=" " alt="" coords="733,140,924,167"/>
+<area shape="rect" href="ERF__TurbKESources_8H.html#a69958dda4f0fb004c97af1b191d89b23" title=" " alt="" coords="492,157,635,184"/>
+<area shape="rect" href="ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c" title=" " alt="" coords="244,157,383,184"/>
 </map>
 </div>
 
@@ -853,9 +1093,9 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>QNSE integrated function, psi = -((a - b)/b) ln(1 + b zeta), zeta &gt; 0. </p>
-<div class="fragment"><div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;    {</div>
-<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;        <span class="keywordflow">return</span> -((a - b) / b) * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * zeta);</div>
-<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00427"></a><span class="lineno">  427</span>&#160;    {</div>
+<div class="line"><a name="l00428"></a><span class="lineno">  428</span>&#160;        <span class="keywordflow">return</span> -((a - b) / b) * std::log(<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> + b * zeta);</div>
+<div class="line"><a name="l00429"></a><span class="lineno">  429</span>&#160;    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structsimilarity__funs.html#a7dcb32f637eab66d2314902d03289bc2">calc_psi_h()</a>, and <a class="el" href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2">calc_psi_m()</a>.</p>
 <div class="dynheader">
@@ -863,12 +1103,13 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structsimilarity__funs_a2e7b6f6e771c53a23c39c630840b7555_icgraph.png" border="0" usemap="#astructsimilarity__funs_a2e7b6f6e771c53a23c39c630840b7555_icgraph" alt=""/></div>
 <map name="astructsimilarity__funs_a2e7b6f6e771c53a23c39c630840b7555_icgraph" id="astructsimilarity__funs_a2e7b6f6e771c53a23c39c630840b7555_icgraph">
-<area shape="rect" title=" " alt="" coords="981,345,1165,371"/>
-<area shape="rect" href="structsimilarity__funs.html#a7dcb32f637eab66d2314902d03289bc2" title=" " alt="" coords="780,304,933,345"/>
-<area shape="rect" href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2" title=" " alt="" coords="780,369,933,411"/>
+<area shape="rect" title=" " alt="" coords="981,370,1165,397"/>
+<area shape="rect" href="structsimilarity__funs.html#a7dcb32f637eab66d2314902d03289bc2" title=" " alt="" coords="780,329,933,371"/>
+<area shape="rect" href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2" title=" " alt="" coords="780,395,933,436"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a66a3390a65f73c16ef400a99e0b54dbf" title=" " alt="" coords="513,369,721,395"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc" title=" " alt="" coords="520,587,715,628"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7" title=" " alt="" coords="528,521,707,563"/>
+<area shape="rect" href="classIBFaceSet.html#a538f8e56b4c01844454213b32bbd6525" title=" " alt="" coords="542,521,693,563"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#ace0730a22f1020fc8a7ec70f27a49ddc" title=" " alt="" coords="520,652,715,693"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a8f37022985129ecd9406f99987c548f7" title=" " alt="" coords="528,587,707,628"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a78e1eca0c5c7cd2504b4beaaac24e2a4" title=" " alt="" coords="503,419,732,446"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a0eb252fe8528ffe0c749e6aa9379f215" title=" " alt="" coords="503,470,731,497"/>
 <area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="534,5,701,47"/>
@@ -877,15 +1118,15 @@ Here is the caller graph for this function:</div>
 <area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="517,201,718,243"/>
 <area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="526,267,709,294"/>
 <area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="514,318,721,345"/>
-<area shape="rect" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914" title=" " alt="" coords="546,653,689,679"/>
+<area shape="rect" href="namespaceib__wall.html#a550aeec91a8042c398de7147ddb37914" title=" " alt="" coords="546,718,689,745"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a5607647c26700221fdb6b965124063c8" title=" " alt="" coords="209,267,455,294"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a27b82e319c491d15ad1db85da366e39c" title=" " alt="" coords="210,318,454,345"/>
 <area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a57ce125c6f9493b1804a869591983941" title=" " alt="" coords="209,369,455,395"/>
 <area shape="rect" href="ERF__MakeMomSources_8cpp.html#a9160fdb669aa1370e3579991c5723b67" title=" " alt="" coords="5,369,161,395"/>
-<area shape="rect" href="ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e" title=" " alt="" coords="26,579,141,606"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a71956fb83a20cb6106177a08b2e3ed6e" title=" " alt="" coords="235,696,429,737"/>
-<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#af23b2baede6017fd2581fb9742afd5fc" title=" " alt="" coords="243,631,421,672"/>
-<area shape="rect" href="namespaceib__wall.html#aa5769dca1ed0b8b8ea97e303dc86049f" title=" " alt="" coords="261,762,403,789"/>
+<area shape="rect" href="ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e" title=" " alt="" coords="26,645,141,671"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#a71956fb83a20cb6106177a08b2e3ed6e" title=" " alt="" coords="235,761,429,803"/>
+<area shape="rect" href="ERF__ImmersedForcing_8cpp.html#af23b2baede6017fd2581fb9742afd5fc" title=" " alt="" coords="243,696,421,737"/>
+<area shape="rect" href="namespaceib__wall.html#aa5769dca1ed0b8b8ea97e303dc86049f" title=" " alt="" coords="261,827,403,854"/>
 </map>
 </div>
 
@@ -953,13 +1194,13 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;    {</div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;        <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a>    = use_qnse;</div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;        <a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a> = am;</div>
-<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;        <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a> = bm;</div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;        <a class="code" href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">m_qnse_ah</a> = ah;</div>
-<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;        <a class="code" href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">m_qnse_bh</a> = bh;</div>
-<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160;    {</div>
+<div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;        <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a>    = use_qnse;</div>
+<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;        <a class="code" href="structsimilarity__funs.html#a738bbb6546906489be12ad0eed6e7548">m_qnse_am</a> = am;</div>
+<div class="line"><a name="l00412"></a><span class="lineno">  412</span>&#160;        <a class="code" href="structsimilarity__funs.html#a588c0c9a1bc68ee6a686c8e20d936460">m_qnse_bm</a> = bm;</div>
+<div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;        <a class="code" href="structsimilarity__funs.html#af06ec68e3830caf8d168096f49f7fe58">m_qnse_ah</a> = ah;</div>
+<div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;        <a class="code" href="structsimilarity__funs.html#a5ce91ca168db1b1f2419a6cdf10b6842">m_qnse_bh</a> = bh;</div>
+<div class="line"><a name="l00415"></a><span class="lineno">  415</span>&#160;    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__MOSTUtils_8H.html#ae78219294672d2d197289a2a9cf6d3f6">read_most_similarity_funs()</a>.</p>
 <div class="dynheader">
@@ -998,7 +1239,7 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <p>Whether the stable side is QNSE. </p>
-<div class="fragment"><div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a>; }</div>
+<div class="fragment"><div class="line"><a name="l00419"></a><span class="lineno">  419</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b">m_qnse</a>; }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classSurfaceLayer.html#a468f685b794755996005524979bd2856">SurfaceLayer::check_similarity_funs_use()</a>.</p>
 <div class="dynheader">

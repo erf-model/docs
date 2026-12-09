@@ -1015,6 +1015,7 @@ var namespaces_dup =
       [ "wsm6_diag_value_string", "namespacemp__wsm6__isohelper.html#a1ee38f9bc718158816809f79506d1da6", null ],
       [ "wsm6_diag_schema_v1", "namespacemp__wsm6__isohelper.html#a98a97f510ea5e8e5d75762f6ce08b607", null ]
     ] ],
+    [ "mynnedmf", "namespacemynnedmf.html", "namespacemynnedmf" ],
     [ "ncutils", "namespacencutils.html", "namespacencutils" ],
     [ "near_surface_diagnostics", "namespacenear__surface__diagnostics.html", "namespacenear__surface__diagnostics" ],
     [ "NoahInterpType", "namespaceNoahInterpType.html", null ],

@@ -232,6 +232,7 @@ var structSolverChoice =
     [ "use_lagged_delta_rt", "structSolverChoice.html#a973fb1d2073cbb7ea19d440b46dd7192", null ],
     [ "use_native_shoc", "structSolverChoice.html#a5b912d19db204c97201c397fdad32aca", null ],
     [ "use_num_diff", "structSolverChoice.html#afdac546cf0c2052508ce58f831d97440", null ],
+    [ "use_pbl_column_mixing", "structSolverChoice.html#afbf894993d3c88b9a4be16b519f9291a", null ],
     [ "use_pert_pres_gradient", "structSolverChoice.html#a2830b7d0b265354c9ebc801b8d71c944", null ],
     [ "use_real_bcs", "structSolverChoice.html#a61cdb6605cf73a5d0ae7b8822efc097f", null ],
     [ "use_rotate_surface_flux", "structSolverChoice.html#a39beb16581711ed2d988c797d5129b12", null ],

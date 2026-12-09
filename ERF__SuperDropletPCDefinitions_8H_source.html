@@ -464,7 +464,7 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCDefinitions_8H_sour
 <div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;    INAS_Niemand2012 () = <span class="keywordflow">default</span>;</div>
 <div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160; </div>
 <div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;    amrex::Real a0 = 1.0;          <span class="comment">/*!&lt; INAS a0 parameter [m^-2] */</span></div>
-<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;    amrex::Real a1 = 0.517;        <span class="comment">/*!&lt; INAS a1 parameter [degC^-1] */</span></div>
+<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;    amrex::Real <a class="code" href="namespacemynnedmf_1_1closure.html#a696c0dd320ecfaf3d0c00e80e23b1007">a1</a> = 0.517;        <span class="comment">/*!&lt; INAS a1 parameter [degC^-1] */</span></div>
 <div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;    amrex::Real <a class="code" href="namespacemodule__model__constants.html#a8fa4176fb4dc3b202ead3420f03950c4">a2</a> = 8.934;        <span class="comment">/*!&lt; INAS a2 parameter [-] */</span></div>
 <div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160; </div>
 <div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;    amrex::Real Tfz_min = -36.0;   <span class="comment">/*!&lt; coldest heterogeneous freezing [degC] */</span></div>
@@ -476,7 +476,7 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCDefinitions_8H_sour
 <div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;<span class="comment">     *  where T is in degrees Celsius */</span></div>
 <div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;    AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
 <div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;    amrex::Real n_s (amrex::Real T_degC)<span class="keyword"> const </span>{</div>
-<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;        <span class="keywordflow">return</span> a0 * std::exp(-a1 * T_degC + <a class="code" href="namespacemodule__model__constants.html#a8fa4176fb4dc3b202ead3420f03950c4">a2</a>);</div>
+<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;        <span class="keywordflow">return</span> a0 * std::exp(-<a class="code" href="namespacemynnedmf_1_1closure.html#a696c0dd320ecfaf3d0c00e80e23b1007">a1</a> * T_degC + <a class="code" href="namespacemodule__model__constants.html#a8fa4176fb4dc3b202ead3420f03950c4">a2</a>);</div>
 <div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;    }</div>
 <div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;<span class="comment"></span> </div>
 <div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;<span class="comment">    /*! \brief Compute cumulative freezing probability at temperature T</span></div>
@@ -516,7 +516,7 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCDefinitions_8H_sour
 <div class="line"><a name="l00428"></a><span class="lineno">  428</span>&#160;        <span class="comment">// -a1*T + a2 = ln(y / (A*a0))</span></div>
 <div class="line"><a name="l00429"></a><span class="lineno">  429</span>&#160;        <span class="comment">// T = (a2 - ln(y/(A*a0))) / a1</span></div>
 <div class="line"><a name="l00430"></a><span class="lineno">  430</span>&#160;        <span class="keyword">auto</span> <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a> = -std::log(amrex::Real(1) - u);</div>
-<div class="line"><a name="l00431"></a><span class="lineno">  431</span>&#160;        <span class="keyword">auto</span> T_degC = (<a class="code" href="namespacemodule__model__constants.html#a8fa4176fb4dc3b202ead3420f03950c4">a2</a> - std::log(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a> / (<a class="code" href="namespaceTwoStreamScratch.html#a2aafc499c48282a5ee5f76fb6bc1f1fe">A</a> * a0))) / a1;</div>
+<div class="line"><a name="l00431"></a><span class="lineno">  431</span>&#160;        <span class="keyword">auto</span> T_degC = (<a class="code" href="namespacemodule__model__constants.html#a8fa4176fb4dc3b202ead3420f03950c4">a2</a> - std::log(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a415290769594460e2e485922904f345d">y</a> / (<a class="code" href="namespaceTwoStreamScratch.html#a2aafc499c48282a5ee5f76fb6bc1f1fe">A</a> * a0))) / <a class="code" href="namespacemynnedmf_1_1closure.html#a696c0dd320ecfaf3d0c00e80e23b1007">a1</a>;</div>
 <div class="line"><a name="l00432"></a><span class="lineno">  432</span>&#160; </div>
 <div class="line"><a name="l00433"></a><span class="lineno">  433</span>&#160;        <span class="comment">// Clamp to valid range</span></div>
 <div class="line"><a name="l00434"></a><span class="lineno">  434</span>&#160;        T_degC = std::max(T_degC, Tfz_min);</div>
@@ -617,6 +617,7 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCDefinitions_8H_sour
 <div class="ttc" id="aERF__SDInitialization_8H_html"><div class="ttname"><a href="ERF__SDInitialization_8H.html">ERF_SDInitialization.H</a></div></div>
 <div class="ttc" id="anamespaceTwoStreamScratch_html_a2aafc499c48282a5ee5f76fb6bc1f1fe"><div class="ttname"><a href="namespaceTwoStreamScratch.html#a2aafc499c48282a5ee5f76fb6bc1f1fe">TwoStreamScratch::A</a></div><div class="ttdeci">constexpr int A</div><div class="ttdef"><b>Definition:</b> ERF_TwoStreamColumn.H:705</div></div>
 <div class="ttc" id="anamespacemodule__model__constants_html_a8fa4176fb4dc3b202ead3420f03950c4"><div class="ttname"><a href="namespacemodule__model__constants.html#a8fa4176fb4dc3b202ead3420f03950c4">module_model_constants::a2</a></div><div class="ttdeci">real(c_double), parameter a2</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:95</div></div>
+<div class="ttc" id="anamespacemynnedmf_1_1closure_html_a696c0dd320ecfaf3d0c00e80e23b1007"><div class="ttname"><a href="namespacemynnedmf_1_1closure.html#a696c0dd320ecfaf3d0c00e80e23b1007">mynnedmf::closure::a1</a></div><div class="ttdeci">constexpr Real a1</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFColumn.H:242</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

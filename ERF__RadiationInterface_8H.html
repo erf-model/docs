@@ -171,6 +171,8 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSubgridClouds.html">SubgridClouds</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIRadiation.html">IRadiation</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -180,8 +182,94 @@ Functions</h2></td></tr>
 <tr class="separator:a59e21e6676e733df18845bc7a0c945fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8a4c8c1efd5442dd4e52645cf64b04bc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadiationInterface_8H.html#a8a4c8c1efd5442dd4e52645cf64b04bc">rad_boxes_on_ground</a> (const amrex::BoxArray &amp;ba, const amrex::Box &amp;dom)</td></tr>
 <tr class="separator:a8a4c8c1efd5442dd4e52645cf64b04bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55957b0857eabc40cb05026d08074160"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadiationInterface_8H.html#a55957b0857eabc40cb05026d08074160">merge_subgrid_cloud</a> (amrex::Real qv, amrex::Real &amp;qc, amrex::Real &amp;qi, amrex::Real cf_bl, amrex::Real qc_bl, amrex::Real qi_bl) noexcept</td></tr>
+<tr class="separator:a55957b0857eabc40cb05026d08074160"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a55957b0857eabc40cb05026d08074160"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55957b0857eabc40cb05026d08074160">&#9670;&nbsp;</a></span>merge_subgrid_cloud()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE bool merge_subgrid_cloud </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>qv</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real &amp;&#160;</td>
+          <td class="paramname"><em>qc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real &amp;&#160;</td>
+          <td class="paramname"><em>qi</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>cf_bl</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>qc_bl</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>qi_bl</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Merge the subgrid clouds into the grid-scale ones as WRF's radiation driver does with icloud_bl &gt; 0: the subgrid liquid (ice) is added where the grid holds almost none (qc &lt; 1e-6, qi &lt; 1e-8) and the subgrid cloud fraction exceeds 1e-3. qv, qc, qi are mixing ratios; the subgrid contents are specific and are converted. Returns whether the subgrid clouds are present here. </p>
+<div class="fragment"><div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;{</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    <span class="keywordflow">if</span> (cf_bl &lt;= amrex::Real(0.001)) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keyword">const</span> amrex::Real sqv   = <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1af099273d19f4b8cdca199c5177231e35">qv</a>/(amrex::Real(1.) + <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1af099273d19f4b8cdca199c5177231e35">qv</a>);</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <span class="keyword">const</span> amrex::Real to_mr = amrex::Real(1.)/(amrex::Real(1.) - sqv);</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6acc9abefa6649d1e5bf14534c1a2c98ec">qc</a> &lt; amrex::Real(1.e-6)) { <a class="code" href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6acc9abefa6649d1e5bf14534c1a2c98ec">qc</a> += amrex::max(qc_bl, amrex::Real(0.))*to_mr; }</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6a9a09db9ac35d5ede016666dd43ab19e0">qi</a> &lt; amrex::Real(1.e-8)) { <a class="code" href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6a9a09db9ac35d5ede016666dd43ab19e0">qi</a> += amrex::max(qi_bl, amrex::Real(0.))*to_mr; }</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;}</div>
+<div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1af099273d19f4b8cdca199c5177231e35"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1af099273d19f4b8cdca199c5177231e35">MicVar_Kess::qv</a></div><div class="ttdeci">@ qv</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:31</div></div>
+<div class="ttc" id="anamespaceMorrSed_html_a26be6cc04eb5eea99d176b2cd55e21c6a9a09db9ac35d5ede016666dd43ab19e0"><div class="ttname"><a href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6a9a09db9ac35d5ede016666dd43ab19e0">MorrSed::qi</a></div><div class="ttdeci">@ qi</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:111</div></div>
+<div class="ttc" id="anamespaceMorrSed_html_a26be6cc04eb5eea99d176b2cd55e21c6acc9abefa6649d1e5bf14534c1a2c98ec"><div class="ttname"><a href="namespaceMorrSed.html#a26be6cc04eb5eea99d176b2cd55e21c6acc9abefa6649d1e5bf14534c1a2c98ec">MorrSed::qc</a></div><div class="ttdeci">@ qc</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:110</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classRadiation.html#aba6cd440c1f40262ff5f5ad80cb99e25">Radiation::mf_to_buffers()</a>, and <a class="el" href="classRadiationSimple.html#a60ad489081299f0387e19f8a3b53568e">RadiationSimple::Run()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__RadiationInterface_8H_a55957b0857eabc40cb05026d08074160_icgraph.png" border="0" usemap="#aERF__RadiationInterface_8H_a55957b0857eabc40cb05026d08074160_icgraph" alt=""/></div>
+<map name="aERF__RadiationInterface_8H_a55957b0857eabc40cb05026d08074160_icgraph" id="aERF__RadiationInterface_8H_a55957b0857eabc40cb05026d08074160_icgraph">
+<area shape="rect" title=" " alt="" coords="236,31,397,57"/>
+<area shape="rect" href="classRadiation.html#aba6cd440c1f40262ff5f5ad80cb99e25" title=" " alt="" coords="5,5,188,32"/>
+<area shape="rect" href="classRadiationSimple.html#a60ad489081299f0387e19f8a3b53568e" title=" " alt="" coords="15,56,178,83"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a8a4c8c1efd5442dd4e52645cf64b04bc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8a4c8c1efd5442dd4e52645cf64b04bc">&#9670;&nbsp;</a></span>rad_boxes_on_ground()</h2>
 
