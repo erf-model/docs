@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structmynnedmf_1_1MYNNOptions.html#ad44f7d70f6eecc1a1ee4feb0a9c3abd2":[2,0,24,5,11],
+"structmynnedmf_1_1MYNNOptions.html#ad470716abb4eeeb13dea3ae5a5dd2343":[2,0,24,5,9],
 "structmynnedmf_1_1MYNNTendColumns.html":[2,0,24,14],
 "structmynnedmf_1_1MYNNTendColumns.html#a02dd873014c55b29550f4552badd08f0":[2,0,24,14,0],
 "structmynnedmf_1_1MYNNTendColumns.html#a0ef385defb2f134967dda82cdd905b49":[2,0,24,14,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structplotfile2d_1_1SampledBracket.html#ab57e98fbefbabb9ccfe7d1021b7cd2de":[2,0,29,4,2],
 "structplotfile2d_1_1SampledFieldDescriptor.html":[2,0,29,7],
 "structplotfile2d_1_1SampledFieldDescriptor.html#a268d903c984fd95a764845489784c15d":[2,0,29,7,0],
-"structplotfile2d_1_1SampledFieldDescriptor.html#ab396cdda121a68697e5880fa6fb34284":[2,0,29,7,2],
-"structplotfile2d_1_1SampledFieldDescriptor.html#ac37f9aca5edd7b1a2b9ff9f0ea770e78":[2,0,29,7,3],
-"structplotfile2d_1_1SampledFieldDescriptor.html#aec699a7cbc84bebad4bcd832261fd34b":[2,0,29,7,1]
+"structplotfile2d_1_1SampledFieldDescriptor.html#ab396cdda121a68697e5880fa6fb34284":[2,0,29,7,2]
 };

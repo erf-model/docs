@@ -814,13 +814,14 @@ Here is the caller graph for this function:</div>
 <div class="fragment"><div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    {</div>
 <div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        <a class="code" href="classSatAdj.html#a0ae1171544417b83878bf00916cefb64">m_fac_cond</a> = <a class="code" href="ERF__MicrophysicsConstants_8H.html#a7b45c0074d559f423ac2d48e1b171518">lcond</a> / sc.<a class="code" href="structSolverChoice.html#ae97bb05183f60e5c3732c0db19dd6e1a">c_p</a>;</div>
 <div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <a class="code" href="classSatAdj.html#a27114b820d031f82462a0f378294042c">m_rdOcp</a>    = sc.<a class="code" href="structSolverChoice.html#a589f19d02c6d96671671759c59eca579">rdOcp</a>;</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <a class="code" href="classSatAdj.html#aa6f53145ce44c14987d2f7aac1d7a2df">m_do_cond</a>  = (!sc.<a class="code" href="structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c">uses_shoc_family</a>());</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <a class="code" href="classSatAdj.html#aa6f53145ce44c14987d2f7aac1d7a2df">m_do_cond</a>  = (!sc.<a class="code" href="structSolverChoice.html#a1bb82d88ed912d726fb41dafc87ef531">pbl_suppresses_microphysics_condensation</a>(<a class="code" href="classNullMoist.html#a064640425bd3f3331efc420afd0dcca4">m_level</a>));</div>
 <div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        <a class="code" href="classNullMoist.html#ae7ad43016c86eeb9081d5c43e305146e">set_anelastic_reference_pressure_mode</a>(sc);</div>
 <div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    }</div>
 <div class="ttc" id="aERF__MicrophysicsConstants_8H_html_a7b45c0074d559f423ac2d48e1b171518"><div class="ttname"><a href="ERF__MicrophysicsConstants_8H.html#a7b45c0074d559f423ac2d48e1b171518">lcond</a></div><div class="ttdeci">constexpr amrex::Real lcond</div><div class="ttdef"><b>Definition:</b> ERF_MicrophysicsConstants.H:109</div></div>
+<div class="ttc" id="aclassNullMoist_html_a064640425bd3f3331efc420afd0dcca4"><div class="ttname"><a href="classNullMoist.html#a064640425bd3f3331efc420afd0dcca4">NullMoist::m_level</a></div><div class="ttdeci">int m_level</div><div class="ttdef"><b>Definition:</b> ERF_NullMoist.H:190</div></div>
 <div class="ttc" id="aclassNullMoist_html_ae7ad43016c86eeb9081d5c43e305146e"><div class="ttname"><a href="classNullMoist.html#ae7ad43016c86eeb9081d5c43e305146e">NullMoist::set_anelastic_reference_pressure_mode</a></div><div class="ttdeci">void set_anelastic_reference_pressure_mode(const SolverChoice &amp;sc)</div><div class="ttdef"><b>Definition:</b> ERF_NullMoist.H:171</div></div>
+<div class="ttc" id="astructSolverChoice_html_a1bb82d88ed912d726fb41dafc87ef531"><div class="ttname"><a href="structSolverChoice.html#a1bb82d88ed912d726fb41dafc87ef531">SolverChoice::pbl_suppresses_microphysics_condensation</a></div><div class="ttdeci">bool pbl_suppresses_microphysics_condensation() const noexcept</div><div class="ttdoc">Query whether the active PBL scheme suppresses microphysics condensation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3559</div></div>
 <div class="ttc" id="astructSolverChoice_html_a589f19d02c6d96671671759c59eca579"><div class="ttname"><a href="structSolverChoice.html#a589f19d02c6d96671671759c59eca579">SolverChoice::rdOcp</a></div><div class="ttdeci">amrex::Real rdOcp</div><div class="ttdoc">Ratio of dry-air gas constant to c_p.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3305</div></div>
-<div class="ttc" id="astructSolverChoice_html_a8a7e37fdfc7a226a7c1428ad7dc1051c"><div class="ttname"><a href="structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c">SolverChoice::uses_shoc_family</a></div><div class="ttdeci">bool uses_shoc_family() const noexcept</div><div class="ttdoc">Query whether any SHOC-family PBL scheme is active.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3513</div></div>
 <div class="ttc" id="astructSolverChoice_html_ae97bb05183f60e5c3732c0db19dd6e1a"><div class="ttname"><a href="structSolverChoice.html#ae97bb05183f60e5c3732c0db19dd6e1a">SolverChoice::c_p</a></div><div class="ttdeci">amrex::Real c_p</div><div class="ttdoc">Specific heat at constant pressure for dry air [J/(kg-K)].</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3304</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -828,9 +829,10 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSatAdj_ad0fc9773d2d35cf054f14dca53886d02_cgraph.png" border="0" usemap="#aclassSatAdj_ad0fc9773d2d35cf054f14dca53886d02_cgraph" alt=""/></div>
 <map name="aclassSatAdj_ad0fc9773d2d35cf054f14dca53886d02_cgraph" id="aclassSatAdj_ad0fc9773d2d35cf054f14dca53886d02_cgraph">
 <area shape="rect" title=" " alt="" coords="5,46,120,73"/>
-<area shape="rect" href="classNullMoist.html#ae7ad43016c86eeb9081d5c43e305146e" title=" " alt="" coords="168,5,367,47"/>
-<area shape="rect" href="structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c" title="Query whether any SHOC&#45;family PBL scheme is active." alt="" coords="195,71,340,112"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="415,13,597,39"/>
+<area shape="rect" href="structSolverChoice.html#a1bb82d88ed912d726fb41dafc87ef531" title="Query whether the active PBL scheme suppresses microphysics condensation." alt="" coords="168,5,383,47"/>
+<area shape="rect" href="classNullMoist.html#ae7ad43016c86eeb9081d5c43e305146e" title=" " alt="" coords="176,71,375,112"/>
+<area shape="rect" href="structSolverChoice.html#a8a7e37fdfc7a226a7c1428ad7dc1051c" title="Query whether any SHOC&#45;family PBL scheme is active." alt="" coords="449,5,595,47"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="431,78,613,105"/>
 </map>
 </div>
 
