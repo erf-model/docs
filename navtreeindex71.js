@@ -1,5 +1,8 @@
 var NAVTREEINDEX71 =
 {
+"structrrtmgp_1_1Columns.html#ae2c5df4a85b4e8fdbe7d1bc333ee0d3a":[2,0,29,2,10],
+"structrrtmgp_1_1Columns.html#aea0f7394b99a5474c8784a60b5747eb0":[2,0,29,2,20],
+"structrrtmgp_1_1Columns.html#af014d962efeac49baf6fc36f8811f039":[2,0,29,2,17],
 "structrrtmgp_1_1Columns.html#af7ea78865f5b425462ad94e91736b6b4":[2,0,29,2,11],
 "structrrtmgp_1_1Columns.html#af8271380b2cad4751a9feeafb28e1666":[2,0,29,2,25],
 "structrrtmgp_1_1LWOutputs.html":[2,0,29,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX71 =
 "structsurface__flux__wave__coupled.html#a91a27aa83da28c6bed01137ad0619b45":[2,0,262,6],
 "structsurface__flux__wave__coupled.html#a928bb0b9a4141fc6452c6f83fbec58aa":[2,0,262,8],
 "structsurface__flux__wave__coupled.html#ab13214a680f07a51caf7b1821f05147e":[2,0,262,2],
-"structsurface__flux__wave__coupled.html#abef93543a05f28d642a9b48a1e5b3198":[2,0,262,0],
-"structsurface__flux__wave__coupled.html#ae3f826d7a5599da490c38ee3fbb43a34":[2,0,262,7],
-"structsurface__flux__wave__coupled.html#aee14d25dbf38dc291b9c4900d737e121":[2,0,262,4],
-"structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285":[2,0,262,1]
+"structsurface__flux__wave__coupled.html#abef93543a05f28d642a9b48a1e5b3198":[2,0,262,0]
 };

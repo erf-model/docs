@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structcustom__flux.html#a536802b8ad933875bd4dc17a1a4ca5e7":[2,0,52,6],
+"structcustom__flux.html#ae0e2af01151c51f4c335f053a8bb8f17":[2,0,52,5],
+"structcustom__flux.html#af56992ef6985e518d20cf32aa6125373":[2,0,52,3],
 "structeb__cut__cell___1_1path__data.html":[2,0,65,0],
 "structeb__cut__cell___1_1path__data.html#a14295c690faa302c0e8c9e1f5fad9f50":[2,0,65,0,7],
 "structeb__cut__cell___1_1path__data.html#a2e4e51cfa838dccff640728fe7b60c42":[2,0,65,0,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a62cc67b405aeb8f74df0c460c65bd23b":[2,0,4,5,8],
 "structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a7727a700f75e4c051e0895b29bf456a6":[2,0,4,5,1],
 "structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a8fa92ebb121c1fdf35ae285875d507a0":[2,0,4,5,5],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a9431911a5a6cf92d8c79f9e43a93742d":[2,0,4,5,3],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#abfb627dc77183e5473a847302a73d1e9":[2,0,4,5,6],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#af3f6d45e9b8e1335d97ddaaf8d99d205":[2,0,4,5,2],
-"structerf__cloud__chamber__wall__flux_1_1MostStabilityResult.html":[2,0,4,2]
+"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a9431911a5a6cf92d8c79f9e43a93742d":[2,0,4,5,3]
 };

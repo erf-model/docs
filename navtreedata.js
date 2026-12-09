@@ -139,14 +139,14 @@ var NAVTREEINDEX =
 "structShocRuntimeOptions.html#a4e22ebcbb77314e6b92462bca22878fc",
 "structSolverChoice.html#acea44506ddcbf526c18a559e382ce1b6",
 "structTimeInterpolatedData.html#af60599be577a8e424a10905277d4baa8",
-"structTwoStreamParams.html#adfad69fa4d6f5907e6ea44d54bb8cafb",
-"structeb__cut__cell___1_1path__data.html",
-"structerf__cloud__chamber__wall__flux_1_1MostStabilityResult.html#a0174dc500bba801f5c71044c9d2cef19",
-"structerf__sbm_1_1LiquidProjectionSpec.html#a2a329858f99c6535d0a930f2a50ec6cb",
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aadc27cf9221164527b6622893abea840",
-"structmost__aitken.html#aca31c75e29d5a80ac4f0fb16b0bb788a",
-"structrrtmgp_1_1Columns.html#af7ea78865f5b425462ad94e91736b6b4",
-"structsurface__layer__stress_1_1FaceStressResult.html"
+"structTwoStreamParams.html#ada9fab422b57ea738781f6b322e5fe40",
+"structcustom__flux.html#a536802b8ad933875bd4dc17a1a4ca5e7",
+"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#abfb627dc77183e5473a847302a73d1e9",
+"structerf__sbm_1_1LinearConstraint.html#a518fe26fab84938294a81b8383da4af0",
+"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aab821255dcbcefae42bafce200b5a008",
+"structmost__aitken.html#a47539be04f349df79e95b0c3cc4e7c2e",
+"structrrtmgp_1_1Columns.html#ae2c5df4a85b4e8fdbe7d1bc333ee0d3a",
+"structsurface__flux__wave__coupled.html#ae3f826d7a5599da490c38ee3fbb43a34"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

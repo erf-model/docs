@@ -21,10 +21,10 @@ var ERF__Diffusion_8H =
     [ "ImplicitDiffForMomLU_N", "ERF__Diffusion_8H.html#a143c7bbd7a5157dbe9139a298650e9d3", null ],
     [ "ImplicitDiffForMomLU_S", "ERF__Diffusion_8H.html#a9f66933a68c4ca05b5aae2ead3b76a2d", null ],
     [ "ImplicitDiffForMomLU_T", "ERF__Diffusion_8H.html#ab8a9603ffa3fe1771150a92a31b6c72b", null ],
-    [ "ImplicitDiffForStateLU_N", "ERF__Diffusion_8H.html#a491a76b9770639959ad5942e79bad355", null ],
-    [ "ImplicitDiffForStateLU_S", "ERF__Diffusion_8H.html#ae4a6f0818fd0a4e2d3ed575fe30c49b9", null ],
-    [ "ImplicitDiffForStateLU_T", "ERF__Diffusion_8H.html#ab81794876e7df1e22fac8018bef1c3c2", null ],
-    [ "ImplicitVerticalFluxForReflux_N", "ERF__Diffusion_8H.html#a38e899faea5f624351d810602122ccd9", null ],
-    [ "ImplicitVerticalFluxForReflux_S", "ERF__Diffusion_8H.html#abe482003515224cda2be89340e2f3534", null ],
-    [ "ImplicitVerticalFluxForReflux_T", "ERF__Diffusion_8H.html#a21d1aafa5b6aef854a6a5c5df8c1abb7", null ]
+    [ "ImplicitDiffForStateLU_N", "ERF__Diffusion_8H.html#a9d7b078b9f104f9b1eff837b23dfb69a", null ],
+    [ "ImplicitDiffForStateLU_S", "ERF__Diffusion_8H.html#a08abf8b24d8cccd6354cb6c9b53fd763", null ],
+    [ "ImplicitDiffForStateLU_T", "ERF__Diffusion_8H.html#ace9f634b3730c971183d48a6b9baa2b0", null ],
+    [ "ImplicitVerticalFluxForReflux_N", "ERF__Diffusion_8H.html#a72fa46b842320fe52c9ab05a898db914", null ],
+    [ "ImplicitVerticalFluxForReflux_S", "ERF__Diffusion_8H.html#ad630434d3eba96bdb785cbc9ba48a180", null ],
+    [ "ImplicitVerticalFluxForReflux_T", "ERF__Diffusion_8H.html#ab8695cca2cc196b3aaf6ad61b9321fdc", null ]
 ];
