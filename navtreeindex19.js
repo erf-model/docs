@@ -1,5 +1,12 @@
 var NAVTREEINDEX19 =
 {
+"ERF__ScalarDiffusion_8H.html#aa5b5e166d65331c31207d7bb541b99ce":[3,0,1,6,29,41],
+"ERF__ScalarDiffusion_8H.html#ab3aa0f7b44947e71b7c1c1ff20851aa1":[3,0,1,6,29,46],
+"ERF__ScalarDiffusion_8H.html#abaddec2e5729a48d717922b9354b2716":[3,0,1,6,29,10],
+"ERF__ScalarDiffusion_8H.html#ac51c3f849f3b9281c961d91224e7d952":[3,0,1,6,29,38],
+"ERF__ScalarDiffusion_8H.html#ad1750fbd644305af5cfb23f0a9ebb988":[3,0,1,6,29,20],
+"ERF__ScalarDiffusion_8H.html#adc99877243e2308fcf9123b4e23b7238":[3,0,1,6,29,44],
+"ERF__ScalarDiffusion_8H.html#ae49ce136a07e91fb73405cfd56357591":[3,0,1,6,29,49],
 "ERF__ScalarDiffusion_8H.html#ae739e0f73f9c7c487adb392b2b6948fd":[3,0,1,6,29,45],
 "ERF__ScalarDiffusion_8H.html#af01b6f61ff452faf636e4ea3d7c93144":[3,0,1,6,29,11],
 "ERF__ScalarDiffusion_8H.html#af0d482c8c9b9fc47157c28724bfa4edd":[3,0,1,6,29,43],
@@ -242,12 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__SolveTridiag_8H.html#ac557d69d0b9db025bbb4cb3331853a0a":[3,0,1,31,45,0],
 "ERF__SolveTridiag_8H_source.html":[3,0,1,31,45],
 "ERF__SolveWithEBMLMG_8cpp.html":[3,0,1,15,11],
-"ERF__SolveWithEBMLMG_8cpp.html#a107da7bd2e6038750f7763c95925ec7d":[3,0,1,15,11,0],
-"ERF__SolveWithEBMLMG_8cpp.html#a1f29976e31a72c33e6a83b6d37342255":[3,0,1,15,11,2],
-"ERF__SolveWithEBMLMG_8cpp.html#a27290e54c2b12947c6310a31efd9e9e7":[3,0,1,15,11,1],
-"ERF__SolveWithEBMLMG_8cpp.html#a337b19f223c519e937f62ac835c9aa9f":[3,0,1,15,11,3],
-"ERF__SolveWithFFT_8cpp.html":[3,0,1,15,12],
-"ERF__SolveWithGMRES_8cpp.html":[3,0,1,15,13],
-"ERF__SolveWithMLMG_8cpp.html":[3,0,1,15,14],
-"ERF__SolveWithMLMG_8cpp.html#a9285fc2860db342a9350ae1bf2e43eef":[3,0,1,15,14,0]
+"ERF__SolveWithEBMLMG_8cpp.html#a107da7bd2e6038750f7763c95925ec7d":[3,0,1,15,11,0]
 };

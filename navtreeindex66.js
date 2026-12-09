@@ -1,5 +1,14 @@
 var NAVTREEINDEX66 =
 {
+"structbulk__coeff__flux.html#a885802441f508f529fa9d1b260743c0e":[2,0,45,2],
+"structbulk__coeff__flux.html#abc135700ceeae974fcf8ad6b0e39a3f8":[2,0,45,3],
+"structbulk__coeff__flux.html#ac6e03ce62f28e9b2f44095d8e732b46d":[2,0,45,6],
+"structbulk__coeff__flux.html#ae59a1b605b007d424345fae7800ebeb6":[2,0,45,1],
+"structcustom__flux.html":[2,0,52],
+"structcustom__flux.html#a1fc97af123888f724e8497c61210273f":[2,0,52,2],
+"structcustom__flux.html#a43874357673a6ee391257af5d799ea2c":[2,0,52,1],
+"structcustom__flux.html#a506c43c116884c3ebce492369412b759":[2,0,52,0],
+"structcustom__flux.html#a532cc1805ab7736664b7682243a4dc8a":[2,0,52,4],
 "structcustom__flux.html#a536802b8ad933875bd4dc17a1a4ca5e7":[2,0,52,6],
 "structcustom__flux.html#ae0e2af01151c51f4c335f053a8bb8f17":[2,0,52,5],
 "structcustom__flux.html#af56992ef6985e518d20cf32aa6125373":[2,0,52,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX66 =
 "structerf__cloud__chamber__wall__flux_1_1FaceRuntimeCoefficients.html#a4cf4be133015176446eaae918839e6f6":[2,0,4,1,2],
 "structerf__cloud__chamber__wall__flux_1_1FaceRuntimeCoefficients.html#a698f2cdc898435b9c18a91e141386b94":[2,0,4,1,4],
 "structerf__cloud__chamber__wall__flux_1_1FaceRuntimeCoefficients.html#a70b1f8f5fcd564716bd27477bd558479":[2,0,4,1,0],
-"structerf__cloud__chamber__wall__flux_1_1FaceRuntimeCoefficients.html#a970f8ea48798a5b69e1ba0bb5e8e7d0e":[2,0,4,1,5],
-"structerf__cloud__chamber__wall__flux_1_1FaceRuntimeCoefficients.html#ae8ab66bc17b53bbb827ddec406df13a4":[2,0,4,1,3],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html":[2,0,4,5],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a0f74878312b9a3b4da3ad4f92c3b3a01":[2,0,4,5,4],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a28c66068e5aaf7136e6727f1f145df42":[2,0,4,5,7],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a520e278f3e0918f59f4bd946c036b94f":[2,0,4,5,0],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a62cc67b405aeb8f74df0c460c65bd23b":[2,0,4,5,8],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a7727a700f75e4c051e0895b29bf456a6":[2,0,4,5,1],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a8fa92ebb121c1fdf35ae285875d507a0":[2,0,4,5,5],
-"structerf__cloud__chamber__wall__flux_1_1MomentumWallSample.html#a9431911a5a6cf92d8c79f9e43a93742d":[2,0,4,5,3]
+"structerf__cloud__chamber__wall__flux_1_1FaceRuntimeCoefficients.html#a970f8ea48798a5b69e1ba0bb5e8e7d0e":[2,0,4,1,5]
 };

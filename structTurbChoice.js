@@ -31,6 +31,8 @@ var structTurbChoice =
     [ "enable_ysu_entrainment", "structTurbChoice.html#a56530a504286ea84a83c582e1c40fd86", null ],
     [ "enable_ysu_rad_tend_limiter", "structTurbChoice.html#af85ee41e7f98e65534b8b158b6ddde3e", null ],
     [ "enable_ysu_sat_limiter", "structTurbChoice.html#a58e4f386b26ad3fa6981491f1488044c", null ],
+    [ "enable_ysu_shinhong", "structTurbChoice.html#ad6ac772a947830f158c25c5ca5519989", null ],
+    [ "enable_ysu_shinhong_entrainment", "structTurbChoice.html#a1679382e4d439dbc6123f9e59d12a9ba", null ],
     [ "enable_ysu_topdown", "structTurbChoice.html#a8d506875a9192d030405690e104c8369", null ],
     [ "implicit_tke_dissipation", "structTurbChoice.html#a087b5444c461847b725a8ab80998f9bb", null ],
     [ "init_tke_from_ustar", "structTurbChoice.html#a6f4688ee866803ed3ed320a7b4d50f69", null ],

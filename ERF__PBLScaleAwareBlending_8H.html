@@ -110,8 +110,9 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__PBLScaleAwareBlending_8H__dep__incl.png" border="0" usemap="#aSource_2PBL_2ERF__PBLScaleAwareBlending_8Hdep" alt=""/></div>
 <map name="aSource_2PBL_2ERF__PBLScaleAwareBlending_8Hdep" id="aSource_2PBL_2ERF__PBLScaleAwareBlending_8Hdep">
-<area shape="rect" title="GPU&#45;inline blending functions for PBL diffusivity at gray&#45;zone resolution." alt="" coords="18,5,249,47"/>
+<area shape="rect" title="GPU&#45;inline blending functions for PBL diffusivity at gray&#45;zone resolution." alt="" coords="158,5,389,47"/>
 <area shape="rect" href="ERF__ComputeDiffusivityMRF_8cpp.html" title=" " alt="" coords="5,95,261,136"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html" title=" " alt="" coords="285,95,541,136"/>
 </map>
 </div>
 </div>
@@ -131,6 +132,27 @@ Functions</h2></td></tr>
 <tr class="memitem:a299ce1273fc86a2d8bc31ef9ac3eaa52"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52">pbl_kh_blend_and_cap</a> (amrex::Real K_h, amrex::Real <a class="el" href="ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#af86870893f5668cb38278635773abd97">dx</a>, amrex::Real L_blend, amrex::Real C_s, amrex::Real c_max, amrex::Real SmnSmn, bool use_smag) noexcept</td></tr>
 <tr class="memdesc:a299ce1273fc86a2d8bc31ef9ac3eaa52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply scale-aware blending and ceiling to a single K_h value.  <a href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52">More...</a><br /></td></tr>
 <tr class="separator:a299ce1273fc86a2d8bc31ef9ac3eaa52"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7470fde0da7b02bccaf4d8f9a73dfb4"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#af7470fde0da7b02bccaf4d8f9a73dfb4">pbl_phys_dx</a> (amrex::Real dx_nom, amrex::Real mf_x, amrex::Real mf_y) noexcept</td></tr>
+<tr class="memdesc:af7470fde0da7b02bccaf4d8f9a73dfb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Physical horizontal grid spacing from nominal computational spacing and map factors.  <a href="ERF__PBLScaleAwareBlending_8H.html#af7470fde0da7b02bccaf4d8f9a73dfb4">More...</a><br /></td></tr>
+<tr class="separator:af7470fde0da7b02bccaf4d8f9a73dfb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b9d0fa4548de4cab81699f25d75ea90"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#a5b9d0fa4548de4cab81699f25d75ea90">shinhong_c_cs</a> (amrex::Real ustar, amrex::Real wstar) noexcept</td></tr>
+<tr class="memdesc:a5b9d0fa4548de4cab81699f25d75ea90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shin &amp; Hong (2015, MWR, Eq. 3; WRF module_bl_shinhong.F csfac) coherent-structure factor C_cs.  <a href="ERF__PBLScaleAwareBlending_8H.html#a5b9d0fa4548de4cab81699f25d75ea90">More...</a><br /></td></tr>
+<tr class="separator:a5b9d0fa4548de4cab81699f25d75ea90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73034e1da2159ec414f8c7101bff994a"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#a73034e1da2159ec414f8c7101bff994a">shinhong_local_dx</a> (amrex::Real <a class="el" href="ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#af86870893f5668cb38278635773abd97">dx</a>, amrex::Real pblh, amrex::Real z_rel) noexcept</td></tr>
+<tr class="memdesc:a73034e1da2159ec414f8c7101bff994a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Effective horizontal grid spacing for Shin &amp; Hong (2015) local diffusivity partitioning.  <a href="ERF__PBLScaleAwareBlending_8H.html#a73034e1da2159ec414f8c7101bff994a">More...</a><br /></td></tr>
+<tr class="separator:a73034e1da2159ec414f8c7101bff994a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8326e3047c94e8ce7104586c4a603e2"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#ad8326e3047c94e8ce7104586c4a603e2">shinhong_p_thnl</a> (amrex::Real d, amrex::Real h) noexcept</td></tr>
+<tr class="memdesc:ad8326e3047c94e8ce7104586c4a603e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shin &amp; Hong (2015, MWR, Eq. 6; WRF pthnl) nonlocal heat flux partition function.  <a href="ERF__PBLScaleAwareBlending_8H.html#ad8326e3047c94e8ce7104586c4a603e2">More...</a><br /></td></tr>
+<tr class="separator:ad8326e3047c94e8ce7104586c4a603e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61132caf1b50f48528c509ef0ada3913"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#a61132caf1b50f48528c509ef0ada3913">shinhong_p_thl</a> (amrex::Real d, amrex::Real h) noexcept</td></tr>
+<tr class="memdesc:a61132caf1b50f48528c509ef0ada3913"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shin &amp; Hong (2015, MWR, Eq. 7; WRF pthl) local heat eddy-diffusivity partition function.  <a href="ERF__PBLScaleAwareBlending_8H.html#a61132caf1b50f48528c509ef0ada3913">More...</a><br /></td></tr>
+<tr class="separator:a61132caf1b50f48528c509ef0ada3913"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1241bc412b6fc196296c20c8e1eb9fd"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#ab1241bc412b6fc196296c20c8e1eb9fd">shinhong_p_q</a> (amrex::Real d, amrex::Real h) noexcept</td></tr>
+<tr class="memdesc:ab1241bc412b6fc196296c20c8e1eb9fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">WRF module_bl_shinhong.F moisture subgrid partition function pq(d, h).  <a href="ERF__PBLScaleAwareBlending_8H.html#ab1241bc412b6fc196296c20c8e1eb9fd">More...</a><br /></td></tr>
+<tr class="separator:ab1241bc412b6fc196296c20c8e1eb9fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67653743db94ba919d03c66c9ac37c6f"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__PBLScaleAwareBlending_8H.html#a67653743db94ba919d03c66c9ac37c6f">shinhong_p_u</a> (amrex::Real d, amrex::Real h) noexcept</td></tr>
+<tr class="memdesc:a67653743db94ba919d03c66c9ac37c6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">WRF module_bl_shinhong.F momentum subgrid partition function pu(d, h).  <a href="ERF__PBLScaleAwareBlending_8H.html#a67653743db94ba919d03c66c9ac37c6f">More...</a><br /></td></tr>
+<tr class="separator:a67653743db94ba919d03c66c9ac37c6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>GPU-inline blending functions for PBL diffusivity at gray-zone resolution. </p>
@@ -200,9 +222,10 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__PBLScaleAwareBlending_8H_a314c0663616955ad8114e5c898c9d3d6_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_a314c0663616955ad8114e5c898c9d3d6_icgraph" alt=""/></div>
 <map name="aERF__PBLScaleAwareBlending_8H_a314c0663616955ad8114e5c898c9d3d6_icgraph" id="aERF__PBLScaleAwareBlending_8H_a314c0663616955ad8114e5c898c9d3d6_icgraph">
-<area shape="rect" title="Boutle et al. (2014) blending factor." alt="" coords="904,5,1035,32"/>
-<area shape="rect" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,5,856,32"/>
+<area shape="rect" title="Boutle et al. (2014) blending factor." alt="" coords="904,31,1035,57"/>
+<area shape="rect" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,31,856,57"/>
 <area shape="rect" href="ERF__ComputeDiffusivityMRF_8cpp.html#af7645a157e8ac6b33aada3fc36700bc9" title=" " alt="" coords="461,5,639,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="463,56,637,83"/>
 <area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,5,413,32"/>
 <area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,5,165,32"/>
 </map>
@@ -310,7 +333,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aERF__PBLScaleAwareBlending_8H_html_aa4346b56faae9e849d365cfb51e3da50"><div class="ttname"><a href="ERF__PBLScaleAwareBlending_8H.html#aa4346b56faae9e849d365cfb51e3da50">pbl_kh_ceiling_powerlaw</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real pbl_kh_ceiling_powerlaw(amrex::Real dx, amrex::Real c_max) noexcept</div><div class="ttdoc">Power-law K_h ceiling (fallback when SmnSmn not available).</div><div class="ttdef"><b>Definition:</b> ERF_PBLScaleAwareBlending.H:103</div></div>
 <div class="ttc" id="aERF__PBLScaleAwareBlending_8H_html_add8e19ce00a273874a07ac4e7cd4f176"><div class="ttname"><a href="ERF__PBLScaleAwareBlending_8H.html#add8e19ce00a273874a07ac4e7cd4f176">pbl_kh_ceiling_smag</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real pbl_kh_ceiling_smag(amrex::Real dx, amrex::Real SmnSmn, amrex::Real C_s) noexcept</div><div class="ttdoc">Smagorinsky-Lilly K_h ceiling.</div><div class="ttdef"><b>Definition:</b> ERF_PBLScaleAwareBlending.H:84</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityMRF_8cpp.html#af7645a157e8ac6b33aada3fc36700bc9">ComputeDiffusivityMRF()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityMRF_8cpp.html#af7645a157e8ac6b33aada3fc36700bc9">ComputeDiffusivityMRF()</a>, and <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -327,8 +350,9 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__PBLScaleAwareBlending_8H_a299ce1273fc86a2d8bc31ef9ac3eaa52_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_a299ce1273fc86a2d8bc31ef9ac3eaa52_icgraph" alt=""/></div>
 <map name="aERF__PBLScaleAwareBlending_8H_a299ce1273fc86a2d8bc31ef9ac3eaa52_icgraph" id="aERF__PBLScaleAwareBlending_8H_a299ce1273fc86a2d8bc31ef9ac3eaa52_icgraph">
-<area shape="rect" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,5,856,32"/>
+<area shape="rect" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,31,856,57"/>
 <area shape="rect" href="ERF__ComputeDiffusivityMRF_8cpp.html#af7645a157e8ac6b33aada3fc36700bc9" title=" " alt="" coords="461,5,639,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="463,56,637,83"/>
 <area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,5,413,32"/>
 <area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,5,165,32"/>
 </map>
@@ -390,9 +414,10 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__PBLScaleAwareBlending_8H_aa4346b56faae9e849d365cfb51e3da50_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_aa4346b56faae9e849d365cfb51e3da50_icgraph" alt=""/></div>
 <map name="aERF__PBLScaleAwareBlending_8H_aa4346b56faae9e849d365cfb51e3da50_icgraph" id="aERF__PBLScaleAwareBlending_8H_aa4346b56faae9e849d365cfb51e3da50_icgraph">
-<area shape="rect" title="Power&#45;law K_h ceiling (fallback when SmnSmn not available)." alt="" coords="904,5,1089,32"/>
-<area shape="rect" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,5,856,32"/>
+<area shape="rect" title="Power&#45;law K_h ceiling (fallback when SmnSmn not available)." alt="" coords="904,31,1089,57"/>
+<area shape="rect" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,31,856,57"/>
 <area shape="rect" href="ERF__ComputeDiffusivityMRF_8cpp.html#af7645a157e8ac6b33aada3fc36700bc9" title=" " alt="" coords="461,5,639,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="463,56,637,83"/>
 <area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,5,413,32"/>
 <area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,5,165,32"/>
 </map>
@@ -462,11 +487,500 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__PBLScaleAwareBlending_8H_add8e19ce00a273874a07ac4e7cd4f176_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_add8e19ce00a273874a07ac4e7cd4f176_icgraph" alt=""/></div>
 <map name="aERF__PBLScaleAwareBlending_8H_add8e19ce00a273874a07ac4e7cd4f176_icgraph" id="aERF__PBLScaleAwareBlending_8H_add8e19ce00a273874a07ac4e7cd4f176_icgraph">
-<area shape="rect" title="Smagorinsky&#45;Lilly K_h ceiling." alt="" coords="904,5,1063,32"/>
-<area shape="rect" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,5,856,32"/>
+<area shape="rect" title="Smagorinsky&#45;Lilly K_h ceiling." alt="" coords="904,31,1063,57"/>
+<area shape="rect" href="ERF__PBLScaleAwareBlending_8H.html#a299ce1273fc86a2d8bc31ef9ac3eaa52" title="Apply scale&#45;aware blending and ceiling to a single K_h value." alt="" coords="687,31,856,57"/>
 <area shape="rect" href="ERF__ComputeDiffusivityMRF_8cpp.html#af7645a157e8ac6b33aada3fc36700bc9" title=" " alt="" coords="461,5,639,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="463,56,637,83"/>
 <area shape="rect" href="ERF__ComputeTurbulentViscosity_8cpp.html#a96c0d37a4f9c5959f5bfe1818fa9145b" title=" " alt="" coords="213,5,413,32"/>
 <area shape="rect" href="classERF.html#aea7b7f5b35512bd95a940f7d95d01ddc" title=" " alt="" coords="5,5,165,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="af7470fde0da7b02bccaf4d8f9a73dfb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7470fde0da7b02bccaf4d8f9a73dfb4">&#9670;&nbsp;</a></span>pbl_phys_dx()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real pbl_phys_dx </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>dx_nom</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>mf_x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>mf_y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Physical horizontal grid spacing from nominal computational spacing and map factors. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dx_nom</td><td>Nominal computational horizontal grid spacing [m]. </td></tr>
+    <tr><td class="paramname">mf_x</td><td>Cell-centered x map-scale factor. </td></tr>
+    <tr><td class="paramname">mf_y</td><td>Cell-centered y map-scale factor. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Physical horizontal grid spacing dx_nom / sqrt(mf_x * mf_y) [m]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;{</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;    <span class="keywordflow">return</span> dx_nom / std::sqrt(amrex::max(mf_x * mf_y, amrex::Real(1.0e-12)));</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_af7470fde0da7b02bccaf4d8f9a73dfb4_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_af7470fde0da7b02bccaf4d8f9a73dfb4_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_af7470fde0da7b02bccaf4d8f9a73dfb4_icgraph" id="aERF__PBLScaleAwareBlending_8H_af7470fde0da7b02bccaf4d8f9a73dfb4_icgraph">
+<area shape="rect" title="Physical horizontal grid spacing from nominal computational spacing and map factors." alt="" coords="228,5,331,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a5b9d0fa4548de4cab81699f25d75ea90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b9d0fa4548de4cab81699f25d75ea90">&#9670;&nbsp;</a></span>shinhong_c_cs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real shinhong_c_cs </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>ustar</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>wstar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shin &amp; Hong (2015, MWR, Eq. 3; WRF module_bl_shinhong.F csfac) coherent-structure factor C_cs. </p>
+<p>Accounts for wider horizontal roll wavelengths (C_cs -&gt; 2) in shear-convective boundary layers (0.35 &lt;= ustar / wstar &lt;= 0.65, e.g. cold-air outbreak roll vortices) versus cellular thermals (ustar / wstar &lt;= 0.25, C_cs -&gt; 1) and shear streaks (ustar / wstar &gt;= 0.75, C_cs -&gt; 1), using WRF's hyperbolic-tangent fit: C_cs = 0.5 * (tanh(-80 * |ustar / wstar - 0.5| + 14) + 3)</p>
+<p>Reference: Shin, H. H., &amp; S.-Y. Hong (2015). Mon. Wea. Rev., 143, 250-271. <a href="https://doi.org/10.1175/MWR-D-14-00116.1">https://doi.org/10.1175/MWR-D-14-00116.1</a> WRF phys/module_bl_shinhong.F (csfac).</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ustar</td><td>Surface friction velocity [m/s]. </td></tr>
+    <tr><td class="paramname">wstar</td><td>Surface-flux Deardorff convective velocity scale [m/s]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Dimensionless structure scale factor C_cs in [1.0, 2.0]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;{</div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;    <span class="keywordflow">if</span> (wstar &lt;= amrex::Real(1.0e-6)) {</div>
+<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;    }</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;    <span class="keyword">const</span> amrex::Real uwst  = std::abs(amrex::max(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a>, amrex::Real(0.0)) / wstar - amrex::Real(0.5));</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;    <span class="keyword">const</span> amrex::Real uwstx = amrex::Real(-80.0) * uwst + amrex::Real(14.0);</div>
+<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;    <span class="keyword">const</span> amrex::Real c_cs  = amrex::Real(0.5) * (std::tanh(uwstx) + amrex::Real(3.0));</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;    <span class="keywordflow">return</span> amrex::min(amrex::max(c_cs, amrex::Real(1.0)), amrex::Real(2.0));</div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;}</div>
+<div class="ttc" id="anamespaceLsmVar__SLM_html_aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e"><div class="ttname"><a href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">LsmVar_SLM::ustar</a></div><div class="ttdeci">@ ustar</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:31</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_a5b9d0fa4548de4cab81699f25d75ea90_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_a5b9d0fa4548de4cab81699f25d75ea90_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_a5b9d0fa4548de4cab81699f25d75ea90_icgraph" id="aERF__PBLScaleAwareBlending_8H_a5b9d0fa4548de4cab81699f25d75ea90_icgraph">
+<area shape="rect" title="Shin &amp; Hong (2015, MWR, Eq. 3; WRF module_bl_shinhong.F csfac) coherent&#45;structure factor C_cs." alt="" coords="228,5,344,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a73034e1da2159ec414f8c7101bff994a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73034e1da2159ec414f8c7101bff994a">&#9670;&nbsp;</a></span>shinhong_local_dx()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real shinhong_local_dx </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>dx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>pblh</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>z_rel</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Effective horizontal grid spacing for Shin &amp; Hong (2015) local diffusivity partitioning. </p>
+<p>Preserves full subgrid surface-layer transport near the ground (z_rel &lt; 0.2 * pblh) by amplifying dx by max(0.2 * pblh / z_rel, 1.0), matching WRF module_bl_shinhong.F (zfacdx = 0.2 * hpbl / zq(k+1); delxy_loc = delxy * max(zfacdx, 1.0)).</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dx</td><td>Physical horizontal grid spacing [m]. </td></tr>
+    <tr><td class="paramname">pblh</td><td>Boundary-layer height above local surface [m]. </td></tr>
+    <tr><td class="paramname">z_rel</td><td>Interface height above local surface [m]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Effective horizontal spacing for local partition evaluation [m]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;{</div>
+<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    <span class="keyword">const</span> amrex::Real h_safe = amrex::max(pblh, amrex::Real(10.0));</div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    <span class="keyword">const</span> amrex::Real z_safe = amrex::max(z_rel, amrex::Real(1.0e-4));</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    <span class="keyword">const</span> amrex::Real zfacdx = amrex::max(amrex::Real(0.2) * h_safe / z_safe, amrex::Real(1.0));</div>
+<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;    <span class="keywordflow">return</span> amrex::max(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>, amrex::Real(0.0)) * zfacdx;</div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_a73034e1da2159ec414f8c7101bff994a_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_a73034e1da2159ec414f8c7101bff994a_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_a73034e1da2159ec414f8c7101bff994a_icgraph" id="aERF__PBLScaleAwareBlending_8H_a73034e1da2159ec414f8c7101bff994a_icgraph">
+<area shape="rect" title="Effective horizontal grid spacing for Shin &amp; Hong (2015) local diffusivity partitioning." alt="" coords="228,5,371,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab1241bc412b6fc196296c20c8e1eb9fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1241bc412b6fc196296c20c8e1eb9fd">&#9670;&nbsp;</a></span>shinhong_p_q()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real shinhong_p_q </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>h</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>WRF module_bl_shinhong.F moisture subgrid partition function pq(d, h). </p>
+<p>Used with (dx, C_cs * pblh) for nonlocal moisture entrainment and with (shinhong_local_dx(dx, pblh, z_rel), pblh) for local moisture eddy diffusivity.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">d</td><td>Horizontal grid spacing (raw for nonlocal, surface-guarded for local) [m]. </td></tr>
+    <tr><td class="paramname">h</td><td>Reference length scale (C_cs * pblh for nonlocal, pblh for local) [m]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Moisture subgrid partition weight in [0.0, 1.0]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;{</div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    }</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <span class="keyword">const</span> amrex::Real doh  = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;    <span class="keyword">const</span> amrex::Real doh2 = doh * doh;</div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>  = doh2 - amrex::Real(0.098);</div>
+<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>  = doh2 + amrex::Real(0.106);</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;    <span class="keyword">const</span> amrex::Real pq   = amrex::Real(0.5) * (<a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a> / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) + amrex::Real(0.5);</div>
+<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;    <span class="keywordflow">return</span> amrex::min(amrex::max(pq, amrex::Real(0.0)), amrex::Real(1.0));</div>
+<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;}</div>
+<div class="ttc" id="aERF__DataStruct_8H_html_a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8"><div class="ttname"><a href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a></div><div class="ttdeci">@ num</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:42</div></div>
+<div class="ttc" id="anamespaceSLMDefaultParams_html_a86ce9524d36af5c77685da73721ceb5f"><div class="ttname"><a href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">SLMDefaultParams::den</a></div><div class="ttdeci">constexpr std::array&lt; amrex::Real, num_veg_params &gt; den</div><div class="ttdef"><b>Definition:</b> ERF_SLM_DefaultParams.H:16</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_ab1241bc412b6fc196296c20c8e1eb9fd_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_ab1241bc412b6fc196296c20c8e1eb9fd_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_ab1241bc412b6fc196296c20c8e1eb9fd_icgraph" id="aERF__PBLScaleAwareBlending_8H_ab1241bc412b6fc196296c20c8e1eb9fd_icgraph">
+<area shape="rect" title="WRF module_bl_shinhong.F moisture subgrid partition function pq(d, h)." alt="" coords="228,5,339,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a61132caf1b50f48528c509ef0ada3913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61132caf1b50f48528c509ef0ada3913">&#9670;&nbsp;</a></span>shinhong_p_thl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real shinhong_p_thl </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>h</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shin &amp; Hong (2015, MWR, Eq. 7; WRF pthl) local heat eddy-diffusivity partition function. </p>
+<p>Evaluates P_thl(d / h) for local potential-temperature diffusivity inside the unstable/neutral PBL, typically with d = shinhong_local_dx(dx, pblh, z_rel) and h = pblh.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">d</td><td>Effective horizontal grid spacing [m]. </td></tr>
+    <tr><td class="paramname">h</td><td>Boundary-layer height above local surface [m]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Local potential-temperature subgrid partition weight in [0.0, 1.0]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;{</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    }</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;    <span class="keyword">const</span> amrex::Real doh   = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;    <span class="keyword">const</span> amrex::Real doh2  = doh * doh;</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;    <span class="keyword">const</span> amrex::Real doh05 = std::sqrt(doh);</div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>   = doh2 + amrex::Real(0.870) * doh05 - amrex::Real(0.913);</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>   = doh2 + amrex::Real(0.153) * doh05 + amrex::Real(0.278);</div>
+<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;    <span class="keyword">const</span> amrex::Real pthl  = amrex::Real(0.280) * (<a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a> / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) + amrex::Real(0.720);</div>
+<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;    <span class="keywordflow">return</span> amrex::min(amrex::max(pthl, amrex::Real(0.0)), amrex::Real(1.0));</div>
+<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_a61132caf1b50f48528c509ef0ada3913_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_a61132caf1b50f48528c509ef0ada3913_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_a61132caf1b50f48528c509ef0ada3913_icgraph" id="aERF__PBLScaleAwareBlending_8H_a61132caf1b50f48528c509ef0ada3913_icgraph">
+<area shape="rect" title="Shin &amp; Hong (2015, MWR, Eq. 7; WRF pthl) local heat eddy&#45;diffusivity partition function." alt="" coords="228,5,348,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad8326e3047c94e8ce7104586c4a603e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8326e3047c94e8ce7104586c4a603e2">&#9670;&nbsp;</a></span>shinhong_p_thnl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real shinhong_p_thnl </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>h</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shin &amp; Hong (2015, MWR, Eq. 6; WRF pthnl) nonlocal heat flux partition function. </p>
+<p>Scales down parameterized nonlocal potential-temperature transport (and optional PBL-top heat entrainment) as d / h enters the turbulence gray zone, where h = C_cs * pblh: P_thnl -&gt; 1 for d &gt;&gt; h (mesoscale) and P_thnl -&gt; 0 for d &lt;&lt; h (LES).</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">d</td><td>Physical horizontal grid spacing [m]. </td></tr>
+    <tr><td class="paramname">h</td><td>Coherent-structure length scale C_cs * pblh [m]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Nonlocal potential-temperature subgrid partition weight in [0.0, 1.0]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;{</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    }</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;    <span class="keyword">const</span> amrex::Real doh    = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <span class="keyword">const</span> amrex::Real doh2   = doh * doh;</div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    <span class="keyword">const</span> amrex::Real doh875 = std::pow(doh, amrex::Real(0.875));</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>    = doh2 + amrex::Real(0.936) * doh875 - amrex::Real(1.110);</div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>    = doh2 + amrex::Real(0.312) * doh875 + amrex::Real(0.329);</div>
+<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;    <span class="keyword">const</span> amrex::Real pthnl  = amrex::Real(0.243) * (<a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a> / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) + amrex::Real(0.757);</div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;    <span class="keywordflow">return</span> amrex::min(amrex::max(pthnl, amrex::Real(0.0)), amrex::Real(1.0));</div>
+<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_ad8326e3047c94e8ce7104586c4a603e2_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_ad8326e3047c94e8ce7104586c4a603e2_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_ad8326e3047c94e8ce7104586c4a603e2_icgraph" id="aERF__PBLScaleAwareBlending_8H_ad8326e3047c94e8ce7104586c4a603e2_icgraph">
+<area shape="rect" title="Shin &amp; Hong (2015, MWR, Eq. 6; WRF pthnl) nonlocal heat flux partition function." alt="" coords="228,5,356,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a67653743db94ba919d03c66c9ac37c6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67653743db94ba919d03c66c9ac37c6f">&#9670;&nbsp;</a></span>shinhong_p_u()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real shinhong_p_u </td>
+          <td>(</td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>h</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>WRF module_bl_shinhong.F momentum subgrid partition function pu(d, h). </p>
+<p>Used with (dx, C_cs * pblh) for nonlocal momentum transport/entrainment and with (shinhong_local_dx(dx, pblh, z_rel), pblh) for local momentum eddy viscosity.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">d</td><td>Horizontal grid spacing (raw for nonlocal, surface-guarded for local) [m]. </td></tr>
+    <tr><td class="paramname">h</td><td>Reference length scale (C_cs * pblh for nonlocal, pblh for local) [m]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Momentum subgrid partition weight in [0.0, 1.0]. </dd></dl>
+<div class="fragment"><div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;{</div>
+<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
+<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;    }</div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    <span class="keyword">const</span> amrex::Real doh   = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;    <span class="keyword">const</span> amrex::Real doh2  = doh * doh;</div>
+<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    <span class="keyword">const</span> amrex::Real doh23 = std::pow(doh, amrex::Real(2.0) / amrex::Real(3.0));</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>   = doh2 + amrex::Real(0.070) * doh23;</div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>   = doh2 + amrex::Real(0.142) * doh23 + amrex::Real(0.071);</div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;    <span class="keyword">const</span> amrex::Real pu    = <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a> / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>;</div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;    <span class="keywordflow">return</span> amrex::min(amrex::max(pu, amrex::Real(0.0)), amrex::Real(1.0));</div>
+<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85">ComputeDiffusivityYSU()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__PBLScaleAwareBlending_8H_a67653743db94ba919d03c66c9ac37c6f_icgraph.png" border="0" usemap="#aERF__PBLScaleAwareBlending_8H_a67653743db94ba919d03c66c9ac37c6f_icgraph" alt=""/></div>
+<map name="aERF__PBLScaleAwareBlending_8H_a67653743db94ba919d03c66c9ac37c6f_icgraph" id="aERF__PBLScaleAwareBlending_8H_a67653743db94ba919d03c66c9ac37c6f_icgraph">
+<area shape="rect" title="WRF module_bl_shinhong.F momentum subgrid partition function pu(d, h)." alt="" coords="228,5,339,32"/>
+<area shape="rect" href="ERF__ComputeDiffusivityYSU_8cpp.html#acfd4ad2684f8488b3d0adf20abe09e85" title=" " alt="" coords="5,5,180,32"/>
 </map>
 </div>
 

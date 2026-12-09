@@ -1,5 +1,12 @@
 var NAVTREEINDEX20 =
 {
+"ERF__SolveWithEBMLMG_8cpp.html#a1f29976e31a72c33e6a83b6d37342255":[3,0,1,15,11,2],
+"ERF__SolveWithEBMLMG_8cpp.html#a27290e54c2b12947c6310a31efd9e9e7":[3,0,1,15,11,1],
+"ERF__SolveWithEBMLMG_8cpp.html#a337b19f223c519e937f62ac835c9aa9f":[3,0,1,15,11,3],
+"ERF__SolveWithFFT_8cpp.html":[3,0,1,15,12],
+"ERF__SolveWithGMRES_8cpp.html":[3,0,1,15,13],
+"ERF__SolveWithMLMG_8cpp.html":[3,0,1,15,14],
+"ERF__SolveWithMLMG_8cpp.html#a9285fc2860db342a9350ae1bf2e43eef":[3,0,1,15,14,0],
 "ERF__SolveWithTerrainMLMG_8cpp.html":[3,0,1,15,15],
 "ERF__SolverUtils_8H.html":[3,0,1,15,10],
 "ERF__SolverUtils_8H.html#a3611957f9ce37c1d538c9a596dc02acf":[3,0,1,15,10,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__SurfaceTemperature_8H.html#a2d7f95052cd146922ea245e879745bd3afdc1963d5419651b9a72a7ce6a3ff929":[3,0,1,31,51,3,3],
 "ERF__SurfaceTemperature_8H.html#a35e6df2f4c074f0539889a87ad990d77":[3,0,1,31,51,6],
 "ERF__SurfaceTemperature_8H.html#a3e4a288be81cd08d4a2eccb5ccb09586":[3,0,1,31,51,13],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3":[3,0,1,31,51,2],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a14102b672ca0cacdb793358af815a71c":[3,0,1,31,51,2,8],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a334c4a4c42fdb79d7ebc3e73b517e6f8":[3,0,1,31,51,2,0],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a44a2fe15f2ac6f71434667ecbe6ebf6a":[3,0,1,31,51,2,7],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a4bb688062d7b7fad3079471f478120a5":[3,0,1,31,51,2,5],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a5d7701706720f51cc22e1b9fb65e121e":[3,0,1,31,51,2,10],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a768609cc89a7d3da9304540b4618bc9f":[3,0,1,31,51,2,1],
-"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3a7f06e7b3ff82e164f42b237fcdf602a8":[3,0,1,31,51,2,4]
+"ERF__SurfaceTemperature_8H.html#a74505cb65b7826cc3a91154572c7b9f3":[3,0,1,31,51,2]
 };

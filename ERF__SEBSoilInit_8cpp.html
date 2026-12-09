@@ -212,51 +212,54 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keyword">const</span> Real q_lo_ok = q_lo - <a class="code" href="ERF__SEBSoilInit_8H.html#abcf16e46acc555f3d66ab782ba5a8c9f">seb_soil_value_rel_tol</a> * std::abs(q_lo);</div>
 <div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <span class="keyword">const</span> Real q_hi_ok = q_hi + <a class="code" href="ERF__SEBSoilInit_8H.html#abcf16e46acc555f3d66ab782ba5a8c9f">seb_soil_value_rel_tol</a> * std::abs(q_hi);</div>
 <div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160; </div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.tilebox();</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        <span class="keyword">const</span> Array4&lt;Real&gt;&amp; dst = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.array(mfi);</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; file = file_moisture.const_array(mfi);</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        <span class="keyword">const</span> <a class="code" href="structSEBLandMaskView.html">SEBLandMaskView</a> mask = <a class="code" href="ERF__SEBLandMask_8H.html#a01489bee60b5d4dac415c7238ab4f0f2">seb_land_mask_view</a>(land_mask, mfi);</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        reduce_op.eval(bx, reduce_data,</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept -&gt; ReduceTuple</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        {</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;            <span class="keywordflow">if</span> (mask.<a class="code" href="structSEBLandMaskView.html#a773d317314a7f123af74d478f96223f2">water</a>(i, j)) { return {Long(0), Long(0), huge, -huge, -huge}; }</div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;            Real mean = Real(0.0);</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;            Real lowest = huge;    <span class="comment">// of the layers the mean is made of</span></div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;            Real highest = -huge;</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; nlayers; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;                <span class="comment">// A layer below the depth has no weight and is not read</span></div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;                <span class="keywordflow">if</span> (w[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] &gt; Real(0.0)) {</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;                    <span class="keyword">const</span> Real value = file(i, j, k, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;                    mean += w[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] * value;</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;                    lowest = amrex::min(lowest, value);</div>
-<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;                    highest = amrex::max(highest, value);</div>
-<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;                }</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;            }</div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;            <span class="keywordflow">if</span> (!amrex::Math::isfinite(mean)) { <span class="keywordflow">return</span> {Long(0), Long(1), huge, -huge, -huge}; }</div>
-<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;            <span class="comment">// The weights sum to one only to rounding, so the sum of a uniform profile can</span></div>
-<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;            <span class="comment">// be one unit in the last place off the layer value. A mean lies between the</span></div>
-<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;            <span class="comment">// lowest and the highest of its layers: a profile that sits on a bound of the</span></div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;            <span class="comment">// usable range (water content 1, or the porosity, in every layer) is then on it.</span></div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;            mean = amrex::min(amrex::max(mean, lowest), highest);</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;            <span class="keywordflow">if</span> (mean &lt; q_lo_ok || mean &gt; q_hi_ok) { <span class="keywordflow">return</span> {Long(0), Long(1), huge, -huge, mean}; }</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;            <span class="comment">// Inside the allowance: the bound itself, so no column starts outside the range</span></div>
-<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;            mean = amrex::min(amrex::max(mean, q_lo), q_hi);</div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;            dst(i, j, k) = mean;</div>
-<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;            <span class="keywordflow">return</span> {Long(1), Long(0), mean, mean, -huge};</div>
-<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;        });</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    }</div>
-<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160; </div>
-<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;    <span class="comment">// The reduction is read here, before weights_d goes out of scope; value() synchronizes</span></div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    <span class="keyword">const</span> ReduceTuple result = reduce_data.value(reduce_op);</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    <a class="code" href="structSEBSoilInitReport.html">SEBSoilInitReport</a> report;</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#adcadc801fd4d1a5afb87c41971e39878">n_set</a> = amrex::get&lt;0&gt;(result);</div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#a864179befb08812ba987380ac30b4bb4">n_refused</a> = amrex::get&lt;1&gt;(result);</div>
-<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#a5220bc4dd60e10ac9c49924daec2c546">q_min</a> = amrex::get&lt;2&gt;(result);</div>
-<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#afb0db28acc3d39116e15f6699b0a004b">q_max</a> = amrex::get&lt;3&gt;(result);</div>
-<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#a5e9e3f9d0e1d9a7d8da97a0802fed1eb">q_refused_max</a> = amrex::get&lt;4&gt;(result);</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    <span class="keywordflow">return</span> report;</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;}</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;<span class="preprocessor">#pragma omp parallel if (Gpu::notInLaunchRegion())</span></div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        <span class="keyword">const</span> Box&amp; bx = mfi.tilebox();</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        <span class="keyword">const</span> Array4&lt;Real&gt;&amp; dst = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>.array(mfi);</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; file = file_moisture.const_array(mfi);</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        <span class="keyword">const</span> <a class="code" href="structSEBLandMaskView.html">SEBLandMaskView</a> mask = <a class="code" href="ERF__SEBLandMask_8H.html#a01489bee60b5d4dac415c7238ab4f0f2">seb_land_mask_view</a>(land_mask, mfi);</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;        reduce_op.eval(bx, reduce_data,</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;        [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept -&gt; ReduceTuple</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;        {</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;            <span class="keywordflow">if</span> (mask.<a class="code" href="structSEBLandMaskView.html#a773d317314a7f123af74d478f96223f2">water</a>(i, j)) { return {Long(0), Long(0), huge, -huge, -huge}; }</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;            Real mean = Real(0.0);</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;            Real lowest = huge;    <span class="comment">// of the layers the mean is made of</span></div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;            Real highest = -huge;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; nlayers; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;                <span class="comment">// A layer below the depth has no weight and is not read</span></div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;                <span class="keywordflow">if</span> (w[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] &gt; Real(0.0)) {</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;                    <span class="keyword">const</span> Real value = file(i, j, k, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;                    mean += w[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>] * value;</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;                    lowest = amrex::min(lowest, value);</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;                    highest = amrex::max(highest, value);</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;                }</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;            }</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;            <span class="keywordflow">if</span> (!amrex::Math::isfinite(mean)) { <span class="keywordflow">return</span> {Long(0), Long(1), huge, -huge, -huge}; }</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;            <span class="comment">// The weights sum to one only to rounding, so the sum of a uniform profile can</span></div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;            <span class="comment">// be one unit in the last place off the layer value. A mean lies between the</span></div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;            <span class="comment">// lowest and the highest of its layers: a profile that sits on a bound of the</span></div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;            <span class="comment">// usable range (water content 1, or the porosity, in every layer) is then on it.</span></div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;            mean = amrex::min(amrex::max(mean, lowest), highest);</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;            <span class="keywordflow">if</span> (mean &lt; q_lo_ok || mean &gt; q_hi_ok) { <span class="keywordflow">return</span> {Long(0), Long(1), huge, -huge, mean}; }</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;            <span class="comment">// Inside the allowance: the bound itself, so no column starts outside the range</span></div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;            mean = amrex::min(amrex::max(mean, q_lo), q_hi);</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;            dst(i, j, k) = mean;</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;            <span class="keywordflow">return</span> {Long(1), Long(0), mean, mean, -huge};</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;        });</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    }</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; </div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    <span class="comment">// The reduction is read here, before weights_d goes out of scope; value() synchronizes</span></div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;    <span class="keyword">const</span> ReduceTuple result = reduce_data.value(reduce_op);</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;    <a class="code" href="structSEBSoilInitReport.html">SEBSoilInitReport</a> report;</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#adcadc801fd4d1a5afb87c41971e39878">n_set</a> = amrex::get&lt;0&gt;(result);</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#a864179befb08812ba987380ac30b4bb4">n_refused</a> = amrex::get&lt;1&gt;(result);</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#a5220bc4dd60e10ac9c49924daec2c546">q_min</a> = amrex::get&lt;2&gt;(result);</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#afb0db28acc3d39116e15f6699b0a004b">q_max</a> = amrex::get&lt;3&gt;(result);</div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    report.<a class="code" href="structSEBSoilInitReport.html#a5e9e3f9d0e1d9a7d8da97a0802fed1eb">q_refused_max</a> = amrex::get&lt;4&gt;(result);</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    <span class="keywordflow">return</span> report;</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;}</div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
 <div class="ttc" id="aERF__SEBLandMask_8H_html_a01489bee60b5d4dac415c7238ab4f0f2"><div class="ttname"><a href="ERF__SEBLandMask_8H.html#a01489bee60b5d4dac415c7238ab4f0f2">seb_land_mask_view</a></div><div class="ttdeci">SEBLandMaskView seb_land_mask_view(const amrex::iMultiFab *mask, const amrex::MFIter &amp;mfi)</div><div class="ttdoc">The view of mask on the box of mfi; off when mask is nullptr.</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:54</div></div>
 <div class="ttc" id="aERF__SEBLandMask_8H_html_a99f5157556974d215c290baff25b66f4"><div class="ttname"><a href="ERF__SEBLandMask_8H.html#a99f5157556974d215c290baff25b66f4">seb_assert_land_mask_layout</a></div><div class="ttdeci">void seb_assert_land_mask_layout(const amrex::iMultiFab *mask, const amrex::FabArrayBase &amp;field, const char *who)</div><div class="ttdoc">Stop when mask is given and is not on the grids of field.</div><div class="ttdef"><b>Definition:</b> ERF_SEBLandMask.H:43</div></div>

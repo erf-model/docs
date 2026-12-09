@@ -11,7 +11,7 @@ var ERF__PBLModels_8H =
     [ "ComputeDiffusivityMYJ", "ERF__PBLModels_8H.html#acc69b47d61b2980fda7e1d83e1ff52fe", null ],
     [ "ComputeDiffusivityMYNN25", "ERF__PBLModels_8H.html#a41612f5dee010b4d78800108a2ff09be", null ],
     [ "ComputeDiffusivityMYNNEDMF", "ERF__PBLModels_8H.html#ad381e192d2efbe0c442f7f2efca8545d", null ],
-    [ "ComputeDiffusivityYSU", "ERF__PBLModels_8H.html#a61911afe963ca3a808819fca78cc6dbb", null ],
+    [ "ComputeDiffusivityYSU", "ERF__PBLModels_8H.html#a1d3d2a94160e401249180d344cafdb41", null ],
     [ "ComputeQKESourceTerms", "ERF__PBLModels_8H.html#a57320001ad368222f9304b2ba35f0a07", null ],
     [ "ComputeVerticalDerivativesPBL", "ERF__PBLModels_8H.html#a2976e4317f80e3f78a48964f46090527", null ],
     [ "ComputeVirtualTStarPBL", "ERF__PBLModels_8H.html#ad58f8dfb6cfc2d686a4121be71aae6ce", null ],

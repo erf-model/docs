@@ -1,5 +1,12 @@
 var NAVTREEINDEX60 =
 {
+"structRadChoice.html#a223d0c06729b10cf74d53ae0b2fa71ec":[2,0,172,18],
+"structRadChoice.html#a2442a2e07f364ae917a60d280f88c833":[2,0,172,64],
+"structRadChoice.html#a24a6d2ed329f31170b140654c56e5034":[2,0,172,102],
+"structRadChoice.html#a2672c47e000373efc5cbf888b293e08c":[2,0,172,85],
+"structRadChoice.html#a27414d4bf5751edb72830d1059ac9314":[2,0,172,32],
+"structRadChoice.html#a280d8cc9ef1155cac465ad75c36d441a":[2,0,172,80],
+"structRadChoice.html#a2a8a519f944e5d3ee43b1a55702970d6":[2,0,172,3],
 "structRadChoice.html#a2c56bdbc8d6bcbcc4d0b1725a1cc07b5":[2,0,172,119],
 "structRadChoice.html#a2d41a3f7728412050d8c062c7dfaf2cf":[2,0,172,105],
 "structRadChoice.html#a2f6f339a920629ad8398ab80e24d97a2":[2,0,172,107],
@@ -242,12 +249,5 @@ var NAVTREEINDEX60 =
 "structSDCellCounts.html#a514abe43d2bbeeb144eaf92adb3f9d16":[2,0,206,5],
 "structSDCellCounts.html#a630447f56148634ddc9fee1035bd001e":[2,0,206,6],
 "structSDCellCounts.html#a68df30596daf5dc4912386351aeaf189":[2,0,206,10],
-"structSDCellCounts.html#a6cd715c726bae899e1dfc5400157eb46":[2,0,206,7],
-"structSDCellCounts.html#a7c5e37f919dcd3ed5cc035e2218c5f1a":[2,0,206,8],
-"structSDCellCounts.html#a80339622bce67383261b484628b1309c":[2,0,206,4],
-"structSDCellCounts.html#a84be4d801fd3419aaf1029f2db292e2a":[2,0,206,3],
-"structSDCellCounts.html#a86024c21e2271c8c574d0145f62ce5d8":[2,0,206,9],
-"structSDCellCounts.html#a912d29a466967fef99b9a7f8b54114aa":[2,0,206,2],
-"structSDCellCounts.html#ad3889edb5a646cf4e0997ddfb9404c10":[2,0,206,1],
-"structSDDistributionParams.html":[2,0,207]
+"structSDCellCounts.html#a6cd715c726bae899e1dfc5400157eb46":[2,0,206,7]
 };
