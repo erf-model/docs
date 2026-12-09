@@ -7,5 +7,6 @@ var ERF__RRTMGP__AMReXSWKernels_8H =
     [ "increment_2stream", "ERF__RRTMGP__AMReXSWKernels_8H.html#a557476e5252acf3df638c993cbfe7b5c", null ],
     [ "subsampled_clouds_sw", "ERF__RRTMGP__AMReXSWKernels_8H.html#a3e4753276d650a93da527c15d52be9c7", null ],
     [ "sw_solver_2stream", "ERF__RRTMGP__AMReXSWKernels_8H.html#ad764c33f228bf596823d64aaf25fa596", null ],
-    [ "sw_two_stream", "ERF__RRTMGP__AMReXSWKernels_8H.html#a65ef5e2fd1da1bd8e561ebf1011a91a5", null ]
+    [ "sw_two_stream", "ERF__RRTMGP__AMReXSWKernels_8H.html#a65ef5e2fd1da1bd8e561ebf1011a91a5", null ],
+    [ "sw_two_stream_direct", "ERF__RRTMGP__AMReXSWKernels_8H.html#a4287170a803c6887adaef2cacb1afc69", null ]
 ];

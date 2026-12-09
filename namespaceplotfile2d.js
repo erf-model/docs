@@ -76,6 +76,8 @@ var namespaceplotfile2d =
       [ "SebSnowfallTotal", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a43d993fa621e6f2ab0d869f5095db8d3", null ],
       [ "SebSnowSublimationTotal", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ab1e4e5f0ce78706f63ecff96b13c841c", null ],
       [ "SebSnowMeltTotal", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a03946edcb5ba36dca9b16b1b3669fc27", null ],
+      [ "SebSnowDensity", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2afce645f0a2377e0d1038b4bf0aa0865a", null ],
+      [ "SebSnowAlbedo", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a46fbbdaa7322763d91f1b71ec420d556", null ],
       [ "SebSoilIceSfc", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2aa3e5b53d3daf85dcec72e129b98d5823", null ],
       [ "SebSoilIceDeep", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a3de72920281eff0222d26e9c47a98a58", null ],
       [ "SebSoilFreezeSfcTotal", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2af8c336d039ab3765aee5fffaf301cdba", null ],

@@ -1,12 +1,29 @@
 var ERF__ForceRestoreSnow_8H =
 [
     [ "ForceRestoreSnowParams", "structForceRestoreSnowParams.html", "structForceRestoreSnowParams" ],
+    [ "ForceRestoreSnowAge", "structForceRestoreSnowAge.html", "structForceRestoreSnowAge" ],
     [ "ForceRestoreSnowFluxes", "structForceRestoreSnowFluxes.html", "structForceRestoreSnowFluxes" ],
+    [ "force_restore_snow_age_albedo", "ERF__ForceRestoreSnow_8H.html#afcefdf8081f45e7680aeda36b42485ab", null ],
+    [ "force_restore_snow_age_density", "ERF__ForceRestoreSnow_8H.html#ac9023f3ac02eb5f85162cfed4320004c", null ],
+    [ "force_restore_snow_albedo", "ERF__ForceRestoreSnow_8H.html#a4de99ac182a5c0714595a8d53e94e381", null ],
     [ "force_restore_snow_albedo", "ERF__ForceRestoreSnow_8H.html#aa36952947311903ba9dd551901d17f03", null ],
+    [ "force_restore_snow_conductivity", "ERF__ForceRestoreSnow_8H.html#a3c6ec032699a5a11b20b07c256a292a3", null ],
     [ "force_restore_snow_fraction", "ERF__ForceRestoreSnow_8H.html#a10d997f6bf4c424cd991d288b3bee007", null ],
+    [ "force_restore_snow_heat_capacity", "ERF__ForceRestoreSnow_8H.html#afc3e8b4df2732597791a59f8d6bf0a37", null ],
     [ "force_restore_snow_roughness", "ERF__ForceRestoreSnow_8H.html#a9cb3765b8b8b83aeb115a25cc5e55ab8", null ],
     [ "force_restore_snow_roughness_fraction", "ERF__ForceRestoreSnow_8H.html#ac54666d30051bed99acbb515116e9e5f", null ],
     [ "force_restore_snow_step", "ERF__ForceRestoreSnow_8H.html#a26ee9ee59b97035a9028b2cac73a9167", null ],
+    [ "force_restore_snow_step_ageing", "ERF__ForceRestoreSnow_8H.html#ae71f84e923455b8660f31e62b7a6bbe3", null ],
+    [ "force_restore_snow_step_limit", "ERF__ForceRestoreSnow_8H.html#a83e21fc26dfe8e7d519656366329d190", null ],
+    [ "force_restore_snow_surface_heat_capacity", "ERF__ForceRestoreSnow_8H.html#a73f8086b40ed89ac5c93cb86e06b6e27", null ],
+    [ "force_restore_snow_thermal_fraction", "ERF__ForceRestoreSnow_8H.html#ae20cfdc0176677573788a8a01c503c38", null ],
+    [ "force_restore_snow_thermal_inertia", "ERF__ForceRestoreSnow_8H.html#ac9ed86d059413d19f8859c93c2902b32", null ],
     [ "force_restore_snow_beta", "ERF__ForceRestoreSnow_8H.html#ad3b8b5873e6bb63933169ecad8971c4e", null ],
-    [ "force_restore_snow_t_melt", "ERF__ForceRestoreSnow_8H.html#aa950a74988bda77389e17fa460191fa6", null ]
+    [ "force_restore_snow_conductivity_exponent", "ERF__ForceRestoreSnow_8H.html#a5215eff981b17f31d46ddcfbc58d325b", null ],
+    [ "force_restore_snow_step_limit_lambda", "ERF__ForceRestoreSnow_8H.html#a6271d6e296fbda929bc44ce6eb34a79b", null ],
+    [ "force_restore_snow_t_melt", "ERF__ForceRestoreSnow_8H.html#aa950a74988bda77389e17fa460191fa6", null ],
+    [ "force_restore_snow_tau_a", "ERF__ForceRestoreSnow_8H.html#a4bd17e37fe49b4a882e4e371188aa31b", null ],
+    [ "force_restore_snow_tau_day", "ERF__ForceRestoreSnow_8H.html#a1b24d730ac7d569f1da2937a1e52e6a2", null ],
+    [ "force_restore_snow_tau_f", "ERF__ForceRestoreSnow_8H.html#a34b6ddd64f4eb9b2c620c39b424d1581", null ],
+    [ "force_restore_snow_trace", "ERF__ForceRestoreSnow_8H.html#a484d0ffed05c0e032af39ce63755d52b", null ]
 ];

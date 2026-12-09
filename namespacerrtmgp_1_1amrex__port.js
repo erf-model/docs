@@ -83,6 +83,7 @@ var namespacerrtmgp_1_1amrex__port =
     [ "sum_fluxes", "namespacerrtmgp_1_1amrex__port.html#addacd41f08f636e3c8804f299053d069", null ],
     [ "sw_solver_2stream", "namespacerrtmgp_1_1amrex__port.html#ad764c33f228bf596823d64aaf25fa596", null ],
     [ "sw_two_stream", "namespacerrtmgp_1_1amrex__port.html#a65ef5e2fd1da1bd8e561ebf1011a91a5", null ],
+    [ "sw_two_stream_direct", "namespacerrtmgp_1_1amrex__port.html#a4287170a803c6887adaef2cacb1afc69", null ],
     [ "tau_absorption", "namespacerrtmgp_1_1amrex__port.html#a8508f8c90e23ef1cdf7eaee725b9e9d3", null ],
     [ "tropo_layer_limits", "namespacerrtmgp_1_1amrex__port.html#a41150f138871a06a23a7af7fd3a541ea", null ]
 ];

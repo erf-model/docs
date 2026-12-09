@@ -143,6 +143,7 @@ var hierarchy =
     [ "ForceRestorePrecipRate", "classForceRestorePrecipRate.html", null ],
     [ "ForceRestoreRRTMGP", "classForceRestoreRRTMGP.html", null ],
     [ "ForceRestoreSnow", "classForceRestoreSnow.html", null ],
+    [ "ForceRestoreSnowAge", "structForceRestoreSnowAge.html", null ],
     [ "ForceRestoreSnowFluxes", "structForceRestoreSnowFluxes.html", null ],
     [ "ForceRestoreSnowParams", "structForceRestoreSnowParams.html", null ],
     [ "ForceRestoreSoil", "structForceRestoreSoil.html", null ],
