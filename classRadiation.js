@@ -5,6 +5,12 @@ var classRadiation =
       [ "Binary", "classRadiation.html#a19746dd30a40831da3c0dc56c32c5713a6ce976e8f061b2b5cfe4d0c50c3405dd", null ],
       [ "Shoc", "classRadiation.html#a19746dd30a40831da3c0dc56c32c5713aef457c0c163a5868bc30efe3a3dbacad", null ]
     ] ],
+    [ "EffectiveRadii", "classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bf", [
+      [ "Fixed", "classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bfa4457d440870ad6d42bab9082d9bf9b61", null ],
+      [ "Morrison", "classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bfad01ca360ed75c5040a7194adb74ca735", null ],
+      [ "WSM6", "classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bfa5ab16d338e68ef40169106085793bc7a", null ],
+      [ "WDM6", "classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bfaa136c8b76d4b3e238caf0b862270a8f6", null ]
+    ] ],
     [ "Radiation", "classRadiation.html#a24e38c9089cbbec5e990a86b52196b41", null ],
     [ "~Radiation", "classRadiation.html#ab612392d4d1557339c9975ca73b34d10", null ],
     [ "alloc_buffers", "classRadiation.html#af93105fafe4abf6f923848e1061e3811", null ],
@@ -73,6 +79,7 @@ var classRadiation =
     [ "m_do_aerosol_rad", "classRadiation.html#a1cd75d9b9aefe0d4d470faf2b9830b55", null ],
     [ "m_do_subcol_sampling", "classRadiation.html#a282e8d6f16fe9af1d915e77676cc2b4b", null ],
     [ "m_dt", "classRadiation.html#a8c5fe3f6b398623943bd23ceb701978b", null ],
+    [ "m_eff_radii", "classRadiation.html#aceb2cc91c2327476e3fb02fb6e651228", null ],
     [ "m_extra_clnclrsky_diag", "classRadiation.html#ade95153f024acd296a82cf3be1082cae", null ],
     [ "m_extra_clnsky_diag", "classRadiation.html#a5fbe3b6acdee8e56c0d7a677c4a8cc5a", null ],
     [ "m_fixed_orbital_year", "classRadiation.html#ad69a515d735698f357e6ac6f57217610", null ],
@@ -93,7 +100,6 @@ var classRadiation =
     [ "m_moist", "classRadiation.html#a1de288180cf97043ff2f83d2b5dc946d", null ],
     [ "m_mol_weight_gas", "classRadiation.html#a6c86ff90e629697714441dad05379335", null ],
     [ "m_morrison_ndcnst", "classRadiation.html#ae8180b3cfadb52546fa627456eebe776", null ],
-    [ "m_morrison_radii", "classRadiation.html#a256de87a2a324e3ad9e022e078aecbfc", null ],
     [ "m_n2ovmr", "classRadiation.html#a8f3074e278d23525b99f02a1c9311d1e", null ],
     [ "m_n2vmr", "classRadiation.html#ad2b81af7e05fd1679e5c7afb3f63017d", null ],
     [ "m_nc_comp", "classRadiation.html#a46caa7fc20d36a2bad4c3e333f631c0a", null ],

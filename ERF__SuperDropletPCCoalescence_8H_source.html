@@ -246,13 +246,13 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;               <span class="keyword">const</span> RT* <span class="keyword">const</span> a_x2,</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;               <span class="keyword">const</span> SDKernelRelativeVelocityType a_vel_type ) <span class="keyword">const</span> noexcept</div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;    {</div>
-<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;        <span class="keyword">auto</span> r1 = std::max( a_r1, a_r2 );  <span class="comment">// large</span></div>
-<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;        <span class="keyword">auto</span> r2 = std::min( a_r1, a_r2 );  <span class="comment">// small</span></div>
-<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;        <span class="keyword">auto</span> sumr = r1 + r2;</div>
+<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;        <span class="keyword">auto</span> <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a> = std::max( a_r1, a_r2 );  <span class="comment">// large</span></div>
+<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;        <span class="keyword">auto</span> <a class="code" href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">r2</a> = std::min( a_r1, a_r2 );  <span class="comment">// small</span></div>
+<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;        <span class="keyword">auto</span> sumr = <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a> + <a class="code" href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">r2</a>;</div>
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160; </div>
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        RT c_rate = RT(1.0);</div>
-<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;        <span class="keywordflow">if</span>( r1 &lt;= RT(5.E-5) ) {</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;            c_rate = RT(4.5E+8) * ( r1*r1 ) * ( RT(1.0) - RT(3.E-6)/(std::max(RT(3.01E-6),r1)) );</div>
+<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;        <span class="keywordflow">if</span>( <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a> &lt;= RT(5.E-5) ) {</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;            c_rate = RT(4.5E+8) * ( <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a>*<a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a> ) * ( RT(1.0) - RT(3.E-6)/(std::max(RT(3.01E-6),<a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a>)) );</div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        }</div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;        c_rate *= (<a class="code" href="ERF__NumericalConstants_8H.html#a988c4efd6fd0d855e241e77a73191428">PI</a>*sumr*sumr);</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160; </div>
@@ -387,12 +387,12 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;               <span class="keyword">const</span> RT* <span class="keyword">const</span> a_x2, <span class="comment">/*!&lt; position of particle 2 */</span></div>
 <div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;               <span class="keyword">const</span> SDKernelRelativeVelocityType a_vel_type <span class="comment">/*!&lt; velocity type */</span>) <span class="keyword">const</span> noexcept</div>
 <div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;    {</div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;        <span class="keyword">auto</span> r1 = std::max( a_r1, a_r2 );  <span class="comment">// large</span></div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;        <span class="keyword">auto</span> r2 = std::min( a_r1, a_r2 );  <span class="comment">// small</span></div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;        <span class="keyword">auto</span> ratio = r2 / r1;</div>
-<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;        <span class="keyword">auto</span> sumr = r1 + r2;</div>
+<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;        <span class="keyword">auto</span> <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a> = std::max( a_r1, a_r2 );  <span class="comment">// large</span></div>
+<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;        <span class="keyword">auto</span> <a class="code" href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">r2</a> = std::min( a_r1, a_r2 );  <span class="comment">// small</span></div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;        <span class="keyword">auto</span> ratio = <a class="code" href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">r2</a> / <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a>;</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;        <span class="keyword">auto</span> sumr = <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a> + <a class="code" href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">r2</a>;</div>
 <div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160; </div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;        <span class="keywordtype">int</span> irr = Halls_data_r0col(r1);</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;        <span class="keywordtype">int</span> irr = Halls_data_r0col(<a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a>);</div>
 <div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;        <span class="keywordtype">int</span> iqq = Halls_data_ratcol(ratio);</div>
 <div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160; </div>
 <div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;        RT c_rate = RT(1.0);</div>
@@ -409,7 +409,7 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160; </div>
 <div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> ((irr &gt;= 1) &amp;&amp; (irr &lt; 15)) {</div>
 <div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160; </div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;            RT <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> =   ( r1*RT(1.0e6)              - Halls_data_r0col(irr-1) )</div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;            RT <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> =   ( <a class="code" href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">r1</a>*RT(1.0e6)              - Halls_data_r0col(irr-1) )</div>
 <div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;                   / ( Halls_data_r0col(irr) - Halls_data_r0col(irr-1) );</div>
 <div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160; </div>
 <div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;            RT <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a> =   ( ratio                  - Halls_data_ratcol(iqq-1) )</div>
@@ -709,6 +709,8 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">WSM6Ind::q</a></div><div class="ttdeci">@ q</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:296</div></div>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
 <div class="ttc" id="anamespaceWSM6SedCellScratch_html_a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1"><div class="ttname"><a href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">WSM6SedCellScratch::tmp</a></div><div class="ttdeci">@ tmp</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWSM6.cpp:117</div></div>
+<div class="ttc" id="anamespaceWSMRadius_html_a46bd2be3a0aee92d15cfe6a6abc5afc7"><div class="ttname"><a href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">WSMRadius::r1</a></div><div class="ttdeci">constexpr Real r1</div><div class="ttdoc">Minimum mass (kg/m^3) and number (m^-3) densities that count as present (R1, R2)</div><div class="ttdef"><b>Definition:</b> ERF_WSMEffectiveRadius.H:34</div></div>
+<div class="ttc" id="anamespaceWSMRadius_html_a579d7de887a3a5c00fd5b2fb4ea0eb29"><div class="ttname"><a href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">WSMRadius::r2</a></div><div class="ttdeci">constexpr Real r2</div><div class="ttdef"><b>Definition:</b> ERF_WSMEffectiveRadius.H:35</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
