@@ -349,6 +349,7 @@ var namespaces_dup =
         [ "SoilResistance", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708", null ],
         [ "GroundRelativeHumidity", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1", null ],
         [ "VaporDeficitParameter", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc", null ],
+        [ "VegetationRoughness", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b", null ],
         [ "NumComponents", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
       ] ],
       [ "aerodynamic_resistance", "namespaceerf__surface__moisture.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],

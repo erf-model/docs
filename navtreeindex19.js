@@ -1,5 +1,10 @@
 var NAVTREEINDEX19 =
 {
+"ERF__SEBSoilInit_8cpp.html#a496e799238cf2ca6fd4f52c8c2eebe8c":[3,0,1,14,0,24,0],
+"ERF__SEBSoilInit_8cpp.html#a96202c467b43f8cd3756f08e24b0d57e":[3,0,1,14,0,24,1],
+"ERF__SEBSurfaceMaps_8H.html":[3,0,1,14,0,27],
+"ERF__SEBSurfaceMaps_8H.html#a38e0bf43fd19f416f330a49b5efd1a69":[3,0,1,14,0,27,3],
+"ERF__SEBSurfaceMaps_8H.html#a4aa51482c45bd562b66ab3decb0af56e":[3,0,1,14,0,27,2],
 "ERF__SEBSurfaceMaps_8H_source.html":[3,0,1,14,0,27],
 "ERF__SEBSurfaceMaps_8cpp.html":[3,0,1,14,0,26],
 "ERF__SEBSurfaceMaps_8cpp.html#a0375c6b79bb76d5d71d08f07a1938d10":[3,0,1,14,0,26,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__ShocEnergyFixer_8H.html#af7236b4e3fee03a433b238fc1770702b":[3,0,1,21,1,8,2],
 "ERF__ShocEnergyFixer_8H_source.html":[3,0,1,21,1,8],
 "ERF__ShocEnergyFixer_8cpp.html":[3,0,1,21,1,7],
-"ERF__ShocGpuUtils_8H.html":[3,0,1,21,1,9],
-"ERF__ShocGpuUtils_8H.html#a0fd3544e2e21f10cd9d621c81fd419db":[3,0,1,21,1,9,0],
-"ERF__ShocGpuUtils_8H.html#a0fd3544e2e21f10cd9d621c81fd419dbac2ca16d048ec66e04bca283eab048ec2":[3,0,1,21,1,9,0,0],
-"ERF__ShocGpuUtils_8H.html#a0fd3544e2e21f10cd9d621c81fd419dbae0ac20adce6ffee48c7151b070aa5737":[3,0,1,21,1,9,0,1],
-"ERF__ShocGpuUtils_8H.html#a1fc6e813cc0c436e72ec66433be27e1e":[3,0,1,21,1,9,2],
-"ERF__ShocGpuUtils_8H.html#a7345cb6a28f25c872f5fbe82f8abba8b":[3,0,1,21,1,9,4]
+"ERF__ShocGpuUtils_8H.html":[3,0,1,21,1,9]
 };

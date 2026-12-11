@@ -99,9 +99,9 @@ Collaboration diagram for ForceRestoreSnowParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structForceRestoreSnowParams__coll__graph.png" border="0" usemap="#aForceRestoreSnowParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aForceRestoreSnowParams_coll__map" id="aForceRestoreSnowParams_coll__map">
-<area shape="rect" title="Parameters of one snow step (from erf.radiation.seb_*)." alt="" coords="5,241,196,268"/>
-<area shape="rect" title=" " alt="" coords="35,5,86,32"/>
-<area shape="rect" title=" " alt="" coords="115,5,166,32"/>
+<area shape="rect" title="Parameters of one snow step (from erf.radiation.seb_*)." alt="" coords="6,241,197,268"/>
+<area shape="rect" title=" " alt="" coords="5,5,56,32"/>
+<area shape="rect" title=" " alt="" coords="147,5,197,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -148,6 +148,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a3711d33920c82ae3bacc1d39f57b7df2"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#a3711d33920c82ae3bacc1d39f57b7df2">tau</a> = amrex::Real(86400.0)</td></tr>
 <tr class="memdesc:a3711d33920c82ae3bacc1d39f57b7df2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restore period of the balance [s] (seb_restore_timescale_s)  <a href="structForceRestoreSnowParams.html#a3711d33920c82ae3bacc1d39f57b7df2">More...</a><br /></td></tr>
 <tr class="separator:a3711d33920c82ae3bacc1d39f57b7df2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72bc608ecfcbb008106cf2dd377e4717"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#a72bc608ecfcbb008106cf2dd377e4717">canopy_masking</a> = false</td></tr>
+<tr class="memdesc:a72bc608ecfcbb008106cf2dd377e4717"><td class="mdescLeft">&#160;</td><td class="mdescRight">The canopy masks the snow; melt at T_n (seb_snow_canopy_masking)  <a href="structForceRestoreSnowParams.html#a72bc608ecfcbb008106cf2dd377e4717">More...</a><br /></td></tr>
+<tr class="separator:a72bc608ecfcbb008106cf2dd377e4717"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Parameters of one snow step (from erf.radiation.seb_*). </p>
@@ -166,7 +169,7 @@ Public Attributes</h2></td></tr>
 
 <p>Prognostic density and albedo, snow heat capacity (seb_snow_ageing_enable) </p>
 
-<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a64665285b57fd085980f13df26a487a8">ForceRestoreSnow::apply_albedo()</a>, and <a class="el" href="classForceRestoreSnow.html#a97b8d7f05fcdd99e1f347bc8e65e1c0f">ForceRestoreSnow::step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a939e2ee4e8692db7a0cf60be1229af83">ForceRestoreSnow::apply_albedo()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
 
 </div>
 </div>
@@ -184,7 +187,7 @@ Public Attributes</h2></td></tr>
 
 <p>Albedo of new snow alpha_max [-] (seb_snow_albedo_max) </p>
 
-<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a97b8d7f05fcdd99e1f347bc8e65e1c0f">ForceRestoreSnow::step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
 
 </div>
 </div>
@@ -202,7 +205,7 @@ Public Attributes</h2></td></tr>
 
 <p>Albedo of old snow alpha_min [-] (seb_snow_albedo_min) </p>
 
-<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a97b8d7f05fcdd99e1f347bc8e65e1c0f">ForceRestoreSnow::step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
 
 </div>
 </div>
@@ -237,6 +240,24 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a72bc608ecfcbb008106cf2dd377e4717"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72bc608ecfcbb008106cf2dd377e4717">&#9670;&nbsp;</a></span>canopy_masking</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ForceRestoreSnowParams::canopy_masking = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The canopy masks the snow; melt at T_n (seb_snow_canopy_masking) </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a939e2ee4e8692db7a0cf60be1229af83">ForceRestoreSnow::apply_albedo()</a>, <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
+
+</div>
+</div>
 <a id="a38be5ae063026e3761e87db416bee104"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a38be5ae063026e3761e87db416bee104">&#9670;&nbsp;</a></span>rho_max</h2>
 
@@ -251,7 +272,7 @@ Public Attributes</h2></td></tr>
 
 <p>Density of old snow rho_max [kg/m^3] (seb_snow_density_max_kg_m3) </p>
 
-<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a97b8d7f05fcdd99e1f347bc8e65e1c0f">ForceRestoreSnow::step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
 
 </div>
 </div>
@@ -269,7 +290,7 @@ Public Attributes</h2></td></tr>
 
 <p>Density of new snow rho_min [kg/m^3] (seb_snow_density_min_kg_m3) </p>
 
-<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a97b8d7f05fcdd99e1f347bc8e65e1c0f">ForceRestoreSnow::step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
 
 </div>
 </div>
@@ -287,6 +308,8 @@ Public Attributes</h2></td></tr>
 
 <p>Upper bound of T_s after the melt [K] (seb_prognostic_t_max_k); no bound by default. </p>
 
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>.</p>
+
 </div>
 </div>
 <a id="a1d97237ff774e53fe2d0b76cf627e333"></a>
@@ -302,6 +325,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Lower bound of T_s after the heat of sublimation [K] (seb_prognostic_t_min_k); no bound by default. </p>
+
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>.</p>
 
 </div>
 </div>
@@ -319,6 +344,8 @@ Public Attributes</h2></td></tr>
 
 <p>Restore period of the balance [s] (seb_restore_timescale_s) </p>
 
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>.</p>
+
 </div>
 </div>
 <a id="a9b3a5a17b511758d8efab8db2720245a"></a>
@@ -334,6 +361,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>W_1 of p_nc [kg/m^2] (seb_snow_thermal_swe_kg_m2) </p>
+
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>.</p>
 
 </div>
 </div>
@@ -351,6 +380,8 @@ Public Attributes</h2></td></tr>
 
 <p>Critical snow water equivalent W_crn [kg/m^2] (seb_snow_critical_swe_kg_m2) </p>
 
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>.</p>
+
 </div>
 </div>
 <a id="a3756465c7047cc7aa5daca8187abfcc8"></a>
@@ -366,6 +397,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Snowfall that refreshes the albedo [kg/m^2] (seb_snow_refresh_swe_kg_m2) </p>
+
+<p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>.</p>
 
 </div>
 </div>

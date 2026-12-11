@@ -5,6 +5,7 @@ var structForceRestoreSnowParams =
     [ "alb_min", "structForceRestoreSnowParams.html#a2006ca733dba93fa398a6278ee1d81bc", null ],
     [ "albedo", "structForceRestoreSnowParams.html#abf15e9beb486c2dc87063c2d88954daf", null ],
     [ "c_s", "structForceRestoreSnowParams.html#a2fac1c17a92676cb2fc2323187393f0d", null ],
+    [ "canopy_masking", "structForceRestoreSnowParams.html#a72bc608ecfcbb008106cf2dd377e4717", null ],
     [ "rho_max", "structForceRestoreSnowParams.html#a38be5ae063026e3761e87db416bee104", null ],
     [ "rho_min", "structForceRestoreSnowParams.html#a46492a8de6b259fd54e9df1db6087eb7", null ],
     [ "t_max", "structForceRestoreSnowParams.html#afa52ffb92a9eb833e6f6760a151863dd", null ],

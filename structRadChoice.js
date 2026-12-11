@@ -85,6 +85,7 @@ var structRadChoice =
     [ "seb_snow_albedo", "structRadChoice.html#a280d8cc9ef1155cac465ad75c36d441a", null ],
     [ "seb_snow_albedo_max", "structRadChoice.html#a42dddf0bd49299f74b8f5395081468ea", null ],
     [ "seb_snow_albedo_min", "structRadChoice.html#a2cc886b5014aedc30d5ebf221e7a9b34", null ],
+    [ "seb_snow_canopy_masking", "structRadChoice.html#a25039ca0d45c1819f4a2cadb3cfea2d3", null ],
     [ "seb_snow_critical_swe_kg_m2", "structRadChoice.html#ac446626da82fdf2b03c8e21086950d74", null ],
     [ "seb_snow_density_max_kg_m3", "structRadChoice.html#adb91fda57492df29a287d8da5957492e", null ],
     [ "seb_snow_density_min_kg_m3", "structRadChoice.html#ace0a1e4fdac7e3c6b4aced62f2f5965b", null ],
