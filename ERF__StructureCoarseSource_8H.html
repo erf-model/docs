@@ -90,7 +90,7 @@ $(document).ready(function(){initNavTree('ERF__StructureCoarseSource_8H.html',''
 </div><!--header-->
 <div class="contents">
 
-<p>The restriction of a structure model's momentum source onto the coarser levels.  
+<p>The restriction of a structure model's momentum and heat sources onto the coarser levels.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;AMReX_BoxArray.H&gt;</code><br />
 <code>#include &lt;AMReX_DistributionMapping.H&gt;</code><br />
@@ -104,7 +104,7 @@ Include dependency graph for ERF_StructureCoarseSource.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__StructureCoarseSource_8H__incl.png" border="0" usemap="#aSource_2MovingBodies_2Coupling_2ERF__StructureCoarseSource_8H" alt=""/></div>
 <map name="aSource_2MovingBodies_2Coupling_2ERF__StructureCoarseSource_8H" id="aSource_2MovingBodies_2Coupling_2ERF__StructureCoarseSource_8H">
-<area shape="rect" title="The restriction of a structure model&#39;s momentum source onto the coarser levels." alt="" coords="557,5,780,61"/>
+<area shape="rect" title="The restriction of a structure model&#39;s momentum and heat sources onto the coarser levels." alt="" coords="557,5,780,61"/>
 <area shape="rect" title=" " alt="" coords="5,109,153,136"/>
 <area shape="rect" title=" " alt="" coords="177,109,400,136"/>
 <area shape="rect" title=" " alt="" coords="424,109,577,136"/>
@@ -119,8 +119,8 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__StructureCoarseSource_8H__dep__incl.png" border="0" usemap="#aSource_2MovingBodies_2Coupling_2ERF__StructureCoarseSource_8Hdep" alt=""/></div>
 <map name="aSource_2MovingBodies_2Coupling_2ERF__StructureCoarseSource_8Hdep" id="aSource_2MovingBodies_2Coupling_2ERF__StructureCoarseSource_8Hdep">
-<area shape="rect" title="The restriction of a structure model&#39;s momentum source onto the coarser levels." alt="" coords="139,5,361,61"/>
-<area shape="rect" href="ERF__StructureCoarseSource_8cpp.html" title="The restriction of a structure model&#39;s momentum source onto the coarser levels." alt="" coords="5,109,228,165"/>
+<area shape="rect" title="The restriction of a structure model&#39;s momentum and heat sources onto the coarser levels." alt="" coords="139,5,361,61"/>
+<area shape="rect" href="ERF__StructureCoarseSource_8cpp.html" title="The restriction of a structure model&#39;s momentum and heat sources onto the coarser levels." alt="" coords="5,109,228,165"/>
 <area shape="rect" href="ERF__StructureCoupling_8cpp.html" title="ERF&#39;s side of the structure coupling: the start&#45;up and advance calls of the structure model,..." alt="" coords="252,117,515,158"/>
 </map>
 </div>
@@ -143,9 +143,15 @@ Functions</h2></td></tr>
 <tr class="memitem:adcdf9b83014d6f28c43bad123bb9551b"><td class="memItemLeft" align="right" valign="top">std::array&lt; amrex::Real, AMREX_SPACEDIM &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__structure.html#adcdf9b83014d6f28c43bad123bb9551b">erf_structure::face_source_force</a> (const std::array&lt; amrex::MultiFab, AMREX_SPACEDIM &gt; &amp;src, const amrex::Geometry &amp;geom, const amrex::MultiFab *detJ)</td></tr>
 <tr class="memdesc:adcdf9b83014d6f28c43bad123bb9551b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The force [N] a face source puts on the air, per direction: the sum over the faces of the source times J_f dx dy dz, each face counted once.  <a href="namespaceerf__structure.html#adcdf9b83014d6f28c43bad123bb9551b">More...</a><br /></td></tr>
 <tr class="separator:adcdf9b83014d6f28c43bad123bb9551b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1aa235580e91cbd97bf4ffb7e0c5534"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__structure.html#aa1aa235580e91cbd97bf4ffb7e0c5534">erf_structure::restrict_cell_source</a> (amrex::MultiFab &amp;src, int L, int lev, const amrex::Vector&lt; amrex::BoxArray &gt; &amp;grids, const amrex::Vector&lt; amrex::DistributionMapping &gt; &amp;dmap, const amrex::Vector&lt; amrex::IntVect &gt; &amp;ref_ratio, const amrex::Vector&lt; const amrex::MultiFab * &gt; &amp;detJ)</td></tr>
+<tr class="memdesc:aa1aa235580e91cbd97bf4ffb7e0c5534"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restrict a cell-centered source from level L down to level lev &lt; L.  <a href="namespaceerf__structure.html#aa1aa235580e91cbd97bf4ffb7e0c5534">More...</a><br /></td></tr>
+<tr class="separator:aa1aa235580e91cbd97bf4ffb7e0c5534"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26a37ae889b38cedfac3e6f588e2a722"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__structure.html#a26a37ae889b38cedfac3e6f588e2a722">erf_structure::cell_source_total</a> (const amrex::MultiFab &amp;src, const amrex::Geometry &amp;geom, const amrex::MultiFab *detJ)</td></tr>
+<tr class="memdesc:a26a37ae889b38cedfac3e6f588e2a722"><td class="mdescLeft">&#160;</td><td class="mdescRight">The integral of a cell-centered source over the valid cells, src J dx dy dz.  <a href="namespaceerf__structure.html#a26a37ae889b38cedfac3e6f588e2a722">More...</a><br /></td></tr>
+<tr class="separator:a26a37ae889b38cedfac3e6f588e2a722"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The restriction of a structure model's momentum source onto the coarser levels. </p>
+<div class="textblock"><p>The restriction of a structure model's momentum and heat sources onto the coarser levels. </p>
 <p>ERF::make_structure_coarse_sources calls it at the start of each step of a level below the model's level (erf.coupling_type = TwoWay). The restriction keeps the force the source puts on the air, the integral of the source over the faces' control volumes, on uniform, stretched and terrain-following meshes. </p>
 </div></div><!-- contents -->
 </div><!-- doc-content -->

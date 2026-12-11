@@ -255,7 +255,7 @@ $(document).ready(function(){initNavTree('ERF__TerrainMetrics_8H_source.html',''
 <div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;<span class="comment"> *</span></div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;<span class="comment"> * init_zlevels() fills both zlevels_stag and stretched_dz_* together, but</span></div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;<span class="comment"> * zlevels_stag can be replaced after construction (init_from_wrfinput() does this</span></div>
-<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;<span class="comment"> * when erf.avg_grid_faces_to_nodes = false, and restart reads it back from the</span></div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;<span class="comment"> * unless erf.terrain_reconstruction = Average, and restart reads it back from the</span></div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;<span class="comment"> * checkpoint).  Call this whenever zlevels_stag[lev] changes so that the cell</span></div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;<span class="comment"> * heights never drift out of sync with the levels they are supposed to describe.</span></div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;<span class="comment"> *</span></div>

@@ -1,6 +1,5 @@
 var NAVTREEINDEX5 =
 {
-"ERF__IBSEBBalance_8H.html#a4c96bdfee60147ab3b43149b9c640d98":[3,0,1,11,3,1],
 "ERF__IBSEBBalance_8H.html#afa485f5d915985aca72036c8dbe90094":[3,0,1,11,3,0],
 "ERF__IBSEBBalance_8H_source.html":[3,0,1,11,3],
 "ERF__IBSEBMaterials_8H.html":[3,0,1,11,5],
@@ -155,6 +154,7 @@ var NAVTREEINDEX5 =
 "ERF__ImplicitPre_8H.html":[3,0,1,28,11],
 "ERF__ImplicitPre_8H.html#acf3fb84d95857390f34255bb2ae57eea":[3,0,1,28,11,0],
 "ERF__ImplicitPre_8H_source.html":[3,0,1,28,11],
+"ERF__ImplicitReflux_8cpp.html":[3,0,1,28,12],
 "ERF__ImposeBCsOnPhi_8cpp.html":[3,0,1,15,6],
 "ERF__IndexDefines_8H.html":[3,0,1,40],
 "ERF__IndexDefines_8H.html#a0296f21cd48e5d8236c62ae4ce319b2f":[3,0,1,40,36],

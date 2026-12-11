@@ -9,6 +9,7 @@ var dir_26b17e5e11d6d575eef407b50c978096 =
     [ "ERF_Morrison_Advance_F.H", "ERF__Morrison__Advance__F_8H.html", "ERF__Morrison__Advance__F_8H" ],
     [ "ERF_Morrison_Fortran_Interface.H", "ERF__Morrison__Fortran__Interface_8H.html", "ERF__Morrison__Fortran__Interface_8H" ],
     [ "ERF_Morrison_Plot.cpp", "ERF__Morrison__Plot_8cpp.html", null ],
+    [ "ERF_MorrisonEffectiveRadius.H", "ERF__MorrisonEffectiveRadius_8H.html", "ERF__MorrisonEffectiveRadius_8H" ],
     [ "ERF_MorrisonGammaFunction.H", "ERF__MorrisonGammaFunction_8H.html", "ERF__MorrisonGammaFunction_8H" ],
     [ "ERF_MorrisonVaporPressure.H", "ERF__MorrisonVaporPressure_8H.html", "ERF__MorrisonVaporPressure_8H" ],
     [ "ERF_UpdateMorrison.cpp", "ERF__UpdateMorrison_8cpp.html", null ]

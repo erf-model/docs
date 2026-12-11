@@ -3328,7 +3328,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Re-derive the stretched vertical spacing at one level from the nominal z-levels.</p>
-<p><a class="el" href="ERF__TerrainMetrics_8H.html#a0884d3650b51866c4a06dda5aef2bbf3">init_zlevels()</a> fills both zlevels_stag and stretched_dz_* together, but zlevels_stag can be replaced after construction (init_from_wrfinput() does this when erf.avg_grid_faces_to_nodes = false, and restart reads it back from the checkpoint). Call this whenever zlevels_stag[lev] changes so that the cell heights never drift out of sync with the levels they are supposed to describe.</p>
+<p><a class="el" href="ERF__TerrainMetrics_8H.html#a0884d3650b51866c4a06dda5aef2bbf3">init_zlevels()</a> fills both zlevels_stag and stretched_dz_* together, but zlevels_stag can be replaced after construction (init_from_wrfinput() does this unless erf.terrain_reconstruction = Average, and restart reads it back from the checkpoint). Call this whenever zlevels_stag[lev] changes so that the cell heights never drift out of sync with the levels they are supposed to describe.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">lev</td><td>Level index. </td></tr>

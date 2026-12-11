@@ -331,8 +331,12 @@ var namespaces_dup =
     ] ],
     [ "erf_sbm", "namespaceerf__sbm.html", "namespaceerf__sbm" ],
     [ "erf_structure", "namespaceerf__structure.html", [
+      [ "cell_source_total", "namespaceerf__structure.html#a26a37ae889b38cedfac3e6f588e2a722", null ],
+      [ "cell_source_total", "namespaceerf__structure.html#a98e501e79b6a7af5e0aa46663d8ba694", null ],
       [ "face_source_force", "namespaceerf__structure.html#adcdf9b83014d6f28c43bad123bb9551b", null ],
       [ "face_source_force", "namespaceerf__structure.html#a031962e37cd24875ef903f3afdb01b09", null ],
+      [ "restrict_cell_source", "namespaceerf__structure.html#aa1aa235580e91cbd97bf4ffb7e0c5534", null ],
+      [ "restrict_cell_source", "namespaceerf__structure.html#a8eda448a256268f6d8bb94395c0fc19a", null ],
       [ "restrict_face_sources", "namespaceerf__structure.html#a64b9e318a2e9255f5a65e38083bedd03", null ],
       [ "restrict_face_sources", "namespaceerf__structure.html#afd46f85d274d27f9e0467bc9e8d3603d", null ],
       [ "scale_by_face_jacobian", "namespaceerf__structure.html#a7532264cdd77815d310e289f7bb05730", null ],
@@ -693,6 +697,21 @@ var namespaces_dup =
       [ "xxx", "namespacemodule__mp__morr__two__moment.html#a5df471b24aa4ccbff0fce2ba1164d60c", null ]
     ] ],
     [ "MORRInd", "namespaceMORRInd.html", null ],
+    [ "MorrisonRadius", "namespaceMorrisonRadius.html", [
+      [ "cloud_effective_radius", "namespaceMorrisonRadius.html#aeb5ab34da03afae9c37a964ad8c56c37", null ],
+      [ "cloud_effective_radius_from_slope", "namespaceMorrisonRadius.html#a163e93d47f01f696dddc977b0b7c3508", null ],
+      [ "effective_radius_from_slope", "namespaceMorrisonRadius.html#aa42f46845e6cfdf7a75ea0de5efb6580", null ],
+      [ "ice_effective_radius", "namespaceMorrisonRadius.html#a32e6b48fb7c436257007aabceb1681ac", null ],
+      [ "dcs", "namespaceMorrisonRadius.html#ad4af6cfc8818b7fb0ceb4f38706f957e", null ],
+      [ "default_ndcnst", "namespaceMorrisonRadius.html#ad994066049aef34ca0b7002bc5722eb3", null ],
+      [ "default_rei", "namespaceMorrisonRadius.html#abc22ff2b0aa3794f65380707d0be4953", null ],
+      [ "default_rel", "namespaceMorrisonRadius.html#a52a845c4e6eae76b7f906649c623c2dc", null ],
+      [ "lammaxi", "namespaceMorrisonRadius.html#a61314c84ad54f6ca576d34e745296dd6", null ],
+      [ "lammini", "namespaceMorrisonRadius.html#a06a55d272bc1080e2465acf0b1c3e899", null ],
+      [ "qsmall", "namespaceMorrisonRadius.html#a3329428314ac497e5b497af1c4e049ea", null ],
+      [ "rhoi", "namespaceMorrisonRadius.html#a582cd0b9df41114262fa8eecfbefade1", null ],
+      [ "rhow", "namespaceMorrisonRadius.html#a6ccbe318d0c048bd214aa422ca9da509", null ]
+    ] ],
     [ "MorrSed", "namespaceMorrSed.html", null ],
     [ "mp_morr_two_moment_isohelper", "namespacemp__morr__two__moment__isohelper.html", [
       [ "morr_two_moment_init_c", "namespacemp__morr__two__moment__isohelper.html#ae19641d8681253b2c10ff7252446f702", null ],

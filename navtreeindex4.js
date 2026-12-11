@@ -1,6 +1,5 @@
 var NAVTREEINDEX4 =
 {
-"ERF__FireEngine_8H.html":[3,0,1,9,5],
 "ERF__FireEngine_8H_source.html":[3,0,1,9,5],
 "ERF__FireGrid_8H.html":[3,0,1,9,10],
 "ERF__FireGrid_8H.html#a1fa266463c6bce922fca14b7a13d6099":[3,0,1,9,10,4],
@@ -249,5 +248,6 @@ var NAVTREEINDEX4 =
 "ERF__IBFaceSet_8H.html":[3,0,1,11,1],
 "ERF__IBFaceSet_8H_source.html":[3,0,1,11,1],
 "ERF__IBFaceSet_8cpp.html":[3,0,1,11,0],
-"ERF__IBSEBBalance_8H.html":[3,0,1,11,3]
+"ERF__IBSEBBalance_8H.html":[3,0,1,11,3],
+"ERF__IBSEBBalance_8H.html#a4c96bdfee60147ab3b43149b9c640d98":[3,0,1,11,3,1]
 };

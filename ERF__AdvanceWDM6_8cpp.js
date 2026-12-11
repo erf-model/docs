@@ -20,6 +20,5 @@ var ERF__AdvanceWDM6_8cpp =
     [ "wdm6_viscos", "ERF__AdvanceWDM6_8cpp.html#a1b90f7631c0fd88c64559274f79e1a12", null ],
     [ "wdm6_xka", "ERF__AdvanceWDM6_8cpp.html#a12a0092a04d7758123168c68b92c4f17", null ],
     [ "wdm6_xlcal", "ERF__AdvanceWDM6_8cpp.html#a31ad928435e697bc747894d2f613ea44", null ],
-    [ "wdm6_xni_exact", "ERF__AdvanceWDM6_8cpp.html#ab18edee708b6c19a54ebb6fb7268f0d6", null ],
     [ "wdm6_slope_t0c", "ERF__AdvanceWDM6_8cpp.html#a3deded1e873a0f2860b169b4a092a3a4", null ]
 ];
