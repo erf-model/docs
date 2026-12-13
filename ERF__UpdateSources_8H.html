@@ -97,12 +97,142 @@ Functions</h2></td></tr>
 <tr class="separator:aaf7f053cb9b5d183ba2c91210982781c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2ee552be71aa45c0d5006d63b4b2ec00"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__UpdateSources_8H.html#a2ee552be71aa45c0d5006d63b4b2ec00">update_rhoqt_sources</a> (const double &amp;, amrex::MultiFab *qsrc, const amrex::Geometry &amp;geom, std::unique_ptr&lt; amrex::MultiFab &gt; &amp;z_phys_cc, const amrex::Vector&lt; amrex::Real &gt; &amp;zlevels_stag) override</td></tr>
 <tr class="separator:a2ee552be71aa45c0d5006d63b4b2ec00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2e17ca3a5274bd3ada52bfb35607d38"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__UpdateSources_8H.html#ac2e17ca3a5274bd3ada52bfb35607d38">add_custom_scalar_sources</a> (const double &amp;time, const amrex::MultiFab &amp;cons_state, amrex::MultiFab &amp;cc_src, const amrex::Geometry &amp;geom) override</td></tr>
+<tr class="separator:ac2e17ca3a5274bd3ada52bfb35607d38"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ce86358bc6284d6c709ec84c1e35222"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__UpdateSources_8H.html#a2ce86358bc6284d6c709ec84c1e35222">add_custom_momentum_sources</a> (const double &amp;time, const amrex::MultiFab &amp;cons_state, const amrex::MultiFab &amp;xvel, const amrex::MultiFab &amp;yvel, const amrex::MultiFab &amp;zvel, amrex::MultiFab &amp;xmom_src, amrex::MultiFab &amp;ymom_src, amrex::MultiFab &amp;zmom_src, const amrex::Geometry &amp;geom) override</td></tr>
+<tr class="separator:a2ce86358bc6284d6c709ec84c1e35222"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac62981d462d1257a3ede67da875b4afe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__UpdateSources_8H.html#ac62981d462d1257a3ede67da875b4afe">update_w_subsidence</a> (const double &amp;, amrex::Vector&lt; amrex::Real &gt; &amp;<a class="el" href="ERF__UpdateWSubsidence__RICO_8H.html#a10051474073f195f0f1a21738ad67576">wbar</a>, amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;d_wbar, const amrex::MultiFab &amp;state, const amrex::Geometry &amp;geom, std::unique_ptr&lt; amrex::MultiFab &gt; &amp;z_phys_nd, const amrex::Vector&lt; amrex::Real &gt; &amp;zlevels_stag) override</td></tr>
 <tr class="separator:ac62981d462d1257a3ede67da875b4afe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a54bb0eeb01775cdd9ad38cbd41fbbc5a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__UpdateSources_8H.html#a54bb0eeb01775cdd9ad38cbd41fbbc5a">update_geostrophic_profile</a> (const double &amp;, amrex::Vector&lt; amrex::Real &gt; &amp;u_geos, amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;d_u_geos, amrex::Vector&lt; amrex::Real &gt; &amp;v_geos, amrex::Gpu::DeviceVector&lt; amrex::Real &gt; &amp;d_v_geos, const amrex::Geometry &amp;geom, std::unique_ptr&lt; amrex::MultiFab &gt; &amp;z_phys_cc, const amrex::Vector&lt; amrex::Real &gt; &amp;zlevels_stag) override</td></tr>
 <tr class="separator:a54bb0eeb01775cdd9ad38cbd41fbbc5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a2ce86358bc6284d6c709ec84c1e35222"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ce86358bc6284d6c709ec84c1e35222">&#9670;&nbsp;</a></span>add_custom_momentum_sources()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void add_custom_momentum_sources </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;&#160;</td>
+          <td class="paramname"><em>time</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>cons_state</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>xvel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>yvel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>zvel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>xmom_src</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>ymom_src</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>zmom_src</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Geometry &amp;&#160;</td>
+          <td class="paramname"><em>geom</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac2e17ca3a5274bd3ada52bfb35607d38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2e17ca3a5274bd3ada52bfb35607d38">&#9670;&nbsp;</a></span>add_custom_scalar_sources()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void add_custom_scalar_sources </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;&#160;</td>
+          <td class="paramname"><em>time</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>cons_state</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::MultiFab &amp;&#160;</td>
+          <td class="paramname"><em>cc_src</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Geometry &amp;&#160;</td>
+          <td class="paramname"><em>geom</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a54bb0eeb01775cdd9ad38cbd41fbbc5a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a54bb0eeb01775cdd9ad38cbd41fbbc5a">&#9670;&nbsp;</a></span>update_geostrophic_profile()</h2>
 

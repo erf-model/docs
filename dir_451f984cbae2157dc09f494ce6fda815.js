@@ -7,6 +7,7 @@ var dir_451f984cbae2157dc09f494ce6fda815 =
     [ "ERF_CloudChamberTemperatureBands.H", "ERF__CloudChamberTemperatureBands_8H.html", [
       [ "SidewallTemperatureBands", "classerf__cloud__chamber_1_1SidewallTemperatureBands.html", "classerf__cloud__chamber_1_1SidewallTemperatureBands" ]
     ] ],
+    [ "ERF_HITAnelastic.H", "ERF__HITAnelastic_8H.html", "ERF__HITAnelastic_8H" ],
     [ "ERF_InitCustomPert.H", "ERF__InitCustomPert_8H.html", "ERF__InitCustomPert_8H" ],
     [ "ERF_InitCustomPert_ABL.H", "ERF__InitCustomPert__ABL_8H.html", "ERF__InitCustomPert__ABL_8H" ],
     [ "ERF_InitCustomPert_AcousticEnergy.H", "ERF__InitCustomPert__AcousticEnergy_8H.html", "ERF__InitCustomPert__AcousticEnergy_8H" ],

@@ -501,7 +501,7 @@ Functions</h2></td></tr>
 <div class="fragment"><div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;{</div>
 <div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    BL_PROFILE_VAR(<span class="stringliteral">&quot;AdvectionSrcForMom&quot;</span>, <a class="code" href="ERF__AdvectionSrcForMom_8cpp.html#a64550d4cb3d194eed74cf70f8ef7985a">AdvectionSrcForMom</a>);</div>
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160; </div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(bxz.smallEnd(2) &gt; 0);</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(bxz.smallEnd(2) &gt; 0 || lo_z_face &lt; domain.smallEnd(2));</div>
 <div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; </div>
 <div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> use_terrain_fitted_coords = ( terrain_type == TerrainType::StaticFittedMesh ||</div>
 <div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;                                             terrain_type == TerrainType::MovingFittedMesh);</div>

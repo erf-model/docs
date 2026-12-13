@@ -61,6 +61,7 @@ var hierarchy =
     [ "erf_auxiliary::CompletedStepFluxLedger", "classerf__auxiliary_1_1CompletedStepFluxLedger.html", null ],
     [ "MoistureComponentIndices::CompList", "structMoistureComponentIndices_1_1CompList.html", null ],
     [ "erf_auxiliary::ComponentDescriptor", "structerf__auxiliary_1_1ComponentDescriptor.html", null ],
+    [ "erf_hit_anelastic::Config", "structerf__hit__anelastic_1_1Config.html", null ],
     [ "erf_sbm::ConstraintClosureChunk", "structerf__sbm_1_1ConstraintClosureChunk.html", null ],
     [ "erf_sbm::ConstraintDescriptor", "structerf__sbm_1_1ConstraintDescriptor.html", null ],
     [ "erf_sbm::ConstraintGroup", "structerf__sbm_1_1ConstraintGroup.html", null ],
