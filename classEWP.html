@@ -382,14 +382,14 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classNullWindFarm.html#a5f2933188fe9bf73139606e13ffe36e0">NullWindFarm</a>.</p>
 <div class="fragment"><div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160; {</div>
-<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(mf_SMark.nComp() &gt; 0);</div>
-<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(time &gt; -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>);</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(mf_SMark.nComp() &gt; 0);</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(time &gt; -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>);</div>
 <div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;    amrex::ignore_unused(z_phys_cc);</div>
 <div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    <a class="code" href="classEWP.html#af9e028970fd6b7045759b1e3c51bfba7">source_terms_cellcentered</a>(geom, cons_in, mf_vars_ewp, U_old, V_old, W_old, mf_Nturb, z_phys_nd);</div>
 <div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    <a class="code" href="classEWP.html#ad890827c159123f2eac4303d3c03923b">update</a>(dt_advance, cons_in, U_old, V_old, mf_vars_ewp);</div>
 <div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    <a class="code" href="classEWP.html#a7bcacd251e0186aa8b2d78cc150073e2">compute_power_output</a>(cons_in, U_old, V_old, W_old, mf_SMark, mf_Nturb, time);</div>
 <div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
 <div class="ttc" id="aclassEWP_html_a7bcacd251e0186aa8b2d78cc150073e2"><div class="ttname"><a href="classEWP.html#a7bcacd251e0186aa8b2d78cc150073e2">EWP::compute_power_output</a></div><div class="ttdeci">void compute_power_output(const amrex::MultiFab &amp;cons_in, const amrex::MultiFab &amp;U_old, const amrex::MultiFab &amp;V_old, const amrex::MultiFab &amp;W_old, const amrex::MultiFab &amp;mf_SMark, const amrex::MultiFab &amp;mf_Nturb, const double &amp;time)</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceEWP.cpp:34</div></div>
 <div class="ttc" id="aclassEWP_html_ad890827c159123f2eac4303d3c03923b"><div class="ttname"><a href="classEWP.html#ad890827c159123f2eac4303d3c03923b">EWP::update</a></div><div class="ttdeci">void update(const double &amp;dt_advance, amrex::MultiFab &amp;cons_in, amrex::MultiFab &amp;U_old, amrex::MultiFab &amp;V_old, const amrex::MultiFab &amp;mf_vars_ewp)</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceEWP.cpp:104</div></div>
@@ -400,7 +400,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classEWP_a7173bb948286dca2496d5498fcfca30b_cgraph.png" border="0" usemap="#aclassEWP_a7173bb948286dca2496d5498fcfca30b_cgraph" alt=""/></div>
 <map name="aclassEWP_a7173bb948286dca2496d5498fcfca30b_cgraph" id="aclassEWP_a7173bb948286dca2496d5498fcfca30b_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,120,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="168,5,351,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="168,5,351,32"/>
 </map>
 </div>
 

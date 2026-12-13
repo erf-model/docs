@@ -688,7 +688,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;                              <span class="stringliteral">&quot;Weighted urban data must use separate storage&quot;</span>);</div>
 <div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160; </div>
 <div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;    <span class="comment">// make sure the weights have been calculated before applying them</span></div>
-<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a120b5e927a8aca88a522581f6520e8c9">m_weights_updated</a>);</div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a120b5e927a8aca88a522581f6520e8c9">m_weights_updated</a>);</div>
 <div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160; </div>
 <div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    <span class="comment">// Apply weights separately to support different underlying grids between lsm_data and urban_data</span></div>
 <div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    <span class="keywordflow">if</span> (valid_land) {</div>
@@ -699,7 +699,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;        <a class="code" href="classSurfaceModel.html#a260de3037ea4592c277db37435acd41d">weight_model_field</a>(lev, urban_data, urban_weighted, <a class="code" href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aad299fddac2aa295df4b7d508292d5953">SurfaceModelType::URBAN</a>);</div>
 <div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    }</div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__SurfaceModel_8H_html_aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb"><div class="ttname"><a href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aa020389bbc8308bea419f7828d9b6d6eb">LAND</a></div><div class="ttdeci">@ LAND</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:17</div></div>
 <div class="ttc" id="aERF__SurfaceModel_8H_html_aee4129a23327ef05502fcec2d6b71c2aad299fddac2aa295df4b7d508292d5953"><div class="ttname"><a href="ERF__SurfaceModel_8H.html#aee4129a23327ef05502fcec2d6b71c2aad299fddac2aa295df4b7d508292d5953">URBAN</a></div><div class="ttdeci">@ URBAN</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceModel.H:17</div></div>
 <div class="ttc" id="aERF__UpdateWSubsidence__Bomex_8H_html_ad901c6409ddad63abb2fb7ddb13cc824"><div class="ttname"><a href="ERF__UpdateWSubsidence__Bomex_8H.html#ad901c6409ddad63abb2fb7ddb13cc824">AMREX_ASSERT_WITH_MESSAGE</a></div><div class="ttdeci">AMREX_ASSERT_WITH_MESSAGE(wbar_cutoff_min &gt; wbar_cutoff_max, &quot;ERROR: wbar_cutoff_min &lt; wbar_cutoff_max&quot;)</div></div>
@@ -711,7 +711,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a06243c62ffb657690599c9c779543334_cgraph.png" border="0" usemap="#aclassSurfaceModel_a06243c62ffb657690599c9c779543334_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a06243c62ffb657690599c9c779543334_cgraph" id="aclassSurfaceModel_a06243c62ffb657690599c9c779543334_cgraph">
 <area shape="rect" title="Applies land and urban weights into separate output fields." alt="" coords="5,23,160,65"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="236,5,419,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="236,5,419,32"/>
 <area shape="rect" href="ERF__UpdateWSubsidence__Bomex_8H.html#ad901c6409ddad63abb2fb7ddb13cc824" title=" " alt="" coords="208,56,447,83"/>
 </map>
 </div>
@@ -1413,7 +1413,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;{</div>
-<div class="line"><a name="l00459"></a><span class="lineno">  459</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(output_index &gt;= 0 &amp;&amp;</div>
+<div class="line"><a name="l00459"></a><span class="lineno">  459</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(output_index &gt;= 0 &amp;&amp;</div>
 <div class="line"><a name="l00460"></a><span class="lineno">  460</span>&#160;                        output_index &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a1fad0599c7f788d5658a7bf4fa6277af">rad_output_names</a>.size()));</div>
 <div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;    <span class="keyword">auto</span> it = <a class="code" href="classSurfaceModel.html#a0932e1c6c884e1c1f9679c61451c93a6">radiation_output_map</a>.find(<a class="code" href="classSurfaceModel.html#a1fad0599c7f788d5658a7bf4fa6277af">rad_output_names</a>[output_index]);</div>
 <div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;    <span class="keywordflow">if</span> (it == <a class="code" href="classSurfaceModel.html#a0932e1c6c884e1c1f9679c61451c93a6">radiation_output_map</a>.end()) { <span class="keywordflow">return</span>; }</div>
@@ -1464,7 +1464,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a5bf3fda88283a79e4ba6820b10bf9bbd_cgraph.png" border="0" usemap="#aclassSurfaceModel_a5bf3fda88283a79e4ba6820b10bf9bbd_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a5bf3fda88283a79e4ba6820b10bf9bbd_cgraph" id="aclassSurfaceModel_a5bf3fda88283a79e4ba6820b10bf9bbd_cgraph">
 <area shape="rect" title="Distributes one updated canonical radiation output to other providers." alt="" coords="5,86,187,127"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="235,5,417,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="235,5,417,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="235,57,417,98"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="281,123,371,149"/>
 <area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="289,173,363,200"/>
@@ -1973,13 +1973,13 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Read-only flux views selected for the level's provider mode. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00474"></a><span class="lineno">  474</span>&#160;    {</div>
-<div class="line"><a name="l00475"></a><span class="lineno">  475</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a>);</div>
+<div class="line"><a name="l00475"></a><span class="lineno">  475</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a1e90fc6ade373862b0a59895369d2f4f">m_export_fluxes</a>);</div>
 <div class="line"><a name="l00476"></a><span class="lineno">  476</span>&#160; </div>
 <div class="line"><a name="l00477"></a><span class="lineno">  477</span>&#160;        <span class="keyword">const</span> <a class="code" href="ERF__SurfaceModel_8H.html#abe8d3c91e03e68dd691887e3b789d7f6">SurfaceProviderMode</a> mode = <a class="code" href="classSurfaceModel.html#a58312023fbf669ba8eed3499dbc71034">m_provider_mode</a>[lev];</div>
 <div class="line"><a name="l00478"></a><span class="lineno">  478</span>&#160;        <span class="keywordflow">if</span> (mode == <a class="code" href="ERF__SurfaceModel_8H.html#abe8d3c91e03e68dd691887e3b789d7f6a130c5b3473c57faa76e2a1c54e26f88e">SurfaceProviderMode::Both</a>) {</div>
-<div class="line"><a name="l00479"></a><span class="lineno">  479</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a6ea5609742fd726d647b40376ddfe242">u_star</a>[lev] != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00480"></a><span class="lineno">  480</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a8e5a01d10b1b56fc3942ef05d4b4cad4">t_star</a>[lev] != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00481"></a><span class="lineno">  481</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a45072ba91dce39ee3610c38c203b9dcd">q_star</a>[lev] != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00479"></a><span class="lineno">  479</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a6ea5609742fd726d647b40376ddfe242">u_star</a>[lev] != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00480"></a><span class="lineno">  480</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a8e5a01d10b1b56fc3942ef05d4b4cad4">t_star</a>[lev] != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00481"></a><span class="lineno">  481</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classSurfaceModel.html#a45072ba91dce39ee3610c38c203b9dcd">q_star</a>[lev] != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00482"></a><span class="lineno">  482</span>&#160;            <span class="keywordflow">return</span> {<a class="code" href="classSurfaceModel.html#a6ea5609742fd726d647b40376ddfe242">u_star</a>[lev]-&gt;const_array(mfi, 0),</div>
 <div class="line"><a name="l00483"></a><span class="lineno">  483</span>&#160;                    <a class="code" href="classSurfaceModel.html#a6ea5609742fd726d647b40376ddfe242">u_star</a>[lev]-&gt;const_array(mfi, 1),</div>
 <div class="line"><a name="l00484"></a><span class="lineno">  484</span>&#160;                    <a class="code" href="classSurfaceModel.html#a8e5a01d10b1b56fc3942ef05d4b4cad4">t_star</a>[lev]-&gt;const_array(mfi),</div>
@@ -2011,7 +2011,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph.png" border="0" usemap="#aclassSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph" id="aclassSurfaceModel_a544ad9b11de1eb27876b8970b839a8a0_cgraph">
 <area shape="rect" title="Returns provider or blended surface&#45;flux views for one tile." alt="" coords="5,27,200,69"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="248,5,431,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="248,5,431,32"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="266,57,413,98"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="479,39,675,65"/>
 <area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="481,89,672,116"/>
@@ -2498,7 +2498,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="classSurfaceModel.html#a0567b40cf22b37f5cdd9a875a08bba27" title="Sets the number of AMR levels and resizes all per&#45;level storage to match." alt="" coords="235,320,393,361"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="679,17,875,43"/>
 <area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="681,67,872,94"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="448,178,631,205"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="448,178,631,205"/>
 <area shape="rect" href="ERF__TypedInterp_8H.html#aa04191bccf0b3df0543e2eb77ead369d" title=" " alt="" coords="453,229,625,255"/>
 <area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="466,279,613,306"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="494,330,585,357"/>
@@ -2579,10 +2579,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00881"></a><span class="lineno">  881</span>&#160;        amrex::MultiFab crse_pack(c0.boxArray(), c0.DistributionMap(), 2*nfield, c0.nGrowVect());</div>
 <div class="line"><a name="l00882"></a><span class="lineno">  882</span>&#160;        <span class="keywordtype">int</span> n0 = 0;</div>
 <div class="line"><a name="l00883"></a><span class="lineno">  883</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a> : transfers) {</div>
-<div class="line"><a name="l00884"></a><span class="lineno">  884</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.fine-&gt;boxArray() == f0.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00884"></a><span class="lineno">  884</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.fine-&gt;boxArray() == f0.boxArray() &amp;&amp;</div>
 <div class="line"><a name="l00885"></a><span class="lineno">  885</span>&#160;                                <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.fine-&gt;DistributionMap() == f0.DistributionMap() &amp;&amp;</div>
 <div class="line"><a name="l00886"></a><span class="lineno">  886</span>&#160;                                <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.fine-&gt;nGrowVect() == f0.nGrowVect());</div>
-<div class="line"><a name="l00887"></a><span class="lineno">  887</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.crse-&gt;boxArray() == c0.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00887"></a><span class="lineno">  887</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.crse-&gt;boxArray() == c0.boxArray() &amp;&amp;</div>
 <div class="line"><a name="l00888"></a><span class="lineno">  888</span>&#160;                                <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.crse-&gt;DistributionMap() == c0.DistributionMap() &amp;&amp;</div>
 <div class="line"><a name="l00889"></a><span class="lineno">  889</span>&#160;                                <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.crse-&gt;nGrowVect() == c0.nGrowVect());</div>
 <div class="line"><a name="l00890"></a><span class="lineno">  890</span>&#160;            amrex::MultiFab::Copy(fine_pack, *<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.fine, 0, n0, <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>.ncomp, f0.nGrowVect());</div>
@@ -2639,7 +2639,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a0713e96a97cea4b544b261b0f304a265_cgraph.png" border="0" usemap="#aclassSurfaceModel_a0713e96a97cea4b544b261b0f304a265_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a0713e96a97cea4b544b261b0f304a265_cgraph" id="aclassSurfaceModel_a0713e96a97cea4b544b261b0f304a265_cgraph">
 <area shape="rect" title="Fills fine&#45;level surface fields from the next coarser level with interp_by_type." alt="" coords="5,67,163,123"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="211,5,393,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="211,5,393,32"/>
 <area shape="rect" href="ERF__TypedInterp_8H.html#aa04191bccf0b3df0543e2eb77ead369d" title=" " alt="" coords="216,56,388,83"/>
 <area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="229,107,375,133"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="257,157,347,184"/>
@@ -3210,10 +3210,10 @@ Here is the call graph for this function:</div>
 </dl>
 <div class="fragment"><div class="line"><a name="l00602"></a><span class="lineno">  602</span>&#160;{</div>
 <div class="line"><a name="l00603"></a><span class="lineno">  603</span>&#160;    <span class="comment">// Register a field using explicit data pointers, rather than indices into lsm_data and urban_data</span></div>
-<div class="line"><a name="l00604"></a><span class="lineno">  604</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lsm_lev_mf.size() &gt; 0);</div>
+<div class="line"><a name="l00604"></a><span class="lineno">  604</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(lsm_lev_mf.size() &gt; 0);</div>
 <div class="line"><a name="l00605"></a><span class="lineno">  605</span>&#160;    amrex::Print() &lt;&lt; <span class="stringliteral">&quot; adding mapping between LSM&lt;-&gt;Urban mfs &lt;&quot;</span>&lt;&lt;lsm_lev_mf[0] &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; urb_lev_mf[0] &lt;&lt; <span class="stringliteral">&quot;&gt; to common surface name &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00606"></a><span class="lineno">  606</span>&#160; </div>
-<div class="line"><a name="l00607"></a><span class="lineno">  607</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lsm_lev_mf.size() == urb_lev_mf.size());</div>
+<div class="line"><a name="l00607"></a><span class="lineno">  607</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(lsm_lev_mf.size() == urb_lev_mf.size());</div>
 <div class="line"><a name="l00608"></a><span class="lineno">  608</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>) == <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) {</div>
 <div class="line"><a name="l00609"></a><span class="lineno">  609</span>&#160; </div>
 <div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;        Field <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
@@ -3241,7 +3241,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph.png" border="0" usemap="#aclassSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph" id="aclassSurfaceModel_ac1dbc594519f08c4e94a7e366ce9f001_cgraph">
 <area shape="rect" title="Registers a field map using per&#45;level land and urban pointers." alt="" coords="5,27,175,69"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="223,5,405,32"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,57,387,98"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,39,649,65"/>
 <area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="456,89,647,116"/>
@@ -3294,7 +3294,7 @@ Here is the call graph for this function:</div>
 <div class="fragment"><div class="line"><a name="l00577"></a><span class="lineno">  577</span>&#160;{</div>
 <div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;    amrex::Print() &lt;&lt; <span class="stringliteral">&quot; adding mapping between LSM&lt;-&gt;Urban fields &lt;&quot;</span>&lt;&lt;lsm_urb_map.first &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; lsm_urb_map.second &lt;&lt; <span class="stringliteral">&quot;&gt; to common surface name &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; std::endl;</div>
 <div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160; </div>
-<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!(lsm_urb_map.first == -1 &amp;&amp; lsm_urb_map.second == -1));</div>
+<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(!(lsm_urb_map.first == -1 &amp;&amp; lsm_urb_map.second == -1));</div>
 <div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>) == <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end()) {</div>
 <div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160; </div>
 <div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;        Field <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
@@ -3320,7 +3320,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph.png" border="0" usemap="#aclassSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph" id="aclassSurfaceModel_a3c9b4b70f74f26fd0190178f2d12f710_cgraph">
 <area shape="rect" title="Registers a field map using land and urban field indices." alt="" coords="5,27,175,69"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="223,5,405,32"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,57,387,98"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,39,649,65"/>
 <area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="456,89,647,116"/>
@@ -3372,10 +3372,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &gt;= -1 &amp;&amp; <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &gt;= -1,</div>
 <div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;                                     <span class="stringliteral">&quot;Radiation input indices must be -1 or nonnegative&quot;</span>);</div>
 <div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &gt;= 0) {</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>.size()));</div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>.size()));</div>
 <div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;    }</div>
 <div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &gt;= 0) {</div>
-<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.size()));</div>
+<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.size()));</div>
 <div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    }</div>
 <div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    RadiationField <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>;</div>
 <div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>;</div>
@@ -3391,7 +3391,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph.png" border="0" usemap="#aclassSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph" id="aclassSurfaceModel_a83f9c59e6bba65498f733ec30c5bb12a_cgraph">
 <area shape="rect" title="Registers a canonical radiation input mapping." alt="" coords="5,57,175,98"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="223,5,405,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="223,57,405,98"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,122,387,163"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,104,649,131"/>
@@ -3476,10 +3476,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &gt;= -1 &amp;&amp; <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &gt;= -1,</div>
 <div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;                                     <span class="stringliteral">&quot;Radiation output indices must be -1 or nonnegative&quot;</span>);</div>
 <div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &gt;= 0) {</div>
-<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>.size()));</div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>.size()));</div>
 <div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;    }</div>
 <div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &gt;= 0) {</div>
-<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.size()));</div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.second &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.size()));</div>
 <div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;    }</div>
 <div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> lev = 0; lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>; ++lev) {</div>
 <div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &gt;= 0 &amp;&amp; <a class="code" href="namespacemodule__mp__morr__two__moment.html#a64d1dbc60d88744cfc20429a0ed53a7c">map</a>.first &lt; <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev].size())) {</div>
@@ -3500,7 +3500,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph.png" border="0" usemap="#aclassSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph" id="aclassSurfaceModel_a0ad3a78257533ec1cf5b86d7fa55a562_cgraph">
 <area shape="rect" title="Registers a canonical radiation output mapping." alt="" coords="5,57,175,98"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="223,5,405,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="223,5,405,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="223,57,405,98"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="241,122,387,163"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="453,104,649,131"/>
@@ -3809,15 +3809,15 @@ Here is the caller graph for this function:</div>
 </dl>
 <div class="fragment"><div class="line"><a name="l00633"></a><span class="lineno">  633</span>&#160;{</div>
 <div class="line"><a name="l00634"></a><span class="lineno">  634</span>&#160;    <span class="keyword">auto</span> field_it = <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.find(<a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a>);</div>
-<div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(field_it != <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end());</div>
+<div class="line"><a name="l00635"></a><span class="lineno">  635</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(field_it != <a class="code" href="classSurfaceModel.html#a4b92f5426ea2bac67dcab024655392ef">fieldmap</a>.end());</div>
 <div class="line"><a name="l00636"></a><span class="lineno">  636</span>&#160; </div>
 <div class="line"><a name="l00637"></a><span class="lineno">  637</span>&#160;    Field&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a> = field_it-&gt;second;</div>
-<div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first == -1 &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second == -1);</div>
+<div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.first == -1 &amp;&amp; <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.map.second == -1);</div>
 <div class="line"><a name="l00639"></a><span class="lineno">  639</span>&#160;    <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr.size()) &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>) {</div>
 <div class="line"><a name="l00640"></a><span class="lineno">  640</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>, <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00641"></a><span class="lineno">  641</span>&#160;        <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr.resize(<a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>, <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;    }</div>
-<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
+<div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(lev &lt; <a class="code" href="classSurfaceModel.html#a0e817f890db60417fa4df70e334b2d70">m_nlevs</a>);</div>
 <div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.lsm_ptr[lev] = lsm_mf;</div>
 <div class="line"><a name="l00645"></a><span class="lineno">  645</span>&#160;    <a class="code" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">field</a>.urb_ptr[lev] = urban_mf;</div>
 <div class="line"><a name="l00646"></a><span class="lineno">  646</span>&#160;}</div>
@@ -3827,7 +3827,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph.png" border="0" usemap="#aclassSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph" id="aclassSurfaceModel_a131476799efe332cee990994cbad48b1_cgraph">
 <area shape="rect" title="Updates a pointer&#45;based field mapping for one level." alt="" coords="5,27,180,69"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="228,5,411,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="228,5,411,32"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="246,57,393,98"/>
 <area shape="rect" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea" title=" " alt="" coords="459,39,655,65"/>
 <area shape="rect" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d" title=" " alt="" coords="461,89,652,116"/>
@@ -3900,14 +3900,14 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;            <span class="keywordflow">if</span> (lev == 0) {</div>
 <div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;                <span class="comment">// only set names on first level, since they are the same for all levels</span></div>
 <div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;                <a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>.resize(model_data.size());</div>
-<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(data_names.size() == model_data.size());</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(data_names.size() == model_data.size());</div>
 <div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; static_cast&lt;int&gt;(data_names.size()); ++i) {</div>
 <div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;                    <a class="code" href="classSurfaceModel.html#a0e079bff31712b7a09a80ad4ab7002cb">m_lsm_names</a>[i] = data_names[i];</div>
 <div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;                }</div>
 <div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;            }</div>
 <div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160; </div>
 <div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev].size()); ++i) {</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(model_data[i]);</div>
+<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(model_data[i]);</div>
 <div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;                <a class="code" href="classSurfaceModel.html#ac26d25ce4a9bf1c855709ae2e52b8012">lsm_data_lev</a>[lev][i] = model_data[i];</div>
 <div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;            }</div>
 <div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;            <a class="code" href="classSurfaceModel.html#afdfaf6506476653d5a31c3b7b6ddf3ab">m_use_land</a> = <span class="keyword">true</span>;</div>
@@ -3926,13 +3926,13 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;            <span class="keywordflow">if</span> (lev == 0) {</div>
 <div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;                <span class="comment">// only set names on first level, since they are the same for all levels</span></div>
 <div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;                <a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>.resize(model_data.size());</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(data_names.size() == model_data.size());</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(data_names.size() == model_data.size());</div>
 <div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; static_cast&lt;int&gt;(data_names.size()); ++i) {</div>
 <div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;                    <a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>[i] = data_names[i];</div>
 <div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;                }</div>
 <div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;            }</div>
 <div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; static_cast&lt;int&gt;(<a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev].size()); ++i) {</div>
-<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(model_data[i]);</div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(model_data[i]);</div>
 <div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;                <a class="code" href="classSurfaceModel.html#adbb3162ac480a8f9398949b736fa476b">urban_data_lev</a>[lev][i] = model_data[i];</div>
 <div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;            }</div>
 <div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;            <a class="code" href="classSurfaceModel.html#a5a0d89d685e84252ba8775f6c02c3237">m_use_urban</a> = <span class="keyword">true</span>;</div>
@@ -3953,7 +3953,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_aa095fd705fe7c7b9041004e3173abc46_cgraph.png" border="0" usemap="#aclassSurfaceModel_aa095fd705fe7c7b9041004e3173abc46_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_aa095fd705fe7c7b9041004e3173abc46_cgraph" id="aclassSurfaceModel_aa095fd705fe7c7b9041004e3173abc46_cgraph">
 <area shape="rect" title="Registers model variables used in weighted averaging." alt="" coords="5,35,228,61"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="276,5,459,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="276,5,459,32"/>
 <area shape="rect" href="classSurfaceModel.html#a95225588d1bfac6bd99ba8f6279689c8" title="Updates the provider mode after model data are registered." alt="" coords="285,57,449,98"/>
 <area shape="rect" href="classSurfaceModel.html#a4d81367c8ff76bff6f15814726f206df" title="Allocates surface&#45;output fields for one level." alt="" coords="507,23,669,65"/>
 <area shape="rect" href="classSurfaceModel.html#ac012814a2a3e2cd3bc6ce05b545234a9" title="Creates weighting factors when an external caller requests them." alt="" coords="507,89,669,130"/>
@@ -4138,9 +4138,9 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;            model_names = &amp;<a class="code" href="classSurfaceModel.html#a474558ec59050709b4f651ade72647f1">m_urban_names</a>;</div>
 <div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;        }</div>
 <div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160; </div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(model_data != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(model_names != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(flux_names.size() == model_fluxes.size());</div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(model_data != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(model_names != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(flux_names.size() == model_fluxes.size());</div>
 <div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160; </div>
 <div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> data_size = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(model_data-&gt;size());</div>
 <div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;        model_data-&gt;resize(data_size + <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(model_fluxes.size()));</div>
@@ -4149,7 +4149,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;        }</div>
 <div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160; </div>
 <div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; static_cast&lt;int&gt;(model_fluxes.size()); ++i) {</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(model_fluxes[i]);</div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(model_fluxes[i]);</div>
 <div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;            (*model_data)[data_size + i] = model_fluxes[i];</div>
 <div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;            <span class="keywordflow">if</span> (lev == 0) {</div>
 <div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;                (*model_names)[data_size + i] = flux_names[i];</div>
@@ -4162,7 +4162,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_aee8bfa9ad48b3da886a4cdf4e2dd5a94_cgraph.png" border="0" usemap="#aclassSurfaceModel_aee8bfa9ad48b3da886a4cdf4e2dd5a94_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_aee8bfa9ad48b3da886a4cdf4e2dd5a94_cgraph" id="aclassSurfaceModel_aee8bfa9ad48b3da886a4cdf4e2dd5a94_cgraph">
 <area shape="rect" title="Registers model fluxes as additional weighted&#45;average inputs." alt="" coords="5,5,192,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="240,13,423,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="240,13,423,39"/>
 </map>
 </div>
 
@@ -4638,7 +4638,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00833"></a><span class="lineno">  833</span>&#160;            nout++;</div>
 <div class="line"><a name="l00834"></a><span class="lineno">  834</span>&#160;        }</div>
 <div class="line"><a name="l00835"></a><span class="lineno">  835</span>&#160; </div>
-<div class="line"><a name="l00836"></a><span class="lineno">  836</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(varnames.size() == noutput);</div>
+<div class="line"><a name="l00836"></a><span class="lineno">  836</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(varnames.size() == noutput);</div>
 <div class="line"><a name="l00837"></a><span class="lineno">  837</span>&#160;    }</div>
 <div class="line"><a name="l00838"></a><span class="lineno">  838</span>&#160; </div>
 <div class="line"><a name="l00839"></a><span class="lineno">  839</span>&#160;    amrex::WriteMultiLevelPlotfile(plotfilename, finest_lev+1, GetVecOfConstPtrs(fab), varnames, <a class="code" href="classSurfaceModel.html#aa8c478d5fccc3f84e5eea4181afc2b72">m_geom2d</a>, time, level_steps, ref_ratio);</div>
@@ -4654,7 +4654,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph.png" border="0" usemap="#aclassSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph" alt=""/></div>
 <map name="aclassSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph" id="aclassSurfaceModel_a1a915db2836306ea0452b6b5c0b3745d_cgraph">
 <area shape="rect" title="Writes registered surface&#45;model fields to plotfile output." alt="" coords="5,115,157,157"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="205,5,388,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="205,5,388,32"/>
 <area shape="rect" href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02" title=" " alt="" coords="223,57,370,98"/>
 <area shape="rect" href="ERF__Constants_8H.html#ad55ff38ef48061af3c7b25b272a3b31e" title=" " alt="" coords="223,123,370,149"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="251,173,342,200"/>

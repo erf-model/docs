@@ -281,7 +281,7 @@ Here is the call graph for this function:</div>
 <map name="anamespaceerf__structure_a031962e37cd24875ef903f3afdb01b09_cgraph" id="anamespaceerf__structure_a031962e37cd24875ef903f3afdb01b09_cgraph">
 <area shape="rect" title=" " alt="" coords="5,23,147,65"/>
 <area shape="rect" href="namespaceerf__structure.html#a9e9ab2f4bb1ddc114ac5596ecee68fc8" title=" " alt="" coords="195,23,341,65"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="389,5,572,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="389,5,572,32"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="435,56,526,83"/>
 </map>
 </div>
@@ -405,7 +405,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;{</div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lev &gt;= 0 &amp;&amp; lev &lt; L &amp;&amp; src.nComp() == 1 &amp;&amp; src.is_cell_centered());</div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(lev &gt;= 0 &amp;&amp; lev &lt; L &amp;&amp; src.nComp() == 1 &amp;&amp; src.is_cell_centered());</div>
 <div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;    <span class="comment">// The source times J, carried down the levels as restrict_face_sources does, and divided by</span></div>
 <div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;    <span class="comment">// the J of level lev at the end</span></div>
 <div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;    MultiFab sj(grids[L], dmap[L], 1, 0);</div>
@@ -422,14 +422,14 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;    <span class="keywordflow">if</span> (detJ[lev]) { MultiFab::Divide(sj, *detJ[lev], 0, 0, 1, 0); }</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;    src = std::move(sj);</div>
 <div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__structure_a8eda448a256268f6d8bb94395c0fc19a_cgraph.png" border="0" usemap="#anamespaceerf__structure_a8eda448a256268f6d8bb94395c0fc19a_cgraph" alt=""/></div>
 <map name="anamespaceerf__structure_a8eda448a256268f6d8bb94395c0fc19a_cgraph" id="anamespaceerf__structure_a8eda448a256268f6d8bb94395c0fc19a_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,164,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="212,13,395,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="212,13,395,39"/>
 </map>
 </div>
 
@@ -566,7 +566,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;{</div>
-<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lev &gt;= 0 &amp;&amp; lev &lt; L);</div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(lev &gt;= 0 &amp;&amp; lev &lt; L);</div>
 <div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160; </div>
 <div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;    <span class="comment">// The source times J_f on level L: the force per nominal cell volume dx dy dz</span></div>
 <div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    <span class="keywordflow">if</span> (detJ[L]) {</div>
@@ -607,7 +607,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="namespaceerf__structure_afd46f85d274d27f9e0467bc9e8d3603d_cgraph.png" border="0" usemap="#anamespaceerf__structure_afd46f85d274d27f9e0467bc9e8d3603d_cgraph" alt=""/></div>
 <map name="anamespaceerf__structure_afd46f85d274d27f9e0467bc9e8d3603d_cgraph" id="anamespaceerf__structure_afd46f85d274d27f9e0467bc9e8d3603d_cgraph">
 <area shape="rect" title=" " alt="" coords="5,26,164,67"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="455,33,637,60"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="455,33,637,60"/>
 <area shape="rect" href="namespaceerf__detail__StructureCoarseSource.html#ae91407bf324bda53560b312ed3626453" title=" " alt="" coords="212,91,407,133"/>
 <area shape="rect" href="namespaceerf__structure.html#a9e9ab2f4bb1ddc114ac5596ecee68fc8" title=" " alt="" coords="236,26,383,67"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="501,91,591,117"/>
@@ -709,7 +709,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;{</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(detJ.nGrow() &gt;= 1);</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(detJ.nGrow() &gt;= 1);</div>
 <div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;    <span class="comment">// A face on a non-periodic domain face takes the Jacobian of its one cell inside the</span></div>
 <div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    <span class="comment">// domain: detJ_cc is not set below the ground (make_J)</span></div>
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9ae6ffdec5e14fce371eb7ae99edebbbee">periodic</a> = geom.isPeriodic(dir);</div>
@@ -750,7 +750,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="namespaceerf__structure_a9e9ab2f4bb1ddc114ac5596ecee68fc8_cgraph.png" border="0" usemap="#anamespaceerf__structure_a9e9ab2f4bb1ddc114ac5596ecee68fc8_cgraph" alt=""/></div>
 <map name="anamespaceerf__structure_a9e9ab2f4bb1ddc114ac5596ecee68fc8_cgraph" id="anamespaceerf__structure_a9e9ab2f4bb1ddc114ac5596ecee68fc8_cgraph">
 <area shape="rect" title=" " alt="" coords="5,23,152,65"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="200,5,383,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="200,5,383,32"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="246,56,337,83"/>
 </map>
 </div>

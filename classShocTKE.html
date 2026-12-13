@@ -226,7 +226,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;{</div>
-<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dt &gt; 0.0);</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(dt &gt; 0.0);</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160; </div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;    <span class="keyword">const</span> Box cell_box(IntVect(0,0,0), IntVect(col.<a class="code" href="structShocColumnData.html#abb95aacab1568120c49cf176a5a35990">layout</a>.<a class="code" href="structShocColumnLayout.html#abedafcc1baed3bce48f8d8d2d0538b23">ncell</a> - 1, col.<a class="code" href="structShocColumnData.html#abb95aacab1568120c49cf176a5a35990">layout</a>.<a class="code" href="structShocColumnLayout.html#a613bf2a5a474f7cccfb20c031368a056">nlev</a> - 1, 0));</div>
 <div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;    FArrayBox sterm_iface;</div>
@@ -324,7 +324,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;    });</div>
 <div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;}</div>
 <div class="ttc" id="aERF__Constants_8H_html_ac2d0c304ab1117368778efcda612de43"><div class="ttname"><a href="ERF__Constants_8H.html#ac2d0c304ab1117368778efcda612de43">CONST_GRAV</a></div><div class="ttdeci">constexpr amrex::Real CONST_GRAV</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:67</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__ShocTypes_8H_html_ae52cf9346cba60958ce41fbf56586257"><div class="ttname"><a href="ERF__ShocTypes_8H.html#ae52cf9346cba60958ce41fbf56586257">shoc_clamp</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE T shoc_clamp(T value, T lo, T hi)</div><div class="ttdef"><b>Definition:</b> ERF_ShocTypes.H:242</div></div>
 <div class="ttc" id="aclassShocTKE_html_a2355748a23f1680c33838abd8f767c1b"><div class="ttname"><a href="classShocTKE.html#a2355748a23f1680c33838abd8f767c1b">ShocTKE::compute_shear_production</a></div><div class="ttdeci">static void compute_shear_production(const ShocColumnData &amp;col, amrex::FArrayBox &amp;sterm_iface)</div><div class="ttdef"><b>Definition:</b> ERF_ShocTKE.cpp:107</div></div>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a7cde81843cd190a3122d7c3912a39b74"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a7cde81843cd190a3122d7c3912a39b74">MicVar_Kess::tabs</a></div><div class="ttdeci">@ tabs</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:27</div></div>
@@ -374,7 +374,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocTKE_ab74a60609640c835f3460f855f3a0e13_cgraph.png" border="0" usemap="#aclassShocTKE_ab74a60609640c835f3460f855f3a0e13_cgraph" alt=""/></div>
 <map name="aclassShocTKE_ab74a60609640c835f3460f855f3a0e13_cgraph" id="aclassShocTKE_ab74a60609640c835f3460f855f3a0e13_cgraph">
 <area shape="rect" title=" " alt="" coords="5,439,177,481"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="225,5,408,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="225,5,408,32"/>
 <area shape="rect" href="namespaceshoc.html#a1fc6e813cc0c436e72ec66433be27e1e" title=" " alt="" coords="253,56,381,83"/>
 <area shape="rect" href="namespaceerf__detail__ShocTKE.html#a924c9fab7224eb748c7a1f26b8f823f7" title=" " alt="" coords="226,158,407,199"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="500,107,591,133"/>

@@ -367,14 +367,14 @@ Functions</h2></td></tr>
 <div class="fragment"><div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;{</div>
 <div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    BL_PROFILE_VAR(<span class="stringliteral">&quot;AdvectionSrcForMom_ConstantDz&quot;</span>, <a class="code" href="ERF__AdvectionSrcForMom__ConstantDz_8cpp.html#ad099e22185ab408f5be1adfead5c44af">AdvectionSrcForMom_ConstantDz</a>);</div>
 <div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160; </div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(bxz.smallEnd(2) &gt; 0 || lo_z_face &lt; 0);</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(bxz.smallEnd(2) &gt; 0 || lo_z_face &lt; 0);</div>
 <div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160; </div>
 <div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keyword">auto</span> <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a> = cellSizeInv[0], dyInv = cellSizeInv[1], dzInv = cellSizeInv[2];</div>
 <div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160; </div>
 <div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> use_terrain_fitted_coords = ( terrain_type == TerrainType::StaticFittedMesh ||</div>
 <div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;                                             terrain_type == TerrainType::MovingFittedMesh);</div>
 <div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160; </div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(!use_terrain_fitted_coords &amp;&amp; (terrain_type != TerrainType::EB));</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(!use_terrain_fitted_coords &amp;&amp; (terrain_type != TerrainType::EB));</div>
 <div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160; </div>
 <div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;    <span class="comment">// compute mapfactor inverses</span></div>
 <div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;    Box box2d_u(bxx);   box2d_u.setRange(2,0);   box2d_u.grow({3,3,0});</div>
@@ -592,7 +592,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aERF__IndexDefines_8H_html_ada2d84e0dbbfb8d748defbf018748a70af2429e8de544f3ebd7c9668e3dbebaa8"><div class="ttname"><a href="ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70af2429e8de544f3ebd7c9668e3dbebaa8">AdvType::Weno_5</a></div><div class="ttdeci">@ Weno_5</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_ada2d84e0dbbfb8d748defbf018748a70af8b942d20ed08b25df71ea1c87244210"><div class="ttname"><a href="ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70af8b942d20ed08b25df71ea1c87244210">AdvType::Weno_3MZQ</a></div><div class="ttdeci">@ Weno_3MZQ</div></div>
 <div class="ttc" id="aERF__InitCustomPertVels__AcousticEnergy_8H_html_ae44ee844a27ad92e3e12a8cfc523ca15"><div class="ttname"><a href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a></div><div class="ttdeci">amrex::GpuArray&lt; Real, AMREX_SPACEDIM &gt; dxInv</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPertVels_AcousticEnergy.H:43</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a51fd20c46a81551dee3956734c5f7bcc"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a51fd20c46a81551dee3956734c5f7bcc">fourth</a></div><div class="ttdeci">constexpr amrex::Real fourth</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:42</div></div>
@@ -605,7 +605,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="ERF__AdvectionSrcForMom__ConstantDz_8cpp_ad099e22185ab408f5be1adfead5c44af_cgraph.png" border="0" usemap="#aERF__AdvectionSrcForMom__ConstantDz_8cpp_ad099e22185ab408f5be1adfead5c44af_cgraph" alt=""/></div>
 <map name="aERF__AdvectionSrcForMom__ConstantDz_8cpp_ad099e22185ab408f5be1adfead5c44af_cgraph" id="aERF__AdvectionSrcForMom__ConstantDz_8cpp_ad099e22185ab408f5be1adfead5c44af_cgraph">
 <area shape="rect" title=" " alt="" coords="5,49,165,90"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="241,5,424,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="241,5,424,32"/>
 <area shape="rect" href="ERF__UpdateWSubsidence__Bomex_8H.html#ad901c6409ddad63abb2fb7ddb13cc824" title=" " alt="" coords="213,56,452,83"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="287,107,378,133"/>
 </map>

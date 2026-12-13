@@ -1909,7 +1909,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;                             mf.DistributionMap() == <a class="code" href="classERFPhysBCFunct__cons.html#ad3101a20f3bcb7ef4dc62b85e6bb2231">m_base_state</a>-&gt;DistributionMap();</div>
 <div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    PertExtrapFaces pert_faces;</div>
 <div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    <span class="keywordflow">if</span> (pert_extrap) {</div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(mf.nComp() &gt; <a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>);</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(mf.nComp() &gt; <a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>);</div>
 <div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;        pert_faces = <a class="code" href="classERFPhysBCFunct__cons.html#a3675f464f71cfc70f22ea8a8a8e4cf2a">pert_extrap_faces</a>(icomp, ncomp);</div>
 <div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;    }</div>
 <div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160; </div>
@@ -2000,7 +2000,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;        <a class="code" href="classERFPhysBCFunct__cons.html#aa4c113a53c8ccf1f691ad8a922ee6d85">m_below_ground_sync</a>(mf, icomp, ncomp, nghost, <a class="code" href="classERFPhysBCFunct__cons.html#a1a3121bc392962a3c3149a6e2db2791b">m_geom</a>);</div>
 <div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;    }</div>
 <div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;} <span class="comment">// operator()</span></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__TileNoZ_8H_html_a8da113f1d5603f7297fe1d03e5013f00"><div class="ttname"><a href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00">TileNoZ</a></div><div class="ttdeci">AMREX_FORCE_INLINE amrex::IntVect TileNoZ()</div><div class="ttdef"><b>Definition:</b> ERF_TileNoZ.H:11</div></div>
 <div class="ttc" id="aclassERFPhysBCFunct__cons_html_a3675f464f71cfc70f22ea8a8a8e4cf2a"><div class="ttname"><a href="classERFPhysBCFunct__cons.html#a3675f464f71cfc70f22ea8a8a8e4cf2a">ERFPhysBCFunct_cons::pert_extrap_faces</a></div><div class="ttdeci">PertExtrapFaces pert_extrap_faces(int icomp, int ncomp) const</div><div class="ttdef"><b>Definition:</b> ERF_BoundaryConditionsCons.cpp:462</div></div>
 <div class="ttc" id="aclassERFPhysBCFunct__cons_html_a547b41a3e3aac3e06791ef0997fead3c"><div class="ttname"><a href="classERFPhysBCFunct__cons.html#a547b41a3e3aac3e06791ef0997fead3c">ERFPhysBCFunct_cons::impose_lateral_cons_pert_extrap</a></div><div class="ttdeci">void impose_lateral_cons_pert_extrap(const amrex::Array4&lt; amrex::Real &gt; &amp;dest_arr, const amrex::Array4&lt; amrex::Real const &gt; &amp;base_arr, const amrex::Array4&lt; amrex::Real const &gt; &amp;xvel_arr, const amrex::Array4&lt; amrex::Real const &gt; &amp;yvel_arr, const amrex::Box &amp;bx, const amrex::Box &amp;domain, int icomp, int ncomp, amrex::IntVect ng, const PertExtrapFaces &amp;faces)</div><div class="ttdef"><b>Definition:</b> ERF_BoundaryConditionsCons.cpp:531</div></div>
@@ -2015,7 +2015,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classERFPhysBCFunct__cons_a7a8e5d304bc06be5c8d77e2e407ee5b8_cgraph.png" border="0" usemap="#aclassERFPhysBCFunct__cons_a7a8e5d304bc06be5c8d77e2e407ee5b8_cgraph" alt=""/></div>
 <map name="aclassERFPhysBCFunct__cons_a7a8e5d304bc06be5c8d77e2e407ee5b8_cgraph" id="aclassERFPhysBCFunct__cons_a7a8e5d304bc06be5c8d77e2e407ee5b8_cgraph">
 <area shape="rect" title=" " alt="" coords="5,23,173,65"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="221,5,404,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="221,5,404,32"/>
 <area shape="rect" href="ERF__TileNoZ_8H.html#a8da113f1d5603f7297fe1d03e5013f00" title=" " alt="" coords="276,56,349,83"/>
 </map>
 </div>
@@ -2065,7 +2065,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;{</div>
-<div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(ncomp &lt;= <a class="code" href="ERF__IndexDefines_8H.html#a46e292b965f80d15acfbdc11ffe1e0f0">NVAR_max</a>);</div>
+<div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(ncomp &lt;= <a class="code" href="ERF__IndexDefines_8H.html#a46e292b965f80d15acfbdc11ffe1e0f0">NVAR_max</a>);</div>
 <div class="line"><a name="l00465"></a><span class="lineno">  465</span>&#160; </div>
 <div class="line"><a name="l00466"></a><span class="lineno">  466</span>&#160;    <span class="keyword">auto</span> face_type = [&amp;] (<span class="keywordtype">int</span> bc_comp, <span class="keywordtype">int</span> ori) {</div>
 <div class="line"><a name="l00467"></a><span class="lineno">  467</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> dir = ori % 3;</div>
@@ -2097,7 +2097,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classERFPhysBCFunct__cons_a3675f464f71cfc70f22ea8a8a8e4cf2a_cgraph.png" border="0" usemap="#aclassERFPhysBCFunct__cons_a3675f464f71cfc70f22ea8a8a8e4cf2a_cgraph" alt=""/></div>
 <map name="aclassERFPhysBCFunct__cons_a3675f464f71cfc70f22ea8a8a8e4cf2a_cgraph" id="aclassERFPhysBCFunct__cons_a3675f464f71cfc70f22ea8a8a8e4cf2a_cgraph">
 <area shape="rect" title=" " alt="" coords="5,23,173,65"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="221,5,404,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="221,5,404,32"/>
 <area shape="rect" href="ERF__IndexDefines_8H.html#a2884cbba5893be6246a15c6f98bdb2c2" title=" " alt="" coords="254,56,371,83"/>
 </map>
 </div>

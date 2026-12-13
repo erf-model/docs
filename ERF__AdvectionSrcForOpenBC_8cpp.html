@@ -573,7 +573,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Adapt the native conserved-state layout to the component-explicit scalar open-BC operation. </p>
 <div class="fragment"><div class="line"><a name="l00400"></a><span class="lineno">  400</span>&#160;{</div>
-<div class="line"><a name="l00401"></a><span class="lineno">  401</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(icomp &gt; 0);</div>
+<div class="line"><a name="l00401"></a><span class="lineno">  401</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(icomp &gt; 0);</div>
 <div class="line"><a name="l00402"></a><span class="lineno">  402</span>&#160;    <a class="code" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a967b3f5892b0ae9abe6177f5276cf91d">AdvectionSrcForOpenBC_Tangent_Scalars</a>(bx, x_side, y_side,</div>
 <div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;                                          icomp - 1, icomp, ncomp,</div>
 <div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160;                                          cell_rhs, cell_prim,</div>
@@ -581,7 +581,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;                                          detJ, mf_mx, mf_my, cellSizeInv);</div>
 <div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160;}</div>
 <div class="ttc" id="aERF__AdvectionSrcForOpenBC_8cpp_html_a967b3f5892b0ae9abe6177f5276cf91d"><div class="ttname"><a href="ERF__AdvectionSrcForOpenBC_8cpp.html#a967b3f5892b0ae9abe6177f5276cf91d">AdvectionSrcForOpenBC_Tangent_Scalars</a></div><div class="ttdeci">void AdvectionSrcForOpenBC_Tangent_Scalars(const Box &amp;bx, const OpenSide x_side, const OpenSide y_side, const int scalar_icomp, const int rhs_icomp, const int ncomp, const Array4&lt; Real &gt; &amp;cell_rhs, const Array4&lt; const Real &gt; &amp;cell_prim, const Array4&lt; const Real &gt; &amp;avg_xmom, const Array4&lt; const Real &gt; &amp;avg_ymom, const Array4&lt; const Real &gt; &amp;avg_zmom, const Array4&lt; const Real &gt; &amp;detJ, const Array4&lt; const Real &gt; &amp;mf_mx, const Array4&lt; const Real &gt; &amp;mf_my, const GpuArray&lt; Real, AMREX_SPACEDIM &gt; &amp;cellSizeInv)</div><div class="ttdef"><b>Definition:</b> ERF_AdvectionSrcForOpenBC.cpp:311</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -589,7 +589,7 @@ Here is the call graph for this function:</div>
 <map name="aERF__AdvectionSrcForOpenBC_8cpp_a8f868aa537fb2141079c6c80876b68eb_cgraph" id="aERF__AdvectionSrcForOpenBC_8cpp_a8f868aa537fb2141079c6c80876b68eb_cgraph">
 <area shape="rect" title=" " alt="" coords="5,91,184,132"/>
 <area shape="rect" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a967b3f5892b0ae9abe6177f5276cf91d" title=" " alt="" coords="232,61,411,103"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="459,123,641,150"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="459,123,641,150"/>
 <area shape="rect" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a64259b78266ea2b0529b0ccf57a90e08" title=" " alt="" coords="461,5,639,47"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="505,71,595,98"/>
 </map>
@@ -728,7 +728,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> x_do_lo = (x_side == <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a>);</div>
 <div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> y_do_lo = (y_side == <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a>);</div>
 <div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160; </div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(xopen || yopen);</div>
+<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(xopen || yopen);</div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160; </div>
 <div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    <span class="keyword">auto</span> <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a> = cellSizeInv[0], dyInv = cellSizeInv[1], dzInv = cellSizeInv[2];</div>
 <div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160; </div>
@@ -789,7 +789,7 @@ Here is the call graph for this function:</div>
 <map name="aERF__AdvectionSrcForOpenBC_8cpp_a967b3f5892b0ae9abe6177f5276cf91d_cgraph" id="aERF__AdvectionSrcForOpenBC_8cpp_a967b3f5892b0ae9abe6177f5276cf91d_cgraph">
 <area shape="rect" title=" " alt="" coords="5,64,184,105"/>
 <area shape="rect" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a64259b78266ea2b0529b0ccf57a90e08" title=" " alt="" coords="234,5,413,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="232,71,415,98"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="232,71,415,98"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="278,122,369,149"/>
 </map>
 </div>
@@ -930,7 +930,7 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;{</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dir==1);</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(dir==1);</div>
 <div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160; </div>
 <div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;    <span class="keyword">auto</span> <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a> = cellSizeInv[0], dyInv = cellSizeInv[1], dzInv = cellSizeInv[2];</div>
 <div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160; </div>
@@ -971,7 +971,7 @@ Here is the call graph for this function:</div>
 <map name="aERF__AdvectionSrcForOpenBC_8cpp_a898ca1d055ed884d905af40aff61aecb_cgraph" id="aERF__AdvectionSrcForOpenBC_8cpp_a898ca1d055ed884d905af40aff61aecb_cgraph">
 <area shape="rect" title=" " alt="" coords="5,64,184,105"/>
 <area shape="rect" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a64259b78266ea2b0529b0ccf57a90e08" title=" " alt="" coords="234,5,413,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="232,71,415,98"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="232,71,415,98"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="278,122,369,149"/>
 </map>
 </div>
@@ -1103,7 +1103,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;{</div>
-<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dir==0);</div>
+<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(dir==0);</div>
 <div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160; </div>
 <div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;    <span class="keyword">auto</span> <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a> = cellSizeInv[0], dyInv = cellSizeInv[1], dzInv = cellSizeInv[2];</div>
 <div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160; </div>
@@ -1145,7 +1145,7 @@ Here is the call graph for this function:</div>
 <map name="aERF__AdvectionSrcForOpenBC_8cpp_a47f5825d83be3dc03defcb46cb9d01bc_cgraph" id="aERF__AdvectionSrcForOpenBC_8cpp_a47f5825d83be3dc03defcb46cb9d01bc_cgraph">
 <area shape="rect" title=" " alt="" coords="5,64,184,105"/>
 <area shape="rect" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a64259b78266ea2b0529b0ccf57a90e08" title=" " alt="" coords="234,5,413,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="232,71,415,98"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="232,71,415,98"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="278,122,369,149"/>
 </map>
 </div>
@@ -1304,7 +1304,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> x_do_lo = (x_side == <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a>);</div>
 <div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> y_do_lo = (y_side == <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a>);</div>
 <div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160; </div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(xopen || yopen);</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(xopen || yopen);</div>
 <div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160; </div>
 <div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;    <span class="keyword">auto</span> <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a> = cellSizeInv[0], dyInv = cellSizeInv[1], dzInv = cellSizeInv[2];</div>
 <div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160; </div>
@@ -1358,7 +1358,7 @@ Here is the call graph for this function:</div>
 <map name="aERF__AdvectionSrcForOpenBC_8cpp_a78d4b941abd6c1d7678cbf8102373c34_cgraph" id="aERF__AdvectionSrcForOpenBC_8cpp_a78d4b941abd6c1d7678cbf8102373c34_cgraph">
 <area shape="rect" title=" " alt="" coords="5,64,184,105"/>
 <area shape="rect" href="ERF__AdvectionSrcForOpenBC_8cpp.html#a64259b78266ea2b0529b0ccf57a90e08" title=" " alt="" coords="234,5,413,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="232,71,415,98"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="232,71,415,98"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="278,122,369,149"/>
 </map>
 </div>

@@ -345,7 +345,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;{</div>
-<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(band &gt;= 1);</div>
+<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(band &gt;= 1);</div>
 <div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;    <span class="keyword">const</span> Box&amp; dom = geom.Domain();</div>
 <div class="line"><a name="l00465"></a><span class="lineno">  465</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a> = dom.smallEnd(2);</div>
 <div class="line"><a name="l00466"></a><span class="lineno">  466</span>&#160;    <span class="keyword">const</span> Real dxinv = geom.InvCellSize(0);</div>
@@ -390,7 +390,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00505"></a><span class="lineno">  505</span>&#160;    ParallelDescriptor::ReduceRealMax(smax.data(), 4);</div>
 <div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;    <span class="keywordflow">return</span> smax;</div>
 <div class="line"><a name="l00507"></a><span class="lineno">  507</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__InitCustomPert__KE_8H_html_a0bf09411f9d81d1b592910222600fb45"><div class="ttname"><a href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a></div><div class="ttdeci">const int klo</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_KE.H:9</div></div>
 <div class="ttc" id="anamespaceerf__terrain__file_html_a048333e9343dd6a53b0fc2e0157043c5"><div class="ttname"><a href="namespaceerf__terrain__file.html#a048333e9343dd6a53b0fc2e0157043c5">erf_terrain_file::CellTerrainSlope</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real CellTerrainSlope(int i, int j, int k, const amrex::Array4&lt; const amrex::Real &gt; &amp;z_nd, amrex::Real mfx, amrex::Real mfy, amrex::Real dxinv, amrex::Real dyinv) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_TerrainFileChecks.H:194</div></div>
 </div><!-- fragment -->
@@ -401,7 +401,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="namespaceerf__terrain__file_a76e696cab83bd48494acbe0924b8b695_cgraph.png" border="0" usemap="#anamespaceerf__terrain__file_a76e696cab83bd48494acbe0924b8b695_cgraph" alt=""/></div>
 <map name="anamespaceerf__terrain__file_a76e696cab83bd48494acbe0924b8b695_cgraph" id="anamespaceerf__terrain__file_a76e696cab83bd48494acbe0924b8b695_cgraph">
 <area shape="rect" title=" " alt="" coords="5,27,192,69"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="246,5,429,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="246,5,429,32"/>
 <area shape="rect" href="namespaceerf__terrain__file.html#a048333e9343dd6a53b0fc2e0157043c5" title=" " alt="" coords="240,57,435,98"/>
 <area shape="rect" href="ERF__TerrainDiffusionLimits_8H.html#a8fb80dc32c315c90a693e289655cfd6c" title=" " alt="" coords="483,64,671,91"/>
 </map>

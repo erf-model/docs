@@ -726,8 +726,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00408"></a><span class="lineno">  408</span>&#160;            <span class="comment">// If cell iv_hi is regular or covered, then hi_hi_eb_cc must also</span></div>
 <div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160;            <span class="comment">// be regular or covered. The inverse is not true.</span></div>
-<div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( !hi_isRegular || hi_hi_eb_cc.isRegular() );</div>
-<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( !hi_isCovered || hi_hi_eb_cc.isCovered() );</div>
+<div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( !hi_isRegular || hi_hi_eb_cc.isRegular() );</div>
+<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( !hi_isCovered || hi_hi_eb_cc.isCovered() );</div>
 <div class="line"><a name="l00412"></a><span class="lineno">  412</span>&#160; </div>
 <div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;            <span class="comment">// The area and volume fractions that are computed for the scalar grid</span></div>
 <div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;            <span class="comment">// are slightly different than those we compute from the geometric</span></div>
@@ -771,7 +771,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00452"></a><span class="lineno">  452</span>&#160; </div>
 <div class="line"><a name="l00453"></a><span class="lineno">  453</span>&#160;              }</div>
 <div class="line"><a name="l00454"></a><span class="lineno">  454</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00455"></a><span class="lineno">  455</span>&#160;              <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( amrex::almostEqual(dot_normals, <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>) );</div>
+<div class="line"><a name="l00455"></a><span class="lineno">  455</span>&#160;              <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( amrex::almostEqual(dot_normals, <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>) );</div>
 <div class="line"><a name="l00456"></a><span class="lineno">  456</span>&#160;            }</div>
 <div class="line"><a name="l00457"></a><span class="lineno">  457</span>&#160; </div>
 <div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;            <span class="comment">// The a_idim area of hi_eb_cc.areaHi() should equal hi_hi_eb_cc.areaLo()</span></div>
@@ -788,7 +788,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00469"></a><span class="lineno">  469</span>&#160;                Print() &lt;&lt; <span class="stringliteral">&quot;Pass: hi_eb_cc.areaHi = hi_hi_eb_cc.areaLo&quot;</span></div>
 <div class="line"><a name="l00470"></a><span class="lineno">  470</span>&#160;                        &lt;&lt; <span class="stringliteral">&quot;  abs_err: &quot;</span> &lt;&lt; abs_err &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a name="l00471"></a><span class="lineno">  471</span>&#160;            }</div>
-<div class="line"><a name="l00472"></a><span class="lineno">  472</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( abs_err &lt; machine_tol );</div>
+<div class="line"><a name="l00472"></a><span class="lineno">  472</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( abs_err &lt; machine_tol );</div>
 <div class="line"><a name="l00473"></a><span class="lineno">  473</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00474"></a><span class="lineno">  474</span>&#160;            }</div>
 <div class="line"><a name="l00475"></a><span class="lineno">  475</span>&#160; </div>
@@ -809,7 +809,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00490"></a><span class="lineno">  490</span>&#160;                        &lt;&lt; <span class="stringliteral">&quot;  abs_err: &quot;</span> &lt;&lt; abs_err &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a name="l00491"></a><span class="lineno">  491</span>&#160;              }</div>
 <div class="line"><a name="l00492"></a><span class="lineno">  492</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00493"></a><span class="lineno">  493</span>&#160;              <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( abs_err &lt; compare_tol );</div>
+<div class="line"><a name="l00493"></a><span class="lineno">  493</span>&#160;              <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( abs_err &lt; compare_tol );</div>
 <div class="line"><a name="l00494"></a><span class="lineno">  494</span>&#160;            }</div>
 <div class="line"><a name="l00495"></a><span class="lineno">  495</span>&#160; </div>
 <div class="line"><a name="l00496"></a><span class="lineno">  496</span>&#160;            <span class="comment">// The combined volumes of hi_eb_cc.areaHi() and hi_hi_eb_cc should</span></div>
@@ -833,7 +833,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00514"></a><span class="lineno">  514</span>&#160;                        &lt;&lt; <span class="stringliteral">&quot;  abs_err: &quot;</span> &lt;&lt; abs_err &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a name="l00515"></a><span class="lineno">  515</span>&#160;              }</div>
 <div class="line"><a name="l00516"></a><span class="lineno">  516</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00517"></a><span class="lineno">  517</span>&#160;              <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( abs_err &lt; compare_tol );</div>
+<div class="line"><a name="l00517"></a><span class="lineno">  517</span>&#160;              <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( abs_err &lt; compare_tol );</div>
 <div class="line"><a name="l00518"></a><span class="lineno">  518</span>&#160;            }</div>
 <div class="line"><a name="l00519"></a><span class="lineno">  519</span>&#160;          } <span class="comment">//</span></div>
 <div class="line"><a name="l00520"></a><span class="lineno">  520</span>&#160;<span class="preprocessor">#endif</span></div>
@@ -1462,7 +1462,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01143"></a><span class="lineno"> 1143</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_acc64e1753972a11f986bfc7ac9bd9103"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; dx</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
 <div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a2c48ae0f73264d2e88e15a0a587a370c"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2c48ae0f73264d2e88e15a0a587a370c">real_eps</a></div><div class="ttdeci">constexpr amrex::Real real_eps</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:34</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
@@ -1478,7 +1478,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classeb__aux___a35e03212515a83631de9954bde139ed5_cgraph.png" border="0" usemap="#aclasseb__aux___a35e03212515a83631de9954bde139ed5_cgraph" alt=""/></div>
 <map name="aclasseb__aux___a35e03212515a83631de9954bde139ed5_cgraph" id="aclasseb__aux___a35e03212515a83631de9954bde139ed5_cgraph">
 <area shape="rect" title="Define face&#45;centered EB geometry for one staggered direction." alt="" coords="5,357,129,384"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="812,79,995,105"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="812,79,995,105"/>
 <area shape="rect" href="classeb__cut__cell__.html#a8f3ed8e0c96b5b6e44292fa0450e130d" title="Return the EB boundary area inside the cell." alt="" coords="400,129,572,156"/>
 <area shape="rect" href="classeb__cut__cell__.html#a7bda2cb294b96da39af5890224aa75da" title="Return the high&#45;side face area in one coordinate direction." alt="" coords="409,180,563,207"/>
 <area shape="rect" href="classeb__cut__cell__.html#a644fe7f14b3366fc2c2a478f99942143" title="Return the low&#45;side face area in one coordinate direction." alt="" coords="409,281,563,308"/>

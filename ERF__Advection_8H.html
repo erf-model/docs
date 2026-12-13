@@ -2654,7 +2654,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Build the one-cell-wide box where the <code>x_side</code> and <code>y_side</code> open boundaries meet, or an empty box if <code>b</code> does not reach both of them. </p>
 <div class="fragment"><div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;{</div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(x_side != <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">OpenSide::none</a> &amp;&amp; y_side != <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">OpenSide::none</a>);</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(x_side != <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">OpenSide::none</a> &amp;&amp; y_side != <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">OpenSide::none</a>);</div>
 <div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160; </div>
 <div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;    <span class="keywordflow">if</span> (!b.ok()) { <span class="keywordflow">return</span> amrex::Box(); }</div>
 <div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160; </div>
@@ -2670,7 +2670,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;    <span class="keywordflow">return</span> b;</div>
 <div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;}</div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59c"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59c">OpenSide</a></div><div class="ttdeci">OpenSide</div><div class="ttdef"><b>Definition:</b> ERF_Advection.H:217</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__InitForEnsemble_8cpp_html_a221b1f8dc1b747f1e88990c65e3681de"><div class="ttname"><a href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE int idx(int i, int j, int k, int nx, int ny)</div><div class="ttdef"><b>Definition:</b> ERF_InitForEnsemble.cpp:404</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__Advection_8H.html#a3caa6928f023a593958b7f7ac4aa95c0">OpenBCTangentPatches()</a>.</p>
@@ -2680,7 +2680,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="ERF__Advection_8H_aed3f80fb3f02d1a3dc438ff2100627b7_cgraph.png" border="0" usemap="#aERF__Advection_8H_aed3f80fb3f02d1a3dc438ff2100627b7_cgraph" alt=""/></div>
 <map name="aERF__Advection_8H_aed3f80fb3f02d1a3dc438ff2100627b7_cgraph" id="aERF__Advection_8H_aed3f80fb3f02d1a3dc438ff2100627b7_cgraph">
 <area shape="rect" title=" " alt="" coords="5,31,148,57"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="196,5,379,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="196,5,379,32"/>
 <area shape="rect" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de" title=" " alt="" coords="266,56,309,83"/>
 </map>
 </div>
@@ -2809,7 +2809,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" title=" " alt="" coords="5,56,180,83"/>
 <area shape="rect" href="ERF__Advection_8H.html#aed3f80fb3f02d1a3dc438ff2100627b7" title=" " alt="" coords="229,31,372,57"/>
 <area shape="rect" href="ERF__Advection_8H.html#a20fee06341ff7c405d6eb41bf0cd2ed8" title=" " alt="" coords="228,81,373,108"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="421,5,604,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="421,5,604,32"/>
 <area shape="rect" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de" title=" " alt="" coords="491,56,534,83"/>
 </map>
 </div>

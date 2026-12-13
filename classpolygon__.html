@@ -377,10 +377,10 @@ Here is the caller graph for this function:</div>
 
 <p>Return the polygon area. </p>
 <div class="fragment"><div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;                                      {</div>
-<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f">ok</a>() ); <span class="comment">// &lt;-------------------------------------- TODO remove ALWAYS</span></div>
+<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f">ok</a>() ); <span class="comment">// &lt;-------------------------------------- TODO remove ALWAYS</span></div>
 <div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;      <span class="keywordflow">return</span> <a class="code" href="classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e">m_area</a>;</div>
 <div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;    }</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aclasspolygon___html_a20ac05a7f6b1ce01fa1789b0d264dd4f"><div class="ttname"><a href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f">polygon_::ok</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE int ok() const noexcept</div><div class="ttdoc">Return whether the polygon has been defined with a valid area state.</div><div class="ttdef"><b>Definition:</b> ERF_EBPolygon.H:183</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classeb__cut__cell__.html#a8f3ed8e0c96b5b6e44292fa0450e130d">eb_cut_cell_::areaBoun()</a>, <a class="el" href="classeb__cut__cell__.html#ac5eff123e3db45b6b7bf7237a0afc2fc">eb_cut_cell_::centVol()</a>, <a class="el" href="classpolygon__.html#a085dc307c51e6dca9b4bb9d5b0db54ac">get_centroid()</a>, and <a class="el" href="classeb__cut__cell__.html#a0b96c29535764e3ab1f8089af487265a">eb_cut_cell_::volume()</a>.</p>
@@ -390,7 +390,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classpolygon___a63823b326fd4b97b2622be664dedb6d4_cgraph.png" border="0" usemap="#aclasspolygon___a63823b326fd4b97b2622be664dedb6d4_cgraph" alt=""/></div>
 <map name="aclasspolygon___a63823b326fd4b97b2622be664dedb6d4_cgraph" id="aclasspolygon___a63823b326fd4b97b2622be664dedb6d4_cgraph">
 <area shape="rect" title="Return the polygon area." alt="" coords="5,31,124,57"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="172,5,355,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="172,5,355,32"/>
 <area shape="rect" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f" title="Return whether the polygon has been defined with a valid area state." alt="" coords="211,56,316,83"/>
 </map>
 </div>
@@ -512,7 +512,7 @@ Here is the caller graph for this function:</div>
 <p>Vertices are sorted counter-clockwise in the polygon plane before area is computed by a triangle fan. </p>
 <div class="fragment"><div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;                   {</div>
 <div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160; </div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97">m_defined</a> == 0 );  <span class="comment">// TODO ---------------------------- remove ALWAYS</span></div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97">m_defined</a> == 0 );  <span class="comment">// TODO ---------------------------- remove ALWAYS</span></div>
 <div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160; </div>
 <div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;      <a class="code" href="classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97">m_defined</a> = 1;</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160; </div>
@@ -591,7 +591,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;        amrex::RealVect vi_cross_vj = vertex_cent[i].crossProduct(vertex_cent[j]);</div>
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <a class="code" href="classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e">m_area</a> += <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a>*vi_cross_vj.vectorLength();</div>
 <div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;      }</div>
-<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e">m_area</a> &gt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a> ); <span class="comment">// &lt;------------------------------- TODO remove ALWAYS</span></div>
+<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a156f350b46e9dfd7439e3cbb2c690b4e">m_area</a> &gt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a> ); <span class="comment">// &lt;------------------------------- TODO remove ALWAYS</span></div>
 <div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;    } <span class="comment">// void define</span></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a2d515b2cda500f9935528386cf6c707a"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a></div><div class="ttdeci">constexpr amrex::Real two</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:38</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a473379dfb979d62b5ecd9ca0a9c24baf"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a></div><div class="ttdeci">constexpr amrex::Real one</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:37</div></div>
@@ -606,7 +606,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classpolygon___ac30eafa3d2fcdf357082dda5a53a03a8_cgraph.png" border="0" usemap="#aclasspolygon___ac30eafa3d2fcdf357082dda5a53a03a8_cgraph" alt=""/></div>
 <map name="aclasspolygon___ac30eafa3d2fcdf357082dda5a53a03a8_cgraph" id="aclasspolygon___ac30eafa3d2fcdf357082dda5a53a03a8_cgraph">
 <area shape="rect" title="Finalize polygon ordering and compute its area." alt="" coords="5,31,135,57"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="568,5,751,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="568,5,751,32"/>
 <area shape="rect" href="classpolygon__.html#a085dc307c51e6dca9b4bb9d5b0db54ac" title="Return the polygon centroid from its sub&#45;triangulation." alt="" coords="183,56,353,83"/>
 <area shape="rect" href="classpolygon__.html#a63823b326fd4b97b2622be664dedb6d4" title="Return the polygon area." alt="" coords="401,56,520,83"/>
 <area shape="rect" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f" title="Return whether the polygon has been defined with a valid area state." alt="" coords="607,56,712,83"/>
@@ -647,7 +647,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;                                                                       {</div>
-<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97">m_defined</a> == 1 );  <span class="comment">// &lt;--------------------------- TODO remove ALWAYS</span></div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;      <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( <a class="code" href="classpolygon__.html#a0a63e984b9b965787959eecffd2dfb97">m_defined</a> == 1 );  <span class="comment">// &lt;--------------------------- TODO remove ALWAYS</span></div>
 <div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;      amrex::RealVect x0 = a_point - <a class="code" href="classpolygon__.html#a1ab69432c8c151b29906a462bbc1d142">m_vertices</a>[0];</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;      <span class="keywordflow">return</span> amrex::Math::abs(x0.dotProduct(<a class="code" href="classpolygon__.html#af9569a9cee1fabb0f38dfad19fa0b3f8">m_zdir</a>));</div>
 <div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;    }</div>
@@ -659,7 +659,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classpolygon___a558e318b4655635bf2a4f9b21bc2674a_cgraph.png" border="0" usemap="#aclasspolygon___a558e318b4655635bf2a4f9b21bc2674a_cgraph" alt=""/></div>
 <map name="aclasspolygon___a558e318b4655635bf2a4f9b21bc2674a_cgraph" id="aclasspolygon___a558e318b4655635bf2a4f9b21bc2674a_cgraph">
 <area shape="rect" title="Return the perpendicular distance from this polygon to a point." alt="" coords="5,5,149,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="197,5,380,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="197,5,380,32"/>
 </map>
 </div>
 <div class="dynheader">
@@ -733,7 +733,7 @@ Here is the call graph for this function:</div>
 <map name="aclasspolygon___a085dc307c51e6dca9b4bb9d5b0db54ac_cgraph" id="aclasspolygon___a085dc307c51e6dca9b4bb9d5b0db54ac_cgraph">
 <area shape="rect" title="Return the polygon centroid from its sub&#45;triangulation." alt="" coords="5,31,176,57"/>
 <area shape="rect" href="classpolygon__.html#a63823b326fd4b97b2622be664dedb6d4" title="Return the polygon area." alt="" coords="224,31,343,57"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="391,5,573,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="391,5,573,32"/>
 <area shape="rect" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f" title="Return whether the polygon has been defined with a valid area state." alt="" coords="429,56,535,83"/>
 </map>
 </div>
@@ -935,7 +935,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="classpolygon__.html#a558e318b4655635bf2a4f9b21bc2674a" title="Return the perpendicular distance from this polygon to a point." alt="" coords="400,5,544,32"/>
 <area shape="rect" href="classpolygon__.html#a085dc307c51e6dca9b4bb9d5b0db54ac" title="Return the polygon centroid from its sub&#45;triangulation." alt="" coords="181,56,352,83"/>
 <area shape="rect" href="classpolygon__.html#a20ac05a7f6b1ce01fa1789b0d264dd4f" title="Return whether the polygon has been defined with a valid area state." alt="" coords="631,81,736,108"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="592,19,775,45"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="592,19,775,45"/>
 <area shape="rect" href="classpolygon__.html#a63823b326fd4b97b2622be664dedb6d4" title="Return the polygon area." alt="" coords="413,56,531,83"/>
 </map>
 </div>

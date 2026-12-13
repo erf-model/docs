@@ -396,8 +396,8 @@ Here is the caller graph for this function:</div>
 <p>Finish the terrain-fitted mesh on a fine level built from the coarse level.</p>
 <p>On entry z_phys_nd holds the mesh interpolated from the coarse level in its valid region, with &ndash; for Transform &ndash; the fine-resolution terrain already written into the k=0 slab. The nodes outside the domain are still bogus_large_value, because neither the interpolation nor <a class="el" href="ERF__TerrainMetrics_8cpp.html#af9d98290ba2ce6e95d40049c883fc432">make_terrain_fitted_coords()</a>'s setDomainBndry() call gave them a usable value, so we fill them here the same way the BTF branch does. </p>
 <div class="fragment"><div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;{</div>
-<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(lev &gt; 0);</div>
-<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(fine_terrain != <a class="code" href="ERF__TerrainMetrics_8H.html#a49831c051eee94070a9176baddde85dfa6adf97f83acf6453d4a6a4b1070f3754">FineTerrain::None</a>);</div>
+<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(lev &gt; 0);</div>
+<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(fine_terrain != <a class="code" href="ERF__TerrainMetrics_8H.html#a49831c051eee94070a9176baddde85dfa6adf97f83acf6453d4a6a4b1070f3754">FineTerrain::None</a>);</div>
 <div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160; </div>
 <div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;    <span class="keyword">const</span> Box&amp; domain = geom.Domain();</div>
 <div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;    <span class="keywordtype">int</span> domlo_x = domain.smallEnd(0); <span class="keywordtype">int</span> domhi_x = domain.bigEnd(0) + 1;</div>
@@ -407,7 +407,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;    IntVect ngrowVect = z_phys_nd.nGrowVect();</div>
 <div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160; </div>
 <div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;    <span class="keywordflow">if</span> (fine_terrain == <a class="code" href="ERF__TerrainMetrics_8H.html#a49831c051eee94070a9176baddde85dfa2ff4148554480a37f85efd299df04850">FineTerrain::Transform</a>) {</div>
-<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(z_phys_interp != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(z_phys_interp != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160; </div>
 <div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;        <span class="keyword">const</span> BoxArray&amp; ba = z_phys_nd.boxArray();</div>
 <div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160; </div>
@@ -429,7 +429,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;        <span class="keywordtype">int</span> khi_lev = ba.minimalBox().bigEnd(2);</div>
 <div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;        Real z_lev_top = z_levels_h[khi_lev];</div>
 <div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;        Real z_lev_bot = z_levels_h[domlo_z];</div>
-<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(z_lev_top &gt; z_lev_bot);</div>
+<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(z_lev_top &gt; z_lev_bot);</div>
 <div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160; </div>
 <div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;        Gpu::DeviceVector&lt;Real&gt; z_levels_d(z_levels_h.size());</div>
 <div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;        Gpu::copy(Gpu::hostToDevice, z_levels_h.begin(), z_levels_h.end(), z_levels_d.begin());</div>
@@ -520,7 +520,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00701"></a><span class="lineno">  701</span>&#160;        }</div>
 <div class="line"><a name="l00702"></a><span class="lineno">  702</span>&#160;    } <span class="comment">// mfi</span></div>
 <div class="line"><a name="l00703"></a><span class="lineno">  703</span>&#160;} <span class="comment">// init_fine_terrain_grid</span></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a2d515b2cda500f9935528386cf6c707a"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a></div><div class="ttdeci">constexpr amrex::Real two</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:38</div></div>
 <div class="ttc" id="aERF__TerrainMetrics_8H_html_a49831c051eee94070a9176baddde85dfa2ff4148554480a37f85efd299df04850"><div class="ttname"><a href="ERF__TerrainMetrics_8H.html#a49831c051eee94070a9176baddde85dfa2ff4148554480a37f85efd299df04850">FineTerrain::Transform</a></div><div class="ttdeci">@ Transform</div><div class="ttdoc">add the fine terrain as a correction that decays with height</div></div>
 <div class="ttc" id="aERF__TerrainMetrics_8H_html_a49831c051eee94070a9176baddde85dfa6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="ERF__TerrainMetrics_8H.html#a49831c051eee94070a9176baddde85dfa6adf97f83acf6453d4a6a4b1070f3754">FineTerrain::None</a></div><div class="ttdeci">@ None</div><div class="ttdoc">caller has not prepared a fine mesh from the coarse level</div></div>
@@ -532,7 +532,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="ERF__TerrainMetrics_8cpp_a88b88e36dd14a6ea79c844d524dee0c3_cgraph.png" border="0" usemap="#aERF__TerrainMetrics_8cpp_a88b88e36dd14a6ea79c844d524dee0c3_cgraph" alt=""/></div>
 <map name="aERF__TerrainMetrics_8cpp_a88b88e36dd14a6ea79c844d524dee0c3_cgraph" id="aERF__TerrainMetrics_8cpp_a88b88e36dd14a6ea79c844d524dee0c3_cgraph">
 <area shape="rect" title=" " alt="" coords="5,31,161,57"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="209,5,392,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="209,5,392,32"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="255,56,346,83"/>
 </map>
 </div>
@@ -1056,7 +1056,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="ERF__TerrainMetrics_8cpp.html#a88b88e36dd14a6ea79c844d524dee0c3" title=" " alt="" coords="224,5,380,32"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="474,56,565,83"/>
 <area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="283,107,321,133"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="428,5,611,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="428,5,611,32"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1090,7 +1090,7 @@ Here is the caller graph for this function:</div>
 <p>The cells of a (cell-centered) BoxArray as boxes that are never stacked on each other.</p>
 <p>Wherever a box of ba sits on the top face of another box of ba, the run of cells in z that the two belong to becomes a single box. Boxes stacked with different lateral extents are first cut at each other's lateral edges; the joined pieces are then merged in x and y and chopped to no more than the largest lateral size of the boxes they came from. Returns ba itself when no two boxes of ba are stacked. </p>
 <div class="fragment"><div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;{</div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(ba.ixType().cellCentered());</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(ba.ixType().cellCentered());</div>
 <div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160; </div>
 <div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nboxes = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(ba.size());</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160; </div>
@@ -1195,7 +1195,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="ERF__TerrainMetrics_8cpp_acb050af182a451e79632e81d284aaeb8_cgraph.png" border="0" usemap="#aERF__TerrainMetrics_8cpp_acb050af182a451e79632e81d284aaeb8_cgraph" alt=""/></div>
 <map name="aERF__TerrainMetrics_8cpp_acb050af182a451e79632e81d284aaeb8_cgraph" id="aERF__TerrainMetrics_8cpp_acb050af182a451e79632e81d284aaeb8_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,187,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="235,5,417,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="235,5,417,32"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1712,7 +1712,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="480,157,519,184"/>
 <area shape="rect" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de" title=" " alt="" coords="478,5,521,32"/>
 <area shape="rect" href="ERF__TerrainMetrics_8cpp.html#a88b88e36dd14a6ea79c844d524dee0c3" title=" " alt="" coords="421,56,577,83"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="625,56,808,83"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="625,56,808,83"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1857,12 +1857,12 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l01301"></a><span class="lineno"> 1301</span>&#160;{</div>
-<div class="line"><a name="l01302"></a><span class="lineno"> 1302</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(z_sfc_nd.size() == z_phys_nd.size() &amp;&amp;</div>
+<div class="line"><a name="l01302"></a><span class="lineno"> 1302</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(z_sfc_nd.size() == z_phys_nd.size() &amp;&amp;</div>
 <div class="line"><a name="l01303"></a><span class="lineno"> 1303</span>&#160;                        z_sfc_nd.DistributionMap() == z_phys_nd.DistributionMap());</div>
 <div class="line"><a name="l01304"></a><span class="lineno"> 1304</span>&#160; </div>
 <div class="line"><a name="l01305"></a><span class="lineno"> 1305</span>&#160;    <span class="comment">// The ghost cells are taken from z_phys_nd&#39;s, so it must have at least as many</span></div>
 <div class="line"><a name="l01306"></a><span class="lineno"> 1306</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>(z_sfc_nd.nGrowVect()[0], z_sfc_nd.nGrowVect()[1], 0);</div>
-<div class="line"><a name="l01307"></a><span class="lineno"> 1307</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[0] &lt;= z_phys_nd.nGrowVect()[0] &amp;&amp; <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[1] &lt;= z_phys_nd.nGrowVect()[1]);</div>
+<div class="line"><a name="l01307"></a><span class="lineno"> 1307</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[0] &lt;= z_phys_nd.nGrowVect()[0] &amp;&amp; <a class="code" href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">ng</a>[1] &lt;= z_phys_nd.nGrowVect()[1]);</div>
 <div class="line"><a name="l01308"></a><span class="lineno"> 1308</span>&#160; </div>
 <div class="line"><a name="l01309"></a><span class="lineno"> 1309</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a> = geom.Domain().smallEnd(2);</div>
 <div class="line"><a name="l01310"></a><span class="lineno"> 1310</span>&#160;    <span class="keyword">const</span> BoxArray&amp; ba_nd = z_phys_nd.boxArray();</div>
@@ -1974,7 +1974,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="ERF__TerrainMetrics_8cpp_ae233281d7dc4e0526f4385cd2d33945e_cgraph.png" border="0" usemap="#aERF__TerrainMetrics_8cpp_ae233281d7dc4e0526f4385cd2d33945e_cgraph" alt=""/></div>
 <map name="aERF__TerrainMetrics_8cpp_ae233281d7dc4e0526f4385cd2d33945e_cgraph" id="aERF__TerrainMetrics_8cpp_ae233281d7dc4e0526f4385cd2d33945e_cgraph">
 <area shape="rect" title=" " alt="" coords="5,64,120,91"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="168,5,351,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="168,5,351,32"/>
 <area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="168,57,351,98"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="214,123,305,149"/>
 </map>

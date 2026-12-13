@@ -415,9 +415,9 @@ Private Attributes</h2></td></tr>
 <div class="ttc" id="anamespaceerf__detail__ShocDriver_html_a53285ab04f487981907940d4bd6f7c3b"><div class="ttname"><a href="namespaceerf__detail__ShocDriver.html#a53285ab04f487981907940d4bd6f7c3b">erf_detail_ShocDriver::warn_if_shoc_debug_overrides_active_once</a></div><div class="ttdeci">void warn_if_shoc_debug_overrides_active_once(const ShocRuntimeOptions &amp;opts)</div><div class="ttdef"><b>Definition:</b> ERF_ShocDriver.cpp:101</div></div>
 <div class="ttc" id="astructShocRuntimeOptions_html_a16f1a8d4a0e8ad7857c1d50843ad4b28"><div class="ttname"><a href="structShocRuntimeOptions.html#a16f1a8d4a0e8ad7857c1d50843ad4b28">ShocRuntimeOptions::transport_mode</a></div><div class="ttdeci">ShocTransportMode transport_mode</div><div class="ttdef"><b>Definition:</b> ERF_ShocTypes.H:41</div></div>
 <div class="ttc" id="astructShocRuntimeOptions_html_a60ee08c3c029f6e2b0a8c41744f0dc21"><div class="ttname"><a href="structShocRuntimeOptions.html#a60ee08c3c029f6e2b0a8c41744f0dc21">ShocRuntimeOptions::momentum_transport</a></div><div class="ttdeci">ShocMomentumTransport momentum_transport</div><div class="ttdef"><b>Definition:</b> ERF_ShocTypes.H:42</div></div>
-<div class="ttc" id="astructSolverChoice_html_aac71040d6bc74e6767dc58cbfdea5afb"><div class="ttname"><a href="structSolverChoice.html#aac71040d6bc74e6767dc58cbfdea5afb">SolverChoice::shoc_transport_mode</a></div><div class="ttdeci">ShocTransportMode shoc_transport_mode</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3399</div></div>
-<div class="ttc" id="astructSolverChoice_html_abbee790296462a167cd8a3ce3f3ebda7"><div class="ttname"><a href="structSolverChoice.html#abbee790296462a167cd8a3ce3f3ebda7">SolverChoice::shoc_momentum_transport</a></div><div class="ttdeci">ShocMomentumTransport shoc_momentum_transport</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3400</div></div>
-<div class="ttc" id="astructSolverChoice_html_ad82941f981c865d555d426246add956d"><div class="ttname"><a href="structSolverChoice.html#ad82941f981c865d555d426246add956d">SolverChoice::moisture_indices</a></div><div class="ttdeci">MoistureComponentIndices moisture_indices</div><div class="ttdoc">Index map of the moisture data carried by the active scheme: conserved-state components for the speci...</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3842</div></div>
+<div class="ttc" id="astructSolverChoice_html_aac71040d6bc74e6767dc58cbfdea5afb"><div class="ttname"><a href="structSolverChoice.html#aac71040d6bc74e6767dc58cbfdea5afb">SolverChoice::shoc_transport_mode</a></div><div class="ttdeci">ShocTransportMode shoc_transport_mode</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3401</div></div>
+<div class="ttc" id="astructSolverChoice_html_abbee790296462a167cd8a3ce3f3ebda7"><div class="ttname"><a href="structSolverChoice.html#abbee790296462a167cd8a3ce3f3ebda7">SolverChoice::shoc_momentum_transport</a></div><div class="ttdeci">ShocMomentumTransport shoc_momentum_transport</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3402</div></div>
+<div class="ttc" id="astructSolverChoice_html_ad82941f981c865d555d426246add956d"><div class="ttname"><a href="structSolverChoice.html#ad82941f981c865d555d426246add956d">SolverChoice::moisture_indices</a></div><div class="ttdeci">MoistureComponentIndices moisture_indices</div><div class="ttdoc">Index map of the moisture data carried by the active scheme: conserved-state components for the speci...</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3844</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -455,11 +455,11 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00909"></a><span class="lineno">  909</span>&#160;{</div>
-<div class="line"><a name="l00910"></a><span class="lineno">  910</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a> != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00910"></a><span class="lineno">  910</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a> != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00911"></a><span class="lineno">  911</span>&#160; </div>
 <div class="line"><a name="l00912"></a><span class="lineno">  912</span>&#160;    amrex::ignore_unused(S_rhs);</div>
 <div class="line"><a name="l00913"></a><span class="lineno">  913</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aclassShocDriver_html_a03a9db1a4a84b46d13a0880af311f483"><div class="ttname"><a href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">ShocDriver::m_cons_ptr</a></div><div class="ttdeci">amrex::MultiFab * m_cons_ptr</div><div class="ttdef"><b>Definition:</b> ERF_ShocDriver.H:165</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -467,7 +467,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_a5f4aba13879e67a3a76aba7275601dcd_cgraph.png" border="0" usemap="#aclassShocDriver_a5f4aba13879e67a3a76aba7275601dcd_cgraph" alt=""/></div>
 <map name="aclassShocDriver_a5f4aba13879e67a3a76aba7275601dcd_cgraph" id="aclassShocDriver_a5f4aba13879e67a3a76aba7275601dcd_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,199,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="247,5,429,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="247,5,429,32"/>
 </map>
 </div>
 
@@ -505,7 +505,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00919"></a><span class="lineno">  919</span>&#160;{</div>
-<div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a> != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a> != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;    amrex::ignore_unused(mfi, tbx, cell_rhs);</div>
 <div class="line"><a name="l00922"></a><span class="lineno">  922</span>&#160;}</div>
 </div><!-- fragment --><div class="dynheader">
@@ -514,7 +514,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_af3f5f0009e1281a9a8c05b4633f2a8bd_cgraph.png" border="0" usemap="#aclassShocDriver_af3f5f0009e1281a9a8c05b4633f2a8bd_cgraph" alt=""/></div>
 <map name="aclassShocDriver_af3f5f0009e1281a9a8c05b4633f2a8bd_cgraph" id="aclassShocDriver_af3f5f0009e1281a9a8c05b4633f2a8bd_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,204,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="252,5,435,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="252,5,435,32"/>
 </map>
 </div>
 
@@ -652,7 +652,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00573"></a><span class="lineno">  573</span>&#160;    <span class="comment">// Keep one SHOC column workspace per local box so GPU writeback kernels</span></div>
 <div class="line"><a name="l00574"></a><span class="lineno">  574</span>&#160;    <span class="comment">// can finish reading a box&#39;s scratch before it is reused.</span></div>
 <div class="line"><a name="l00575"></a><span class="lineno">  575</span>&#160;    <span class="keyword">const</span> amrex::Long n_local = <a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>.local_size();</div>
-<div class="line"><a name="l00576"></a><span class="lineno">  576</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(n_local &gt;= amrex::Long{0});</div>
+<div class="line"><a name="l00576"></a><span class="lineno">  576</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(n_local &gt;= amrex::Long{0});</div>
 <div class="line"><a name="l00577"></a><span class="lineno">  577</span>&#160;    <span class="keyword">const</span> amrex::Long current_size = <span class="keyword">static_cast&lt;</span>amrex::Long<span class="keyword">&gt;</span>(<a class="code" href="classShocDriver.html#afe7634742dd6d12a0ec8f50d6d79e829">m_column_workspaces</a>.size());</div>
 <div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;    <span class="keywordflow">if</span> (current_size &lt; n_local) {</div>
 <div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;        <span class="keyword">const</span> amrex::Long old_size = current_size;</div>
@@ -665,7 +665,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160; </div>
 <div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;    amrex::Long local_index = 0;</div>
 <div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>, <span class="keyword">false</span>); mfi.isValid(); ++mfi, ++local_index) {</div>
-<div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(</div>
+<div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(</div>
 <div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;            local_index &lt; <span class="keyword">static_cast&lt;</span>amrex::Long<span class="keyword">&gt;</span>(<a class="code" href="classShocDriver.html#afe7634742dd6d12a0ec8f50d6d79e829">m_column_workspaces</a>.size()));</div>
 <div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;        <a class="code" href="classShocColumnWorkspace.html">ShocColumnWorkspace</a>&amp; workspace =</div>
 <div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;            *<a class="code" href="classShocDriver.html#afe7634742dd6d12a0ec8f50d6d79e829">m_column_workspaces</a>[<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(local_index)];</div>
@@ -1071,7 +1071,7 @@ Here is the call graph for this function:</div>
 <map name="aclassShocDriver_a1a088ac7a078e47623720437ab7c9cb8_cgraph" id="aclassShocDriver_a1a088ac7a078e47623720437ab7c9cb8_cgraph">
 <area shape="rect" title=" " alt="" coords="5,1774,161,1800"/>
 <area shape="rect" href="classShocImplicit.html#a882877f70e2fa830b43bc03ce113a509" title=" " alt="" coords="225,1256,390,1297"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="743,1279,925,1306"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="743,1279,925,1306"/>
 <area shape="rect" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae" title=" " alt="" coords="789,622,879,648"/>
 <area shape="rect" href="classShocDriver.html#a44c2037c2626642d9c1a402ddc2b2608" title=" " alt="" coords="219,417,396,458"/>
 <area shape="rect" href="classShocDriver.html#abcc110d3d9090843985fa31c368b9ddc" title=" " alt="" coords="467,264,681,305"/>
@@ -1170,7 +1170,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00947"></a><span class="lineno">  947</span>&#160;{</div>
-<div class="line"><a name="l00948"></a><span class="lineno">  948</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dt &gt; 0.0);</div>
+<div class="line"><a name="l00948"></a><span class="lineno">  948</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(dt &gt; 0.0);</div>
 <div class="line"><a name="l00949"></a><span class="lineno">  949</span>&#160; </div>
 <div class="line"><a name="l00950"></a><span class="lineno">  950</span>&#160;    <a class="code" href="namespaceerf__detail__ShocDriver.html#a591710b0a7135a94468d8b60de77a353">apply_state_update_cons_impl</a>(<a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">cons</a>,</div>
 <div class="line"><a name="l00951"></a><span class="lineno">  951</span>&#160;                                 <a class="code" href="classShocDriver.html#a7591e88182042e57870945cfdc7e5b30">m_theta_tend_cc</a>,</div>
@@ -1202,7 +1202,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_a44c2037c2626642d9c1a402ddc2b2608_cgraph.png" border="0" usemap="#aclassShocDriver_a44c2037c2626642d9c1a402ddc2b2608_cgraph" alt=""/></div>
 <map name="aclassShocDriver_a44c2037c2626642d9c1a402ddc2b2608_cgraph" id="aclassShocDriver_a44c2037c2626642d9c1a402ddc2b2608_cgraph">
 <area shape="rect" title=" " alt="" coords="5,103,183,145"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="247,5,429,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="247,5,429,32"/>
 <area shape="rect" href="namespaceerf__detail__ShocDriver.html#a591710b0a7135a94468d8b60de77a353" title=" " alt="" coords="257,136,419,192"/>
 <area shape="rect" href="namespaceerf__detail__ShocDriver.html#a319599affa53c8e3ee6e132805c131d2" title=" " alt="" coords="257,56,419,112"/>
 <area shape="rect" href="classShocDriver.html#abcc110d3d9090843985fa31c368b9ddc" title=" " alt="" coords="231,217,445,258"/>
@@ -1435,7 +1435,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00982"></a><span class="lineno">  982</span>&#160;        <span class="keywordflow">return</span>;</div>
 <div class="line"><a name="l00983"></a><span class="lineno">  983</span>&#160;    }</div>
 <div class="line"><a name="l00984"></a><span class="lineno">  984</span>&#160; </div>
-<div class="line"><a name="l00985"></a><span class="lineno">  985</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a> != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00985"></a><span class="lineno">  985</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a> != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00986"></a><span class="lineno">  986</span>&#160;    <a class="code" href="namespaceerf__detail__ShocDriver.html#a001832192065f824a25551645c70d44b">print_shoc_debug_settings_once</a>(<a class="code" href="classShocDriver.html#a1174c70420786700424bb772ff90d8cb">m_opts</a>);</div>
 <div class="line"><a name="l00987"></a><span class="lineno">  987</span>&#160; </div>
 <div class="line"><a name="l00988"></a><span class="lineno">  988</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> cons_host = <a class="code" href="namespaceerf__detail__ShocDriver.html#a7f2b422fe69aafb872b8e9e47cfbe0ff">copy_fab_to_host</a>((*<a class="code" href="classShocDriver.html#a03a9db1a4a84b46d13a0880af311f483">m_cons_ptr</a>)[mfi]);</div>
@@ -2008,7 +2008,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_a1cabdbcf0b1f25d95df188952c4d032a_cgraph.png" border="0" usemap="#aclassShocDriver_a1cabdbcf0b1f25d95df188952c4d032a_cgraph" alt=""/></div>
 <map name="aclassShocDriver_a1cabdbcf0b1f25d95df188952c4d032a_cgraph" id="aclassShocDriver_a1cabdbcf0b1f25d95df188952c4d032a_cgraph">
 <area shape="rect" title=" " alt="" coords="5,90,192,131"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="269,5,452,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="269,5,452,32"/>
 <area shape="rect" href="namespaceerf__detail__ShocDriver.html#a7f2b422fe69aafb872b8e9e47cfbe0ff" title=" " alt="" coords="279,57,442,98"/>
 <area shape="rect" href="namespaceerf__detail__ShocDriver.html#a001832192065f824a25551645c70d44b" title=" " alt="" coords="240,122,481,163"/>
 <area shape="rect" href="ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015" title=" " alt="" coords="285,188,436,215"/>
@@ -2287,8 +2287,8 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00495"></a><span class="lineno">  495</span>&#160;{</div>
-<div class="line"><a name="l00496"></a><span class="lineno">  496</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a7fe1d6ff746596ae43dcd44e1e7e4a0b">has_carried_state</a>() &amp;&amp; <a class="code" href="classShocDriver.html#a012dc98399bc8299ccfeda2c5b8b6c59">has_cloud_fraction</a>());</div>
-<div class="line"><a name="l00497"></a><span class="lineno">  497</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(dst.nComp() == <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692">NumCarried</a>);</div>
+<div class="line"><a name="l00496"></a><span class="lineno">  496</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#a7fe1d6ff746596ae43dcd44e1e7e4a0b">has_carried_state</a>() &amp;&amp; <a class="code" href="classShocDriver.html#a012dc98399bc8299ccfeda2c5b8b6c59">has_cloud_fraction</a>());</div>
+<div class="line"><a name="l00497"></a><span class="lineno">  497</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(dst.nComp() == <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692">NumCarried</a>);</div>
 <div class="line"><a name="l00498"></a><span class="lineno">  498</span>&#160;    dst.ParallelCopy(<a class="code" href="classShocDriver.html#a8d48a09c6abe1fd5ae2ba0e43d1bd538">m_prev_turb_cc</a>, 0, <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a799c4212f57272cbb55a1f93afa28cfa">Carried_tk</a>, 3);</div>
 <div class="line"><a name="l00499"></a><span class="lineno">  499</span>&#160;    dst.ParallelCopy(<a class="code" href="classShocDriver.html#a4e6d37fabffafc448f2e97fd83cb6e5e">m_prev_wthv_sec_cc</a>, 0, <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a4f9e234ee5e2823ecd9b63f8b1209188">Carried_wthv_sec</a>, 1);</div>
 <div class="line"><a name="l00500"></a><span class="lineno">  500</span>&#160;    dst.ParallelCopy(<a class="code" href="classShocDriver.html#ac64e82a2d517b5f8b1bda7224a625ab1">m_shoc_cldfrac_cc</a>, 0, <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a2d23cfcd4c7eba0bc768bc32b21584ab">Carried_cldfrac</a>, 1);</div>
@@ -2301,7 +2301,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_aebdc5396c4798c41bb5e80c4a8a472dc_cgraph.png" border="0" usemap="#aclassShocDriver_aebdc5396c4798c41bb5e80c4a8a472dc_cgraph" alt=""/></div>
 <map name="aclassShocDriver_aebdc5396c4798c41bb5e80c4a8a472dc_cgraph" id="aclassShocDriver_aebdc5396c4798c41bb5e80c4a8a472dc_cgraph">
 <area shape="rect" title=" " alt="" coords="5,57,180,98"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="228,5,411,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="228,5,411,32"/>
 <area shape="rect" href="classShocDriver.html#a7fe1d6ff746596ae43dcd44e1e7e4a0b" title=" " alt="" coords="231,57,407,98"/>
 <area shape="rect" href="classShocDriver.html#a012dc98399bc8299ccfeda2c5b8b6c59" title=" " alt="" coords="236,122,403,163"/>
 </map>
@@ -2910,7 +2910,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00505"></a><span class="lineno">  505</span>&#160;{</div>
-<div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(src.nComp() == <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692">NumCarried</a>);</div>
+<div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(src.nComp() == <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692">NumCarried</a>);</div>
 <div class="line"><a name="l00507"></a><span class="lineno">  507</span>&#160;    <span class="keyword">const</span> BoxArray&amp; ba = src.boxArray();</div>
 <div class="line"><a name="l00508"></a><span class="lineno">  508</span>&#160;    <span class="keyword">const</span> DistributionMapping&amp; dm = src.DistributionMap();</div>
 <div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;    <a class="code" href="classShocDriver.html#a8d48a09c6abe1fd5ae2ba0e43d1bd538">m_prev_turb_cc</a>.define(ba, dm, 3, 0);</div>
@@ -2927,7 +2927,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_a7b28704f23008e905914acd200afff11_cgraph.png" border="0" usemap="#aclassShocDriver_a7b28704f23008e905914acd200afff11_cgraph" alt=""/></div>
 <map name="aclassShocDriver_a7b28704f23008e905914acd200afff11_cgraph" id="aclassShocDriver_a7b28704f23008e905914acd200afff11_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,179,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="227,13,409,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="227,13,409,39"/>
 </map>
 </div>
 
@@ -2957,7 +2957,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00520"></a><span class="lineno">  520</span>&#160;{</div>
-<div class="line"><a name="l00521"></a><span class="lineno">  521</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(mf.nComp() == <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692">NumCarried</a>);</div>
+<div class="line"><a name="l00521"></a><span class="lineno">  521</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(mf.nComp() == <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a3d178fd07d171a913d29591251cd8692">NumCarried</a>);</div>
 <div class="line"><a name="l00522"></a><span class="lineno">  522</span>&#160;    mf.setVal(0.0);</div>
 <div class="line"><a name="l00523"></a><span class="lineno">  523</span>&#160;    mf.setVal(-1.0, <a class="code" href="classShocDriver.html#a024da3183572965b3c5c4967830cb619a2d23cfcd4c7eba0bc768bc32b21584ab">Carried_cldfrac</a>, 1);</div>
 <div class="line"><a name="l00524"></a><span class="lineno">  524</span>&#160;}</div>
@@ -2969,7 +2969,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_a3e95267494beeaacd6c49124fc332979_cgraph.png" border="0" usemap="#aclassShocDriver_a3e95267494beeaacd6c49124fc332979_cgraph" alt=""/></div>
 <map name="aclassShocDriver_a3e95267494beeaacd6c49124fc332979_cgraph" id="aclassShocDriver_a3e95267494beeaacd6c49124fc332979_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,179,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="227,13,409,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="227,13,409,39"/>
 </map>
 </div>
 <div class="dynheader">
@@ -3070,7 +3070,7 @@ Here is the caller graph for this function:</div>
 <div class="fragment"><div class="line"><a name="l00863"></a><span class="lineno">  863</span>&#160;{</div>
 <div class="line"><a name="l00864"></a><span class="lineno">  864</span>&#160;    BL_PROFILE(<span class="stringliteral">&quot;SHOC::set_eddy_diffs&quot;</span>);</div>
 <div class="line"><a name="l00865"></a><span class="lineno">  865</span>&#160; </div>
-<div class="line"><a name="l00866"></a><span class="lineno">  866</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#adbab16cc0731ff5e87569f903619e381">m_eddy_diffs_ptr</a> != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00866"></a><span class="lineno">  866</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classShocDriver.html#adbab16cc0731ff5e87569f903619e381">m_eddy_diffs_ptr</a> != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a name="l00867"></a><span class="lineno">  867</span>&#160;    <a class="code" href="classShocDriver.html#adbab16cc0731ff5e87569f903619e381">m_eddy_diffs_ptr</a>-&gt;setVal(0.0, <a class="code" href="namespaceerf__detail__ShocDriver.html#aa65c1fe9663c9a513f78cd07841f0d65">k_shoc_vertical_diff_comp</a>, <a class="code" href="namespaceerf__detail__ShocDriver.html#a7e6f00d07a2b5a83860a3e8567d4da8f">k_shoc_vertical_diff_count</a>,</div>
 <div class="line"><a name="l00868"></a><span class="lineno">  868</span>&#160;                             <a class="code" href="classShocDriver.html#adbab16cc0731ff5e87569f903619e381">m_eddy_diffs_ptr</a>-&gt;nGrow());</div>
 <div class="line"><a name="l00869"></a><span class="lineno">  869</span>&#160;    MultiFab::Copy(*<a class="code" href="classShocDriver.html#adbab16cc0731ff5e87569f903619e381">m_eddy_diffs_ptr</a>, <a class="code" href="classShocDriver.html#a48251ba90dcf87b47853b2713f23d9b3">m_eddy_coeffs_cc</a>,</div>
@@ -3086,7 +3086,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classShocDriver_acce53243fa5190d1b8e9945d196b6c58_cgraph.png" border="0" usemap="#aclassShocDriver_acce53243fa5190d1b8e9945d196b6c58_cgraph" alt=""/></div>
 <map name="aclassShocDriver_acce53243fa5190d1b8e9945d196b6c58_cgraph" id="aclassShocDriver_acce53243fa5190d1b8e9945d196b6c58_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,165,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="213,13,396,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="213,13,396,39"/>
 </map>
 </div>
 <div class="dynheader">

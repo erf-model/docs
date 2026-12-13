@@ -392,8 +392,8 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classNullWindFarm.html#a5f2933188fe9bf73139606e13ffe36e0">NullWindFarm</a>.</p>
 <div class="fragment"><div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;{</div>
-<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(W_old.nComp() &gt; 0);</div>
-<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(mf_Nturb.nComp() &gt; 0);</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(W_old.nComp() &gt; 0);</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(mf_Nturb.nComp() &gt; 0);</div>
 <div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    <span class="comment">// The simple actuator disk source does not depend on height</span></div>
 <div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    amrex::ignore_unused(z_phys_nd, z_phys_cc);</div>
 <div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;    <a class="code" href="classSimpleAD.html#a1320fd9378b5802905f2a101a81b8067">compute_freestream_velocity</a>(cons_in, U_old, V_old, mf_SMark);</div>
@@ -401,7 +401,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    <a class="code" href="classSimpleAD.html#a12b28f48decaddcd90878837e2de311d">update</a>(dt_advance, cons_in, U_old, V_old, mf_vars_simpleAD);</div>
 <div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    <a class="code" href="classSimpleAD.html#a9f75f6209ce0398af008972baf3ba69b">compute_power_output</a>(time);</div>
 <div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aclassSimpleAD_html_a12b28f48decaddcd90878837e2de311d"><div class="ttname"><a href="classSimpleAD.html#a12b28f48decaddcd90878837e2de311d">SimpleAD::update</a></div><div class="ttdeci">void update(const double &amp;dt_advance, amrex::MultiFab &amp;cons_in, amrex::MultiFab &amp;U_old, amrex::MultiFab &amp;V_old, const amrex::MultiFab &amp;mf_vars)</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceSimpleAD.cpp:62</div></div>
 <div class="ttc" id="aclassSimpleAD_html_a1320fd9378b5802905f2a101a81b8067"><div class="ttname"><a href="classSimpleAD.html#a1320fd9378b5802905f2a101a81b8067">SimpleAD::compute_freestream_velocity</a></div><div class="ttdeci">void compute_freestream_velocity(const amrex::MultiFab &amp;cons_in, const amrex::MultiFab &amp;U_old, const amrex::MultiFab &amp;V_old, const amrex::MultiFab &amp;mf_SMark)</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceSimpleAD.cpp:89</div></div>
 <div class="ttc" id="aclassSimpleAD_html_a9f75f6209ce0398af008972baf3ba69b"><div class="ttname"><a href="classSimpleAD.html#a9f75f6209ce0398af008972baf3ba69b">SimpleAD::compute_power_output</a></div><div class="ttdeci">void compute_power_output(const double &amp;time)</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceSimpleAD.cpp:33</div></div>
@@ -412,7 +412,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classSimpleAD_a165a56e1c7716b447e4275a118dffd7c_cgraph.png" border="0" usemap="#aclassSimpleAD_a165a56e1c7716b447e4275a118dffd7c_cgraph" alt=""/></div>
 <map name="aclassSimpleAD_a165a56e1c7716b447e4275a118dffd7c_cgraph" id="aclassSimpleAD_a165a56e1c7716b447e4275a118dffd7c_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,155,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="203,5,385,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="203,5,385,32"/>
 </map>
 </div>
 

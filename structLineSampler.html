@@ -303,10 +303,10 @@ Public Attributes</h2></td></tr>
 <div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;        <span class="keywordtype">int</span> n_line_hi_latlon = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.countval(<span class="stringliteral">&quot;sample_line_hi_latlon&quot;</span>) / 3;</div>
 <div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        <span class="keywordtype">int</span> n_line_dir = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.countval(<span class="stringliteral">&quot;sample_line_dir&quot;</span>);</div>
 <div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        <span class="keywordflow">if</span> (has_line_idx) {</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( (n_line_lo==n_line_hi ) &amp;&amp;</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( (n_line_lo==n_line_hi ) &amp;&amp;</div>
 <div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;                                 (n_line_lo==n_line_dir) );</div>
 <div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (has_line_real) {</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( (n_line_lo_real==n_line_hi_real ) &amp;&amp;</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( (n_line_lo_real==n_line_hi_real ) &amp;&amp;</div>
 <div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;                                 (n_line_lo_real==n_line_dir) );</div>
 <div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (has_line_latlon) {</div>
 <div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.countval(<span class="stringliteral">&quot;sample_line_lo_latlon&quot;</span>) != 3*n_line_lo_latlon ||</div>
@@ -453,7 +453,7 @@ Public Attributes</h2></td></tr>
 <div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;            <a class="code" href="structLineSampler.html#ab090838f2c0a95330992b0f95cdf0904">m_name</a>.resize(nline);</div>
 <div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;            <span class="keywordtype">int</span> n_names = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.countval(<span class="stringliteral">&quot;sample_line_name&quot;</span>);</div>
 <div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;            <span class="keywordflow">if</span> (n_names &gt; 0) {</div>
-<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>( n_names==nline );</div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;                <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>( n_names==nline );</div>
 <div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;                <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryarr(<span class="stringliteral">&quot;sample_line_name&quot;</span>,<a class="code" href="structLineSampler.html#ab090838f2c0a95330992b0f95cdf0904">m_name</a>,0,n_names);</div>
 <div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;            } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> iline(0); iline&lt;nline; ++iline) {</div>
@@ -544,7 +544,7 @@ Public Attributes</h2></td></tr>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
 <div class="ttc" id="aERF__Container_8H_html_a1f8554e7b211b0acfc202e8a600e7d67"><div class="ttname"><a href="ERF__Container_8H.html#a1f8554e7b211b0acfc202e8a600e7d67">containerHasElement</a></div><div class="ttdeci">bool containerHasElement(const V &amp;iterable, const T &amp;query)</div><div class="ttdef"><b>Definition:</b> ERF_Container.H:5</div></div>
 <div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:162</div></div>
 <div class="ttc" id="astructLineSampler_html_a14f0333f44b80166b63e09dc1526cb6d"><div class="ttname"><a href="structLineSampler.html#a14f0333f44b80166b63e09dc1526cb6d">LineSampler::m_varnames</a></div><div class="ttdeci">amrex::Vector&lt; std::string &gt; m_varnames</div><div class="ttdef"><b>Definition:</b> ERF_SampleData.H:1710</div></div>
 <div class="ttc" id="astructLineSampler_html_a1fa54ddedf5258bce17bb029e4aaf50e"><div class="ttname"><a href="structLineSampler.html#a1fa54ddedf5258bce17bb029e4aaf50e">LineSampler::m_ls_mf</a></div><div class="ttdeci">amrex::Vector&lt; amrex::MultiFab &gt; m_ls_mf</div><div class="ttdef"><b>Definition:</b> ERF_SampleData.H:1696</div></div>
@@ -565,15 +565,15 @@ Public Attributes</h2></td></tr>
 <div class="ttc" id="astructLineSampler_html_ae9a6d776b596cd26b9b11c0a1298f7da"><div class="ttname"><a href="structLineSampler.html#ae9a6d776b596cd26b9b11c0a1298f7da">LineSampler::m_write_ascii</a></div><div class="ttdeci">bool m_write_ascii</div><div class="ttdef"><b>Definition:</b> ERF_SampleData.H:1702</div></div>
 <div class="ttc" id="astructLineSampler_html_af4f33350ef214d0ff3ff89639434a662"><div class="ttname"><a href="structLineSampler.html#af4f33350ef214d0ff3ff89639434a662">LineSampler::m_bnd_rbx</a></div><div class="ttdeci">amrex::Vector&lt; amrex::RealBox &gt; m_bnd_rbx</div><div class="ttdef"><b>Definition:</b> ERF_SampleData.H:1695</div></div>
 <div class="ttc" id="astructLineSampler_html_af614a59976e85627d9b5d41222265cde"><div class="ttname"><a href="structLineSampler.html#af614a59976e85627d9b5d41222265cde">LineSampler::m_lev</a></div><div class="ttdeci">amrex::Vector&lt; int &gt; m_lev</div><div class="ttdef"><b>Definition:</b> ERF_SampleData.H:1693</div></div>
-<div class="ttc" id="astructSolverChoice_html_a6c7ccf82f261f51e0b963f54979c36c8"><div class="ttname"><a href="structSolverChoice.html#a6c7ccf82f261f51e0b963f54979c36c8">SolverChoice::mesh_type</a></div><div class="ttdeci">static MeshType mesh_type</div><div class="ttdoc">Vertical mesh representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3188</div></div>
-<div class="ttc" id="astructSolverChoice_html_aa75287c0686fee77546c1c21f9fbfae7"><div class="ttname"><a href="structSolverChoice.html#aa75287c0686fee77546c1c21f9fbfae7">SolverChoice::terrain_type</a></div><div class="ttdeci">static TerrainType terrain_type</div><div class="ttdoc">Terrain or immersed-boundary representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3168</div></div>
+<div class="ttc" id="astructSolverChoice_html_a6c7ccf82f261f51e0b963f54979c36c8"><div class="ttname"><a href="structSolverChoice.html#a6c7ccf82f261f51e0b963f54979c36c8">SolverChoice::mesh_type</a></div><div class="ttdeci">static MeshType mesh_type</div><div class="ttdoc">Vertical mesh representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3190</div></div>
+<div class="ttc" id="astructSolverChoice_html_aa75287c0686fee77546c1c21f9fbfae7"><div class="ttname"><a href="structSolverChoice.html#aa75287c0686fee77546c1c21f9fbfae7">SolverChoice::terrain_type</a></div><div class="ttdeci">static TerrainType terrain_type</div><div class="ttdoc">Terrain or immersed-boundary representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3170</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structLineSampler_ac889ff22f183b545b4360af78068b503_cgraph.png" border="0" usemap="#astructLineSampler_ac889ff22f183b545b4360af78068b503_cgraph" alt=""/></div>
 <map name="astructLineSampler_ac889ff22f183b545b4360af78068b503_cgraph" id="astructLineSampler_ac889ff22f183b545b4360af78068b503_cgraph">
 <area shape="rect" title=" " alt="" coords="5,152,197,179"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="255,5,438,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="255,5,438,32"/>
 <area shape="rect" href="structLineSampler.html#ab57c029ead25e3dd759d8a17da3028ca" title="Abort unless the number of heights of line iline suits its ends (erf.sample_line_interp)" alt="" coords="272,57,421,98"/>
 <area shape="rect" href="ERF__Container_8H.html#a1f8554e7b211b0acfc202e8a600e7d67" title=" " alt="" coords="265,123,428,149"/>
 <area shape="rect" href="structLineSampler.html#acc9521455cd730540c0ac984da36622a" title="The variables that may be sampled, in the order they are stored and written." alt="" coords="245,174,448,215"/>
@@ -634,7 +634,7 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;    {</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(cells.size() == log_names.size());</div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(cells.size() == log_names.size());</div>
 <div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> nline = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(cells.size());</div>
 <div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;        constexpr <span class="keywordtype">int</span> dir = 2;</div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160; </div>
@@ -662,7 +662,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="structLineSampler_a22f64a1ff201b16723f86d726f0acc25_cgraph.png" border="0" usemap="#astructLineSampler_a22f64a1ff201b16723f86d726f0acc25_cgraph" alt=""/></div>
 <map name="astructLineSampler_a22f64a1ff201b16723f86d726f0acc25_cgraph" id="astructLineSampler_a22f64a1ff201b16723f86d726f0acc25_cgraph">
 <area shape="rect" title=" " alt="" coords="5,31,197,57"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="245,5,428,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="245,5,428,32"/>
 <area shape="rect" href="structLineSampler.html#ad722ac3d3a85ee9a20b745e286efa107" title="Open one log per line, appended to, on the I/O rank." alt="" coords="248,56,425,83"/>
 </map>
 </div>
@@ -725,9 +725,9 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;    {</div>
-<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(cells.empty() || points.empty());</div>
+<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(cells.empty() || points.empty());</div>
 <div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> nline = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(log_names.size());</div>
-<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(cells.size() + points.size()) == nline);</div>
+<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(cells.size() + points.size()) == nline);</div>
 <div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160; </div>
 <div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;        <a class="code" href="structLineSampler.html#acf84e5ae60cbfd1faaf2e8ac6c9ff5eb">m_bnd_bx</a>.resize(nline);</div>
 <div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;        <span class="keywordflow">if</span> (!cells.empty()) {</div>
@@ -763,7 +763,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="structLineSampler_a4cec51d18fe6033bf54b347a9d3900af_cgraph.png" border="0" usemap="#astructLineSampler_a4cec51d18fe6033bf54b347a9d3900af_cgraph" alt=""/></div>
 <map name="astructLineSampler_a4cec51d18fe6033bf54b347a9d3900af_cgraph" id="astructLineSampler_a4cec51d18fe6033bf54b347a9d3900af_cgraph">
 <area shape="rect" title=" " alt="" coords="5,56,197,83"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="249,5,431,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="249,5,431,32"/>
 <area shape="rect" href="structLineSampler.html#ad722ac3d3a85ee9a20b745e286efa107" title="Open one log per line, appended to, on the I/O rank." alt="" coords="251,56,429,83"/>
 <area shape="rect" href="structLineSampler.html#a90d4fbd9ffb68759953993dbadf77a90" title=" " alt="" coords="245,107,435,149"/>
 </map>
@@ -1565,7 +1565,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01348"></a><span class="lineno"> 1348</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="ERF__Container_8H.html#a1f8554e7b211b0acfc202e8a600e7d67">containerHasElement</a>(<a class="code" href="structLineSampler.html#a14f0333f44b80166b63e09dc1526cb6d">m_varnames</a>, <span class="stringliteral">&quot;qv&quot;</span>)) {</div>
 <div class="line"><a name="l01349"></a><span class="lineno"> 1349</span>&#160;                <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(vars_new[ilev][<a class="code" href="namespaceVars.html#a594283e5791fb89ce3b96dba10863d7ea47abe072e12c61d29cde15a509a0664b">Vars::cons</a>].nComp() &gt; <a class="code" href="ERF__IndexDefines_8H.html#aa965e9988f14d5d2a5aef4a942168a15">RhoQ1_comp</a>,</div>
 <div class="line"><a name="l01350"></a><span class="lineno"> 1350</span>&#160;                    <span class="stringliteral">&quot;qv sampling requested but moisture components not present in state&quot;</span>);</div>
-<div class="line"><a name="l01351"></a><span class="lineno"> 1351</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a> &gt;= 0) <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a> == mf_comp);</div>
+<div class="line"><a name="l01351"></a><span class="lineno"> 1351</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a> &gt;= 0) <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a> == mf_comp);</div>
 <div class="line"><a name="l01352"></a><span class="lineno"> 1352</span>&#160;                <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a770fa2117b6840b7c97da465f852abbb">qv_comp</a> = mf_comp;</div>
 <div class="line"><a name="l01353"></a><span class="lineno"> 1353</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
 <div class="line"><a name="l01354"></a><span class="lineno"> 1354</span>&#160;<span class="preprocessor">#pragma omp parallel if (amrex::Gpu::notInLaunchRegion())</span></div>

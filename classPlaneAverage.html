@@ -240,7 +240,7 @@ Protected Attributes</h2></td></tr>
 </dl>
 <div class="fragment"><div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;    : <a class="code" href="classPlaneAverage.html#a6c29e3eafbbb7028e801c513b29a1c09">m_field</a>(field_in), <a class="code" href="classPlaneAverage.html#ae359b042dfa8a0b951a3d34706c3c385">m_geom</a>(geom_in), <a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a>(axis_in), <a class="code" href="classPlaneAverage.html#af2bdf5b94ffc67066949be787ab66be2">m_ghost_to_inc</a>(n_ghost_to_inc)</div>
 <div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;{</div>
-<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a> &gt;= 0 &amp;&amp; <a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a> &lt; AMREX_SPACEDIM);</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a> &gt;= 0 &amp;&amp; <a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a> &lt; AMREX_SPACEDIM);</div>
 <div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160; </div>
 <div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    <a class="code" href="classPlaneAverage.html#a42c7dfa900a0b69ba1d294455ca8ba51">m_xlo</a>    = <a class="code" href="classPlaneAverage.html#ae359b042dfa8a0b951a3d34706c3c385">m_geom</a>.ProbLo(<a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a>);</div>
 <div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    <a class="code" href="classPlaneAverage.html#ade7352e3a72a2e09561e031acd32cc8a">m_dx</a>     = <a class="code" href="classPlaneAverage.html#ae359b042dfa8a0b951a3d34706c3c385">m_geom</a>.CellSize(<a class="code" href="classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770">m_axis</a>);</div>
@@ -273,7 +273,7 @@ Protected Attributes</h2></td></tr>
 <div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;    }</div>
 <div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_a40f41e8dc5aa2c6b46cde59a015f4185"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#a40f41e8dc5aa2c6b46cde59a015f4185">period</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; period</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a6b7c73c34b8e65d792a04602474f08b5"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a></div><div class="ttdeci">constexpr amrex::Real zero</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:36</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a85c9f06fb84cd004c8d9e084b72855dd"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a></div><div class="ttdeci">constexpr amrex::Real myhalf</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:41</div></div>
 <div class="ttc" id="aclassPlaneAverage_html_a049c64513c0ed306d7e68ef95df87033"><div class="ttname"><a href="classPlaneAverage.html#a049c64513c0ed306d7e68ef95df87033">PlaneAverage::m_ncell_line</a></div><div class="ttdeci">int m_ncell_line</div><div class="ttdef"><b>Definition:</b> ERF_PlaneAverage.H:83</div></div>
@@ -294,7 +294,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classPlaneAverage_a28920f67533fcba90cee852a7cfeb435_cgraph.png" border="0" usemap="#aclassPlaneAverage_a28920f67533fcba90cee852a7cfeb435_cgraph" alt=""/></div>
 <map name="aclassPlaneAverage_a28920f67533fcba90cee852a7cfeb435_cgraph" id="aclassPlaneAverage_a28920f67533fcba90cee852a7cfeb435_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,213,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="261,5,444,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="261,5,444,32"/>
 </map>
 </div>
 
@@ -804,7 +804,7 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;{</div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(comp &gt;= 0 &amp;&amp; comp &lt; <a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a>);</div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(comp &gt;= 0 &amp;&amp; comp &lt; <a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a>);</div>
 <div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160; </div>
 <div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; <a class="code" href="classPlaneAverage.html#a049c64513c0ed306d7e68ef95df87033">m_ncell_line</a>; i++) {</div>
 <div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;        l_vec[i] = <a class="code" href="classPlaneAverage.html#a998ec98b248ea4bd71284a2bd919fb0d">m_line_average</a>[<a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a> * i + comp];</div>
@@ -816,7 +816,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classPlaneAverage_a59ff542d6ac432369db4c904ff1aedd6_cgraph.png" border="0" usemap="#aclassPlaneAverage_a59ff542d6ac432369db4c904ff1aedd6_cgraph" alt=""/></div>
 <map name="aclassPlaneAverage_a59ff542d6ac432369db4c904ff1aedd6_cgraph" id="aclassPlaneAverage_a59ff542d6ac432369db4c904ff1aedd6_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,148,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="196,13,379,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="196,13,379,39"/>
 </map>
 </div>
 
@@ -857,7 +857,7 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Interpolated value of the line average. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;{</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(comp &gt;= 0 &amp;&amp; comp &lt; <a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a>);</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(comp &gt;= 0 &amp;&amp; comp &lt; <a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a>);</div>
 <div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160; </div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;    amrex::Real c = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;    <span class="keywordtype">int</span> ind = 0;</div>
@@ -873,7 +873,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;        c = <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;    }</div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160; </div>
-<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(ind &gt;= 0 &amp;&amp; ind + 1 &lt; <a class="code" href="classPlaneAverage.html#a049c64513c0ed306d7e68ef95df87033">m_ncell_line</a>);</div>
+<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(ind &gt;= 0 &amp;&amp; ind + 1 &lt; <a class="code" href="classPlaneAverage.html#a049c64513c0ed306d7e68ef95df87033">m_ncell_line</a>);</div>
 <div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160; </div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="classPlaneAverage.html#a998ec98b248ea4bd71284a2bd919fb0d">m_line_average</a>[<a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a> * ind + comp] * (<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> - c) +</div>
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;           <a class="code" href="classPlaneAverage.html#a998ec98b248ea4bd71284a2bd919fb0d">m_line_average</a>[<a class="code" href="classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc">m_ncomp</a> * (ind + 1) + comp] * c;</div>
@@ -885,7 +885,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classPlaneAverage_a0eca0d267e2f46fb639a29d2f06a6f5d_cgraph.png" border="0" usemap="#aclassPlaneAverage_a0eca0d267e2f46fb639a29d2f06a6f5d_cgraph" alt=""/></div>
 <map name="aclassPlaneAverage_a0eca0d267e2f46fb639a29d2f06a6f5d_cgraph" id="aclassPlaneAverage_a0eca0d267e2f46fb639a29d2f06a6f5d_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,173,47"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="221,13,404,39"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="221,13,404,39"/>
 </map>
 </div>
 
@@ -1070,7 +1070,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="classPlaneAverage.html#a603aee4caf3a370d06bee77fddb0e33e" title=" " alt="" coords="243,389,419,430"/>
 <area shape="rect" href="namespacenear__surface__diagnostics.html#a7cee41b11fa30d00d43bb88458aad002" title=" " alt="" coords="237,454,424,495"/>
 <area shape="rect" href="namespacenear__surface__diagnostics.html#a56452f933116539b5fbc5b1d5239514c" title=" " alt="" coords="480,173,675,214"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="486,436,669,463"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="486,436,669,463"/>
 <area shape="rect" href="ERF__TerrainMetrics_8H.html#a860b13ae4bc21ee4f4781405a9240146" title=" " alt="" coords="476,487,679,513"/>
 <area shape="rect" href="namespacenear__surface__diagnostics.html#a13c7ac8ff27d6d680b43ccb2fda362dd" title=" " alt="" coords="484,370,671,411"/>
 <area shape="rect" href="namespacenear__surface__diagnostics.html#ad93e2f41ebf1c56556ad2ce7161e4a82" title=" " alt="" coords="1228,311,1415,353"/>

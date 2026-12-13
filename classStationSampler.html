@@ -441,7 +441,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;{</div>
-<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(values.size()) == <a class="code" href="classStationSampler.html#a07f43561386832e5c717f88d054ec066">m_ncolumns</a>);</div>
+<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;    <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(values.size()) == <a class="code" href="classStationSampler.html#a07f43561386832e5c717f88d054ec066">m_ncolumns</a>);</div>
 <div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160; </div>
 <div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;    <span class="keywordflow">if</span> (ParallelDescriptor::IOProcessor()) {</div>
 <div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;        <a class="code" href="classStationSampler.html#af161a47fa166afb1db81f8b3b2ecebc2">m_times</a>.push_back(time);</div>
@@ -451,7 +451,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;        <span class="keywordflow">if</span> (<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="classStationSampler.html#af161a47fa166afb1db81f8b3b2ecebc2">m_times</a>.size()) &gt;= <a class="code" href="classStationSampler.html#a55d92259f4509015a6edd5acadf5007e">m_buffer_steps</a>) { <a class="code" href="classStationSampler.html#a6b75516b8ff18fccf00a5808da63fd45">flush</a>(); }</div>
 <div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;    }</div>
 <div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a936d68f0469ff11bf837277cb2b2c768"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.length()[2]==khi+1)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aclassStationSampler_html_a07f43561386832e5c717f88d054ec066"><div class="ttname"><a href="classStationSampler.html#a07f43561386832e5c717f88d054ec066">StationSampler::m_ncolumns</a></div><div class="ttdeci">int m_ncolumns</div><div class="ttdef"><b>Definition:</b> ERF_StationSampler.H:273</div></div>
 <div class="ttc" id="aclassStationSampler_html_a5fe121761f077c7dabaee6b662019982"><div class="ttname"><a href="classStationSampler.html#a5fe121761f077c7dabaee6b662019982">StationSampler::m_epoch_times</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; m_epoch_times</div><div class="ttdef"><b>Definition:</b> ERF_StationSampler.H:279</div></div>
 <div class="ttc" id="aclassStationSampler_html_a6284bdc27a4587327edc468ed1b0a4bc"><div class="ttname"><a href="classStationSampler.html#a6284bdc27a4587327edc468ed1b0a4bc">StationSampler::m_rows</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; m_rows</div><div class="ttdef"><b>Definition:</b> ERF_StationSampler.H:280</div></div>
@@ -463,7 +463,7 @@ Here is the call graph for this function:</div>
 <div class="center"><img src="classStationSampler_ad24b848451026f2c964889cd7a2723bb_cgraph.png" border="0" usemap="#aclassStationSampler_ad24b848451026f2c964889cd7a2723bb_cgraph" alt=""/></div>
 <map name="aclassStationSampler_ad24b848451026f2c964889cd7a2723bb_cgraph" id="aclassStationSampler_ad24b848451026f2c964889cd7a2723bb_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,212,32"/>
-<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a936d68f0469ff11bf837277cb2b2c768" title=" " alt="" coords="260,5,443,32"/>
+<area shape="rect" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7" title=" " alt="" coords="260,5,443,32"/>
 </map>
 </div>
 
@@ -721,7 +721,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00439"></a><span class="lineno">  439</span>&#160;    }</div>
 <div class="line"><a name="l00440"></a><span class="lineno">  440</span>&#160;    <span class="keywordflow">return</span> std::string(station_format_tag) + <span class="stringliteral">&quot; &quot;</span> + signature_hash(os.str());</div>
 <div class="line"><a name="l00441"></a><span class="lineno">  441</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a8fb3bd5ad3c5764ad93ca714ea8b3b31"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a8fb3bd5ad3c5764ad93ca714ea8b3b31">height</a></div><div class="ttdeci">Real height</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:39</div></div>
+<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a8fb3bd5ad3c5764ad93ca714ea8b3b31"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a8fb3bd5ad3c5764ad93ca714ea8b3b31">height</a></div><div class="ttdeci">Real height</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:41</div></div>
 <div class="ttc" id="aclassStationSampler_html_a02f80b0eb76d56666000b537317982c5"><div class="ttname"><a href="classStationSampler.html#a02f80b0eb76d56666000b537317982c5">StationSampler::m_write_timestamp</a></div><div class="ttdeci">bool m_write_timestamp</div><div class="ttdef"><b>Definition:</b> ERF_StationSampler.H:289</div></div>
 <div class="ttc" id="astructStationVar_html_a37c1804a3af1526fc48f24015f251605"><div class="ttname"><a href="structStationVar.html#a37c1804a3af1526fc48f24015f251605">StationVar::units</a></div><div class="ttdeci">std::string units</div><div class="ttdef"><b>Definition:</b> ERF_StationSampler.H:73</div></div>
 <div class="ttc" id="astructStationVar_html_aba9d81965b62ef79f7ea9dbe12ce611d"><div class="ttname"><a href="structStationVar.html#aba9d81965b62ef79f7ea9dbe12ce611d">StationVar::is_missing</a></div><div class="ttdeci">bool is_missing</div><div class="ttdef"><b>Definition:</b> ERF_StationSampler.H:75</div></div>
