@@ -128,10 +128,11 @@ var NAVTREEINDEX12 =
 "ERF__MakeGradP_8cpp.html#afd0392b205541fa8f452bb5ce02c5cb5":[3,0,1,26,15,1],
 "ERF__MakeGradP_8cpp.html#afde4ff92510ead5d606ce7e429f8596c":[3,0,1,26,15,8],
 "ERF__MakeMomSources_8cpp.html":[3,0,1,26,16],
-"ERF__MakeMomSources_8cpp.html#a9160fdb669aa1370e3579991c5723b67":[3,0,1,26,16,0],
+"ERF__MakeMomSources_8cpp.html#a06200555d43505f601a2594f40e3a152":[3,0,1,26,16,0],
 "ERF__MakeNewArrays_8cpp.html":[3,0,1,42],
-"ERF__MakeNewArrays_8cpp.html#a5eb928f982e00399a6ada27244828695":[3,0,1,42,1],
-"ERF__MakeNewArrays_8cpp.html#ae9a120cddeef93c0563477237fe9d5b2":[3,0,1,42,0],
+"ERF__MakeNewArrays_8cpp.html#a5eb928f982e00399a6ada27244828695":[3,0,1,42,2],
+"ERF__MakeNewArrays_8cpp.html#ad815865f34853e895550c681006034ab":[3,0,1,42,0],
+"ERF__MakeNewArrays_8cpp.html#ae9a120cddeef93c0563477237fe9d5b2":[3,0,1,42,1],
 "ERF__MakeNewLevel_8cpp.html":[3,0,1,43],
 "ERF__MakeNewLevel_8cpp.html#a45a8c6ee4307c85a9e785eb29e541ea7":[3,0,1,43,0],
 "ERF__MakeNewLevel_8cpp.html#a6f3a71654e447136d4e48495860c877b":[3,0,1,43,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "ERF__MoistPerturbation_8H_source.html":[3,0,1,23,53],
 "ERF__MoistUtils_8H.html":[3,0,1,31,35],
 "ERF__MoistUtils_8H.html#a56f0a685c1a466fb561a472825b0a74d":[3,0,1,31,35,5],
-"ERF__MoistUtils_8H.html#a7aeb5dcc6b510a14357233c04b16a8c1":[3,0,1,31,35,1],
-"ERF__MoistUtils_8H.html#a84e52f9faae4809d31ca76dd95aafa19":[3,0,1,31,35,3]
+"ERF__MoistUtils_8H.html#a7aeb5dcc6b510a14357233c04b16a8c1":[3,0,1,31,35,1]
 };

@@ -144,6 +144,7 @@ var namespaces_dup =
       [ "lad_quadrature_points", "namespaceerf__detail__ForestDrag.html#a361e4d0b27d43f25fae51a44a964cf9e", null ]
     ] ],
     [ "erf_detail_MakeNewArrays", "namespaceerf__detail__MakeNewArrays.html", [
+      [ "buffer_immersed_building_edges", "namespaceerf__detail__MakeNewArrays.html#ad815865f34853e895550c681006034ab", null ],
       [ "set_covered_face_velocity", "namespaceerf__detail__MakeNewArrays.html#ae9a120cddeef93c0563477237fe9d5b2", null ],
       [ "set_test_mapfactor", "namespaceerf__detail__MakeNewArrays.html#a5eb928f982e00399a6ada27244828695", null ]
     ] ],

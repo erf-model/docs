@@ -148,35 +148,35 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00572"></a><span class="lineno">  572</span>&#160;{</div>
-<div class="line"><a name="l00573"></a><span class="lineno">  573</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ncomp = dst.nComp();</div>
-<div class="line"><a name="l00574"></a><span class="lineno">  574</span>&#160;    <span class="keywordflow">if</span> (crse_mf != <span class="keyword">nullptr</span>) {</div>
-<div class="line"><a name="l00575"></a><span class="lineno">  575</span>&#160;        MultiFab <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>(dst.boxArray(), dst.DistributionMap(), ncomp, 0);</div>
-<div class="line"><a name="l00576"></a><span class="lineno">  576</span>&#160;        Vector&lt;BCRec&gt; bcs(ncomp); <span class="comment">// unused by pc_interp, which needs no coarse ghost cells</span></div>
-<div class="line"><a name="l00577"></a><span class="lineno">  577</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; ncomp; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
-<div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setLo(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
-<div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setHi(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
-<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;            }</div>
-<div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;        }</div>
-<div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;        InterpFromCoarseLevel(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>, IntVect(0), IntVect(0), *crse_mf, 0, 0, ncomp,</div>
-<div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160;                              crse_geom, fine_geom, ratio, &amp;pc_interp, bcs, 0);</div>
-<div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a> = fine_geom.Domain().smallEnd(2);</div>
-<div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(dst, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00587"></a><span class="lineno">  587</span>&#160;            Box bx = mfi.tilebox();</div>
-<div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;            <span class="keywordflow">if</span> (bx.smallEnd(2) &gt; <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;            bx.setBig(2, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>);</div>
-<div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; dst_arr = dst.array(mfi);</div>
-<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; tmp_arr = <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.const_array(mfi);</div>
-<div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, ncomp, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) noexcept</div>
-<div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;            {</div>
-<div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;                dst_arr(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = tmp_arr(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
-<div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;            });</div>
-<div class="line"><a name="l00596"></a><span class="lineno">  596</span>&#160;        }</div>
-<div class="line"><a name="l00597"></a><span class="lineno">  597</span>&#160;    }</div>
-<div class="line"><a name="l00598"></a><span class="lineno">  598</span>&#160;    <span class="keywordflow">if</span> (old_mf != <span class="keyword">nullptr</span>) { dst.ParallelCopy(*old_mf, 0, 0, ncomp); }</div>
-<div class="line"><a name="l00599"></a><span class="lineno">  599</span>&#160;    dst.FillBoundary(fine_geom.periodicity());</div>
-<div class="line"><a name="l00600"></a><span class="lineno">  600</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160;{</div>
+<div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ncomp = dst.nComp();</div>
+<div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;    <span class="keywordflow">if</span> (crse_mf != <span class="keyword">nullptr</span>) {</div>
+<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;        MultiFab <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>(dst.boxArray(), dst.DistributionMap(), ncomp, 0);</div>
+<div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;        Vector&lt;BCRec&gt; bcs(ncomp); <span class="comment">// unused by pc_interp, which needs no coarse ghost cells</span></div>
+<div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; ncomp; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00594"></a><span class="lineno">  594</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
+<div class="line"><a name="l00595"></a><span class="lineno">  595</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setLo(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
+<div class="line"><a name="l00596"></a><span class="lineno">  596</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setHi(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
+<div class="line"><a name="l00597"></a><span class="lineno">  597</span>&#160;            }</div>
+<div class="line"><a name="l00598"></a><span class="lineno">  598</span>&#160;        }</div>
+<div class="line"><a name="l00599"></a><span class="lineno">  599</span>&#160;        InterpFromCoarseLevel(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>, IntVect(0), IntVect(0), *crse_mf, 0, 0, ncomp,</div>
+<div class="line"><a name="l00600"></a><span class="lineno">  600</span>&#160;                              crse_geom, fine_geom, ratio, &amp;pc_interp, bcs, 0);</div>
+<div class="line"><a name="l00601"></a><span class="lineno">  601</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a> = fine_geom.Domain().smallEnd(2);</div>
+<div class="line"><a name="l00602"></a><span class="lineno">  602</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(dst, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00603"></a><span class="lineno">  603</span>&#160;            Box bx = mfi.tilebox();</div>
+<div class="line"><a name="l00604"></a><span class="lineno">  604</span>&#160;            <span class="keywordflow">if</span> (bx.smallEnd(2) &gt; <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00605"></a><span class="lineno">  605</span>&#160;            bx.setBig(2, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>);</div>
+<div class="line"><a name="l00606"></a><span class="lineno">  606</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; dst_arr = dst.array(mfi);</div>
+<div class="line"><a name="l00607"></a><span class="lineno">  607</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span>&amp; tmp_arr = <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>.const_array(mfi);</div>
+<div class="line"><a name="l00608"></a><span class="lineno">  608</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, ncomp, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) noexcept</div>
+<div class="line"><a name="l00609"></a><span class="lineno">  609</span>&#160;            {</div>
+<div class="line"><a name="l00610"></a><span class="lineno">  610</span>&#160;                dst_arr(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = tmp_arr(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
+<div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;            });</div>
+<div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;        }</div>
+<div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;    }</div>
+<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;    <span class="keywordflow">if</span> (old_mf != <span class="keyword">nullptr</span>) { dst.ParallelCopy(*old_mf, 0, 0, ncomp); }</div>
+<div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;    dst.FillBoundary(fine_geom.periodicity());</div>
+<div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__KE_8H_html_a0bf09411f9d81d1b592910222600fb45"><div class="ttname"><a href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a></div><div class="ttdeci">const int klo</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_KE.H:9</div></div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
@@ -347,30 +347,30 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>Set the thin-body flux mask to 0 on the listed faces. The mask lives in the default arena, which is device memory on GPU builds, so the faces are copied to the device and set in a kernel; the diagnostic print loops over the host list and reads no device memory. </p>
-<div class="fragment"><div class="line"><a name="l02169"></a><span class="lineno"> 2169</span>&#160;{</div>
-<div class="line"><a name="l02170"></a><span class="lineno"> 2170</span>&#160;    <span class="keywordflow">if</span> (faces.empty()) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><a name="l02171"></a><span class="lineno"> 2171</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nf = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(faces.size());</div>
-<div class="line"><a name="l02172"></a><span class="lineno"> 2172</span>&#160;    Gpu::DeviceVector&lt;IntVect&gt; d_faces(nf);</div>
-<div class="line"><a name="l02173"></a><span class="lineno"> 2173</span>&#160;    Gpu::copy(Gpu::hostToDevice, faces.begin(), faces.end(), d_faces.begin());</div>
-<div class="line"><a name="l02174"></a><span class="lineno"> 2174</span>&#160;    <span class="keyword">const</span> IntVect* f = d_faces.data();</div>
-<div class="line"><a name="l02175"></a><span class="lineno"> 2175</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(imask, TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
-<div class="line"><a name="l02176"></a><span class="lineno"> 2176</span>&#160;    {</div>
-<div class="line"><a name="l02177"></a><span class="lineno"> 2177</span>&#160;        Array4&lt;int&gt; <span class="keyword">const</span>&amp; imask_arr = imask.array(mfi);</div>
-<div class="line"><a name="l02178"></a><span class="lineno"> 2178</span>&#160;        <span class="keyword">const</span> Box fbx = mfi.nodaltilebox(dir);</div>
-<div class="line"><a name="l02179"></a><span class="lineno"> 2179</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(nf, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> iv) noexcept</div>
-<div class="line"><a name="l02180"></a><span class="lineno"> 2180</span>&#160;        {</div>
-<div class="line"><a name="l02181"></a><span class="lineno"> 2181</span>&#160;            <span class="keywordflow">if</span> (fbx.contains(f[iv])) { imask_arr(f[iv]) = 0; }</div>
-<div class="line"><a name="l02182"></a><span class="lineno"> 2182</span>&#160;        });</div>
-<div class="line"><a name="l02183"></a><span class="lineno"> 2183</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; faceidx : faces) {</div>
-<div class="line"><a name="l02184"></a><span class="lineno"> 2184</span>&#160;            <span class="keywordflow">if</span> (fbx.contains(faceidx)) {</div>
-<div class="line"><a name="l02185"></a><span class="lineno"> 2185</span>&#160;                amrex::AllPrint() &lt;&lt; <span class="stringliteral">&quot;  mask &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; at &quot;</span> &lt;&lt; faceidx &lt;&lt; std::endl;</div>
-<div class="line"><a name="l02186"></a><span class="lineno"> 2186</span>&#160;            }</div>
-<div class="line"><a name="l02187"></a><span class="lineno"> 2187</span>&#160;        }</div>
-<div class="line"><a name="l02188"></a><span class="lineno"> 2188</span>&#160;    }</div>
-<div class="line"><a name="l02189"></a><span class="lineno"> 2189</span>&#160;    <span class="comment">// The MFIter may have launched on several streams; wait for all of them before d_faces</span></div>
-<div class="line"><a name="l02190"></a><span class="lineno"> 2190</span>&#160;    <span class="comment">// goes out of scope (a one-time setup, so a device-wide sync costs nothing)</span></div>
-<div class="line"><a name="l02191"></a><span class="lineno"> 2191</span>&#160;    Gpu::synchronize();</div>
-<div class="line"><a name="l02192"></a><span class="lineno"> 2192</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l02208"></a><span class="lineno"> 2208</span>&#160;{</div>
+<div class="line"><a name="l02209"></a><span class="lineno"> 2209</span>&#160;    <span class="keywordflow">if</span> (faces.empty()) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l02210"></a><span class="lineno"> 2210</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nf = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(faces.size());</div>
+<div class="line"><a name="l02211"></a><span class="lineno"> 2211</span>&#160;    Gpu::DeviceVector&lt;IntVect&gt; d_faces(nf);</div>
+<div class="line"><a name="l02212"></a><span class="lineno"> 2212</span>&#160;    Gpu::copy(Gpu::hostToDevice, faces.begin(), faces.end(), d_faces.begin());</div>
+<div class="line"><a name="l02213"></a><span class="lineno"> 2213</span>&#160;    <span class="keyword">const</span> IntVect* f = d_faces.data();</div>
+<div class="line"><a name="l02214"></a><span class="lineno"> 2214</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(imask, TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
+<div class="line"><a name="l02215"></a><span class="lineno"> 2215</span>&#160;    {</div>
+<div class="line"><a name="l02216"></a><span class="lineno"> 2216</span>&#160;        Array4&lt;int&gt; <span class="keyword">const</span>&amp; imask_arr = imask.array(mfi);</div>
+<div class="line"><a name="l02217"></a><span class="lineno"> 2217</span>&#160;        <span class="keyword">const</span> Box fbx = mfi.nodaltilebox(dir);</div>
+<div class="line"><a name="l02218"></a><span class="lineno"> 2218</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(nf, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> iv) noexcept</div>
+<div class="line"><a name="l02219"></a><span class="lineno"> 2219</span>&#160;        {</div>
+<div class="line"><a name="l02220"></a><span class="lineno"> 2220</span>&#160;            <span class="keywordflow">if</span> (fbx.contains(f[iv])) { imask_arr(f[iv]) = 0; }</div>
+<div class="line"><a name="l02221"></a><span class="lineno"> 2221</span>&#160;        });</div>
+<div class="line"><a name="l02222"></a><span class="lineno"> 2222</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; faceidx : faces) {</div>
+<div class="line"><a name="l02223"></a><span class="lineno"> 2223</span>&#160;            <span class="keywordflow">if</span> (fbx.contains(faceidx)) {</div>
+<div class="line"><a name="l02224"></a><span class="lineno"> 2224</span>&#160;                amrex::AllPrint() &lt;&lt; <span class="stringliteral">&quot;  mask &quot;</span> &lt;&lt; <a class="code" href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a> &lt;&lt; <span class="stringliteral">&quot; at &quot;</span> &lt;&lt; faceidx &lt;&lt; std::endl;</div>
+<div class="line"><a name="l02225"></a><span class="lineno"> 2225</span>&#160;            }</div>
+<div class="line"><a name="l02226"></a><span class="lineno"> 2226</span>&#160;        }</div>
+<div class="line"><a name="l02227"></a><span class="lineno"> 2227</span>&#160;    }</div>
+<div class="line"><a name="l02228"></a><span class="lineno"> 2228</span>&#160;    <span class="comment">// The MFIter may have launched on several streams; wait for all of them before d_faces</span></div>
+<div class="line"><a name="l02229"></a><span class="lineno"> 2229</span>&#160;    <span class="comment">// goes out of scope (a one-time setup, so a device-wide sync costs nothing)</span></div>
+<div class="line"><a name="l02230"></a><span class="lineno"> 2230</span>&#160;    Gpu::synchronize();</div>
+<div class="line"><a name="l02231"></a><span class="lineno"> 2231</span>&#160;}</div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:162</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#af4f87fb01d61c18d8eb85ac5ac159785">ERF::init_thin_body()</a>.</p>

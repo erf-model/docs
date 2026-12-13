@@ -14,6 +14,7 @@ var classWRFSurfaceFields =
       [ "SEAICE", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250aa67fbc3c06e2f51df2d12b40ec330fe5", null ],
       [ "SNOW", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a5b93646ac0ddec8af3c0d78a094d0fc3", null ],
       [ "SNOWH", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a4b5d7248e0b29ebbfda3c213dc3f0410", null ],
+      [ "BuildingHeights", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a5a51b9f7175f649a41f43bf88f6a36cf", null ],
       [ "TSLB", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a0f4c94a2abb486b4ab518e99452e80eb", null ],
       [ "SMOIS", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a112e5982c41b98c0a6744bf73c30b772", null ],
       [ "ZS", "classWRFSurfaceFields.html#a2e7df8c87c3900bb76feb7840c80d250a8a6b178d3af0a5a9b2744ca31921d5e2", null ],

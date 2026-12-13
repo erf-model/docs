@@ -1,12 +1,17 @@
 var classTerrainIF =
 [
-    [ "TerrainIF", "classTerrainIF.html#a15829e0ff64d15364bc65a2f1f975734", null ],
+    [ "TerrainIF", "classTerrainIF.html#a67ffc29cc19eb5f86cf526af52e4ccaf", null ],
     [ "operator()", "classTerrainIF.html#ad7eb62071230ad12fbaa91ec2a13f110", null ],
     [ "operator()", "classTerrainIF.html#abaaf17ea73c5db0f4c592b6114fa8f0e", null ],
+    [ "data_x_hi", "classTerrainIF.html#a8bf82da1c01a47cbf75c43c677a20d81", null ],
+    [ "data_x_lo", "classTerrainIF.html#a6f0ed1c4f55b1c7fe857b607dd4c54a7", null ],
+    [ "data_y_hi", "classTerrainIF.html#aa731f8279c4f1989523f973831a67a1b", null ],
+    [ "data_y_lo", "classTerrainIF.html#affefbab70d287964ee66805a0e62c7db", null ],
     [ "dx", "classTerrainIF.html#a9ef300b60a513a54e515d7230c9fa6b6", null ],
     [ "dy", "classTerrainIF.html#ac74d67f8ed14ea0779e6c29c4bd28477", null ],
     [ "dz", "classTerrainIF.html#aecd6581c288aa552c200147254af5f80", null ],
     [ "dz_s", "classTerrainIF.html#a737713ea9ad59cb13fd2e1763a36c7f6", null ],
+    [ "height_is_computational", "classTerrainIF.html#a55f96caffc53d244bbe0eef693f3f6d3", null ],
     [ "i_hi", "classTerrainIF.html#ac0d5a1af6e129489c058ac5308936f8f", null ],
     [ "j_hi", "classTerrainIF.html#ab4cd1fad98e4360ccdc55688eafbb1e2", null ],
     [ "k_hi", "classTerrainIF.html#a5a2b6c58e209754e0c53b237af85b6a2", null ],
@@ -17,5 +22,8 @@ var classTerrainIF =
     [ "prob_lo_x", "classTerrainIF.html#a173b6335da7186e54da1a21d2c710053", null ],
     [ "prob_lo_y", "classTerrainIF.html#a61ba7f6df699e91cb09f22254ce15756", null ],
     [ "prob_lo_z", "classTerrainIF.html#aac642e338bc723b2634616e0bf394332", null ],
-    [ "terr_arr", "classTerrainIF.html#a523acccd9975c290c18bf83f740f3522", null ]
+    [ "regular_offset", "classTerrainIF.html#affb42a483802250af5defcc55a01e604", null ],
+    [ "terr_arr", "classTerrainIF.html#a523acccd9975c290c18bf83f740f3522", null ],
+    [ "zero_height_is_regular", "classTerrainIF.html#adbdb5e110b8db7c013d34b8ecd3e7576", null ],
+    [ "zero_outside_data", "classTerrainIF.html#a6cc975894fffa1203a4685447b27704f", null ]
 ];
