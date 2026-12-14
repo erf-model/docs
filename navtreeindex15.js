@@ -1,5 +1,6 @@
 var NAVTREEINDEX15 =
 {
+"ERF__Plotfile2DCatalog_8cpp.html#a7c0a4f8c0ebedcf22aafbf1d26efe933":[3,0,1,13,19,7],
 "ERF__Plotfile2DCatalog_8cpp.html#a81399e854523fc42cd44a68d439260b6":[3,0,1,13,19,0],
 "ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231":[3,0,1,13,19,9],
 "ERF__Plotfile2DCatalog_8cpp.html#a9d8a43adf9fd3fd5efa57e1f9140ca72":[3,0,1,13,19,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "ERF__PoissonSolve__tb_8cpp.html":[3,0,1,15,8],
 "ERF__PoissonSolve__tb_8cpp.html#a943a93ec0af2857a30eff9346a3b1ad1":[3,0,1,15,8,0],
 "ERF__PoissonWallDist_8cpp.html":[3,0,1,15,9],
-"ERF__PoissonWallDist_8cpp.html#a573a734aad8a42fd5f3e4564b165337d":[3,0,1,15,9,1],
-"ERF__PoissonWallDist_8cpp.html#a847c863fe70740478b1919a5329ed34f":[3,0,1,15,9,0]
+"ERF__PoissonWallDist_8cpp.html#a573a734aad8a42fd5f3e4564b165337d":[3,0,1,15,9,1]
 };

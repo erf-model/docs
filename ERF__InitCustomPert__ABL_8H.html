@@ -227,13 +227,13 @@ Variables</h2></td></tr>
 <tr class="separator:a5fdebea6ddeebd0fe3162c2a61ea92fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1298ab2d36f0e928bf26dfcdc928de4a"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#a1298ab2d36f0e928bf26dfcdc928de4a">prob_lo_y</a> = geomdata.ProbLo(1)</td></tr>
 <tr class="separator:a1298ab2d36f0e928bf26dfcdc928de4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0f963bc1a9e410598a9ee4d8a7deb75d"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#a0f963bc1a9e410598a9ee4d8a7deb75d">prob_lo_z</a> = phys_zlo(geomdata, lev)</td></tr>
+<tr class="memitem:a0f963bc1a9e410598a9ee4d8a7deb75d"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#a0f963bc1a9e410598a9ee4d8a7deb75d">prob_lo_z</a> = phys_zlo(<a class="el" href="ERF__UpdateRhoThetaSources__AcousticEnergy_8H.html#ac7d9204a47ebecda9dad7a1dd5c27a41">geomdata</a>, lev)</td></tr>
 <tr class="separator:a0f963bc1a9e410598a9ee4d8a7deb75d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8ff13856e6ad7054a064225139db9598"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#a8ff13856e6ad7054a064225139db9598">prob_hi_x</a> = geomdata.ProbHi(0)</td></tr>
 <tr class="separator:a8ff13856e6ad7054a064225139db9598"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b258aecc50fdc8b1eae95dca1f5dddf"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#a7b258aecc50fdc8b1eae95dca1f5dddf">prob_hi_y</a> = geomdata.ProbHi(1)</td></tr>
 <tr class="separator:a7b258aecc50fdc8b1eae95dca1f5dddf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa27b0347dcd847b0664d5ab3076681df"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#aa27b0347dcd847b0664d5ab3076681df">prob_hi_z</a> = phys_zhi(geomdata, lev)</td></tr>
+<tr class="memitem:aa27b0347dcd847b0664d5ab3076681df"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#aa27b0347dcd847b0664d5ab3076681df">prob_hi_z</a> = phys_zhi(<a class="el" href="ERF__UpdateRhoThetaSources__AcousticEnergy_8H.html#ac7d9204a47ebecda9dad7a1dd5c27a41">geomdata</a>, lev)</td></tr>
 <tr class="separator:aa27b0347dcd847b0664d5ab3076681df"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae5450596e2e56e7d0353b95763c4a722"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__InitCustomPert__ABL_8H.html#ae5450596e2e56e7d0353b95763c4a722">xc</a> = <a class="el" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="el" href="ERF__InitCustomPertVels__TurbulentInflow_8H.html#a5fdebea6ddeebd0fe3162c2a61ea92fa">prob_lo_x</a> + <a class="el" href="ERF__InitCustomPertVels__TurbulentInflow_8H.html#a8ff13856e6ad7054a064225139db9598">prob_hi_x</a>)</td></tr>
 <tr class="separator:ae5450596e2e56e7d0353b95763c4a722"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1737,7 +1737,7 @@ Here is the caller graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const Real prob_hi_z = phys_zhi(geomdata, lev)</td>
+          <td class="memname">const Real prob_hi_z = phys_zhi(<a class="el" href="ERF__UpdateRhoThetaSources__AcousticEnergy_8H.html#ac7d9204a47ebecda9dad7a1dd5c27a41">geomdata</a>, lev)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1783,7 +1783,7 @@ Here is the caller graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const Real prob_lo_z = phys_zlo(geomdata, lev)</td>
+          <td class="memname">const Real prob_lo_z = phys_zlo(<a class="el" href="ERF__UpdateRhoThetaSources__AcousticEnergy_8H.html#ac7d9204a47ebecda9dad7a1dd5c27a41">geomdata</a>, lev)</td>
         </tr>
       </table>
 </div><div class="memdoc">

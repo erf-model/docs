@@ -163,10 +163,11 @@ var NAVTREEINDEX12 =
 "ERF__MakeNewArrays_8cpp.html#ad815865f34853e895550c681006034ab":[3,0,1,42,0],
 "ERF__MakeNewArrays_8cpp.html#ae9a120cddeef93c0563477237fe9d5b2":[3,0,1,42,1],
 "ERF__MakeNewLevel_8cpp.html":[3,0,1,43],
-"ERF__MakeNewLevel_8cpp.html#a45a8c6ee4307c85a9e785eb29e541ea7":[3,0,1,43,0],
-"ERF__MakeNewLevel_8cpp.html#a6f3a71654e447136d4e48495860c877b":[3,0,1,43,1],
-"ERF__MakeNewLevel_8cpp.html#a7fc1c907ce7e1aa03e69d9a86e679bb8":[3,0,1,43,2],
-"ERF__MakeNewLevel_8cpp.html#a8c9e6883145b36950b6e468cbd9d39d7":[3,0,1,43,3],
+"ERF__MakeNewLevel_8cpp.html#a45a8c6ee4307c85a9e785eb29e541ea7":[3,0,1,43,1],
+"ERF__MakeNewLevel_8cpp.html#a6f3a71654e447136d4e48495860c877b":[3,0,1,43,2],
+"ERF__MakeNewLevel_8cpp.html#a7fc1c907ce7e1aa03e69d9a86e679bb8":[3,0,1,43,3],
+"ERF__MakeNewLevel_8cpp.html#a8c9e6883145b36950b6e468cbd9d39d7":[3,0,1,43,4],
+"ERF__MakeNewLevel_8cpp.html#af2a65ec1667009c761599eb764a25a82":[3,0,1,43,0],
 "ERF__MakeSources_8cpp.html":[3,0,1,26,17],
 "ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e":[3,0,1,26,17,0],
 "ERF__MakeSubdomains_8cpp.html":[3,0,1,31,33],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "ERF__MicrophysicsConstants_8H.html#a86f34aeefa355fa0d6d0cca8f033a878":[3,0,1,17,15,31],
 "ERF__MicrophysicsConstants_8H.html#a9180d622aa39d89312941eba03fa1347":[3,0,1,17,15,45],
 "ERF__MicrophysicsConstants_8H.html#a956656dbad95153bb8d3f0e42fa3d356":[3,0,1,17,15,32],
-"ERF__MicrophysicsConstants_8H.html#aaa2fd2941341ea7699a9acfb434b2ee1":[3,0,1,17,15,28],
-"ERF__MicrophysicsConstants_8H.html#ab24d300166813654b7d8adb31bc71938":[3,0,1,17,15,40]
+"ERF__MicrophysicsConstants_8H.html#aaa2fd2941341ea7699a9acfb434b2ee1":[3,0,1,17,15,28]
 };

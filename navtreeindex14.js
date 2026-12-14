@@ -1,5 +1,6 @@
 var NAVTREEINDEX14 =
 {
+"ERF__NumericalDiffusion_8H.html#a2985fd8720853d6b8c663c68744dbd97":[3,0,1,26,20,0],
 "ERF__NumericalDiffusion_8H.html#a5b59ac118301bfe3aea02714c44e450b":[3,0,1,26,20,1],
 "ERF__NumericalDiffusion_8H.html#af11ceb0a12d08a452ef05f17cad14244":[3,0,1,26,20,3],
 "ERF__NumericalDiffusion_8H.html#af1706d0e5099a10396310b398bccc33a":[3,0,1,26,20,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX14 =
 "ERF__Plotfile2DCatalog_8cpp.html#a0ed70bc8256f5893480c5539f085dcc8":[3,0,1,13,19,3],
 "ERF__Plotfile2DCatalog_8cpp.html#a176affa62ade3b3a46ee6594a4a10f54":[3,0,1,13,19,6],
 "ERF__Plotfile2DCatalog_8cpp.html#a3c4b8b29c57c9932f64698789cb1f797":[3,0,1,13,19,2],
-"ERF__Plotfile2DCatalog_8cpp.html#a5ba6865d273f6790f23bd0f222a919d1":[3,0,1,13,19,8],
-"ERF__Plotfile2DCatalog_8cpp.html#a7c0a4f8c0ebedcf22aafbf1d26efe933":[3,0,1,13,19,7]
+"ERF__Plotfile2DCatalog_8cpp.html#a5ba6865d273f6790f23bd0f222a919d1":[3,0,1,13,19,8]
 };

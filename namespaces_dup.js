@@ -149,6 +149,7 @@ var namespaces_dup =
       [ "set_test_mapfactor", "namespaceerf__detail__MakeNewArrays.html#a5eb928f982e00399a6ada27244828695", null ]
     ] ],
     [ "erf_detail_MakeNewLevel", "namespaceerf__detail__MakeNewLevel.html", [
+      [ "fill_mp_heating", "namespaceerf__detail__MakeNewLevel.html#af2a65ec1667009c761599eb764a25a82", null ],
       [ "fill_qmoist_restart_var", "namespaceerf__detail__MakeNewLevel.html#a45a8c6ee4307c85a9e785eb29e541ea7", null ],
       [ "fill_time_average_sum", "namespaceerf__detail__MakeNewLevel.html#a6f3a71654e447136d4e48495860c877b", null ],
       [ "mask_thin_body_faces", "namespaceerf__detail__MakeNewLevel.html#a7fc1c907ce7e1aa03e69d9a86e679bb8", null ]
