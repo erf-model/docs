@@ -1,5 +1,7 @@
 var NAVTREEINDEX4 =
 {
+"ERF__FireEngineRegistry_8cpp.html#a632bf27a3b7548aa5a5063f9f31e07b0":[3,0,1,9,6,2],
+"ERF__FireEngineRegistry_8cpp.html#ab8f34fba42ca48e92ee2e13fe19d2355":[3,0,1,9,6,1],
 "ERF__FireEngineTemplate_8H.html":[3,0,1,9,8],
 "ERF__FireEngineTemplate_8H_source.html":[3,0,1,9,8],
 "ERF__FireEngine_8H.html":[3,0,1,9,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__HSEUtils_8H.html#a55153787402d793be9dfc06e24f26754":[3,0,1,31,18,4],
 "ERF__HSEUtils_8H.html#a5d26e9af602715b10f6e49edf53a4bc2":[3,0,1,31,18,14],
 "ERF__HSEUtils_8H.html#a72832d9bbaa8973974447b8c687c3921":[3,0,1,31,18,9],
-"ERF__HSEUtils_8H.html#a8627fbb6be04bfadbf4c8b853f7d4298":[3,0,1,31,18,10],
-"ERF__HSEUtils_8H.html#a93eeda69900b26bd79434e93de590781":[3,0,1,31,18,16],
-"ERF__HSEUtils_8H.html#aace33d14958f235a111e6cead400a61e":[3,0,1,31,18,20]
+"ERF__HSEUtils_8H.html#a8627fbb6be04bfadbf4c8b853f7d4298":[3,0,1,31,18,10]
 };

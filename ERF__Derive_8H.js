@@ -3,6 +3,7 @@ var ERF__Derive_8H =
     [ "erf_derenstrophysq", "ERF__Derive_8H.html#add92f6727c3836e499820f2a0b1c4d5e", null ],
     [ "erf_derhelicity", "ERF__Derive_8H.html#ad6f8c334c680184a375cabfc25fd01a1", null ],
     [ "erf_derKE", "ERF__Derive_8H.html#a4ae8445c6757b1d0c873e2d4145c1da8", null ],
+    [ "erf_derlatconv", "ERF__Derive_8H.html#ab8401b563552e46bf3af5e01a6c1894d", null ],
     [ "erf_derlocalhelicity", "ERF__Derive_8H.html#a25de070c2722529a6981768298e67248", null ],
     [ "erf_dermagvel", "ERF__Derive_8H.html#ab56d67d467e4381278f3a4ee05d8ac2d", null ],
     [ "erf_dermagvelsq", "ERF__Derive_8H.html#a73c1e1bed53bf6998df09bfd3a01a961", null ],

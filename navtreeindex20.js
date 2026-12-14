@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"ERF__SedimentationFlux_8H.html#a47aa75012ec159fee27f0806bff6c4c0":[3,0,1,17,16,1],
+"ERF__SedimentationFlux_8H_source.html":[3,0,1,17,16],
 "ERF__SetupDiff_8H.html":[3,0,1,6,31],
 "ERF__SetupDiff_8H_source.html":[3,0,1,6,31],
 "ERF__SetupScalarDiffusion_8H.html":[3,0,1,6,32],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__SrcHeaders_8H.html#acff42278ebe9e419401509172968371f":[3,0,1,26,21,5],
 "ERF__SrcHeaders_8H.html#ae6df86c4a92800685e4b76af39323a5f":[3,0,1,26,21,9],
 "ERF__SrcHeaders_8H.html#af3c752479136ad9502f0bae7f6caaaaf":[3,0,1,26,21,3],
-"ERF__SrcHeaders_8H_source.html":[3,0,1,26,21],
-"ERF__StationSampler_8H.html":[3,0,1,13,57],
-"ERF__StationSampler_8H.html#a039f1c0c3455ddbc2d90ff1307b5cb31":[3,0,1,13,57,7]
+"ERF__SrcHeaders_8H_source.html":[3,0,1,26,21]
 };

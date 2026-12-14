@@ -38,6 +38,8 @@ var namespaces_dup =
       [ "erf_derhelicity", "namespacederived.html#a08daea4ea9f5a994fabf82dfb74f7b23", null ],
       [ "erf_derKE", "namespacederived.html#a4ae8445c6757b1d0c873e2d4145c1da8", null ],
       [ "erf_derKE", "namespacederived.html#a3cc76e67c0f746748aef32a5a5e57609", null ],
+      [ "erf_derlatconv", "namespacederived.html#ab8401b563552e46bf3af5e01a6c1894d", null ],
+      [ "erf_derlatconv", "namespacederived.html#a9f62b2d969137750cbb8105f1ffeb183", null ],
       [ "erf_derlocalhelicity", "namespacederived.html#a25de070c2722529a6981768298e67248", null ],
       [ "erf_derlocalhelicity", "namespacederived.html#a322f5ba239a6a4e98dcb93513ce1582d", null ],
       [ "erf_dermagvel", "namespacederived.html#ab56d67d467e4381278f3a4ee05d8ac2d", null ],

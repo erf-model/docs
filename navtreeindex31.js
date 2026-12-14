@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"classERFFillPatcher.html#a786806f7adf9590191168cab14ac1a5f":[2,0,71,21],
+"classERFFillPatcher.html#a83a91e2dc7bd7c39a27327024814061c":[2,0,71,33],
 "classERFFillPatcher.html#a85a543672f1e6220a305e20c73e987c1":[2,0,71,5],
 "classERFFillPatcher.html#a874bf44ab38e936013bbf8454a41a680":[2,0,71,19],
 "classERFFillPatcher.html#a89f24e6cfe30a2180b1667aead7edf28":[2,0,71,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "classFitch.html#a2626dfdc3df0f209b2bcf6a265575228":[2,0,87,15],
 "classFitch.html#a3682b755760d9e2543182ffbc0f3a618":[2,0,87,0],
 "classFitch.html#a419cc3741485b52995767938d7bd0f44":[2,0,87,4],
-"classFitch.html#a6ee3e00c1e1678e194aa6e6e27e8b7b5":[2,0,87,14],
-"classFitch.html#a7cafd25264dba6194d42285153683f34":[2,0,87,11],
-"classFitch.html#a88af1c4430e37f4950396b5a92e9ba03":[2,0,87,9]
+"classFitch.html#a6ee3e00c1e1678e194aa6e6e27e8b7b5":[2,0,87,14]
 };
