@@ -253,6 +253,7 @@ var annotated_dup =
       [ "CloudyPBLParameters", "structplotfile2d_1_1CloudyPBLParameters.html", "structplotfile2d_1_1CloudyPBLParameters" ],
       [ "SampledBracket", "structplotfile2d_1_1SampledBracket.html", "structplotfile2d_1_1SampledBracket" ],
       [ "SampledWindSources", "structplotfile2d_1_1SampledWindSources.html", "structplotfile2d_1_1SampledWindSources" ],
+      [ "SampledImmersedSources", "structplotfile2d_1_1SampledImmersedSources.html", "structplotfile2d_1_1SampledImmersedSources" ],
       [ "SelectedSurfacePrecipAccumulationComponents", "structplotfile2d_1_1SelectedSurfacePrecipAccumulationComponents.html", "structplotfile2d_1_1SelectedSurfacePrecipAccumulationComponents" ],
       [ "SampledFieldDescriptor", "structplotfile2d_1_1SampledFieldDescriptor.html", "structplotfile2d_1_1SampledFieldDescriptor" ],
       [ "SampledFieldSelection", "structplotfile2d_1_1SampledFieldSelection.html", "structplotfile2d_1_1SampledFieldSelection" ],

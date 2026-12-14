@@ -1,5 +1,15 @@
 var NAVTREEINDEX59 =
 {
+"structERF_1_1DtEstimateInfo.html#ac89c2e42ec81cab0e2b5a21b28dbd864":[2,0,69,3,3],
+"structERF_1_1DtEstimateInfo.html#ad4c1f20b3ca5ccf8a252bf258cc4cfd6":[2,0,69,3,4],
+"structERF_1_1DtEstimateInfo.html#ae5ffef98b5ccc2d6a7a9f16135bfb5c0":[2,0,69,3,5],
+"structERF_1_1Plot3DScratch.html":[2,0,69,4],
+"structERF_1_1Plot3DScratch.html#a00a9df5d7286814f68c27c75688d1fab":[2,0,69,4,2],
+"structERF_1_1Plot3DScratch.html#a61aac0a71da0711e7a8323c9f29c82e8":[2,0,69,4,0],
+"structERF_1_1Plot3DScratch.html#aaa75f2c09ab8f6d7871bbb38e6c95162":[2,0,69,4,1],
+"structFireCouplingParams.html":[2,0,80],
+"structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01":[2,0,80,0],
+"structFireCouplingParams.html#a22eda0f38ce638d5eca768de387ff5f4":[2,0,80,12],
 "structFireCouplingParams.html#a23125f6174d35d9bbd5f255b36c36428":[2,0,80,11],
 "structFireCouplingParams.html#a44eed06760e1e23995958e54aeb9778f":[2,0,80,17],
 "structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4":[2,0,80,18],
@@ -239,15 +249,5 @@ var NAVTREEINDEX59 =
 "structIBSEBParams.html#aa3b0e44c39d201b5a937ff1640cd8880":[2,0,115,9],
 "structIBSEBParams.html#aa3b761c271c3a60f313f894c8d7fc1fe":[2,0,115,37],
 "structIBSEBParams.html#aadaa16e12a822c964249d18076d368bf":[2,0,115,46],
-"structIBSEBParams.html#ab56060672ce3f9510de73ae64f1426fd":[2,0,115,10],
-"structIBSEBParams.html#ab875de8918022489de5e5e7fd076ba2f":[2,0,115,1],
-"structIBSEBParams.html#ac2c4ee670930d22778eba6c1bbe315d4":[2,0,115,15],
-"structIBSEBParams.html#ac3777dd7ebe5d949ab7b270b553fd97c":[2,0,115,52],
-"structIBSEBParams.html#acc2e249dd1d118dcbe5a510bd3cd9ac2":[2,0,115,54],
-"structIBSEBParams.html#ace13ad6660f447c586788e80c5d64156":[2,0,115,43],
-"structIBSEBParams.html#acf5277ffb6dc0a9391f612e2692f30b0":[2,0,115,20],
-"structIBSEBParams.html#ad51cb821ea2c0e4bc33285ca4ba216b5":[2,0,115,62],
-"structIBSEBParams.html#ad92b6e475019edea6595b226df9a6fd5":[2,0,115,61],
-"structIBSEBParams.html#adb75c680a0ce666a7ef10b1f3e0e302e":[2,0,115,44],
-"structIBSEBParams.html#adcddd325af3afe8c125b9960403ffa30":[2,0,115,40]
+"structIBSEBParams.html#ab56060672ce3f9510de73ae64f1426fd":[2,0,115,10]
 };

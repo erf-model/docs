@@ -1,5 +1,10 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__detail__MakeNewLevel.html#a45a8c6ee4307c85a9e785eb29e541ea7":[1,0,29,0],
+"namespaceerf__detail__MakeNewLevel.html#a6f3a71654e447136d4e48495860c877b":[1,0,29,1],
+"namespaceerf__detail__MakeNewLevel.html#a7fc1c907ce7e1aa03e69d9a86e679bb8":[1,0,29,2],
+"namespaceerf__detail__PoissonWallDist.html":[1,0,30],
+"namespaceerf__detail__PoissonWallDist.html#a847c863fe70740478b1919a5329ed34f":[1,0,30,0],
 "namespaceerf__detail__SEBTurbulentFlux.html":[1,0,31],
 "namespaceerf__detail__SEBTurbulentFlux.html#a80cf79147648673db55a5c83f4cc9293":[1,0,31,0],
 "namespaceerf__detail__ShocDriver.html":[1,0,32],
@@ -244,10 +249,5 @@ var NAVTREEINDEX50 =
 "namespaceerf__provenance.html#a6eaef19106332d2be08dc1c70b00ce81":[1,0,56,10],
 "namespaceerf__provenance.html#a7d8452d20b8aa356748c2e3bf66c4b1a":[1,0,56,23],
 "namespaceerf__provenance.html#a875281edef75f88e74793045c8608b4f":[1,0,56,16],
-"namespaceerf__provenance.html#ac6490b9a1f9e0a085953a70e6e4c3256":[1,0,56,8],
-"namespaceerf__provenance.html#ad6e5936ddfc205120886763d7216eb04":[1,0,56,13],
-"namespaceerf__provenance.html#add51af2393115c8f8c67350f5983e129":[1,0,56,7],
-"namespaceerf__provenance.html#add51af2393115c8f8c67350f5983e129a3ac705f2acd51a4613f9188c05c91d0d":[1,0,56,7,0],
-"namespaceerf__provenance.html#add51af2393115c8f8c67350f5983e129a9b52b6823d5cd7d515a953830510e288":[1,0,56,7,1],
-"namespaceerf__provenance.html#add51af2393115c8f8c67350f5983e129aaff9104a67ba9ccbfaa1ed0b8e2b3efd":[1,0,56,7,2]
+"namespaceerf__provenance.html#ac6490b9a1f9e0a085953a70e6e4c3256":[1,0,56,8]
 };

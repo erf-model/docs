@@ -377,6 +377,7 @@ var hierarchy =
     [ "plotfile2d::erf_detail_Plotfile2DInterpolator::SampledEarthWind", "structplotfile2d_1_1erf__detail__Plotfile2DInterpolator_1_1SampledEarthWind.html", null ],
     [ "plotfile2d::SampledFieldDescriptor", "structplotfile2d_1_1SampledFieldDescriptor.html", null ],
     [ "plotfile2d::SampledFieldSelection", "structplotfile2d_1_1SampledFieldSelection.html", null ],
+    [ "plotfile2d::SampledImmersedSources", "structplotfile2d_1_1SampledImmersedSources.html", null ],
     [ "plotfile2d::SampledLevelDefinition", "structplotfile2d_1_1SampledLevelDefinition.html", null ],
     [ "plotfile2d::SampledLevelMetadata", "structplotfile2d_1_1SampledLevelMetadata.html", null ],
     [ "plotfile2d::erf_detail_Plotfile2DInterpolator::SampledRotation", "structplotfile2d_1_1erf__detail__Plotfile2DInterpolator_1_1SampledRotation.html", null ],

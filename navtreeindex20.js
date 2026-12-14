@@ -1,5 +1,10 @@
 var NAVTREEINDEX20 =
 {
+"ERF__ShocColumnData_8H.html#a3491aa98eaa7ac3abe00423fd9b33c52":[3,0,1,21,1,0,3],
+"ERF__ShocColumnData_8H.html#a4c2628e6e4fa9bdae6d19b21528c55f1":[3,0,1,21,1,0,6],
+"ERF__ShocColumnData_8H.html#a9ffc0b7122de44dc3954d0d476beed6b":[3,0,1,21,1,0,1],
+"ERF__ShocColumnData_8H.html#aeb60a3371d3ba05df905697847990b9c":[3,0,1,21,1,0,4],
+"ERF__ShocColumnData_8H_source.html":[3,0,1,21,1,0],
 "ERF__ShocConstants_8H.html":[3,0,1,21,1,1],
 "ERF__ShocConstants_8H.html#a4642535dbd44ac0d337fe33b641d17b2":[3,0,1,21,1,1,2],
 "ERF__ShocConstants_8H.html#a4ba132855a9c0907d93e45d98bf3710d":[3,0,1,21,1,1,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__StationSampler_8H.html#a9bff47981bff7cc6aa042f8716cd26b5":[3,0,1,13,57,6],
 "ERF__StationSampler_8H_source.html":[3,0,1,13,57],
 "ERF__StationSampler_8cpp.html":[3,0,1,13,56],
-"ERF__StationSampler_8cpp.html#a2437fdd84075cb26d5e546b90158cebb":[3,0,1,13,56,0],
-"ERF__StormDiagnostics_8H.html":[3,0,1,31,46],
-"ERF__StormDiagnostics_8H.html#a6e341f0ba1bec18d7b56a69f0d45e6fe":[3,0,1,31,46,0],
-"ERF__StormDiagnostics_8H_source.html":[3,0,1,31,46],
-"ERF__StructureCoarseSource_8H.html":[3,0,1,18,1,1],
-"ERF__StructureCoarseSource_8H.html#a26a37ae889b38cedfac3e6f588e2a722":[3,0,1,18,1,1,0]
+"ERF__StationSampler_8cpp.html#a2437fdd84075cb26d5e546b90158cebb":[3,0,1,13,56,0]
 };
