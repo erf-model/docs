@@ -1174,7 +1174,7 @@ var searchData=
   ['stretcheddiffusionboundaryweights_10101',['StretchedDiffusionBoundaryWeights',['../structStretchedDiffusionBoundaryWeights.html',1,'']]],
   ['stretcheddiffusiondirichletweights_10102',['StretchedDiffusionDirichletWeights',['../ERF__ScalarDiffusion_8H.html#a14db4e5fe3d108576dcc27ab69fd4a4f',1,'ERF_ScalarDiffusion.H']]],
   ['stretcheddz_10103',['StretchedDz',['../namespaceerf__auxiliary.html#ab660070085b85c6e51ec41b439c575eca21cdea5fa8b087a59d028dcac881742e',1,'erf_auxiliary']]],
-  ['stretchedscalargradient_10104',['StretchedScalarGradient',['../ERF__ScalarDiffusion_8H.html#ac51c3f849f3b9281c961d91224e7d952',1,'ERF_ScalarDiffusion.H']]],
+  ['stretchedscalargradient_10104',['StretchedScalarGradient',['../ERF__ScalarDiffusion_8H.html#a4842156f27a164e1a0cc61aa9b688fff',1,'ERF_ScalarDiffusion.H']]],
   ['strings_10105',['strings',['../classerf__description_1_1Writer.html#aaf1c6ab83ac07ff69218cfbf63501047',1,'erf_description::Writer']]],
   ['structure_5fmodel_5fnames_10106',['structure_model_names',['../ERF__StructureModelRegistry_8cpp.html#ab1bde37a094ae36722b6a6a51293256e',1,'structure_model_names():&#160;ERF_StructureModelRegistry.cpp'],['../ERF__StructureModelRegistry_8H.html#ab1bde37a094ae36722b6a6a51293256e',1,'structure_model_names():&#160;ERF_StructureModelRegistry.cpp']]],
   ['structurefire_10107',['StructureFire',['../structStructureFire.html',1,'']]],

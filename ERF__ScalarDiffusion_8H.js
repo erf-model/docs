@@ -40,7 +40,7 @@ var ERF__ScalarDiffusion_8H =
     [ "ScalarDiffusionMappedVerticalTransfer", "ERF__ScalarDiffusion_8H.html#a549d1007b6506146ebad46c29e522079", null ],
     [ "ScaleScalarDiffusionVerticalFlux", "ERF__ScalarDiffusion_8H.html#a595a7b5d07cc6fbb8768dd760d0c3ebe", null ],
     [ "StretchedDiffusionDirichletWeights", "ERF__ScalarDiffusion_8H.html#a14db4e5fe3d108576dcc27ab69fd4a4f", null ],
-    [ "StretchedScalarGradient", "ERF__ScalarDiffusion_8H.html#ac51c3f849f3b9281c961d91224e7d952", null ],
+    [ "StretchedScalarGradient", "ERF__ScalarDiffusion_8H.html#a4842156f27a164e1a0cc61aa9b688fff", null ],
     [ "SubtractTerrainMetricImplicitPart_T", "ERF__ScalarDiffusion_8H.html#a911c760f89d72f988de90fd6f7b87603", null ],
     [ "SubtractTerrainMetricImplicitPart_T_Impl", "ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477", null ],
     [ "TerrainDiffusionDivergence_T", "ERF__ScalarDiffusion_8H.html#aa5b5e166d65331c31207d7bb541b99ce", null ],

@@ -541,7 +541,7 @@ var searchData=
   ['strain_5farrays_16754',['strain_arrays',['../ERF__EddyViscosity_8H.html#a70a66e5744858a4a5d3c3c0ab18a2a44',1,'ERF_EddyViscosity.H']]],
   ['stress_5frate_16755',['stress_rate',['../namespaceib__wall.html#ac31a5513133d75d289853b69a5bb8a5e',1,'ib_wall']]],
   ['stretcheddiffusiondirichletweights_16756',['StretchedDiffusionDirichletWeights',['../ERF__ScalarDiffusion_8H.html#a14db4e5fe3d108576dcc27ab69fd4a4f',1,'ERF_ScalarDiffusion.H']]],
-  ['stretchedscalargradient_16757',['StretchedScalarGradient',['../ERF__ScalarDiffusion_8H.html#ac51c3f849f3b9281c961d91224e7d952',1,'ERF_ScalarDiffusion.H']]],
+  ['stretchedscalargradient_16757',['StretchedScalarGradient',['../ERF__ScalarDiffusion_8H.html#a4842156f27a164e1a0cc61aa9b688fff',1,'ERF_ScalarDiffusion.H']]],
   ['strings_16758',['strings',['../classerf__description_1_1Writer.html#aaf1c6ab83ac07ff69218cfbf63501047',1,'erf_description::Writer']]],
   ['structure_5fmodel_5fnames_16759',['structure_model_names',['../ERF__StructureModelRegistry_8cpp.html#ab1bde37a094ae36722b6a6a51293256e',1,'structure_model_names():&#160;ERF_StructureModelRegistry.cpp'],['../ERF__StructureModelRegistry_8H.html#ab1bde37a094ae36722b6a6a51293256e',1,'structure_model_names():&#160;ERF_StructureModelRegistry.cpp']]],
   ['subsampled_5fclouds_5flw_16760',['subsampled_clouds_lw',['../namespacerrtmgp_1_1amrex__port.html#aeb410026b18ecc5e1c760cff22f6d67f',1,'rrtmgp::amrex_port']]],
