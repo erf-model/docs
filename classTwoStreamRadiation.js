@@ -16,6 +16,7 @@ var classTwoStreamRadiation =
     [ "albedo_field", "classTwoStreamRadiation.html#a8d1f5c81891da77c32f6ce3af2dc60b6", null ],
     [ "attach_land", "classTwoStreamRadiation.html#a01cf3635443d1a5d682244964bf9e353", null ],
     [ "balance_on_nest", "classTwoStreamRadiation.html#a7e401674be0f62f9c3526af5d7f163ce", null ],
+    [ "building_footprint", "classTwoStreamRadiation.html#ac74fe193d28793fd623060468f1feebc", null ],
     [ "canopy_albedo_for_interpolation", "classTwoStreamRadiation.html#a0bfe5e4b777b022ebe8054e282860bc4", null ],
     [ "canopy_beam_for_interpolation", "classTwoStreamRadiation.html#aa8e2c6e52c0fee98121a209d8cefaf31", null ],
     [ "canopy_cosine_for_interpolation", "classTwoStreamRadiation.html#a3f94d35583accde28c0f4b542a5cb046", null ],

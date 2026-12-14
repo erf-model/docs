@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"ERF__SetupDiff_8H.html":[3,0,1,6,31],
 "ERF__SetupDiff_8H_source.html":[3,0,1,6,31],
 "ERF__SetupScalarDiffusion_8H.html":[3,0,1,6,32],
 "ERF__SetupScalarDiffusion_8H_source.html":[3,0,1,6,32],
@@ -180,15 +181,16 @@ var NAVTREEINDEX20 =
 "ERF__SimpleAD_8H.html":[3,0,1,32,4,1],
 "ERF__SimpleAD_8H_source.html":[3,0,1,32,4,1],
 "ERF__SimplifiedSEB_8H.html":[3,0,1,14,0,32],
-"ERF__SimplifiedSEB_8H.html#a107a60fad6c53478fbd87362c2771a8b":[3,0,1,14,0,32,10],
+"ERF__SimplifiedSEB_8H.html#a107a60fad6c53478fbd87362c2771a8b":[3,0,1,14,0,32,11],
 "ERF__SimplifiedSEB_8H.html#a42a91e3ac607e0f22525f0c98e6a6d34":[3,0,1,14,0,32,7],
 "ERF__SimplifiedSEB_8H.html#a664944cc8ab8caf85520a9f3acf03755":[3,0,1,14,0,32,6],
-"ERF__SimplifiedSEB_8H.html#a7fd2d4a5da57acb23b0fbdaca60dcaff":[3,0,1,14,0,32,9],
+"ERF__SimplifiedSEB_8H.html#a7fd2d4a5da57acb23b0fbdaca60dcaff":[3,0,1,14,0,32,10],
 "ERF__SimplifiedSEB_8H.html#a9ed064493453798d60ce8542cbcf62e9":[3,0,1,14,0,32,0],
 "ERF__SimplifiedSEB_8H.html#aaf69965b0f37c75c0f74eea4a398e6d2":[3,0,1,14,0,32,2],
 "ERF__SimplifiedSEB_8H.html#ac4c8ea51674481e753b5eba962427a12":[3,0,1,14,0,32,1],
 "ERF__SimplifiedSEB_8H.html#ac810996cd7ae8cc41718884011c1b61b":[3,0,1,14,0,32,4],
 "ERF__SimplifiedSEB_8H.html#aca6222d6e021d8b8637ca7fe76619edf":[3,0,1,14,0,32,5],
+"ERF__SimplifiedSEB_8H.html#aedb17d072e48a8c3455d172e54c37464":[3,0,1,14,0,32,9],
 "ERF__SimplifiedSEB_8H.html#aeddef5a6005f168eaa067e279b889eb4":[3,0,1,14,0,32,8],
 "ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881":[3,0,1,14,0,32,3],
 "ERF__SimplifiedSEB_8H_source.html":[3,0,1,14,0,32],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__SrcHeaders_8H.html#af3c752479136ad9502f0bae7f6caaaaf":[3,0,1,26,21,3],
 "ERF__SrcHeaders_8H_source.html":[3,0,1,26,21],
 "ERF__StationSampler_8H.html":[3,0,1,13,57],
-"ERF__StationSampler_8H.html#a039f1c0c3455ddbc2d90ff1307b5cb31":[3,0,1,13,57,7],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbee":[3,0,1,13,57,5],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea5007a4f7d58ddc5ded9de435f0ab1029":[3,0,1,13,57,5,2]
+"ERF__StationSampler_8H.html#a039f1c0c3455ddbc2d90ff1307b5cb31":[3,0,1,13,57,7]
 };

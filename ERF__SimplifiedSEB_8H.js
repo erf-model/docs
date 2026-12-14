@@ -9,6 +9,7 @@ var ERF__SimplifiedSEB_8H =
     [ "seb_moisture_availability", "ERF__SimplifiedSEB_8H.html#a664944cc8ab8caf85520a9f3acf03755", null ],
     [ "seb_soil_evaporation_resistance", "ERF__SimplifiedSEB_8H.html#a42a91e3ac607e0f22525f0c98e6a6d34", null ],
     [ "seb_soil_heat_capacity", "ERF__SimplifiedSEB_8H.html#aeddef5a6005f168eaa067e279b889eb4", null ],
+    [ "seb_soil_surface_heat_capacity", "ERF__SimplifiedSEB_8H.html#aedb17d072e48a8c3455d172e54c37464", null ],
     [ "seb_soil_surface_relative_humidity", "ERF__SimplifiedSEB_8H.html#a7fd2d4a5da57acb23b0fbdaca60dcaff", null ],
     [ "seb_soil_thermal_conductivity", "ERF__SimplifiedSEB_8H.html#a107a60fad6c53478fbd87362c2771a8b", null ]
 ];

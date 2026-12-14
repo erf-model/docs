@@ -1,5 +1,15 @@
 var NAVTREEINDEX70 =
 {
+"structerf__inputs__detail_1_1EntryInfo.html#a7640799e923f3f7ca382344c34cc1d02":[2,0,10,0,3],
+"structerf__inputs__detail_1_1EntryInfo.html#a9445d8ce34c261058b1e41d43750e7eb":[2,0,10,0,2],
+"structerf__inputs__detail_1_1ScanState.html":[2,0,10,1],
+"structerf__inputs__detail_1_1ScanState.html#a37898ebb54d5f456c889fb818ac1d7f2":[2,0,10,1,0],
+"structerf__inputs__detail_1_1ScanState.html#a69e9e77b47f1f6307e882e4e8ae04962":[2,0,10,1,2],
+"structerf__inputs__detail_1_1ScanState.html#a9f89414920232b88f90fff93eff7d050":[2,0,10,1,3],
+"structerf__inputs__detail_1_1ScanState.html#aaf2b740138dc1a7aa480e48d71ba5445":[2,0,10,1,4],
+"structerf__inputs__detail_1_1ScanState.html#aee8079a13f35632fd032ba1a4f58ba04":[2,0,10,1,1],
+"structerf__inputs__detail_1_1ScanState.html#af79f8522f4dd0b1fb765a5aa1d0b551c":[2,0,10,1,5],
+"structerf__interval__means_1_1LevelMetadata.html":[2,0,11,0],
 "structerf__interval__means_1_1LevelMetadata.html#a183886a10613615f7e38fc500eaa68b6":[2,0,11,0,1],
 "structerf__interval__means_1_1LevelMetadata.html#a717f7c5d6eecd38b52f6d7835404bd1f":[2,0,11,0,3],
 "structerf__interval__means_1_1LevelMetadata.html#aa31291ffe8d6c20302945fb66b4c7e98":[2,0,11,0,2],
@@ -239,15 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__sbm_1_1RepresentationIdentity.html#a939f0db23a6f95754307408aba899421":[2,0,15,38,1],
 "structerf__sbm_1_1RepresentationIdentity.html#acf17efa9e777a2530bbc1827282d5a4f":[2,0,15,38,0],
 "structerf__sbm_1_1RouteDestination.html":[2,0,15,30],
-"structerf__sbm_1_1RouteDestination.html#a01d086f8e5d8e352a3c8d4f8dc767d22":[2,0,15,30,1],
-"structerf__sbm_1_1RouteDestination.html#a1dfdf3977d71519d7423e394b7235063":[2,0,15,30,2],
-"structerf__sbm_1_1RouteDestination.html#a669a9bff4e1e8345c655b15703ffa581":[2,0,15,30,0],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html":[2,0,15,4,0],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a10111c6d5dc0d660681d06dae1bcc7b0":[2,0,15,4,0,3],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a1296f2ed8f7dc4cac10b115ff477b92c":[2,0,15,4,0,1],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a3837b41ab31663ee9adc04cebd6dd7ca":[2,0,15,4,0,6],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a6dc296be6295f73a330d19cd2d68d88c":[2,0,15,4,0,2],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a88c4834a3729792f5f1c7bb95b587596":[2,0,15,4,0,5],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a8f4da2b9f49266f51753e09fdf6f57f1":[2,0,15,4,0,4],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#acecde4adefeff4ac69dd07b6586588c0":[2,0,15,4,0,7]
+"structerf__sbm_1_1RouteDestination.html#a01d086f8e5d8e352a3c8d4f8dc767d22":[2,0,15,30,1]
 };

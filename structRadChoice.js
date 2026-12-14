@@ -62,6 +62,7 @@ var structRadChoice =
     [ "seb_emissivity_from_file", "structRadChoice.html#a45bfd226ca95504287f42360ea23cc79", null ],
     [ "seb_enable", "structRadChoice.html#af22531e904581c0fa752a7746862f0f4", null ],
     [ "seb_grdflx_default", "structRadChoice.html#a34d1cd57900127b4aff63340e7ca9fbe", null ],
+    [ "seb_heat_capacity_from_soil_water", "structRadChoice.html#a074beac2e85755fe18792c0a947f4a4c", null ],
     [ "seb_hfx_default", "structRadChoice.html#ad08e4e36d77a192996f11c93b03a2626", null ],
     [ "seb_init_skin_from_file", "structRadChoice.html#a9a207e3272f34fe95152e06bc3759c26", null ],
     [ "seb_init_soil_moisture_from_file", "structRadChoice.html#a987126f9d9dcb5e73d1025442c0ece9d", null ],

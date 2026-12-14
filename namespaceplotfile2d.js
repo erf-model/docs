@@ -60,6 +60,7 @@ var namespaceplotfile2d =
       [ "SebHfx", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2adf2f5016a53ae09ce3a9b030704fc2e6", null ],
       [ "SebLh", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2aa7a948a2d2c54823269e46e06dac034c", null ],
       [ "SebGroundHeatFlux", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a562af34ebcf7993b8661029364de78dd", null ],
+      [ "SebSurfaceHeatCapacity", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2aba22022c83ba8d7751425756c12a208b", null ],
       [ "SebSwNet", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a3b4bc754a5783ee0dde1c0887cd8704a", null ],
       [ "IbsebGroundShadow", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2a8c66df7f77f743d165c82a4b69191109", null ],
       [ "SebLwNet", "namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2abbeda88097649ceaed5a8b2fe3743e61", null ],

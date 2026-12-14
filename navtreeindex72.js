@@ -1,5 +1,15 @@
 var NAVTREEINDEX72 =
 {
+"structerf__surface__temperature_1_1ConversionFailure.html#adf525b318e45f9f84b38b3e5a3ebdd2e":[2,0,16,1,3],
+"structerf__surface__temperature_1_1ConversionFailure.html#afc48aa63a6a1b41c982587a52871bde8":[2,0,16,1,8],
+"structerf__surface__temperature_1_1SurfacePressureResult.html":[2,0,16,0],
+"structerf__surface__temperature_1_1SurfacePressureResult.html#a74f3ac5fb00973593874b06f523b05da":[2,0,16,0,1],
+"structerf__surface__temperature_1_1SurfacePressureResult.html#a84400b6e630c5bb96d1c3df3ef04c4b2":[2,0,16,0,2],
+"structerf__surface__temperature_1_1SurfacePressureResult.html#abe0953374d971657802beedc43801cd7":[2,0,16,0,0],
+"structerf__terrain__file_1_1HeightTable.html":[2,0,17,0],
+"structerf__terrain__file_1_1HeightTable.html#a0980a79fbd405fbb8374a4a2b01f8fe9":[2,0,17,0,0],
+"structerf__terrain__file_1_1HeightTable.html#a9dc24e73c6d9cba774866038349e4f08":[2,0,17,0,4],
+"structerf__terrain__file_1_1HeightTable.html#a9ebf3ceeba35117da62da3494ed562f6":[2,0,17,0,1],
 "structerf__terrain__file_1_1HeightTable.html#aa5e2f483044646b2ee7a53d9cdc14775":[2,0,17,0,3],
 "structerf__terrain__file_1_1HeightTable.html#acf179eb30ecc442e541a3cd926a392c6":[2,0,17,0,2],
 "structerf__topography_1_1Sun.html":[2,0,18,0],
@@ -239,15 +249,5 @@ var NAVTREEINDEX72 =
 "structmynnedmf_1_1MYNNColumnInput.html#a08f14f54779cd8dda445bea8896c8ff3":[2,0,26,6,29],
 "structmynnedmf_1_1MYNNColumnInput.html#a0fe9d98b0916cd306a1a536f8fe0f5c7":[2,0,26,6,25],
 "structmynnedmf_1_1MYNNColumnInput.html#a12179f2648f706f054668eaf407bc2e8":[2,0,26,6,11],
-"structmynnedmf_1_1MYNNColumnInput.html#a20b29f1d076a5f2c61ae2b3c3ccb4cc6":[2,0,26,6,17],
-"structmynnedmf_1_1MYNNColumnInput.html#a26c8afc08fb65f4e0e49c1d2970d53c6":[2,0,26,6,24],
-"structmynnedmf_1_1MYNNColumnInput.html#a2732a78ebd05c93eff1b95cb791540fd":[2,0,26,6,9],
-"structmynnedmf_1_1MYNNColumnInput.html#a2cd8d35ccb0be8e4072d5d4bd3312d43":[2,0,26,6,28],
-"structmynnedmf_1_1MYNNColumnInput.html#a3045cdf58f43514a3dce1cc98931c252":[2,0,26,6,27],
-"structmynnedmf_1_1MYNNColumnInput.html#a4d57922609e07038c22cb38186a63a64":[2,0,26,6,15],
-"structmynnedmf_1_1MYNNColumnInput.html#a52066af9dcfa77e5beaded5fd228e274":[2,0,26,6,14],
-"structmynnedmf_1_1MYNNColumnInput.html#a54243f809e36a10a178a1e76af3e438c":[2,0,26,6,7],
-"structmynnedmf_1_1MYNNColumnInput.html#a571936aee0fb966cc31336c726776df9":[2,0,26,6,21],
-"structmynnedmf_1_1MYNNColumnInput.html#a82bb19d98f604ae8ad99a189142a95f8":[2,0,26,6,3],
-"structmynnedmf_1_1MYNNColumnInput.html#a833e99e10739c92bf26003072f72c198":[2,0,26,6,13]
+"structmynnedmf_1_1MYNNColumnInput.html#a20b29f1d076a5f2c61ae2b3c3ccb4cc6":[2,0,26,6,17]
 };
