@@ -1,5 +1,6 @@
 var NAVTREEINDEX14 =
 {
+"ERF__NumericalConstants_8H.html#aee9241d04ff505346b552544969d619a":[3,0,1,44,2],
 "ERF__NumericalConstants_8H_source.html":[3,0,1,44],
 "ERF__NumericalDiffusion_8H.html":[3,0,1,26,20],
 "ERF__NumericalDiffusion_8H.html#a2985fd8720853d6b8c663c68744dbd97":[3,0,1,26,20,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX14 =
 "ERF__Plotfile2DCatalog_8H.html#afc7fd98d7b5fa82967c7f2cc60c3ca73":[3,0,1,13,20,8],
 "ERF__Plotfile2DCatalog_8H_source.html":[3,0,1,13,20],
 "ERF__Plotfile2DCatalog_8cpp.html":[3,0,1,13,19],
-"ERF__Plotfile2DCatalog_8cpp.html#a0613dde6ea83d4510e535cab71c0c157":[3,0,1,13,19,1],
-"ERF__Plotfile2DCatalog_8cpp.html#a0ed70bc8256f5893480c5539f085dcc8":[3,0,1,13,19,3]
+"ERF__Plotfile2DCatalog_8cpp.html#a0613dde6ea83d4510e535cab71c0c157":[3,0,1,13,19,1]
 };

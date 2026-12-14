@@ -1,5 +1,7 @@
 var NAVTREEINDEX58 =
 {
+"namespacerrtmgp_1_1kokkos__backend.html#ab99cbbbae92f1aaf67416d4d86349b7e":[1,0,116,2,1],
+"namespacerrtmgp_1_1kokkos__backend.html#aeaec239ce38c2694067c1f9b84dc1385":[1,0,116,2,3],
 "namespaces.html":[1,0],
 "namespacesaturation__funcs.html":[1,0,117],
 "namespacesaturation__funcs.html#a1068a24a60a53feeaafbf97fb09ee2c1":[1,0,117,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX58 =
 "structDustStep.html#a251972eced05df5f01624466c2094887":[2,0,65,7],
 "structDustStep.html#a3c00f2d078dca5c74ce19ba76149834c":[2,0,65,4],
 "structDustStep.html#a4f844d4fbcc26d55e874bfe3ce80813e":[2,0,65,5],
-"structDustStep.html#a50f2f5f6eeb9793bd1376caacd7e1b9b":[2,0,65,8],
-"structDustStep.html#a6c91c29c72ccaab720cde22ee8afd2cb":[2,0,65,2],
-"structDustStep.html#a6cef5dfc4119fb27dc7cb43dbfeaf8e3":[2,0,65,11]
+"structDustStep.html#a50f2f5f6eeb9793bd1376caacd7e1b9b":[2,0,65,8]
 };

@@ -1,13 +1,16 @@
 var ERF__HITAnelastic_8H =
 [
     [ "Config", "structerf__hit__anelastic_1_1Config.html", "structerf__hit__anelastic_1_1Config" ],
-    [ "add_constant_power_momentum_forcing", "ERF__HITAnelastic_8H.html#a46c15e4514f8991211b262846228bfe8", null ],
-    [ "add_passive_scalar_source", "ERF__HITAnelastic_8H.html#a97aceb0d208fef7691244cfdaa5efd42", null ],
+    [ "StageGain", "structerf__hit__anelastic_1_1StageGain.html", "structerf__hit__anelastic_1_1StageGain" ],
+    [ "RuntimeState", "structerf__hit__anelastic_1_1RuntimeState.html", "structerf__hit__anelastic_1_1RuntimeState" ],
+    [ "add_constant_power_momentum_forcing", "ERF__HITAnelastic_8H.html#a751224289a5c256ff5c8f0e710939886", null ],
+    [ "add_scalar_sources", "ERF__HITAnelastic_8H.html#a6e7f0bce2a38084669f7f6069c5d91eb", null ],
     [ "force_pattern_u", "ERF__HITAnelastic_8H.html#a937b71e1cd95c43e32d27cd19163cadd", null ],
     [ "force_pattern_v", "ERF__HITAnelastic_8H.html#aabadccf267bc88cfd6073ec84ff4a398", null ],
     [ "force_pattern_w", "ERF__HITAnelastic_8H.html#a817289ddbcd500a3cadfadc4c7a8e9c9", null ],
     [ "init_custom_pert", "ERF__HITAnelastic_8H.html#a58c76ba0f4c8d8af781c39b2731a45b4", null ],
     [ "init_custom_pert_vels", "ERF__HITAnelastic_8H.html#a4967d917ffcbb20b9412e5d0e56de0d2", null ],
+    [ "lookup_l0_stage_gain", "ERF__HITAnelastic_8H.html#ad1efb7643a850140c86f363f6404bbae", null ],
     [ "parse_config", "ERF__HITAnelastic_8H.html#abdfb146294f62b6d88985e725e6a206b", null ],
     [ "psi_high_x", "ERF__HITAnelastic_8H.html#a8ab2359961a7d4b5ce48819ca2ce9fe9", null ],
     [ "psi_high_y", "ERF__HITAnelastic_8H.html#a91988205342995bcb69f4da2e9b85a73", null ],
@@ -15,8 +18,8 @@ var ERF__HITAnelastic_8H =
     [ "psi_low_x", "ERF__HITAnelastic_8H.html#a76f9c9fc1475bf57edb0d6d82c41bd27", null ],
     [ "psi_low_y", "ERF__HITAnelastic_8H.html#a80f90c1f184849e04210999b304aa22e", null ],
     [ "psi_low_z", "ERF__HITAnelastic_8H.html#abc3dd788ed72ea2450705ca5e61bf1ac", null ],
+    [ "record_l0_stage_gain", "ERF__HITAnelastic_8H.html#a9de72d8ebc385098e30f14296d4e42df", null ],
     [ "scalar_modes_ab", "ERF__HITAnelastic_8H.html#a02a74f5eae36dfbe1374a6ea4edef71a", null ],
-    [ "update_qt_source", "ERF__HITAnelastic_8H.html#a13b0246b511d85bea598c3505d402d37", null ],
-    [ "update_theta_source", "ERF__HITAnelastic_8H.html#aab7ae325618f1cd457029100b0c8b56d", null ],
-    [ "validate", "ERF__HITAnelastic_8H.html#a645e3d7a1dd9b1b112b458d53d4dacd7", null ]
+    [ "validate", "ERF__HITAnelastic_8H.html#a91a2d4d3390a808ec16a2b0828c49c66", null ],
+    [ "validate_amr_level_boxes", "ERF__HITAnelastic_8H.html#ac4f17a037c2d73fb916beaa21f3346a1", null ]
 ];

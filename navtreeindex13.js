@@ -1,5 +1,6 @@
 var NAVTREEINDEX13 =
 {
+"ERF__MicrophysicsConstants_8H.html#a9180d622aa39d89312941eba03fa1347":[3,0,1,17,15,45],
 "ERF__MicrophysicsConstants_8H.html#a956656dbad95153bb8d3f0e42fa3d356":[3,0,1,17,15,32],
 "ERF__MicrophysicsConstants_8H.html#aaa2fd2941341ea7699a9acfb434b2ee1":[3,0,1,17,15,28],
 "ERF__MicrophysicsConstants_8H.html#ab24d300166813654b7d8adb31bc71938":[3,0,1,17,15,40],
@@ -248,6 +249,5 @@ var NAVTREEINDEX13 =
 "ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd":[3,0,1,44,4],
 "ERF__NumericalConstants_8H.html#a988c4efd6fd0d855e241e77a73191428":[3,0,1,44,6],
 "ERF__NumericalConstants_8H.html#ad51e17db99d11b190b2b57a23a518f7e":[3,0,1,44,7],
-"ERF__NumericalConstants_8H.html#add6073d12dffaf7f237e9bc83a3419fb":[3,0,1,44,9],
-"ERF__NumericalConstants_8H.html#aee9241d04ff505346b552544969d619a":[3,0,1,44,2]
+"ERF__NumericalConstants_8H.html#add6073d12dffaf7f237e9bc83a3419fb":[3,0,1,44,9]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"structDustStep.html#a6c91c29c72ccaab720cde22ee8afd2cb":[2,0,65,2],
+"structDustStep.html#a6cef5dfc4119fb27dc7cb43dbfeaf8e3":[2,0,65,11],
 "structDustStep.html#a8d0ef387c78fa2c35d822237eb830248":[2,0,65,6],
 "structDustStep.html#a92e6ca481578de8d3e669c3a8d72af1c":[2,0,65,3],
 "structDustStep.html#ac779df2150bcee370fcb937b3095745d":[2,0,65,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "structIBFaceSet_1_1RegridState.html#a90ecc76cc23cf688b6d04dcda6b3cbf6":[2,0,114,0,4],
 "structIBFaceSet_1_1SunState.html":[2,0,114,1],
 "structIBFaceSet_1_1SunState.html#a1229414598baf3fd5caaf75615d891e7":[2,0,114,1,1],
-"structIBFaceSet_1_1SunState.html#a1d3be9767d97407b2985fe034cb985d0":[2,0,114,1,2],
-"structIBFaceSet_1_1SunState.html#a54278f953bcc3f1a7bfca450a9fd49b7":[2,0,114,1,6],
-"structIBFaceSet_1_1SunState.html#a654f49a460adb41898e1d219366559ac":[2,0,114,1,4]
+"structIBFaceSet_1_1SunState.html#a1d3be9767d97407b2985fe034cb985d0":[2,0,114,1,2]
 };

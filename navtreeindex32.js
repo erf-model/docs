@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classFitch.html#a6ee3e00c1e1678e194aa6e6e27e8b7b5":[2,0,87,14],
 "classFitch.html#a7cafd25264dba6194d42285153683f34":[2,0,87,11],
 "classFitch.html#a88af1c4430e37f4950396b5a92e9ba03":[2,0,87,9],
 "classFitch.html#a9631ef921feb14ab4ef79161fceefc94":[2,0,87,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classForceRestoreSnow.html#addfbab5789e50aa5242db944da35c7a5":[2,0,102,3],
 "classForceRestoreSnow.html#aec526a2fa2e2a5741e0b552823621591":[2,0,102,11],
 "classForceRestoreSnow.html#af188e747a44af76b57dc9fe60ac95bd6":[2,0,102,12],
-"classForceRestoreSnow.html#af978b7310b9251a913e8ce1da721e6fe":[2,0,102,14],
-"classForceRestoreSnow.html#afd75fe60b497df63072012b422a65480":[2,0,102,8]
+"classForceRestoreSnow.html#af978b7310b9251a913e8ce1da721e6fe":[2,0,102,14]
 };

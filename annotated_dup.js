@@ -75,7 +75,9 @@ var annotated_dup =
       [ "InterpolationStencil", "structerf__grid__utils_1_1InterpolationStencil.html", "structerf__grid__utils_1_1InterpolationStencil" ]
     ] ],
     [ "erf_hit_anelastic", "namespaceerf__hit__anelastic.html", [
-      [ "Config", "structerf__hit__anelastic_1_1Config.html", "structerf__hit__anelastic_1_1Config" ]
+      [ "Config", "structerf__hit__anelastic_1_1Config.html", "structerf__hit__anelastic_1_1Config" ],
+      [ "StageGain", "structerf__hit__anelastic_1_1StageGain.html", "structerf__hit__anelastic_1_1StageGain" ],
+      [ "RuntimeState", "structerf__hit__anelastic_1_1RuntimeState.html", "structerf__hit__anelastic_1_1RuntimeState" ]
     ] ],
     [ "erf_inputs_detail", "namespaceerf__inputs__detail.html", [
       [ "EntryInfo", "structerf__inputs__detail_1_1EntryInfo.html", "structerf__inputs__detail_1_1EntryInfo" ],

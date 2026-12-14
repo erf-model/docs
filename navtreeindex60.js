@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"structIBFaceSet_1_1SunState.html#a54278f953bcc3f1a7bfca450a9fd49b7":[2,0,114,1,6],
+"structIBFaceSet_1_1SunState.html#a654f49a460adb41898e1d219366559ac":[2,0,114,1,4],
 "structIBFaceSet_1_1SunState.html#a8edf92de02577fadb03bb2cb20385ced":[2,0,114,1,3],
 "structIBFaceSet_1_1SunState.html#aac43d32e7bca826daae1bf846e0ff7be":[2,0,114,1,0],
 "structIBFaceSet_1_1SunState.html#adb78183fdccdd445da964efc19a2c5cb":[2,0,114,1,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "structLineSampler.html#a96b2c3fbc3bf7fa002d607b39ca120e5":[2,0,130,16],
 "structLineSampler.html#a98573b35ada08f3e5e4d358c722b0622":[2,0,130,58],
 "structLineSampler.html#a9ec0ab872fa6eb8b877d797e97119096":[2,0,130,52],
-"structLineSampler.html#aa2b8b3f8de223d3ae4127dbf7efc3cc8":[2,0,130,51],
-"structLineSampler.html#aac5ea3145ee9a28d45b44003b23da6a1":[2,0,130,36],
-"structLineSampler.html#aada4cca554d22f4c7a523748504525fa":[2,0,130,21]
+"structLineSampler.html#aa2b8b3f8de223d3ae4127dbf7efc3cc8":[2,0,130,51]
 };

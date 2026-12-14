@@ -1,12 +1,13 @@
 var NAVTREEINDEX37 =
 {
+"classPlaneAverage.html#af12478c0cb46a8afc438846f8f24e949":[2,0,170,9],
 "classPlaneAverage.html#af2bdf5b94ffc67066949be787ab66be2":[2,0,170,23],
 "classProblemBase.html":[2,0,174],
 "classProblemBase.html#a0058103956f104eaaf488f932a876646":[2,0,174,15],
 "classProblemBase.html#a0e52cd97bdd2fe10c2c731f534c34a5b":[2,0,174,14],
 "classProblemBase.html#a12330f00769595559140a6594d100ad3":[2,0,174,19],
-"classProblemBase.html#a26d589016dd862b8667c6bde1a7096c9":[2,0,174,1],
 "classProblemBase.html#a2834ecceda4e6884a3643917939460ae":[2,0,174,22],
+"classProblemBase.html#a3b3c1514fd99352ea5b90a03b58cbaf4":[2,0,174,1],
 "classProblemBase.html#a3dd9b64c326dbf1ba6b2d425b7c67dd5":[2,0,174,24],
 "classProblemBase.html#a50faf79e953eeb35145d7c51f09055fe":[2,0,174,18],
 "classProblemBase.html#a5e8020e8f4220a7d35be9308d75cdd6b":[2,0,174,20],
@@ -22,10 +23,10 @@ var NAVTREEINDEX37 =
 "classProblemBase.html#aa8d0bb7e4a909d9d28017409bf0d9bf8":[2,0,174,11],
 "classProblemBase.html#aaf5cb14c8033c99df446fd943b1f2216":[2,0,174,8],
 "classProblemBase.html#abac6929cfbd9298447e721dfcbe5163f":[2,0,174,9],
-"classProblemBase.html#ac09c912637eacd26f9cce716a4ca91a0":[2,0,174,2],
 "classProblemBase.html#ac4bc9d698664d1d45bdb83eb253fa11f":[2,0,174,7],
 "classProblemBase.html#ac7201619fcd9464f851b0cae82dfbcd1":[2,0,174,0],
 "classProblemBase.html#ac88e9f870bf80dd8c9d378be8dd9352a":[2,0,174,17],
+"classProblemBase.html#acfe778fa1a2e2054301c7afc0285a1c7":[2,0,174,2],
 "classProblemBase.html#ad6cd20513f20d84578acc9732d3e0791":[2,0,174,16],
 "classProblemBase.html#ad83f058e9bc03a6233944a142e789aed":[2,0,174,4],
 "classProblemBase.html#add02b92e2d0ae5da69960a3933586d0b":[2,0,174,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classRadiationSimple.html#a15a8b5b3a3f8fd76b260409616a3bfa7":[2,0,179,8],
 "classRadiationSimple.html#a2c353a5d2f2208f6520a58311b22169c":[2,0,179,24],
 "classRadiationSimple.html#a3261ac819e5ff4eae0c7535000b1d862":[2,0,179,21],
-"classRadiationSimple.html#a33916e849e305f54ca250cbe3593798f":[2,0,179,10],
-"classRadiationSimple.html#a3ca141f060fa67975f8406d63d25f997":[2,0,179,19]
+"classRadiationSimple.html#a33916e849e305f54ca250cbe3593798f":[2,0,179,10]
 };

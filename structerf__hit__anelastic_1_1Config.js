@@ -1,8 +1,11 @@
 var structerf__hit__anelastic_1_1Config =
 [
+    [ "is_level_anelastic", "structerf__hit__anelastic_1_1Config.html#ac89e99d0a1103985470d14cfec91a7a1", null ],
     [ "active", "structerf__hit__anelastic_1_1Config.html#ad592e7f9e3f0bc3924d677a69a648adf", null ],
+    [ "anelastic_level_mask", "structerf__hit__anelastic_1_1Config.html#a9e662a312f555c5e52c4289ce4da7bd5", null ],
     [ "corr_target", "structerf__hit__anelastic_1_1Config.html#a79c91909a638f901e845a456ed2bcf44", null ],
     [ "eps_target", "structerf__hit__anelastic_1_1Config.html#a4f28101b90f5e93dae3031526d45a93c", null ],
+    [ "has_moisture", "structerf__hit__anelastic_1_1Config.html#ac88c898db0a33e7c67989514841a1e1a", null ],
     [ "high_k_init_frac", "structerf__hit__anelastic_1_1Config.html#aed915a812b65a5ed1a9d52735322145c", null ],
     [ "is_forced_hit", "structerf__hit__anelastic_1_1Config.html#a9fc055535a85dfd8a071873e21661cb0", null ],
     [ "max_force_gain", "structerf__hit__anelastic_1_1Config.html#a1656ea27a8258b265f58493376dcbe66", null ],
@@ -21,5 +24,6 @@ var structerf__hit__anelastic_1_1Config =
     [ "T_amb", "structerf__hit__anelastic_1_1Config.html#a2a3d5c58c61b40bfbc414a67b97cbccc", null ],
     [ "theta_0", "structerf__hit__anelastic_1_1Config.html#a5baa318ac147e0a8a680ad8ee58d0a74", null ],
     [ "theta_pert_amp", "structerf__hit__anelastic_1_1Config.html#aebcc5a22e5e529f7fb79b09a3b92e8ab", null ],
+    [ "transport_scalar", "structerf__hit__anelastic_1_1Config.html#a18bf682f8cbcc6c75df42cb19d5fbfeb", null ],
     [ "V_0", "structerf__hit__anelastic_1_1Config.html#a58338638c8e0393bb6a51cf73da67ba5", null ]
 ];

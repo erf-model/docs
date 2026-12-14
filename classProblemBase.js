@@ -1,8 +1,8 @@
 var classProblemBase =
 [
     [ "~ProblemBase", "classProblemBase.html#ac7201619fcd9464f851b0cae82dfbcd1", null ],
-    [ "add_custom_momentum_sources", "classProblemBase.html#a26d589016dd862b8667c6bde1a7096c9", null ],
-    [ "add_custom_scalar_sources", "classProblemBase.html#ac09c912637eacd26f9cce716a4ca91a0", null ],
+    [ "add_custom_momentum_sources", "classProblemBase.html#a3b3c1514fd99352ea5b90a03b58cbaf4", null ],
+    [ "add_custom_scalar_sources", "classProblemBase.html#acfe778fa1a2e2054301c7afc0285a1c7", null ],
     [ "erf_init_const_dens_and_linear_th_hse", "classProblemBase.html#a6097d8a1d0b418ebdd158ef000f87d63", null ],
     [ "erf_init_const_dens_and_th_hse", "classProblemBase.html#ad83f058e9bc03a6233944a142e789aed", null ],
     [ "erf_init_const_dens_hse", "classProblemBase.html#a761654dd04f2692667be973f9b1ce530", null ],

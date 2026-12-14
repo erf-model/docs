@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,25,1,3],
 "interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,25,1,2],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__actuator.html#a6de303788cf036ce4e23def04f06dc1f":[1,0,10,32],
 "namespaceerf__actuator.html#a705e65e6d4fdb82c6f5ceb17f0a8691f":[1,0,10,41],
 "namespaceerf__actuator.html#a726bd7006144992ff12e8347bcc5e4e9":[1,0,10,50],
-"namespaceerf__actuator.html#a7672f719379c69578ef7ab3bc552cd72":[1,0,10,13],
-"namespaceerf__actuator.html#a76767a737e0354b940c61d49fcbc2cec":[1,0,10,52]
+"namespaceerf__actuator.html#a7672f719379c69578ef7ab3bc552cd72":[1,0,10,13]
 };

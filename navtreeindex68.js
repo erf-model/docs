@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structWENO3.html#abb065bae6e4d07b414efe4edc7aa4315":[2,0,307,2],
+"structWENO3.html#ae4d26c4b8879d4699cf6913e95002b6c":[2,0,307,3],
 "structWENO5.html":[2,0,308],
 "structWENO5.html#a0eb3eb8be72f02731cd24f03d5c2b9ca":[2,0,308,6],
 "structWENO5.html#a23a4f65c0c04ac32ebf019c7ae707072":[2,0,308,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a091f2bb3f77b7a2965c2e1d0e9f48b86":[2,0,1,14,2],
 "structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a67c20b037334f7500ef18ade25b94474":[2,0,1,14,0],
 "structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a6a366ab0c2a12141bad86894e300ae69":[2,0,1,14,5],
-"structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a8df6105af142039701593c30455393a8":[2,0,1,14,3],
-"structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a962af14d54f323267cd1716fe6fca012":[2,0,1,14,1],
-"structerf__auxiliary_1_1AuxiliaryStageRecipe.html#acdd7fe4795515e146fd9a2d3b85dbad9":[2,0,1,14,4]
+"structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a8df6105af142039701593c30455393a8":[2,0,1,14,3]
 };

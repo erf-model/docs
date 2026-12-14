@@ -1,5 +1,6 @@
 var NAVTREEINDEX18 =
 {
+"ERF__SBMAMRTransfer_8cpp.html#af43e9d76390cac193409281ae62a35fe":[3,0,1,17,6,7,17],
 "ERF__SBMAMRTransfer_8cpp.html#afbc2e6dd26daa1483edc247486008d86":[3,0,1,17,6,7,1],
 "ERF__SBMAMRTransfer_8cpp.html#afbe638247e84606db093428c582ee6c4":[3,0,1,17,6,7,11],
 "ERF__SBMAdvectionBoundary_8H.html":[3,0,1,17,6,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "ERF__SBMTransport_8cpp.html#a7e6743b88fd584039b47aae0b48c9c0d":[3,0,1,17,6,33,24],
 "ERF__SBMTransport_8cpp.html#a801dba923c3a12295756074833150a9b":[3,0,1,17,6,33,33],
 "ERF__SBMTransport_8cpp.html#a8ddc472463903ab93c2c3a3a866cf7b0":[3,0,1,17,6,33,37],
-"ERF__SBMTransport_8cpp.html#a9941241871fdde135bb5b0de54cc6f69":[3,0,1,17,6,33,26],
-"ERF__SBMTransport_8cpp.html#a9da8f7671dd4b52a79338aa5d5a1c54a":[3,0,1,17,6,33,30]
+"ERF__SBMTransport_8cpp.html#a9941241871fdde135bb5b0de54cc6f69":[3,0,1,17,6,33,26]
 };
