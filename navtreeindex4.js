@@ -1,5 +1,8 @@
 var NAVTREEINDEX4 =
 {
+"ERF__FireEngineTemplate_8H.html":[3,0,1,9,8],
+"ERF__FireEngineTemplate_8H_source.html":[3,0,1,9,8],
+"ERF__FireEngine_8H.html":[3,0,1,9,5],
 "ERF__FireEngine_8H_source.html":[3,0,1,9,5],
 "ERF__FireGrid_8H.html":[3,0,1,9,10],
 "ERF__FireGrid_8H.html#a1fa266463c6bce922fca14b7a13d6099":[3,0,1,9,10,4],
@@ -52,11 +55,11 @@ var NAVTREEINDEX4 =
 "ERF__FireWindExtract_8cpp.html#ae0fd30fea8601c091eea5fd224067128":[3,0,1,9,19,4],
 "ERF__Fitch_8H.html":[3,0,1,32,1,1],
 "ERF__Fitch_8H_source.html":[3,0,1,32,1,1],
-"ERF__FixedDtCFLLimit_8H.html":[3,0,1,28,9],
-"ERF__FixedDtCFLLimit_8H.html#a800766e9596e45dd164353a3379a1077":[3,0,1,28,9,1],
-"ERF__FixedDtCFLLimit_8H.html#a9855699a0e42c973460c7ee9a093b2c8":[3,0,1,28,9,0],
-"ERF__FixedDtCFLLimit_8H.html#ac25da97c560503fb35f49c757ec36e84":[3,0,1,28,9,2],
-"ERF__FixedDtCFLLimit_8H_source.html":[3,0,1,28,9],
+"ERF__FixedDtCFLLimit_8H.html":[3,0,1,28,10],
+"ERF__FixedDtCFLLimit_8H.html#a800766e9596e45dd164353a3379a1077":[3,0,1,28,10,1],
+"ERF__FixedDtCFLLimit_8H.html#a9855699a0e42c973460c7ee9a093b2c8":[3,0,1,28,10,0],
+"ERF__FixedDtCFLLimit_8H.html#ac25da97c560503fb35f49c757ec36e84":[3,0,1,28,10,2],
+"ERF__FixedDtCFLLimit_8H_source.html":[3,0,1,28,10],
 "ERF__FloodCoupler_8H.html":[3,0,1,10,1],
 "ERF__FloodCoupler_8H_source.html":[3,0,1,10,1],
 "ERF__FloodCoupler_8cpp.html":[3,0,1,10,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__HSEUtils_8H.html#a730b5d81b91b0d2d87a4b2fb64812bbb":[3,0,1,31,18,12],
 "ERF__HSEUtils_8H.html#a8130e78848531ae6668c651be0be010f":[3,0,1,31,18,13],
 "ERF__HSEUtils_8H.html#a916d31cb876fa3532d854763840edddc":[3,0,1,31,18,1],
-"ERF__HSEUtils_8H.html#a93eeda69900b26bd79434e93de590781":[3,0,1,31,18,16],
-"ERF__HSEUtils_8H.html#aace33d14958f235a111e6cead400a61e":[3,0,1,31,18,20],
-"ERF__HSEUtils_8H.html#ab38b424f8934564898ddc0e0ee852b07":[3,0,1,31,18,14],
-"ERF__HSEUtils_8H.html#ac320db0e122bec3604dd6fd610d02f53":[3,0,1,31,18,18]
+"ERF__HSEUtils_8H.html#a93eeda69900b26bd79434e93de590781":[3,0,1,31,18,16]
 };

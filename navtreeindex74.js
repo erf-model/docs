@@ -1,5 +1,8 @@
 var NAVTREEINDEX74 =
 {
+"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#abb440d02f8400f1e589310c523518e71":[2,0,30,11,5],
+"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ac07532c20b7a533f9f27839ecf7caf14":[2,0,30,11,3],
+"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ace3b08b203795955f5b5181ac70b0992":[2,0,30,11,2],
 "structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ade05eda93bdc01bee7d1a2a806590f89":[2,0,30,11,4],
 "structplotfile2d_1_1Plotfile2DOutputDescriptor.html#adf4b4f83cb14e54bb776d832834d749a":[2,0,30,11,6],
 "structplotfile2d_1_1Plotfile2DOutputDescriptor.html#af2675175d12da722ff31f3a87d248025":[2,0,30,11,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX74 =
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#ae8745b68484d2d6246d8cb7439c59f69":[2,0,31,0,8,7],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#af6fd19a44c749414d69e4e020644eca5":[2,0,31,0,8,10],
 "structrrtmgp_1_1amrex__port_1_1SWFluxes.html#afb05936678f9c0f17b22587fcd7c7907":[2,0,31,0,8,8],
-"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#aff8eef387ab64bf152cf4962d131c3f6":[2,0,31,0,8,13],
-"structshoc_1_1ShocEnergyFixerView.html":[2,0,32,0],
-"structshoc_1_1ShocEnergyFixerView.html#a01457b420211fdf3562c7220db5e0778":[2,0,32,0,8],
-"structshoc_1_1ShocEnergyFixerView.html#a17f4f8e3dcca90745bc3d083a56b38b2":[2,0,32,0,4]
+"structrrtmgp_1_1amrex__port_1_1SWFluxes.html#aff8eef387ab64bf152cf4962d131c3f6":[2,0,31,0,8,13]
 };

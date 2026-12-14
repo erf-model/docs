@@ -1,5 +1,8 @@
 var NAVTREEINDEX20 =
 {
+"ERF__ShocConstants_8H.html":[3,0,1,21,1,1],
+"ERF__ShocConstants_8H.html#a4642535dbd44ac0d337fe33b641d17b2":[3,0,1,21,1,1,2],
+"ERF__ShocConstants_8H.html#a4ba132855a9c0907d93e45d98bf3710d":[3,0,1,21,1,1,3],
 "ERF__ShocConstants_8H.html#a644eab268aa0c13ef2e8dc50045a53f2":[3,0,1,21,1,1,4],
 "ERF__ShocConstants_8H.html#a71403ba4360706ac5c4a08e71fa5c0cb":[3,0,1,21,1,1,0],
 "ERF__ShocConstants_8H.html#a7f5bd1d5cac1ea248afa4a35c7c97645":[3,0,1,21,1,1,5],
@@ -176,13 +179,13 @@ var NAVTREEINDEX20 =
 "ERF__SimplifiedSEB_8H.html#aeddef5a6005f168eaa067e279b889eb4":[3,0,1,14,0,32,8],
 "ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881":[3,0,1,14,0,32,3],
 "ERF__SimplifiedSEB_8H_source.html":[3,0,1,14,0,32],
-"ERF__SlowRhsPost_8cpp.html":[3,0,1,28,17],
-"ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c":[3,0,1,28,17,0],
-"ERF__SlowRhsPreUtils_8H.html":[3,0,1,28,19],
-"ERF__SlowRhsPreUtils_8H.html#aba48f5d8584746c6b9522a2d087d526a":[3,0,1,28,19,0],
-"ERF__SlowRhsPreUtils_8H_source.html":[3,0,1,28,19],
-"ERF__SlowRhsPre_8cpp.html":[3,0,1,28,18],
-"ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456":[3,0,1,28,18,0],
+"ERF__SlowRhsPost_8cpp.html":[3,0,1,28,18],
+"ERF__SlowRhsPost_8cpp.html#afeee1f7ba74d6e2dfaa266abb8d0ed1c":[3,0,1,28,18,0],
+"ERF__SlowRhsPreUtils_8H.html":[3,0,1,28,20],
+"ERF__SlowRhsPreUtils_8H.html#aba48f5d8584746c6b9522a2d087d526a":[3,0,1,28,20,0],
+"ERF__SlowRhsPreUtils_8H_source.html":[3,0,1,28,20],
+"ERF__SlowRhsPre_8cpp.html":[3,0,1,28,19],
+"ERF__SlowRhsPre_8cpp.html#a5706bf86d24a17054a7278afc8183456":[3,0,1,28,19,0],
 "ERF__SolveTridiag_8H.html":[3,0,1,31,45],
 "ERF__SolveTridiag_8H.html#ac557d69d0b9db025bbb4cb3331853a0a":[3,0,1,31,45,0],
 "ERF__SolveTridiag_8H_source.html":[3,0,1,31,45],
@@ -246,8 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__StormDiagnostics_8H.html#a6e341f0ba1bec18d7b56a69f0d45e6fe":[3,0,1,31,46,0],
 "ERF__StormDiagnostics_8H_source.html":[3,0,1,31,46],
 "ERF__StructureCoarseSource_8H.html":[3,0,1,18,1,1],
-"ERF__StructureCoarseSource_8H.html#a26a37ae889b38cedfac3e6f588e2a722":[3,0,1,18,1,1,0],
-"ERF__StructureCoarseSource_8H.html#a64b9e318a2e9255f5a65e38083bedd03":[3,0,1,18,1,1,3],
-"ERF__StructureCoarseSource_8H.html#a7532264cdd77815d310e289f7bb05730":[3,0,1,18,1,1,4],
-"ERF__StructureCoarseSource_8H.html#aa1aa235580e91cbd97bf4ffb7e0c5534":[3,0,1,18,1,1,2]
+"ERF__StructureCoarseSource_8H.html#a26a37ae889b38cedfac3e6f588e2a722":[3,0,1,18,1,1,0]
 };

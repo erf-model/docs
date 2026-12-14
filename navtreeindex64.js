@@ -1,5 +1,8 @@
 var NAVTREEINDEX64 =
 {
+"structShocRuntimeOptions.html#a12127192147b8276da92c4b939a07ff4":[2,0,239,8],
+"structShocRuntimeOptions.html#a16f1a8d4a0e8ad7857c1d50843ad4b28":[2,0,239,32],
+"structShocRuntimeOptions.html#a1bd16d3108bea638581a7bc008b1d881":[2,0,239,13],
 "structShocRuntimeOptions.html#a1bfae4bcdf17f52b6145691ad6f1753a":[2,0,239,27],
 "structShocRuntimeOptions.html#a1e15318556fe88d4462c1092cc80f867":[2,0,239,10],
 "structShocRuntimeOptions.html#a29c8fff0bc9665dfbeede5f5f2a0d80f":[2,0,239,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX64 =
 "structSolverChoice.html#ab27a045c049eecde78e4ad8911acf112":[2,0,247,5],
 "structSolverChoice.html#ab350efb27b86d616c5b539e369253f82":[2,0,247,200],
 "structSolverChoice.html#ab3576f4047238d76bff38b72d60c2a04":[2,0,247,118],
-"structSolverChoice.html#ab6d5a88b7cb0b5e15ffdfebba4593315":[2,0,247,77],
-"structSolverChoice.html#ab9cbed75684285bac4390cb039b2e74a":[2,0,247,53],
-"structSolverChoice.html#aba63cd0207efde2150c210d69483c3c9":[2,0,247,259],
-"structSolverChoice.html#abb190bc0d2a71be1a20cd95ec45e36bd":[2,0,247,138]
+"structSolverChoice.html#ab6d5a88b7cb0b5e15ffdfebba4593315":[2,0,247,77]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX24 =
 {
+"ERF__Utils_8H.html#afad6d60d919038e681770823ac8a5ce3":[3,0,1,31,64,6],
+"ERF__Utils_8H.html#afd5f5cf174d096726815e6d7dc325c41":[3,0,1,31,64,20],
+"ERF__Utils_8H.html#afe3f26a0804dbe21b32ba33a0a219d6e":[3,0,1,31,64,23],
 "ERF__Utils_8H_source.html":[3,0,1,31,64],
 "ERF__Utils_8cpp.html":[3,0,1,31,63],
 "ERF__Utils_8cpp.html#a202ec5e8277d63b1994d1f515a24ee43":[3,0,1,31,63,0],
@@ -9,9 +12,9 @@ var NAVTREEINDEX24 =
 "ERF__Utils_8cpp.html#a81e410915ecae464b0108ade86e6ed95":[3,0,1,31,63,2],
 "ERF__Utils_8cpp.html#a91bab1e9e931065947d7c2a565afc0e2":[3,0,1,31,63,3],
 "ERF__Utils_8cpp.html#aabb9d66304d3cc9557d414a8f4d4bf21":[3,0,1,31,63,5],
-"ERF__VariableBetaSSwitch_8H.html":[3,0,1,28,31],
-"ERF__VariableBetaSSwitch_8H.html#a786ebf9844b47fafea35d09f6f288e50":[3,0,1,28,31,0],
-"ERF__VariableBetaSSwitch_8H_source.html":[3,0,1,28,31],
+"ERF__VariableBetaSSwitch_8H.html":[3,0,1,28,32],
+"ERF__VariableBetaSSwitch_8H.html#a786ebf9844b47fafea35d09f6f288e50":[3,0,1,28,32,0],
+"ERF__VariableBetaSSwitch_8H_source.html":[3,0,1,28,32],
 "ERF__VelocityToMomentum_8cpp.html":[3,0,1,31,65],
 "ERF__VelocityToMomentum_8cpp.html#a4cfe9a7638d2010942da4394318216d3":[3,0,1,31,65,0],
 "ERF__VolWgtSum_8cpp.html":[3,0,1,31,66],
@@ -246,8 +249,5 @@ var NAVTREEINDEX24 =
 "ERF__module__mp__morr__two__moment_8F90.html#ad5466933580ef694183deaa7c6534b63":[3,0,1,17,2,3,75],
 "ERF__module__mp__morr__two__moment_8F90.html#ad5d3a0fc11ec1c3d5bd0b4111debd691":[3,0,1,17,2,3,60],
 "ERF__module__mp__morr__two__moment_8F90.html#adb0487aa67d0518883593759784c1c73":[3,0,1,17,2,3,32],
-"ERF__module__mp__morr__two__moment_8F90.html#adb84abade70b4b5eaf1413648753a7e0":[3,0,1,17,2,3,16],
-"ERF__module__mp__morr__two__moment_8F90.html#ae0768a36bd0e45492883213ca17e55a7":[3,0,1,17,2,3,118],
-"ERF__module__mp__morr__two__moment_8F90.html#ae4091ddc548c5aa0876e710d792bf8fe":[3,0,1,17,2,3,80],
-"ERF__module__mp__morr__two__moment_8F90.html#ae58541d74d21c2bf2d281dd74c3fb5f6":[3,0,1,17,2,3,13]
+"ERF__module__mp__morr__two__moment_8F90.html#adb84abade70b4b5eaf1413648753a7e0":[3,0,1,17,2,3,16]
 };

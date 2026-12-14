@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"structmynnedmf_1_1MYNNOptions.html":[2,0,25,5],
+"structmynnedmf_1_1MYNNOptions.html#a044f19cccc37c67514b741ab9e500513":[2,0,25,5,3],
+"structmynnedmf_1_1MYNNOptions.html#a07aa2fa0806f1c62136a919729105a03":[2,0,25,5,12],
 "structmynnedmf_1_1MYNNOptions.html#a28d441e509d814e24baeb31b377c848b":[2,0,25,5,6],
 "structmynnedmf_1_1MYNNOptions.html#a2a312e247915e35dc07356701f9924f4":[2,0,25,5,5],
 "structmynnedmf_1_1MYNNOptions.html#a54b178020699b32ba0eb6562522dcef6":[2,0,25,5,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "structplotfile2d_1_1PlotVariableSelection.html#ad47995916c3ba192318be0a6500f237b":[2,0,30,13,1],
 "structplotfile2d_1_1Plotfile2DOutputDescriptor.html":[2,0,30,11],
 "structplotfile2d_1_1Plotfile2DOutputDescriptor.html#a973d62f08b66cbf45a7ef51034d77725":[2,0,30,11,7],
-"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ab0ddc54a82e6d8a82e71991b80dc0270":[2,0,30,11,0],
-"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#abb440d02f8400f1e589310c523518e71":[2,0,30,11,5],
-"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ac07532c20b7a533f9f27839ecf7caf14":[2,0,30,11,3],
-"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ace3b08b203795955f5b5181ac70b0992":[2,0,30,11,2]
+"structplotfile2d_1_1Plotfile2DOutputDescriptor.html#ab0ddc54a82e6d8a82e71991b80dc0270":[2,0,30,11,0]
 };

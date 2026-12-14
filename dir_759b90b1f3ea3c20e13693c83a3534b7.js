@@ -8,6 +8,7 @@ var dir_759b90b1f3ea3c20e13693c83a3534b7 =
     [ "ERF_AdvanceUrban.cpp", "ERF__AdvanceUrban_8cpp.html", null ],
     [ "ERF_CFFluxHistory.cpp", "ERF__CFFluxHistory_8cpp.html", null ],
     [ "ERF_CloudChamberWallDtGuard.H", "ERF__CloudChamberWallDtGuard_8H.html", "ERF__CloudChamberWallDtGuard_8H" ],
+    [ "ERF_CoarseFineZFaces.H", "ERF__CoarseFineZFaces_8H.html", "ERF__CoarseFineZFaces_8H" ],
     [ "ERF_ComputeTimestep.cpp", "ERF__ComputeTimestep_8cpp.html", null ],
     [ "ERF_FixedDtCFLLimit.H", "ERF__FixedDtCFLLimit_8H.html", "ERF__FixedDtCFLLimit_8H" ],
     [ "ERF_ImplicitPost.H", "ERF__ImplicitPost_8H.html", "ERF__ImplicitPost_8H" ],

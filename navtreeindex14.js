@@ -1,5 +1,8 @@
 var NAVTREEINDEX14 =
 {
+"ERF__NumericalDiffusion_8cpp.html#a9d69c534be99326262fcb0fca90c27a7":[3,0,1,26,19,2],
+"ERF__NumericalDiffusion_8cpp.html#af4bbc69f4c73b18f197564d9cece73e7":[3,0,1,26,19,1],
+"ERF__ObsNudgingKernel_8H.html":[3,0,1,19,2],
 "ERF__ObsNudgingKernel_8H.html#ad56e71b5e0aa7f3d79d91de506a9cc8f":[3,0,1,19,2,2],
 "ERF__ObsNudgingKernel_8H.html#ae084b4f0e672d256f5d6d82ecc7b626b":[3,0,1,19,2,1],
 "ERF__ObsNudgingKernel_8H_source.html":[3,0,1,19,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX14 =
 "ERF__Plotfile2DCatalog_8cpp.html#aaa480dd302cefed3b1c9f21db8e4223b":[3,0,1,13,19,5],
 "ERF__Plotfile2DCatalog_8cpp.html#afc7fd98d7b5fa82967c7f2cc60c3ca73":[3,0,1,13,19,4],
 "ERF__Plotfile2DCloudOptics_8H.html":[3,0,1,13,22],
-"ERF__Plotfile2DCloudOptics_8H.html#a0eb90968e4429f4151c9b133b4ced2d9":[3,0,1,13,22,5],
-"ERF__Plotfile2DCloudOptics_8H.html#a624a0f6720ca63d45b4d67f36edb405e":[3,0,1,13,22,4],
-"ERF__Plotfile2DCloudOptics_8H.html#a72cf725121ae4f8fb3a2ba767a20bcfb":[3,0,1,13,22,2],
-"ERF__Plotfile2DCloudOptics_8H.html#a79a18f97f1df0f02f9f7155b8c6ef368":[3,0,1,13,22,1]
+"ERF__Plotfile2DCloudOptics_8H.html#a0eb90968e4429f4151c9b133b4ced2d9":[3,0,1,13,22,5]
 };

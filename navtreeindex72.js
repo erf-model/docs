@@ -1,5 +1,8 @@
 var NAVTREEINDEX72 =
 {
+"structibseb_1_1RayMap.html#a9c19497a5e92e64cee5b6bf3a9d9db13":[2,0,22,0,12],
+"structibseb_1_1RayMap.html#a9c1d8aaf000af54f3d23b8d27c641126":[2,0,22,0,4],
+"structibseb_1_1RayMap.html#aa6192db7e0689b8e37112b7d373ddfda":[2,0,22,0,0],
 "structibseb_1_1RayMap.html#aa8bf1167bda842c56b104dacf6ffaccf":[2,0,22,0,7],
 "structibseb_1_1RayMap.html#ab6f4a6b9209e26cc25e2f2b4a9c24342":[2,0,22,0,8],
 "structibseb_1_1RayMap.html#ac3443db353e207f70ece7e587415cc20":[2,0,22,0,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX72 =
 "structmynnedmf_1_1MYNNConstants.html#ae8b56ca6d588723eba3fef61075971e8":[2,0,25,4,13],
 "structmynnedmf_1_1MYNNConstants.html#af10f8eec7148b5ab7107720ed8b25cdf":[2,0,25,4,20],
 "structmynnedmf_1_1MYNNConstants.html#af343c7cbbcaf2bad3c3046622a726ed9":[2,0,25,4,9],
-"structmynnedmf_1_1MYNNConstants.html#afccf5e600630a4933d752352950ab6b1":[2,0,25,4,19],
-"structmynnedmf_1_1MYNNOptions.html":[2,0,25,5],
-"structmynnedmf_1_1MYNNOptions.html#a044f19cccc37c67514b741ab9e500513":[2,0,25,5,3],
-"structmynnedmf_1_1MYNNOptions.html#a07aa2fa0806f1c62136a919729105a03":[2,0,25,5,12]
+"structmynnedmf_1_1MYNNConstants.html#afccf5e600630a4933d752352950ab6b1":[2,0,25,4,19]
 };

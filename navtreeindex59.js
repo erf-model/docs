@@ -1,5 +1,8 @@
 var NAVTREEINDEX59 =
 {
+"structFireCouplingParams.html#a23125f6174d35d9bbd5f255b36c36428":[2,0,80,11],
+"structFireCouplingParams.html#a44eed06760e1e23995958e54aeb9778f":[2,0,80,17],
+"structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4":[2,0,80,18],
 "structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023":[2,0,80,5],
 "structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19":[2,0,80,15],
 "structFireCouplingParams.html#a6aff5ab905fa67059697c5ec1f74a08d":[2,0,80,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX59 =
 "structIBSEBParams.html#ad51cb821ea2c0e4bc33285ca4ba216b5":[2,0,115,62],
 "structIBSEBParams.html#ad92b6e475019edea6595b226df9a6fd5":[2,0,115,61],
 "structIBSEBParams.html#adb75c680a0ce666a7ef10b1f3e0e302e":[2,0,115,44],
-"structIBSEBParams.html#adcddd325af3afe8c125b9960403ffa30":[2,0,115,40],
-"structIBSEBParams.html#addedc810c01c0bfacd85a03c6f8890fa":[2,0,115,38],
-"structIBSEBParams.html#ae2b63af095e5ae88223a07a61094e3be":[2,0,115,50],
-"structIBSEBParams.html#aebbabaa381878bb5b2339f0b785865f4":[2,0,115,56]
+"structIBSEBParams.html#adcddd325af3afe8c125b9960403ffa30":[2,0,115,40]
 };
