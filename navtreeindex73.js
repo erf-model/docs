@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structmynnedmf_1_1MYNNColumnInput.html#a20b29f1d076a5f2c61ae2b3c3ccb4cc6":[2,0,26,6,17],
 "structmynnedmf_1_1MYNNColumnInput.html#a26c8afc08fb65f4e0e49c1d2970d53c6":[2,0,26,6,24],
 "structmynnedmf_1_1MYNNColumnInput.html#a2732a78ebd05c93eff1b95cb791540fd":[2,0,26,6,9],
 "structmynnedmf_1_1MYNNColumnInput.html#a2cd8d35ccb0be8e4072d5d4bd3312d43":[2,0,26,6,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structnear__surface__diagnostics_1_1MostState.html#a2571b7ca1f17c7b79eab4f01876aaad8":[2,0,28,2,0],
 "structnear__surface__diagnostics_1_1MostState.html#a3254c3125e2e64986a104d4494113dcf":[2,0,28,2,4],
 "structnear__surface__diagnostics_1_1MostState.html#a654590fc1476ac1fe211c69d2a8de04c":[2,0,28,2,5],
-"structnear__surface__diagnostics_1_1MostState.html#a79176c97cf12c15b027d5f2bb206040b":[2,0,28,2,2],
-"structnear__surface__diagnostics_1_1MostState.html#aa911e01543d151839d5273aa669eb46a":[2,0,28,2,1]
+"structnear__surface__diagnostics_1_1MostState.html#a79176c97cf12c15b027d5f2bb206040b":[2,0,28,2,2]
 };

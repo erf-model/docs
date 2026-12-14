@@ -21,6 +21,7 @@ var structSolverChoice =
     [ "level_substeps", "structSolverChoice.html#abda4f97d0ad1666417333079380cc374", null ],
     [ "pbl_suppresses_microphysics_condensation", "structSolverChoice.html#a1bb82d88ed912d726fb41dafc87ef531", null ],
     [ "pbl_suppresses_microphysics_condensation", "structSolverChoice.html#a776ff75e306d8d94f9d45f7e40dd897e", null ],
+    [ "periodic_z_mesh", "structSolverChoice.html#a75c6fefe9efec72837dc47d036679443", null ],
     [ "perturbation_pblh_level", "structSolverChoice.html#a10035b544fcf6c343c75b6238316ff63", null ],
     [ "rad_feeds_lsm", "structSolverChoice.html#acfe9c7bbc2f8c96ac84ad7ffd9933619", null ],
     [ "rad_uses_interface", "structSolverChoice.html#aaff28ab2edf1c0232875745e39c0019b", null ],

@@ -1178,9 +1178,9 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="astructDiffChoice_html_ad2d06825dd39cb2326ef5231536f688a"><div class="ttname"><a href="structDiffChoice.html#ad2d06825dd39cb2326ef5231536f688a">DiffChoice::dynamic_viscosity</a></div><div class="ttdeci">amrex::Real dynamic_viscosity</div><div class="ttdoc">Dynamic viscosity for momentum diffusion [kg/(m-s)].</div><div class="ttdef"><b>Definition:</b> ERF_DiffStruct.H:109</div></div>
 <div class="ttc" id="astructDiffChoice_html_ae4a13d78575df2a258cc2f1e7f098c5c"><div class="ttname"><a href="structDiffChoice.html#ae4a13d78575df2a258cc2f1e7f098c5c">DiffChoice::rho0_trans</a></div><div class="ttdeci">amrex::Real rho0_trans</div><div class="ttdoc">Reference density used to compute dynamic diffusion coefficients [kg/m3].</div><div class="ttdef"><b>Definition:</b> ERF_DiffStruct.H:104</div></div>
 <div class="ttc" id="astructSolverChoice_html_a1297a9e5ac82884e594d2d6443c06f50"><div class="ttname"><a href="structSolverChoice.html#a1297a9e5ac82884e594d2d6443c06f50">SolverChoice::turbChoice</a></div><div class="ttdeci">amrex::Vector&lt; TurbChoice &gt; turbChoice</div><div class="ttdoc">Turbulence options for each AMR level.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3234</div></div>
-<div class="ttc" id="astructSolverChoice_html_a33ea4d1fd080836b58f8a50e54fbfb8c"><div class="ttname"><a href="structSolverChoice.html#a33ea4d1fd080836b58f8a50e54fbfb8c">SolverChoice::do_implicit_momentum_diffusion</a></div><div class="ttdeci">bool do_implicit_momentum_diffusion(int lev) const</div><div class="ttdoc">Query whether vertical momentum diffusion is solved implicitly on level lev.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3720</div></div>
+<div class="ttc" id="astructSolverChoice_html_a33ea4d1fd080836b58f8a50e54fbfb8c"><div class="ttname"><a href="structSolverChoice.html#a33ea4d1fd080836b58f8a50e54fbfb8c">SolverChoice::do_implicit_momentum_diffusion</a></div><div class="ttdeci">bool do_implicit_momentum_diffusion(int lev) const</div><div class="ttdoc">Query whether vertical momentum diffusion is solved implicitly on level lev.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3736</div></div>
 <div class="ttc" id="astructSolverChoice_html_a6c7ccf82f261f51e0b963f54979c36c8"><div class="ttname"><a href="structSolverChoice.html#a6c7ccf82f261f51e0b963f54979c36c8">SolverChoice::mesh_type</a></div><div class="ttdeci">static MeshType mesh_type</div><div class="ttdoc">Vertical mesh representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3208</div></div>
-<div class="ttc" id="astructSolverChoice_html_a7d28276e376797fc6f281b0290f0e522"><div class="ttname"><a href="structSolverChoice.html#a7d28276e376797fc6f281b0290f0e522">SolverChoice::dycore_periodic_z</a></div><div class="ttdeci">bool dycore_periodic_z(bool z_is_periodic, int lev) const noexcept</div><div class="ttdoc">Whether the dycore treats z as periodic on a level, with no walls at the bottom and top faces....</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3614</div></div>
+<div class="ttc" id="astructSolverChoice_html_a7d28276e376797fc6f281b0290f0e522"><div class="ttname"><a href="structSolverChoice.html#a7d28276e376797fc6f281b0290f0e522">SolverChoice::dycore_periodic_z</a></div><div class="ttdeci">bool dycore_periodic_z(bool z_is_periodic, int lev) const noexcept</div><div class="ttdoc">Whether the dycore treats z as periodic on a level, with no walls at the bottom and top faces....</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3617</div></div>
 <div class="ttc" id="astructSolverChoice_html_a9ac16def71f4784d83b89cd9dc3864d7"><div class="ttname"><a href="structSolverChoice.html#a9ac16def71f4784d83b89cd9dc3864d7">SolverChoice::vert_implicit_fac</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; vert_implicit_fac</div><div class="ttdoc">Per-level, per-stage implicit vertical diffusion factors.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3272</div></div>
 <div class="ttc" id="astructSolverChoice_html_aa5f04dc62be1accc9e272e4b1b6b185d"><div class="ttname"><a href="structSolverChoice.html#aa5f04dc62be1accc9e272e4b1b6b185d">SolverChoice::implicit_terrain_metric</a></div><div class="ttdeci">bool implicit_terrain_metric</div><div class="ttdoc">Whether the compact terrain-metric part of the vertical diffusion is solved implicitly.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3282</div></div>
 <div class="ttc" id="astructSolverChoice_html_aa75287c0686fee77546c1c21f9fbfae7"><div class="ttname"><a href="structSolverChoice.html#aa75287c0686fee77546c1c21f9fbfae7">SolverChoice::terrain_type</a></div><div class="ttdeci">static TerrainType terrain_type</div><div class="ttdoc">Terrain or immersed-boundary representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3188</div></div>
@@ -1226,24 +1226,25 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="classeb__.html#a8cfa03ce6fe7f6c89a2f0f2109ecd3df" title="Return the native AMReX x&#45;face EB factory." alt="" coords="487,224,671,251"/>
 <area shape="rect" href="classeb__.html#a968bddefb6fbbfa16a5a1e225cad77ee" title="Return the native AMReX y&#45;face EB factory." alt="" coords="487,275,671,301"/>
 <area shape="rect" href="classeb__.html#a87941562c0846f31a6f756a31baef627" title="Return the native AMReX z&#45;face EB factory." alt="" coords="486,325,673,352"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#abc99da565599552c1d9a91bb6689ee60" title=" " alt="" coords="473,984,686,1011"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#aed973861215c4eb0697f7a83b37016a9" title=" " alt="" coords="467,731,691,757"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#ac1434a53d9966d992133433473bc629a" title=" " alt="" coords="465,680,694,707"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a7c5cb4e049d2b033cfdc2dfbcdc54e60" title=" " alt="" coords="477,781,681,808"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a1582797e6ac6cf0c1e0b94a619bc13b8" title=" " alt="" coords="472,832,687,859"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a07e83bf0f142a953679c9edfa42b398d" title=" " alt="" coords="469,629,689,656"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a3e3ceccddeb3cca9d9e4573af2311a5e" title=" " alt="" coords="464,883,695,909"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a21aac76e0b284b33e302526e1f292c76" title=" " alt="" coords="464,933,695,960"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a0251c09947155307e047f79fccdbd463" title=" " alt="" coords="467,1085,691,1112"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#ad56aa9e0cc7428ea33d4ac90d91c1f56" title=" " alt="" coords="472,1136,687,1163"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#a2b9e684355ee8d6dad22950c8c51716b" title=" " alt="" coords="461,1187,697,1213"/>
-<area shape="rect" href="ERF__TerrainImplicitMetric_8H.html#a0e80a84f2c4546a0b6d129a223527185" title=" " alt="" coords="490,1035,669,1061"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#abc99da565599552c1d9a91bb6689ee60" title=" " alt="" coords="473,832,686,859"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#aed973861215c4eb0697f7a83b37016a9" title=" " alt="" coords="467,883,691,909"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#ac1434a53d9966d992133433473bc629a" title=" " alt="" coords="465,629,694,656"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a7c5cb4e049d2b033cfdc2dfbcdc54e60" title=" " alt="" coords="477,933,681,960"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a1582797e6ac6cf0c1e0b94a619bc13b8" title=" " alt="" coords="472,984,687,1011"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a07e83bf0f142a953679c9edfa42b398d" title=" " alt="" coords="469,680,689,707"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a3e3ceccddeb3cca9d9e4573af2311a5e" title=" " alt="" coords="464,731,695,757"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a21aac76e0b284b33e302526e1f292c76" title=" " alt="" coords="464,781,695,808"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a0251c09947155307e047f79fccdbd463" title=" " alt="" coords="467,1035,691,1061"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#ad56aa9e0cc7428ea33d4ac90d91c1f56" title=" " alt="" coords="472,1085,687,1112"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#a2b9e684355ee8d6dad22950c8c51716b" title=" " alt="" coords="461,1136,697,1163"/>
+<area shape="rect" href="ERF__TerrainImplicitMetric_8H.html#a0e80a84f2c4546a0b6d129a223527185" title=" " alt="" coords="490,1187,669,1213"/>
 <area shape="rect" href="namespacelog__shear.html#a1e35dba8391c51f647411d81aa5d93e3" title=" " alt="" coords="502,563,657,605"/>
 <area shape="rect" href="namespacelog__shear.html#ad3b8e0861c61f613aa6b9a1a2c7d53f5" title=" " alt="" coords="753,596,934,623"/>
 <area shape="rect" href="namespacelog__shear.html#a86a24e95e0931e86356684f4a9553a19" title=" " alt="" coords="752,545,935,572"/>
 <area shape="rect" href="structSolverChoice.html#ae2101cc67f2e37fdf1b33406ca19d50d" title="Test whether the host owns momentum diffusion on every level." alt="" coords="478,1237,681,1293"/>
 <area shape="rect" href="ERF__ShocTransportStruct_8H.html#a4986f1a93bf4d96ee4050ec29a9b9c90" title=" " alt="" coords="745,1245,941,1286"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html#aabdc11508a2b9970dfad77991c48feae" title=" " alt="" coords="499,1317,659,1344"/>
+<area shape="rect" href="structSolverChoice.html#a75c6fefe9efec72837dc47d036679443" title="Whether the mesh allows the dycore to treat z as periodic: flat, with uniform dz, and without immerse..." alt="" coords="496,1318,663,1359"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html#aabdc11508a2b9970dfad77991c48feae" title=" " alt="" coords="499,1384,659,1411"/>
 </map>
 </div>
 <div class="dynheader">

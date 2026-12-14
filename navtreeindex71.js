@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structerf__sbm_1_1RouteDestination.html#a01d086f8e5d8e352a3c8d4f8dc767d22":[2,0,15,30,1],
 "structerf__sbm_1_1RouteDestination.html#a1dfdf3977d71519d7423e394b7235063":[2,0,15,30,2],
 "structerf__sbm_1_1RouteDestination.html#a669a9bff4e1e8345c655b15703ffa581":[2,0,15,30,0],
 "structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html":[2,0,15,4,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structerf__surface__temperature_1_1ConversionFailure.html#a9ee0cbdacab8f1d8c9d04b550328f613":[2,0,16,1,6],
 "structerf__surface__temperature_1_1ConversionFailure.html#ab50112b4d496bb8a4750ad52057fd64b":[2,0,16,1,5],
 "structerf__surface__temperature_1_1ConversionFailure.html#ab90cc8212749b3e0a99e441f14b5f3fc":[2,0,16,1,13],
-"structerf__surface__temperature_1_1ConversionFailure.html#abb18ef3cbcbd874fa4c44d1ce6d554fe":[2,0,16,1,2],
-"structerf__surface__temperature_1_1ConversionFailure.html#ad8fd1bf8cdef6f7a5e74c2dfb2e1b572":[2,0,16,1,12]
+"structerf__surface__temperature_1_1ConversionFailure.html#abb18ef3cbcbd874fa4c44d1ce6d554fe":[2,0,16,1,2]
 };

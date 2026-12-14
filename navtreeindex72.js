@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structerf__surface__temperature_1_1ConversionFailure.html#ad8fd1bf8cdef6f7a5e74c2dfb2e1b572":[2,0,16,1,12],
 "structerf__surface__temperature_1_1ConversionFailure.html#adf525b318e45f9f84b38b3e5a3ebdd2e":[2,0,16,1,3],
 "structerf__surface__temperature_1_1ConversionFailure.html#afc48aa63a6a1b41c982587a52871bde8":[2,0,16,1,8],
 "structerf__surface__temperature_1_1SurfacePressureResult.html":[2,0,16,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structmynnedmf_1_1MYNNColumnInput.html#a030d99d7b929d2dbefd4e489cd34fdb2":[2,0,26,6,6],
 "structmynnedmf_1_1MYNNColumnInput.html#a08f14f54779cd8dda445bea8896c8ff3":[2,0,26,6,29],
 "structmynnedmf_1_1MYNNColumnInput.html#a0fe9d98b0916cd306a1a536f8fe0f5c7":[2,0,26,6,25],
-"structmynnedmf_1_1MYNNColumnInput.html#a12179f2648f706f054668eaf407bc2e8":[2,0,26,6,11],
-"structmynnedmf_1_1MYNNColumnInput.html#a20b29f1d076a5f2c61ae2b3c3ccb4cc6":[2,0,26,6,17]
+"structmynnedmf_1_1MYNNColumnInput.html#a12179f2648f706f054668eaf407bc2e8":[2,0,26,6,11]
 };
