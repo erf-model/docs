@@ -445,10 +445,11 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;{</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keyword">const</span> amrex::Real b = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>));</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    <span class="keywordflow">return</span> b * q_sat + (amrex::Real(1.0) - b) * q_air;</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>));</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> * q_sat + (amrex::Real(1.0) - <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) * q_air;</div>
 <div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;}</div>
 <div class="ttc" id="anamespaceSLM__DST_html_ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7"><div class="ttname"><a href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">SLM_DST::beta</a></div><div class="ttdeci">@ beta</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:155</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment -->
 </div>
 </div>

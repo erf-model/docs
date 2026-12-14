@@ -668,7 +668,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> kg = geom[lev].Domain().smallEnd(2);</div>
 <div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;            <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(z_phys_nd[lev] &amp;&amp; detJ[lev]);</div>
 <div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;            amrex::BoxList bl = z_phys_nd[lev]-&gt;boxArray().boxList();</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;            <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; b : bl) { b.setRange(2, kg); }</div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;            <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> : bl) { <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>.setRange(2, kg); }</div>
 <div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;            lg.ground = std::make_unique&lt;amrex::MultiFab&gt;(amrex::BoxArray(std::move(bl)),</div>
 <div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;                                                          z_phys_nd[lev]-&gt;DistributionMap(), 1, 0);</div>
 <div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;            fill_ground(lev, *lg.ground);</div>
@@ -730,6 +730,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;    }</div>
 <div class="ttc" id="aERF__LengthScaleCellSize_8H_html_a3869cbdf5141569bd033e0ded7438b7e"><div class="ttname"><a href="ERF__LengthScaleCellSize_8H.html#a3869cbdf5141569bd033e0ded7438b7e">LengthScaleCellSize</a></div><div class="ttdeci">amrex::GpuArray&lt; amrex::Real, AMREX_SPACEDIM &gt; LengthScaleCellSize(const amrex::Geometry &amp;geom)</div><div class="ttdef"><b>Definition:</b> ERF_LengthScaleCellSize.H:28</div></div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_ae6e3b1d3fc5690e515f0001a1891fa5d"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a></div><div class="ttdeci">std::vector&lt; T &gt; v</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:24</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

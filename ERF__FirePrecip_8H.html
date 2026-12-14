@@ -276,10 +276,11 @@ Here is the call graph for this function:</div>
 <dl class="section return"><dt>Returns</dt><dd>(now - prev) * 3600 / dt; zero for a non-positive step or a non-positive change (an accumulator that was reset, or round-off), and zero for NaN. </dd></dl>
 <div class="fragment"><div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;{</div>
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keywordflow">if</span> (!(dt_s &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> amrex::Real d = accum_now_kgm2 - accum_prev_kgm2;</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keywordflow">if</span> (!(d &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <span class="keywordflow">return</span> d * amrex::Real(3600.0) / dt_s;</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = accum_now_kgm2 - accum_prev_kgm2;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keywordflow">if</span> (!(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> * amrex::Real(3600.0) / dt_s;</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;}</div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__FirePrecip_8H.html#a48c7291e685880ace7d197ce4d16ff8a">fire_precip_rate_from_accum()</a>.</p>
 <div class="dynheader">

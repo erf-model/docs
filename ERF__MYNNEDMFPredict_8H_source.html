@@ -134,9 +134,9 @@ $(document).ready(function(){initNavTree('ERF__MYNNEDMFPredict_8H_source.html','
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> df3q   = ws.get();</div>
 <div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> dtz    = ws.get();</div>
 <div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> a      = ws.get();</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> b      = ws.get();</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>      = ws.get();</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> cc     = ws.get();</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> d      = ws.get();</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>      = ws.get();</div>
 <div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>      = ws.get();</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> rhoinv = ws.get();</div>
 <div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    <a class="code" href="structmynnedmf_1_1MYNNCol.html">MYNNCol</a> rhoz   = ws.get();</div>
@@ -197,20 +197,20 @@ $(document).ready(function(){initNavTree('ERF__MYNNEDMFPredict_8H_source.html','
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        a(k)  =           - dtz(k)*kqdz(k)*rhoinv(k)</div>
 <div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;                + Real(0.5)*dtz(k)*rhoinv(k)*s_aw(k)*onoff;</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        b(k)  = Real(1.) + dtz(k)*(kqdz(k) + kqdz(k+1))*rhoinv(k)</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kqdz(k) + kqdz(k+1))*rhoinv(k)</div>
 <div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;                + Real(0.5)*dtz(k)*rhoinv(k)*(s_aw(k) - s_aw(k+1))*onoff</div>
 <div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;                + bp(k)*delt;</div>
 <div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        cc(k) =           - dtz(k)*kqdz(k+1)*rhoinv(k)</div>
 <div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;                - Real(0.5)*dtz(k)*rhoinv(k)*s_aw(k+1)*onoff;</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;        d(k)  = rp(k)*delt + qke(k)</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + qke(k)</div>
 <div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;                + dtz(k)*rhoinv(k)*(s_awqke(k) - s_awqke(k+1))*onoff;</div>
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    }</div>
 <div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    a(kte)  = Real(0.);</div>
-<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;    cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    d(kte)  = qke(kte);</div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = qke(kte);</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160; </div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160; </div>
 <div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) {</div>
 <div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;        qke(k) = amrex::max(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#a24b508bb7228e97af9290452bc39e951">qkemin</a>));</div>
@@ -252,16 +252,16 @@ $(document).ready(function(){initNavTree('ERF__MYNNEDMFPredict_8H_source.html','
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;        }</div>
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;            a(k)  =          - dtz(k)*kmdz(k)*rhoinv(k);</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;            b(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;            <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;            cc(k) =          - dtz(k)*kmdz(k+1)*rhoinv(k);</div>
-<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;            d(k)  = rp(k)*delt + qsq(k);</div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + qsq(k);</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;        }</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;        a(kte)  = Real(-1.);</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;        b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;        cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        d(kte)  = Real(0.);</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = Real(0.);</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160; </div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160; </div>
 <div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) {</div>
 <div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;            qsq(k) = amrex::max(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k), Real(1e-17));</div>
@@ -285,16 +285,16 @@ $(document).ready(function(){initNavTree('ERF__MYNNEDMFPredict_8H_source.html','
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;        }</div>
 <div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;            a(k)  =          - dtz(k)*kmdz(k)*rhoinv(k);</div>
-<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;            b(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;            <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;            cc(k) =          - dtz(k)*kmdz(k+1)*rhoinv(k);</div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;            d(k)  = rp(k)*delt + tsq(k);</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + tsq(k);</div>
 <div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        }</div>
 <div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;        a(kte)  = Real(-1.);</div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        d(kte)  = Real(0.);</div>
+<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = Real(0.);</div>
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160; </div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160; </div>
 <div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) { tsq(k) = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k); }</div>
 <div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160; </div>
@@ -305,16 +305,16 @@ $(document).ready(function(){initNavTree('ERF__MYNNEDMFPredict_8H_source.html','
 <div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;        }</div>
 <div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;            a(k)  =          - dtz(k)*kmdz(k)*rhoinv(k);</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;            b(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;            <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
 <div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;            cc(k) =          - dtz(k)*kmdz(k+1)*rhoinv(k);</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            d(k)  = rp(k)*delt + cov(k);</div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + cov(k);</div>
 <div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;        }</div>
 <div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;        a(kte)  = Real(-1.);</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;        cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        d(kte)  = Real(0.);</div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = Real(0.);</div>
 <div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160; </div>
-<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160; </div>
 <div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) { cov(k) = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k); }</div>
 <div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;    } <span class="keywordflow">else</span> {</div>
@@ -337,6 +337,8 @@ $(document).ready(function(){initNavTree('ERF__MYNNEDMFPredict_8H_source.html','
 <div class="ttc" id="aERF__MYNNEDMFUtils_8H_html"><div class="ttname"><a href="ERF__MYNNEDMFUtils_8H.html">ERF_MYNNEDMFUtils.H</a></div></div>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a89de8c3bfc941080efb960e5119fbd61">MicVar_Kess::rho</a></div><div class="ttdeci">@ rho</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:25</div></div>
 <div class="ttc" id="anamespaceWDM6SedCellScratch_html_a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">WDM6SedCellScratch::dz</a></div><div class="ttdeci">@ dz</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:267</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 <div class="ttc" id="anamespacemynnedmf_1_1closure_html_a24b508bb7228e97af9290452bc39e951"><div class="ttname"><a href="namespacemynnedmf_1_1closure.html#a24b508bb7228e97af9290452bc39e951">mynnedmf::closure::qkemin</a></div><div class="ttdeci">constexpr Real qkemin</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFColumn.H:258</div></div>
 <div class="ttc" id="anamespacemynnedmf_1_1closure_html_a727b42421102e044a5613afd5638f8c5"><div class="ttname"><a href="namespacemynnedmf_1_1closure.html#a727b42421102e044a5613afd5638f8c5">mynnedmf::closure::b1</a></div><div class="ttdeci">constexpr Real b1</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFColumn.H:236</div></div>
 <div class="ttc" id="anamespacemynnedmf_1_1closure_html_ae38f635bb35b1a757a28fe6fc3e6119e"><div class="ttname"><a href="namespacemynnedmf_1_1closure.html#ae38f635bb35b1a757a28fe6fc3e6119e">mynnedmf::closure::b2</a></div><div class="ttdeci">constexpr Real b2</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFColumn.H:237</div></div>

@@ -1,5 +1,11 @@
 var NAVTREEINDEX14 =
 {
+"ERF__NumericalDiffusion_8H.html#a5b59ac118301bfe3aea02714c44e450b":[3,0,1,26,20,1],
+"ERF__NumericalDiffusion_8H.html#af11ceb0a12d08a452ef05f17cad14244":[3,0,1,26,20,3],
+"ERF__NumericalDiffusion_8H.html#af1706d0e5099a10396310b398bccc33a":[3,0,1,26,20,2],
+"ERF__NumericalDiffusion_8H_source.html":[3,0,1,26,20],
+"ERF__NumericalDiffusion_8cpp.html":[3,0,1,26,19],
+"ERF__NumericalDiffusion_8cpp.html#a039b51c9e14293909a5c23499e347c35":[3,0,1,26,19,0],
 "ERF__NumericalDiffusion_8cpp.html#a9d69c534be99326262fcb0fca90c27a7":[3,0,1,26,19,2],
 "ERF__NumericalDiffusion_8cpp.html#af4bbc69f4c73b18f197564d9cece73e7":[3,0,1,26,19,1],
 "ERF__ObsNudgingKernel_8H.html":[3,0,1,19,2],
@@ -75,7 +81,8 @@ var NAVTREEINDEX14 =
 "ERF__ParticleData_8H.html":[3,0,1,20,0],
 "ERF__ParticleData_8H_source.html":[3,0,1,20,0],
 "ERF__PerturbationWind_8H.html":[3,0,1,12,21],
-"ERF__PerturbationWind_8H.html#a043b585d4a1e117d5b37a720c07ae9a7":[3,0,1,12,21,1],
+"ERF__PerturbationWind_8H.html#a043b585d4a1e117d5b37a720c07ae9a7":[3,0,1,12,21,2],
+"ERF__PerturbationWind_8H.html#a76b71b3d670b71d42b09e0eee1a413d7":[3,0,1,12,21,1],
 "ERF__PerturbationWind_8H_source.html":[3,0,1,12,21],
 "ERF__PhysBCFunct_8H.html":[3,0,1,2,22],
 "ERF__PhysBCFunct_8H_source.html":[3,0,1,2,22],
@@ -242,12 +249,5 @@ var NAVTREEINDEX14 =
 "ERF__Plotfile2DCatalog_8cpp.html#a176affa62ade3b3a46ee6594a4a10f54":[3,0,1,13,19,6],
 "ERF__Plotfile2DCatalog_8cpp.html#a3c4b8b29c57c9932f64698789cb1f797":[3,0,1,13,19,2],
 "ERF__Plotfile2DCatalog_8cpp.html#a5ba6865d273f6790f23bd0f222a919d1":[3,0,1,13,19,8],
-"ERF__Plotfile2DCatalog_8cpp.html#a7c0a4f8c0ebedcf22aafbf1d26efe933":[3,0,1,13,19,7],
-"ERF__Plotfile2DCatalog_8cpp.html#a81399e854523fc42cd44a68d439260b6":[3,0,1,13,19,0],
-"ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231":[3,0,1,13,19,9],
-"ERF__Plotfile2DCatalog_8cpp.html#a9d8a43adf9fd3fd5efa57e1f9140ca72":[3,0,1,13,19,10],
-"ERF__Plotfile2DCatalog_8cpp.html#aaa480dd302cefed3b1c9f21db8e4223b":[3,0,1,13,19,5],
-"ERF__Plotfile2DCatalog_8cpp.html#afc7fd98d7b5fa82967c7f2cc60c3ca73":[3,0,1,13,19,4],
-"ERF__Plotfile2DCloudOptics_8H.html":[3,0,1,13,22],
-"ERF__Plotfile2DCloudOptics_8H.html#a0eb90968e4429f4151c9b133b4ced2d9":[3,0,1,13,22,5]
+"ERF__Plotfile2DCatalog_8cpp.html#a7c0a4f8c0ebedcf22aafbf1d26efe933":[3,0,1,13,19,7]
 };

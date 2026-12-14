@@ -321,13 +321,13 @@ $(document).ready(function(){initNavTree('ERF__PBLScaleAwareBlending_8H_source.h
 <div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;<span class="comment"> * @return   Nonlocal potential-temperature subgrid partition weight in [0.0, 1.0].</span></div>
 <div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00236"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#ad8326e3047c94e8ce7104586c4a603e2">  236</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#ad8326e3047c94e8ce7104586c4a603e2">shinhong_p_thnl</a> (amrex::Real d,</div>
+<div class="line"><a name="l00236"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#ad8326e3047c94e8ce7104586c4a603e2">  236</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#ad8326e3047c94e8ce7104586c4a603e2">shinhong_p_thnl</a> (amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>,</div>
 <div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;                             amrex::Real h) noexcept</div>
 <div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;{</div>
 <div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
 <div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
 <div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    }</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;    <span class="keyword">const</span> amrex::Real doh    = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;    <span class="keyword">const</span> amrex::Real doh    = amrex::max(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::Real(0.0)) / h;</div>
 <div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <span class="keyword">const</span> amrex::Real doh2   = doh * doh;</div>
 <div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    <span class="keyword">const</span> amrex::Real doh875 = std::pow(doh, amrex::Real(0.875));</div>
 <div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>    = doh2 + amrex::Real(0.936) * doh875 - amrex::Real(1.110);</div>
@@ -347,13 +347,13 @@ $(document).ready(function(){initNavTree('ERF__PBLScaleAwareBlending_8H_source.h
 <div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;<span class="comment"> * @return   Local potential-temperature subgrid partition weight in [0.0, 1.0].</span></div>
 <div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00262"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#a61132caf1b50f48528c509ef0ada3913">  262</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#a61132caf1b50f48528c509ef0ada3913">shinhong_p_thl</a> (amrex::Real d,</div>
+<div class="line"><a name="l00262"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#a61132caf1b50f48528c509ef0ada3913">  262</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#a61132caf1b50f48528c509ef0ada3913">shinhong_p_thl</a> (amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>,</div>
 <div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;                            amrex::Real h) noexcept</div>
 <div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;{</div>
 <div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
 <div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
 <div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    }</div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;    <span class="keyword">const</span> amrex::Real doh   = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;    <span class="keyword">const</span> amrex::Real doh   = amrex::max(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::Real(0.0)) / h;</div>
 <div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;    <span class="keyword">const</span> amrex::Real doh2  = doh * doh;</div>
 <div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;    <span class="keyword">const</span> amrex::Real doh05 = std::sqrt(doh);</div>
 <div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>   = doh2 + amrex::Real(0.870) * doh05 - amrex::Real(0.913);</div>
@@ -373,13 +373,13 @@ $(document).ready(function(){initNavTree('ERF__PBLScaleAwareBlending_8H_source.h
 <div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;<span class="comment"> * @return   Moisture subgrid partition weight in [0.0, 1.0].</span></div>
 <div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00288"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#ab1241bc412b6fc196296c20c8e1eb9fd">  288</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#ab1241bc412b6fc196296c20c8e1eb9fd">shinhong_p_q</a> (amrex::Real d,</div>
+<div class="line"><a name="l00288"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#ab1241bc412b6fc196296c20c8e1eb9fd">  288</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#ab1241bc412b6fc196296c20c8e1eb9fd">shinhong_p_q</a> (amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>,</div>
 <div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;                          amrex::Real h) noexcept</div>
 <div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;{</div>
 <div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
 <div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
 <div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    }</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <span class="keyword">const</span> amrex::Real doh  = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <span class="keyword">const</span> amrex::Real doh  = amrex::max(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::Real(0.0)) / h;</div>
 <div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;    <span class="keyword">const</span> amrex::Real doh2 = doh * doh;</div>
 <div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>  = doh2 - amrex::Real(0.098);</div>
 <div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>  = doh2 + amrex::Real(0.106);</div>
@@ -398,13 +398,13 @@ $(document).ready(function(){initNavTree('ERF__PBLScaleAwareBlending_8H_source.h
 <div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;<span class="comment"> * @return   Momentum subgrid partition weight in [0.0, 1.0].</span></div>
 <div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00313"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#a67653743db94ba919d03c66c9ac37c6f">  313</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#a67653743db94ba919d03c66c9ac37c6f">shinhong_p_u</a> (amrex::Real d,</div>
+<div class="line"><a name="l00313"></a><span class="lineno"><a class="line" href="ERF__PBLScaleAwareBlending_8H.html#a67653743db94ba919d03c66c9ac37c6f">  313</a></span>&#160;amrex::Real <a class="code" href="ERF__PBLScaleAwareBlending_8H.html#a67653743db94ba919d03c66c9ac37c6f">shinhong_p_u</a> (amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>,</div>
 <div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;                          amrex::Real h) noexcept</div>
 <div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;{</div>
 <div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    <span class="keywordflow">if</span> (h &lt;= amrex::Real(0.0)) {</div>
 <div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
 <div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;    }</div>
-<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    <span class="keyword">const</span> amrex::Real doh   = amrex::max(d, amrex::Real(0.0)) / h;</div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    <span class="keyword">const</span> amrex::Real doh   = amrex::max(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::Real(0.0)) / h;</div>
 <div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;    <span class="keyword">const</span> amrex::Real doh2  = doh * doh;</div>
 <div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    <span class="keyword">const</span> amrex::Real doh23 = std::pow(doh, amrex::Real(2.0) / amrex::Real(3.0));</div>
 <div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="ERF__DataStruct_8H.html#a61bff79effb7ee8f045654684246b85ba25361924f30bae15bbbc3346daaab6d8">num</a>   = doh2 + amrex::Real(0.070) * doh23;</div>
@@ -429,6 +429,7 @@ $(document).ready(function(){initNavTree('ERF__PBLScaleAwareBlending_8H_source.h
 <div class="ttc" id="aERF__PBLScaleAwareBlending_8H_html_af7470fde0da7b02bccaf4d8f9a73dfb4"><div class="ttname"><a href="ERF__PBLScaleAwareBlending_8H.html#af7470fde0da7b02bccaf4d8f9a73dfb4">pbl_phys_dx</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real pbl_phys_dx(amrex::Real dx_nom, amrex::Real mf_x, amrex::Real mf_y) noexcept</div><div class="ttdoc">Physical horizontal grid spacing from nominal computational spacing and map factors.</div><div class="ttdef"><b>Definition:</b> ERF_PBLScaleAwareBlending.H:163</div></div>
 <div class="ttc" id="anamespaceLsmVar__SLM_html_aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e"><div class="ttname"><a href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">LsmVar_SLM::ustar</a></div><div class="ttdeci">@ ustar</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:31</div></div>
 <div class="ttc" id="anamespaceSLMDefaultParams_html_a86ce9524d36af5c77685da73721ceb5f"><div class="ttname"><a href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">SLMDefaultParams::den</a></div><div class="ttdeci">constexpr std::array&lt; amrex::Real, num_veg_params &gt; den</div><div class="ttdef"><b>Definition:</b> ERF_SLM_DefaultParams.H:16</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

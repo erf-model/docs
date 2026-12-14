@@ -73,6 +73,7 @@ var structTurbChoice =
     [ "qnse_bh", "structTurbChoice.html#a70edf7dbf25cb0bace4059bf85ae44e2", null ],
     [ "qnse_bm", "structTurbChoice.html#a6a8dd5e86c8d854c0ccdd29137537978", null ],
     [ "rans_consistent_diffusivities", "structTurbChoice.html#a08d1798646eaefe2c455be7f39d1bb2b", null ],
+    [ "rans_long_tail_length", "structTurbChoice.html#a5016f69eb4e81877e9be31fc5dba3978", null ],
     [ "rans_lscale_from_pblh", "structTurbChoice.html#a905acfea1b32bf7cd63c8a4e484a4d43", null ],
     [ "rans_lscale_min", "structTurbChoice.html#a94fa31b781faf5c46240999bf1becb45", null ],
     [ "rans_moist_buoyancy", "structTurbChoice.html#a79b7d165230099622f9c0f7b0579c765", null ],

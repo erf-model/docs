@@ -443,6 +443,7 @@ var namespaces_dup =
       [ "inv_dz_xedge", "namespacelog__shear.html#ad3b8e0861c61f613aa6b9a1a2c7d53f5", null ],
       [ "inv_dz_yedge", "namespacelog__shear.html#a86a24e95e0931e86356684f4a9553a19", null ]
     ] ],
+    [ "long_tail", "namespacelong__tail.html", "namespacelong__tail" ],
     [ "LSM_Type", "namespaceLSM__Type.html", null ],
     [ "LsmData_NOAHMP", "namespaceLsmData__NOAHMP.html", null ],
     [ "LsmFlux_NOAHMP", "namespaceLsmFlux__NOAHMP.html", null ],

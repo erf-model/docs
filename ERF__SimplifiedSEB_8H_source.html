@@ -408,12 +408,12 @@ $(document).ready(function(){initNavTree('ERF__SimplifiedSEB_8H_source.html','')
 <div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
 <div class="line"><a name="l00322"></a><span class="lineno"><a class="line" href="ERF__SimplifiedSEB_8H.html#a42a91e3ac607e0f22525f0c98e6a6d34">  322</a></span>&#160;amrex::Real <a class="code" href="ERF__SimplifiedSEB_8H.html#a42a91e3ac607e0f22525f0c98e6a6d34">seb_soil_evaporation_resistance</a> (amrex::Real <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>, amrex::Real theta_sat,</div>
-<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;                                             amrex::Real theta_wilt, amrex::Real b,</div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;                                             amrex::Real theta_wilt, amrex::Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>,</div>
 <div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;                                             amrex::Real d1, amrex::Real <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>)</div>
 <div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;{</div>
 <div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;    constexpr amrex::Real no_evaporation = amrex::Real(1.0e6);</div>
 <div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) || !(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a> &gt;= amrex::Real(0.01)) ||</div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(b &gt; amrex::Real(0.0)) || !(d1 &gt; amrex::Real(0.0)) ||</div>
+<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> &gt; amrex::Real(0.0)) || !(d1 &gt; amrex::Real(0.0)) ||</div>
 <div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;        !(theta_wilt &lt; theta_sat)) {</div>
 <div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;        <span class="keywordflow">return</span> no_evaporation;</div>
 <div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;    }</div>
@@ -421,7 +421,7 @@ $(document).ready(function(){initNavTree('ERF__SimplifiedSEB_8H_source.html','')
 <div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <span class="keyword">const</span> amrex::Real d_dry = d1 * (std::exp(std::pow(dry, <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a>)) - amrex::Real(1.0)) /</div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;                              (amrex::Real(2.71828) - amrex::Real(1.0));</div>
 <div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    <span class="keyword">const</span> amrex::Real diffusivity = amrex::Real(2.2e-5) * theta_sat * theta_sat *</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;        std::pow(amrex::Real(1.0) - theta_wilt / theta_sat, amrex::Real(2.0) + amrex::Real(3.0) / b);</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;        std::pow(amrex::Real(1.0) - theta_wilt / theta_sat, amrex::Real(2.0) + amrex::Real(3.0) / <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>);</div>
 <div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    <span class="keywordflow">return</span> amrex::min(no_evaporation, d_dry / diffusivity);</div>
 <div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;}</div>
 <div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;<span class="comment"></span> </div>
@@ -438,15 +438,15 @@ $(document).ready(function(){initNavTree('ERF__SimplifiedSEB_8H_source.html','')
 <div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
 <div class="line"><a name="l00352"></a><span class="lineno"><a class="line" href="ERF__SimplifiedSEB_8H.html#a7fd2d4a5da57acb23b0fbdaca60dcaff">  352</a></span>&#160;amrex::Real <a class="code" href="ERF__SimplifiedSEB_8H.html#a7fd2d4a5da57acb23b0fbdaca60dcaff">seb_soil_surface_relative_humidity</a> (amrex::Real <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>, amrex::Real theta_sat,</div>
-<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;                                                amrex::Real psi_sat, amrex::Real b,</div>
+<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;                                                amrex::Real psi_sat, amrex::Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>,</div>
 <div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;                                                amrex::Real t_ground)</div>
 <div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;{</div>
 <div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) || !amrex::Math::isfinite(t_ground) ||</div>
 <div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;        !(theta_sat &gt; amrex::Real(0.0)) || !(psi_sat &gt; amrex::Real(0.0)) ||</div>
-<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;        !(b &gt; amrex::Real(0.0)) || !(t_ground &gt; amrex::Real(0.0))) {</div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;        !(<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> &gt; amrex::Real(0.0)) || !(t_ground &gt; amrex::Real(0.0))) {</div>
 <div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;        <span class="keywordflow">return</span> amrex::Real(1.0);</div>
 <div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;    }</div>
-<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    <span class="keyword">const</span> amrex::Real psi = -psi_sat * std::pow(amrex::max(amrex::Real(0.01), <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) / theta_sat, -b);</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    <span class="keyword">const</span> amrex::Real psi = -psi_sat * std::pow(amrex::max(amrex::Real(0.01), <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">theta</a>) / theta_sat, -<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>);</div>
 <div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;    <span class="keywordflow">return</span> std::exp(psi * amrex::Real(9.80616) / (amrex::Real(461.269) * t_ground));</div>
 <div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;}</div>
 <div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;<span class="comment"></span> </div>
@@ -520,6 +520,7 @@ $(document).ready(function(){initNavTree('ERF__SimplifiedSEB_8H_source.html','')
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">MicVar_Kess::theta</a></div><div class="ttdeci">@ theta</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:26</div></div>
 <div class="ttc" id="anamespaceSLM__DST_html_ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7"><div class="ttname"><a href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">SLM_DST::beta</a></div><div class="ttdeci">@ beta</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:155</div></div>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

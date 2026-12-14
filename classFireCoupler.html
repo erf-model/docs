@@ -866,12 +866,12 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        <span class="keywordflow">if</span> (bx.smallEnd(2) &gt; k0) { <span class="keywordflow">continue</span>; }</div>
 <div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;        bx.setSmall(2, k0);</div>
 <div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        bx.setBig(2, k0);</div>
-<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> d = dst.array(mfi);</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = dst.array(mfi);</div>
 <div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> c = col.const_array(mfi);</div>
 <div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> kc = col.boxArray()[mfi.index()].smallEnd(2);</div>
 <div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
 <div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;        {</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;            d(i, j, k, dcomp) = c(i, j, kc);</div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(i, j, k, dcomp) = c(i, j, kc);</div>
 <div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        });</div>
 <div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    }</div>
 <div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;}</div>
@@ -881,6 +881,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aERF__SurfaceGrid_8H_html_aaf6512e94b420553d1640ca8e0f2ea80"><div class="ttname"><a href="ERF__SurfaceGrid_8H.html#aaf6512e94b420553d1640ca8e0f2ea80">surface_same_columns</a></div><div class="ttdeci">bool surface_same_columns(const amrex::BoxArray &amp;a, const amrex::BoxArray &amp;b)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceGrid.H:79</div></div>
 <div class="ttc" id="aclassFireCoupler_html_a032d95bc89b084bf167dc4e1f47b499e"><div class="ttname"><a href="classFireCoupler.html#a032d95bc89b084bf167dc4e1f47b499e">FireCoupler::m_fg</a></div><div class="ttdeci">FireGrid m_fg</div><div class="ttdef"><b>Definition:</b> ERF_FireCoupler.H:236</div></div>
 <div class="ttc" id="aclassFireCoupler_html_ac265407b59efa3edfe24f67a369a6d0c"><div class="ttname"><a href="classFireCoupler.html#ac265407b59efa3edfe24f67a369a6d0c">FireCoupler::m_geom_atm</a></div><div class="ttdeci">amrex::Geometry m_geom_atm</div><div class="ttdoc">geometry of the fire grid's level</div><div class="ttdef"><b>Definition:</b> ERF_FireCoupler.H:238</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

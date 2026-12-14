@@ -1,5 +1,12 @@
 var NAVTREEINDEX20 =
 {
+"ERF__SetupScalarDiffusion_8H.html":[3,0,1,6,32],
+"ERF__SetupScalarDiffusion_8H_source.html":[3,0,1,6,32],
+"ERF__SetupVertDiff_8H.html":[3,0,1,6,33],
+"ERF__SetupVertDiff_8H_source.html":[3,0,1,6,33],
+"ERF__ShocColumnData_8H.html":[3,0,1,21,1,0],
+"ERF__ShocColumnData_8H.html#a190cc95fd46fc4184594d6f6617dc015":[3,0,1,21,1,0,5],
+"ERF__ShocColumnData_8H.html#a24b51b207c8a5c10834dae421a33f639":[3,0,1,21,1,0,2],
 "ERF__ShocColumnData_8H.html#a3491aa98eaa7ac3abe00423fd9b33c52":[3,0,1,21,1,0,3],
 "ERF__ShocColumnData_8H.html#a4c2628e6e4fa9bdae6d19b21528c55f1":[3,0,1,21,1,0,6],
 "ERF__ShocColumnData_8H.html#a9ffc0b7122de44dc3954d0d476beed6b":[3,0,1,21,1,0,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__StationSampler_8H.html#a039f1c0c3455ddbc2d90ff1307b5cb31":[3,0,1,13,57,7],
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbee":[3,0,1,13,57,5],
 "ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea5007a4f7d58ddc5ded9de435f0ab1029":[3,0,1,13,57,5,2],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea53507b29eae1132f87967d592b211b59":[3,0,1,13,57,5,1],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea6328f85ee818ed4dcb04d51f89a9532d":[3,0,1,13,57,5,4],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea6adf97f83acf6453d4a6a4b1070f3754":[3,0,1,13,57,5,0],
-"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeeaaab08cf22a379ba8849ee403b03ae3c1":[3,0,1,13,57,5,3],
-"ERF__StationSampler_8H.html#a9bff47981bff7cc6aa042f8716cd26b5":[3,0,1,13,57,6],
-"ERF__StationSampler_8H_source.html":[3,0,1,13,57],
-"ERF__StationSampler_8cpp.html":[3,0,1,13,56],
-"ERF__StationSampler_8cpp.html#a2437fdd84075cb26d5e546b90158cebb":[3,0,1,13,56,0]
+"ERF__StationSampler_8H.html#a53338579abcadf6f40c0106a29bfcbeea53507b29eae1132f87967d592b211b59":[3,0,1,13,57,5,1]
 };

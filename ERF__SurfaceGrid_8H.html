@@ -684,16 +684,17 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>True when box n of a and box n of b cover the same columns (the same x-y extent) for every n; their z extents may differ. </p>
 <div class="fragment"><div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;{</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    <span class="keywordflow">if</span> (a.size() != b.size()) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    <span class="keywordflow">if</span> (a.size() != <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>.size()) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
 <div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; a.size(); ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
 <div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;        amrex::Box ba = a[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;        amrex::Box bb = b[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;        amrex::Box bb = <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
 <div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;        ba.setSmall(2, 0); ba.setBig(2, 0);</div>
 <div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        bb.setSmall(2, 0); bb.setBig(2, 0);</div>
 <div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        <span class="keywordflow">if</span> (ba != bb) { <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
 <div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    }</div>
 <div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;}</div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a5814d20eb01eab8716d890a86087e63b">FireCoupler::fill_plot_var()</a>, and <a class="el" href="ERF__FloodGrid_8H.html#a20fac8d90e24792cad73518a83042f36">flood_same_columns()</a>.</p>
 <div class="dynheader">

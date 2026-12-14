@@ -658,11 +658,11 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;        <span class="keywordflow">if</span> (bx.smallEnd(2) &gt; k0) { <span class="keywordflow">continue</span>; }</div>
 <div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;        bx.setSmall(2, k0);</div>
 <div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;        bx.setBig(2, k0);</div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> d = dst.array(mfi);</div>
+<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = dst.array(mfi);</div>
 <div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> c = col.const_array(mfi);</div>
 <div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
 <div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;        {</div>
-<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;            d(i, j, k, dcomp) = c(i, j, k);</div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(i, j, k, dcomp) = c(i, j, k);</div>
 <div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;        });</div>
 <div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;    }</div>
 <div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;}</div>
@@ -670,6 +670,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aERF__FloodGrid_8H_html_a8f40019eb8866bfaaea6064e0596de99"><div class="ttname"><a href="ERF__FloodGrid_8H.html#a8f40019eb8866bfaaea6064e0596de99">coarsen_flood_to_atm</a></div><div class="ttdeci">void coarsen_flood_to_atm(amrex::MultiFab &amp;atm_out, const amrex::MultiFab &amp;flood, const FloodGrid &amp;fg)</div><div class="ttdef"><b>Definition:</b> ERF_FloodGrid.H:100</div></div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:162</div></div>
 <div class="ttc" id="anamespaceforce__restore__lsm_html_af6757099bf3b610c2a99dd89d0b91c02"><div class="ttname"><a href="namespaceforce__restore__lsm.html#af6757099bf3b610c2a99dd89d0b91c02">force_restore_lsm::field</a></div><div class="ttdeci">const amrex::MultiFab * field(LandSurface &amp;lsm, int lev, const char *field_name)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreLSMFields.H:21</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1134,10 +1135,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a> = geom_atm.Domain().smallEnd(2);</div>
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    BoxList bl;</div>
 <div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; ba_atm.size(); ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;        Box b = ba_atm[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;        b.setSmall(2, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>);</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;        b.setBig(2, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>);</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;        bl.push_back(b);</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;        Box <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = ba_atm[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>];</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>.setSmall(2, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>);</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>.setBig(2, <a class="code" href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a>);</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;        bl.push_back(<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>);</div>
 <div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;    }</div>
 <div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;    <a class="code" href="classFloodCoupler.html#a44b6de4000649f12d6ee0a07ac24580a">m_ba_cols</a>  = BoxArray(std::move(bl));</div>
 <div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;    <a class="code" href="classFloodCoupler.html#a46a2ae7ad3710bf4ebb839c3e56fe05d">m_dm_cols</a>  = dm_atm;</div>
@@ -1145,6 +1146,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    <a class="code" href="classFloodCoupler.html#ac4a475c0ba802877266fdd57e57292b0">m_precip_prev</a>.reset();</div>
 <div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__KE_8H_html_a0bf09411f9d81d1b592910222600fb45"><div class="ttname"><a href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a></div><div class="ttdeci">const int klo</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_KE.H:9</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classFloodCoupler.html#a1d594ae03b036a4dca7278db095e3b5e">initialize()</a>.</p>
 <div class="dynheader">

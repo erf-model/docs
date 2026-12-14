@@ -132,9 +132,9 @@ $(document).ready(function(){initNavTree('ERF__FirePrecip_8H_source.html',''); i
 <div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;                                    amrex::Real dt_s) noexcept</div>
 <div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;{</div>
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keywordflow">if</span> (!(dt_s &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> amrex::Real d = accum_now_kgm2 - accum_prev_kgm2;</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keywordflow">if</span> (!(d &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <span class="keywordflow">return</span> d * amrex::Real(3600.0) / dt_s;</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = accum_now_kgm2 - accum_prev_kgm2;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keywordflow">if</span> (!(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> * amrex::Real(3600.0) / dt_s;</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;}</div>
 <div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;<span class="comment"></span> </div>
 <div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;<span class="comment">/**</span></div>
@@ -187,6 +187,7 @@ $(document).ready(function(){initNavTree('ERF__FirePrecip_8H_source.html',''); i
 <div class="ttc" id="aERF__SurfacePrecipitation_8H_html_a0c73d9b203e043fcabaa00b57938f0a5"><div class="ttname"><a href="ERF__SurfacePrecipitation_8H.html#a0c73d9b203e043fcabaa00b57938f0a5">surface_precip_accum_k0</a></div><div class="ttdeci">void surface_precip_accum_k0(amrex::MultiFab &amp;accum_2d, const SurfacePrecipAccumulationSources &amp;sources, int klo, SurfacePrecipPhase phase=SurfacePrecipPhase::Total)</div><div class="ttdoc">Total liquid-water-equivalent surface precipitation accumulation [kg/m2] of every column,...</div><div class="ttdef"><b>Definition:</b> ERF_SurfacePrecipitation.H:207</div></div>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
 <div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 <div class="ttc" id="astructSurfacePrecipAccumulationSources_html"><div class="ttname"><a href="structSurfacePrecipAccumulationSources.html">SurfacePrecipAccumulationSources</a></div><div class="ttdef"><b>Definition:</b> ERF_SurfacePrecipitation.H:40</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

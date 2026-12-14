@@ -1057,12 +1057,12 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;    <span class="keywordflow">if</span> (fltv2 &gt; Real(0.002) &amp;&amp; (maxwidth &gt; minwidth) &amp;&amp; superadiabatic) {</div>
 <div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160; </div>
 <div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;        <span class="comment">// Plume size spectrum: number density N = C l^d (Neggers 2015)</span></div>
-<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;        constexpr Real d = Real(-1.9);</div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;        constexpr Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = Real(-1.9);</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;        <span class="keyword">const</span> Real dl = (maxwidth - minwidth)/Real(nup - 1);</div>
 <div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;        Real cn = Real(0.);</div>
 <div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; nup; ++i) {</div>
 <div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;            <span class="keyword">const</span> Real l = minwidth + dl*Real(i);</div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;            cn = cn + std::pow(l, d)*(l*l)/(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>*<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>)*dl;  <span class="comment">// sum fractional area of each plume</span></div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;            cn = cn + std::pow(l, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)*(l*l)/(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>*<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>)*dl;  <span class="comment">// sum fractional area of each plume</span></div>
 <div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        }</div>
 <div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        <span class="keyword">const</span> Real C = Atot/cn;  <span class="comment">// normalize to the total fraction Atot</span></div>
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160; </div>
@@ -1104,7 +1104,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160; </div>
 <div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;            <span class="comment">// Initial plume state at kts</span></div>
 <div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;            <span class="keyword">const</span> Real l = minwidth + dl*Real(i);  <span class="comment">// diameter of plume</span></div>
-<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;            Real upa = C*std::pow(l, d)*l*l/(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>*<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>)*dl;  <span class="comment">// fractional area of plume</span></div>
+<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;            Real upa = C*std::pow(l, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)*l*l/(<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>*<a class="code" href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a>)*dl;  <span class="comment">// fractional area of plume</span></div>
 <div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;            upa = upa*acfac;</div>
 <div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;            Real upw   = wmin0 + Real(i+1)/Real(nup)*(wmax0 - wmin0);</div>
 <div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;            Real upu   = face0(u);</div>
@@ -1471,6 +1471,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="anamespaceWDM6SedCellScratch_html_a3c792271a2d2577da86a9b7907a7304da3f4c60bf62fb40d6fa8e6bb1dff12e0f"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304da3f4c60bf62fb40d6fa8e6bb1dff12e0f">WDM6SedCellScratch::tk</a></div><div class="ttdeci">@ tk</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:267</div></div>
 <div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a8637144270d25ce0ef4274989721fc1d"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a8637144270d25ce0ef4274989721fc1d">WSM6Ind::xl</a></div><div class="ttdeci">@ xl</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:347</div></div>
 <div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 <div class="ttc" id="anamespacemodule__model__constants_html_ad4316e3c210e9c4eb4f6886870cf167b"><div class="ttname"><a href="namespacemodule__model__constants.html#ad4316e3c210e9c4eb4f6886870cf167b">module_model_constants::p608</a></div><div class="ttdeci">real(c_double), parameter p608</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:99</div></div>
 <div class="ttc" id="anamespacemynnedmf_1_1closure_html_a1857710c296294cd61f2f699660ce9c3"><div class="ttname"><a href="namespacemynnedmf_1_1closure.html#a1857710c296294cd61f2f699660ce9c3">mynnedmf::closure::env_subs</a></div><div class="ttdeci">constexpr bool env_subs</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFColumn.H:273</div></div>
 <div class="ttc" id="anamespacemynnedmf_html_a65771113f1a96da09a86db7ce5ac82c9"><div class="ttname"><a href="namespacemynnedmf.html#a65771113f1a96da09a86db7ce5ac82c9">mynnedmf::xl_blend</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE Real xl_blend(Real t, const MYNNConstants &amp;c) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_MYNNEDMFUtils.H:103</div></div>
@@ -1653,11 +1654,12 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>n work columns as one block (uninitialized, like get) </p>
 <div class="fragment"><div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;{</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    MYNNBlock b{ws.base + ws.next*ws.cstride, ws.kstride, ws.cstride};</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    MYNNBlock <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>{ws.base + ws.next*ws.cstride, ws.kstride, ws.cstride};</div>
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) { (void) ws.get(); }</div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    <span class="keywordflow">return</span> b;</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>;</div>
 <div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;}</div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2306,7 +2308,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;            <span class="keyword">const</span> Real rsl = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a8637144270d25ce0ef4274989721fc1d">xl</a>*qsat_tk/(c.r_v*<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>*<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>);  <span class="comment">// Clausius-Clapeyron</span></div>
 <div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;            <span class="keyword">const</span> Real <a class="code" href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4ca64642de334f52fc4c203707e4c3b41c7">cpm</a> = c.cp + qw(k)*c.cpv;</div>
 <div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;            <span class="keyword">const</span> Real a   = Real(1.)/(Real(1.) + <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a8637144270d25ce0ef4274989721fc1d">xl</a>*rsl/<a class="code" href="namespaceMORRInd.html#a1d46070273a447bedf18c1af94d69a4ca64642de334f52fc4c203707e4c3b41c7">cpm</a>);</div>
-<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;            <span class="keyword">const</span> Real b   = a*rsl;</div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;            <span class="keyword">const</span> Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>   = a*rsl;</div>
 <div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160; </div>
 <div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;            Real qw_pert = qw(k);</div>
 <div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;            <span class="keywordflow">if</span> (spp_pbl != 0 &amp;&amp; rstoch_col.valid()) {</div>
@@ -2393,7 +2395,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;            wt = amrex::min(zagl/zsl, Real(1.0));</div>
 <div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;            cfmax = cfmax*wt;</div>
 <div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160; </div>
-<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;            <span class="keyword">const</span> Real bb    = b*<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>/th(k);</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;            <span class="keyword">const</span> Real bb    = <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>*<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>/th(k);</div>
 <div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;            <span class="keyword">const</span> Real qww   = Real(1.) + Real(0.61)*qw(k);</div>
 <div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;            <span class="keyword">const</span> Real <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea8d1810892e965b63cab3b5472dde85cb">alpha</a> = Real(0.61)*th(k);</div>
 <div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;            <span class="keyword">const</span> Real <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>  = (th(k)/<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>)*(<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a8637144270d25ce0ef4274989721fc1d">xl</a>/c.cp) - Real(1.61)*th(k);</div>
@@ -3625,9 +3627,9 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    MYNNCol df3q   = ws.get();</div>
 <div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    MYNNCol dtz    = ws.get();</div>
 <div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    MYNNCol a      = ws.get();</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    MYNNCol b      = ws.get();</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    MYNNCol <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>      = ws.get();</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    MYNNCol cc     = ws.get();</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    MYNNCol d      = ws.get();</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    MYNNCol <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>      = ws.get();</div>
 <div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    MYNNCol <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>      = ws.get();</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    MYNNCol rhoinv = ws.get();</div>
 <div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    MYNNCol rhoz   = ws.get();</div>
@@ -3688,20 +3690,20 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        a(k)  =           - dtz(k)*kqdz(k)*rhoinv(k)</div>
 <div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;                + Real(0.5)*dtz(k)*rhoinv(k)*s_aw(k)*onoff;</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        b(k)  = Real(1.) + dtz(k)*(kqdz(k) + kqdz(k+1))*rhoinv(k)</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kqdz(k) + kqdz(k+1))*rhoinv(k)</div>
 <div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;                + Real(0.5)*dtz(k)*rhoinv(k)*(s_aw(k) - s_aw(k+1))*onoff</div>
 <div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;                + bp(k)*delt;</div>
 <div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        cc(k) =           - dtz(k)*kqdz(k+1)*rhoinv(k)</div>
 <div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;                - Real(0.5)*dtz(k)*rhoinv(k)*s_aw(k+1)*onoff;</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;        d(k)  = rp(k)*delt + qke(k)</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + qke(k)</div>
 <div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;                + dtz(k)*rhoinv(k)*(s_awqke(k) - s_awqke(k+1))*onoff;</div>
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    }</div>
 <div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    a(kte)  = Real(0.);</div>
-<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;    cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    d(kte)  = qke(kte);</div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = qke(kte);</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160; </div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160; </div>
 <div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) {</div>
 <div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;        qke(k) = amrex::max(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k), Real(<a class="code" href="namespacemynnedmf_1_1closure.html#a24b508bb7228e97af9290452bc39e951">qkemin</a>));</div>
@@ -3743,16 +3745,16 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;        }</div>
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;            a(k)  =          - dtz(k)*kmdz(k)*rhoinv(k);</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;            b(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;            <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;            cc(k) =          - dtz(k)*kmdz(k+1)*rhoinv(k);</div>
-<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;            d(k)  = rp(k)*delt + qsq(k);</div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + qsq(k);</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;        }</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;        a(kte)  = Real(-1.);</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;        b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;        cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        d(kte)  = Real(0.);</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = Real(0.);</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160; </div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160; </div>
 <div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) {</div>
 <div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;            qsq(k) = amrex::max(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k), Real(1e-17));</div>
@@ -3776,16 +3778,16 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;        }</div>
 <div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;            a(k)  =          - dtz(k)*kmdz(k)*rhoinv(k);</div>
-<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;            b(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;            <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
 <div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;            cc(k) =          - dtz(k)*kmdz(k+1)*rhoinv(k);</div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;            d(k)  = rp(k)*delt + tsq(k);</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + tsq(k);</div>
 <div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        }</div>
 <div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;        a(kte)  = Real(-1.);</div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        d(kte)  = Real(0.);</div>
+<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = Real(0.);</div>
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160; </div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160; </div>
 <div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) { tsq(k) = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k); }</div>
 <div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160; </div>
@@ -3796,16 +3798,16 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;        }</div>
 <div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte-1; ++k) {</div>
 <div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;            a(k)  =          - dtz(k)*kmdz(k)*rhoinv(k);</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;            b(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;            <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(k)  = Real(1.) + dtz(k)*(kmdz(k) + kmdz(k+1))*rhoinv(k) + bp(k)*delt;</div>
 <div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;            cc(k) =          - dtz(k)*kmdz(k+1)*rhoinv(k);</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            d(k)  = rp(k)*delt + cov(k);</div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(k)  = rp(k)*delt + cov(k);</div>
 <div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;        }</div>
 <div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;        a(kte)  = Real(-1.);</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        b(kte)  = Real(1.);</div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(kte)  = Real(1.);</div>
 <div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;        cc(kte) = Real(0.);</div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        d(kte)  = Real(0.);</div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(kte)  = Real(0.);</div>
 <div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160; </div>
-<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, b, cc, d, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        <a class="code" href="namespacemynnedmf.html#a0d957d5341258fe10a593876289abfdf">tridiag2</a>(nz, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>, ws);</div>
 <div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160; </div>
 <div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt;= kte; ++k) { cov(k) = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k); }</div>
 <div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;    } <span class="keywordflow">else</span> {</div>
@@ -4977,7 +4979,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00569"></a><span class="lineno">  569</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> kte = nz - 1;</div>
 <div class="line"><a name="l00570"></a><span class="lineno">  570</span>&#160;    MYNNWorkspaceScope scope(ws);</div>
 <div class="line"><a name="l00571"></a><span class="lineno">  571</span>&#160;    MYNNCol dtz = ws.get(), rhoinv = ws.get(), khdz = ws.get();</div>
-<div class="line"><a name="l00572"></a><span class="lineno">  572</span>&#160;    MYNNCol a = ws.get(), b = ws.get(), cc = ws.get(), d = ws.get(), <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = ws.get();</div>
+<div class="line"><a name="l00572"></a><span class="lineno">  572</span>&#160;    MYNNCol a = ws.get(), <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = ws.get(), cc = ws.get(), <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = ws.get(), <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = ws.get();</div>
 <div class="line"><a name="l00573"></a><span class="lineno">  573</span>&#160;    <span class="keyword">const</span> MYNNCol <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">none</a>{};</div>
 <div class="line"><a name="l00574"></a><span class="lineno">  574</span>&#160; </div>
 <div class="line"><a name="l00575"></a><span class="lineno">  575</span>&#160;    <span class="comment">// As in mynn_tendencies, with dfh = K_h/dzk on the faces and no diffusion through the ground</span></div>
@@ -4996,7 +4998,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00588"></a><span class="lineno">  588</span>&#160; </div>
 <div class="line"><a name="l00589"></a><span class="lineno">  589</span>&#160;    <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, <a class="code" href="namespaceib__wall.html#a7dc8e106dfd34123ba8cd4de917cc291">phi</a>, x, dtz, khdz, rhoinv, none, none, none, none,</div>
 <div class="line"><a name="l00590"></a><span class="lineno">  590</span>&#160;                              <span class="keyword">false</span>, Real(0.), Real(0.), none, none, none, none,</div>
-<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;                              a, b, cc, d, ws);</div>
+<div class="line"><a name="l00591"></a><span class="lineno">  591</span>&#160;                              a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00592"></a><span class="lineno">  592</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { dphi(k) = (<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k) - <a class="code" href="namespaceib__wall.html#a7dc8e106dfd34123ba8cd4de917cc291">phi</a>(k))/delt; }</div>
 <div class="line"><a name="l00593"></a><span class="lineno">  593</span>&#160;}</div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">OpenSide::none</a></div><div class="ttdeci">@ none</div></div>
@@ -5112,7 +5114,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    MYNNCol rhoz   = ws.get();</div>
 <div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;    MYNNCol khdz   = ws.get();</div>
 <div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;    MYNNCol kmdz   = ws.get();</div>
-<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    MYNNCol a = ws.get(), b = ws.get(), cc = ws.get(), d = ws.get(), <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = ws.get();</div>
+<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    MYNNCol a = ws.get(), <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = ws.get(), cc = ws.get(), <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = ws.get(), <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a> = ws.get();</div>
 <div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;    MYNNCol sqv2 = ws.get(), sqc2 = ws.get(), sqi2 = ws.get(), sqs2 = ws.get(), sqw2 = ws.get();</div>
 <div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;    MYNNCol qni2 = ws.get(), qnc2 = ws.get(), qnwfa2 = ws.get(), qnifa2 = ws.get(), qnbca2 = ws.get();</div>
 <div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    <span class="keyword">const</span> MYNNCol <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca334c4a4c42fdb79d7ebc3e73b517e6f8">none</a>{};</div>
@@ -5165,7 +5167,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;    <span class="comment">// Momentum</span></div>
 <div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;    <a class="code" href="namespacemynnedmf_1_1detail.html#aff856a6be16748884dbad00727ed8deb">detail::tend_solve_momentum</a>(nz, delt, col.u, x, dtz, kmdz, rhoinv,</div>
 <div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;                                mf.s_aw, mf.s_awu, mf.sd_aw, mf.sd_awu, mf.sub_u, mf.det_u,</div>
-<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;                                onoff, rhosfc, sfc.ust, sfc.wspd, sfc.uoce, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;                                onoff, rhosfc, sfc.ust, sfc.wspd, sfc.uoce, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { out.du(k) = (<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k) - col.u(k))/delt; }</div>
 <div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;    <span class="keywordflow">if</span> (out.uw.valid()) {</div>
 <div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;        out.uw(0) = drag_flux(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(0), sfc.uoce);</div>
@@ -5175,7 +5177,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160; </div>
 <div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;    <a class="code" href="namespacemynnedmf_1_1detail.html#aff856a6be16748884dbad00727ed8deb">detail::tend_solve_momentum</a>(nz, delt, col.v, x, dtz, kmdz, rhoinv,</div>
 <div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;                                mf.s_aw, mf.s_awv, mf.sd_aw, mf.sd_awv, mf.sub_v, mf.det_v,</div>
-<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;                                onoff, rhosfc, sfc.ust, sfc.wspd, sfc.voce, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;                                onoff, rhosfc, sfc.ust, sfc.wspd, sfc.voce, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { out.dv(k) = (<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k) - col.v(k))/delt; }</div>
 <div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;    <span class="keywordflow">if</span> (out.vw.valid()) {</div>
 <div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;        out.vw(0) = drag_flux(<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(0), sfc.voce);</div>
@@ -5187,7 +5189,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;    <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, col.thl, x, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;                              mf.s_aw, mf.s_awthl, mf.sd_aw, mf.sd_awthl,</div>
 <div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;                              <span class="keyword">true</span>, rhosfc, sfc.flt, col.tcd,</div>
-<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;                              col.diss_heat, mf.sub_thl, mf.det_thl, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;                              col.diss_heat, mf.sub_thl, mf.det_thl, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { col.thl(k) = <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k); }</div>
 <div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;    <span class="keywordflow">if</span> (out.wthl.valid()) {</div>
 <div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;        out.wthl(0) = sfc.flt;</div>
@@ -5200,7 +5202,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00401"></a><span class="lineno">  401</span>&#160;        <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, col.sqw, sqw2, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00402"></a><span class="lineno">  402</span>&#160;                                  mf.s_aw, mf.s_awqt, mf.sd_aw, mf.sd_awqt,</div>
 <div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;                                  <span class="keyword">true</span>, rhosfc, sfc.flq, col.qcd,</div>
-<div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160;                                  none, none, none, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160;                                  none, none, none, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00405"></a><span class="lineno">  405</span>&#160;        <span class="keywordflow">if</span> (out.wqv.valid()) {</div>
 <div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;            out.wqv(0) = sfc.flq;</div>
 <div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160;            <a class="code" href="namespacemynnedmf_1_1detail.html#a1a407d4e9fb33c1b09dc7ec0ce076fc5">detail::tend_face_flux</a>(nz, sqw2, khdz, rhoz, mf.s_aw, mf.s_awqt, mf.sd_aw, mf.sd_awqt,</div>
@@ -5216,7 +5218,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00417"></a><span class="lineno">  417</span>&#160;            <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, col.sqc, sqc2, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00418"></a><span class="lineno">  418</span>&#160;                                      mf.s_aw, mf.s_awqc, mf.sd_aw, mf.sd_awqc,</div>
 <div class="line"><a name="l00419"></a><span class="lineno">  419</span>&#160;                                      <span class="keyword">true</span>, rhosfc, sfc.flqc, col.qcd,</div>
-<div class="line"><a name="l00420"></a><span class="lineno">  420</span>&#160;                                      mf.det_sqc, none, none, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00420"></a><span class="lineno">  420</span>&#160;                                      mf.det_sqc, none, none, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00421"></a><span class="lineno">  421</span>&#160;        } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00422"></a><span class="lineno">  422</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { sqc2(k) = col.sqc(k); }</div>
 <div class="line"><a name="l00423"></a><span class="lineno">  423</span>&#160;        }</div>
@@ -5229,7 +5231,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00430"></a><span class="lineno">  430</span>&#160;        <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, col.sqv, sqv2, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00431"></a><span class="lineno">  431</span>&#160;                                  mf.s_aw, mf.s_awqv, mf.sd_aw, mf.sd_awqv,</div>
 <div class="line"><a name="l00432"></a><span class="lineno">  432</span>&#160;                                  <span class="keyword">true</span>, rhosfc, qvflux, col.qcd,</div>
-<div class="line"><a name="l00433"></a><span class="lineno">  433</span>&#160;                                  mf.sub_sqv, mf.det_sqv, none, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00433"></a><span class="lineno">  433</span>&#160;                                  mf.sub_sqv, mf.det_sqv, none, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00434"></a><span class="lineno">  434</span>&#160;        <span class="keywordflow">if</span> (out.wqv.valid()) {</div>
 <div class="line"><a name="l00435"></a><span class="lineno">  435</span>&#160;            out.wqv(0) = qvflux;</div>
 <div class="line"><a name="l00436"></a><span class="lineno">  436</span>&#160;            <a class="code" href="namespacemynnedmf_1_1detail.html#a1a407d4e9fb33c1b09dc7ec0ce076fc5">detail::tend_face_flux</a>(nz, sqv2, khdz, rhoz, mf.s_aw, mf.s_awqv, mf.sd_aw, mf.sd_awqv,</div>
@@ -5243,7 +5245,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00444"></a><span class="lineno">  444</span>&#160;    <span class="keywordflow">if</span> (opt.cloudmix &gt; 0 &amp;&amp; flag.qi) {</div>
 <div class="line"><a name="l00445"></a><span class="lineno">  445</span>&#160;        <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, col.sqi, sqi2, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00446"></a><span class="lineno">  446</span>&#160;                                  none, none, none, none, <span class="keyword">false</span>, rhosfc, Real(0),</div>
-<div class="line"><a name="l00447"></a><span class="lineno">  447</span>&#160;                                  none, none, none, none, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00447"></a><span class="lineno">  447</span>&#160;                                  none, none, none, none, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00448"></a><span class="lineno">  448</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00449"></a><span class="lineno">  449</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { sqi2(k) = col.sqi(k); }</div>
 <div class="line"><a name="l00450"></a><span class="lineno">  450</span>&#160;    }</div>
@@ -5257,7 +5259,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;        <span class="keywordflow">if</span> (opt.cloudmix &gt; 0 &amp;&amp; on &amp;&amp; opt.mixscalars &gt; 0) {</div>
 <div class="line"><a name="l00459"></a><span class="lineno">  459</span>&#160;            <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>, q2, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00460"></a><span class="lineno">  460</span>&#160;                                      mf.s_aw, s_awq, none, none, <span class="keyword">false</span>, rhosfc, Real(0),</div>
-<div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;                                      none, none, none, none, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;                                      none, none, none, none, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;        } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { q2(k) = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a3ccb29f130aa6df36688aa0e9a234f28">q</a>(k); }</div>
 <div class="line"><a name="l00464"></a><span class="lineno">  464</span>&#160;        }</div>
@@ -5272,7 +5274,7 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00473"></a><span class="lineno">  473</span>&#160;    <span class="keywordflow">if</span> (flag.ozone) {</div>
 <div class="line"><a name="l00474"></a><span class="lineno">  474</span>&#160;        <a class="code" href="namespacemynnedmf_1_1detail.html#a533c110add697431a7d7b00f2911fab7">detail::tend_solve_scalar</a>(nz, delt, col.ozone, x, dtz, khdz, rhoinv,</div>
 <div class="line"><a name="l00475"></a><span class="lineno">  475</span>&#160;                                  none, none, none, none, <span class="keyword">false</span>, rhosfc, Real(0),</div>
-<div class="line"><a name="l00476"></a><span class="lineno">  476</span>&#160;                                  none, none, none, none, a, b, cc, d, ws);</div>
+<div class="line"><a name="l00476"></a><span class="lineno">  476</span>&#160;                                  none, none, none, none, a, <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>, cc, <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, ws);</div>
 <div class="line"><a name="l00477"></a><span class="lineno">  477</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { out.dozone(k) = (<a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(k) - col.ozone(k))/delt; }</div>
 <div class="line"><a name="l00478"></a><span class="lineno">  478</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00479"></a><span class="lineno">  479</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k = 0; k &lt; nz; ++k) { out.dozone(k) = Real(0.0); }</div>
@@ -6044,12 +6046,12 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;    MYNNCol <a class="code" href="namespacemodule__model__constants.html#ad91cf5134671388384cd1d2b3139b7a4">cp</a> = ws.get();</div>
 <div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;    MYNNCol dp = ws.get();</div>
 <div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160; </div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <a class="code" href="namespacemodule__model__constants.html#ad91cf5134671388384cd1d2b3139b7a4">cp</a>(0) = c(0)/b(0);</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    dp(0) = d(0)/b(0);</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <a class="code" href="namespacemodule__model__constants.html#ad91cf5134671388384cd1d2b3139b7a4">cp</a>(0) = c(0)/<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(0);</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    dp(0) = <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(0)/<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(0);</div>
 <div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++i) {</div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;        <span class="keyword">const</span> Real m = b(i) - <a class="code" href="namespacemodule__model__constants.html#ad91cf5134671388384cd1d2b3139b7a4">cp</a>(i-1)*a(i);</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;        <span class="keyword">const</span> Real m = <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>(i) - <a class="code" href="namespacemodule__model__constants.html#ad91cf5134671388384cd1d2b3139b7a4">cp</a>(i-1)*a(i);</div>
 <div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;        <a class="code" href="namespacemodule__model__constants.html#ad91cf5134671388384cd1d2b3139b7a4">cp</a>(i) = c(i)/m;</div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;        dp(i) = (d(i) - dp(i-1)*a(i))/m;</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;        dp(i) = (<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(i) - dp(i-1)*a(i))/m;</div>
 <div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;    }</div>
 <div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;    <a class="code" href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01a9dd4e461268c8034f5c8564e155c67a6">x</a>(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>-1) = dp(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>-1);</div>
 <div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>-2; i &gt;= 0; --i) {</div>

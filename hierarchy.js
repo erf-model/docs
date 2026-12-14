@@ -89,6 +89,7 @@ var hierarchy =
     [ "plotfile2d::DiagnosticDescriptor", "structplotfile2d_1_1DiagnosticDescriptor.html", null ],
     [ "DiffChoice", "structDiffChoice.html", null ],
     [ "DiffusiveRateSettings", "structDiffusiveRateSettings.html", null ],
+    [ "long_tail::Diffusivities", "structlong__tail_1_1Diffusivities.html", null ],
     [ "erf_cloud_chamber_wall_flux::DirectionalMomentumRate", "structerf__cloud__chamber__wall__flux_1_1DirectionalMomentumRate.html", null ],
     [ "DirectionSelector< Index >", "structDirectionSelector.html", null ],
     [ "DirectionSelector< 0 >", "structDirectionSelector_3_010_01_4.html", null ],

@@ -4127,14 +4127,14 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00939"></a><span class="lineno">  939</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00940"></a><span class="lineno">  940</span>&#160;        <span class="keywordflow">for</span> (MFIter mfi(down, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
 <div class="line"><a name="l00941"></a><span class="lineno">  941</span>&#160;            <span class="keyword">const</span> Box&amp; bx = mfi.tilebox();</div>
-<div class="line"><a name="l00942"></a><span class="lineno">  942</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> d = down.array(mfi);</div>
+<div class="line"><a name="l00942"></a><span class="lineno">  942</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = down.array(mfi);</div>
 <div class="line"><a name="l00943"></a><span class="lineno">  943</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = net.const_array(mfi);</div>
 <div class="line"><a name="l00944"></a><span class="lineno">  944</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> a = alb.const_array(mfi);</div>
 <div class="line"><a name="l00945"></a><span class="lineno">  945</span>&#160;            <span class="keyword">const</span> <span class="keyword">auto</span> r = restored ? restored-&gt;const_array(mfi) : Array4&lt;const Real&gt;{};</div>
 <div class="line"><a name="l00946"></a><span class="lineno">  946</span>&#160;            <span class="comment">// The same expression as seb_surface_moisture, so a restart reads the same value</span></div>
 <div class="line"><a name="l00947"></a><span class="lineno">  947</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
 <div class="line"><a name="l00948"></a><span class="lineno">  948</span>&#160;            {</div>
-<div class="line"><a name="l00949"></a><span class="lineno">  949</span>&#160;                d(i, j, k) = r ? r(i, j, k)</div>
+<div class="line"><a name="l00949"></a><span class="lineno">  949</span>&#160;                <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>(i, j, k) = r ? r(i, j, k)</div>
 <div class="line"><a name="l00950"></a><span class="lineno">  950</span>&#160;                           : ((a(i, j, k) &lt; Real(1.0)) ? <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>(i, j, k) / (Real(1.0) - a(i, j, k)) : Real(0.0));</div>
 <div class="line"><a name="l00951"></a><span class="lineno">  951</span>&#160;            });</div>
 <div class="line"><a name="l00952"></a><span class="lineno">  952</span>&#160;        }</div>
@@ -4147,6 +4147,7 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aclassForceRestoreHydrology_html_a4ff68479e74cb7ed1886862b9acfad20"><div class="ttname"><a href="classForceRestoreHydrology.html#a4ff68479e74cb7ed1886862b9acfad20">ForceRestoreHydrology::write_checkpoint</a></div><div class="ttdeci">void write_checkpoint(int lev, const std::string &amp;checkpointname) const</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreHydrologyState.cpp:167</div></div>
 <div class="ttc" id="aclassForceRestoreSnow_html_a070484f28a846b518e60cd281520b0eb"><div class="ttname"><a href="classForceRestoreSnow.html#a070484f28a846b518e60cd281520b0eb">ForceRestoreSnow::write_checkpoint</a></div><div class="ttdeci">void write_checkpoint(int lev, const std::string &amp;checkpointname) const</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreSnowState.cpp:308</div></div>
 <div class="ttc" id="aclassForceRestoreSoilIce_html_ad2d9e1cdac54955100e3caabde8fd31d"><div class="ttname"><a href="classForceRestoreSoilIce.html#ad2d9e1cdac54955100e3caabde8fd31d">ForceRestoreSoilIce::write_checkpoint</a></div><div class="ttdeci">void write_checkpoint(int lev, const std::string &amp;checkpointname) const</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreSoilIceState.cpp:203</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

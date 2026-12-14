@@ -194,6 +194,9 @@ var annotated_dup =
       [ "HorizMasks", "structif__bld_1_1HorizMasks.html", "structif__bld_1_1HorizMasks" ],
       [ "VertMasks", "structif__bld_1_1VertMasks.html", "structif__bld_1_1VertMasks" ]
     ] ],
+    [ "long_tail", "namespacelong__tail.html", [
+      [ "Diffusivities", "structlong__tail_1_1Diffusivities.html", "structlong__tail_1_1Diffusivities" ]
+    ] ],
     [ "module_libmassv", "namespacemodule__libmassv.html", [
       [ "vrec", "interfacemodule__libmassv_1_1vrec.html", "interfacemodule__libmassv_1_1vrec" ],
       [ "vsqrt", "interfacemodule__libmassv_1_1vsqrt.html", "interfacemodule__libmassv_1_1vsqrt" ]

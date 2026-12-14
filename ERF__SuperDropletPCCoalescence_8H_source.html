@@ -133,10 +133,10 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    RT golovin ( <span class="keyword">const</span> RT a_r1, <span class="comment">/*!&lt; radius of droplet 1 */</span></div>
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;                 <span class="keyword">const</span> RT a_r2  <span class="comment">/*!&lt; radius of droplet 2 */</span> ) <span class="keyword">const</span> noexcept</div>
 <div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    {</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;        RT b = RT(1.5e03);</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;        RT <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = RT(1.5e03);</div>
 <div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;        <span class="keyword">auto</span> X_1 = RT(<a class="code" href="ERF__NumericalConstants_8H.html#aee9241d04ff505346b552544969d619a">four_thirds_pi</a>) * a_r1*a_r1*a_r1;</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;        <span class="keyword">auto</span> X_2 = RT(<a class="code" href="ERF__NumericalConstants_8H.html#aee9241d04ff505346b552544969d619a">four_thirds_pi</a>) * a_r2*a_r2*a_r2;</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        <span class="keywordflow">return</span> b * (X_1 + X_2);</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> * (X_1 + X_2);</div>
 <div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    }</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;<span class="comment"></span> </div>
 <div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;<span class="comment">    /*! \brief Relative speed of two particles for the gravitational kernels: the radial</span></div>
@@ -151,9 +151,9 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        RT dv = 0;</div>
 <div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;        <span class="keywordflow">if</span> (a_vel_type == SDKernelRelativeVelocityType::radial_velocity) {</div>
 <div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;            RT dr = 0, dv2 = 0;</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> d = 0; d &lt; SPACEDIM; d++) {</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;                <span class="keyword">const</span> RT ddv = a_v1[d]-a_v2[d];</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;                <span class="keyword">const</span> RT ddx = a_x1[d]-a_x2[d];</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = 0; <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> &lt; SPACEDIM; <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>++) {</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;                <span class="keyword">const</span> RT ddv = a_v1[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>]-a_v2[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>];</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;                <span class="keyword">const</span> RT ddx = a_x1[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>]-a_x2[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>];</div>
 <div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;                dv  += ddv*ddx;</div>
 <div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;                dr  += ddx*ddx;</div>
 <div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;                dv2 += ddv*ddv;</div>
@@ -161,8 +161,8 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;            <span class="comment">// radial component; fall back to the full relative speed for coincident pairs</span></div>
 <div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;            dv = (dr &gt; RT(0)) ? std::abs(dv) / std::sqrt(dr) : std::sqrt(dv2);</div>
 <div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> d = 0; d &lt; SPACEDIM; d++) {</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;                dv += (a_v1[d]-a_v2[d])*(a_v1[d]-a_v2[d]);</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = 0; <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> &lt; SPACEDIM; <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>++) {</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;                dv += (a_v1[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>]-a_v2[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>])*(a_v1[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>]-a_v2[<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>]);</div>
 <div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            }</div>
 <div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;            dv = std::sqrt(dv);</div>
 <div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        }</div>
@@ -711,6 +711,8 @@ $(document).ready(function(){initNavTree('ERF__SuperDropletPCCoalescence_8H_sour
 <div class="ttc" id="anamespaceWSM6SedCellScratch_html_a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1"><div class="ttname"><a href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">WSM6SedCellScratch::tmp</a></div><div class="ttdeci">@ tmp</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWSM6.cpp:117</div></div>
 <div class="ttc" id="anamespaceWSMRadius_html_a46bd2be3a0aee92d15cfe6a6abc5afc7"><div class="ttname"><a href="namespaceWSMRadius.html#a46bd2be3a0aee92d15cfe6a6abc5afc7">WSMRadius::r1</a></div><div class="ttdeci">constexpr Real r1</div><div class="ttdoc">Minimum mass (kg/m^3) and number (m^-3) densities that count as present (R1, R2)</div><div class="ttdef"><b>Definition:</b> ERF_WSMEffectiveRadius.H:34</div></div>
 <div class="ttc" id="anamespaceWSMRadius_html_a579d7de887a3a5c00fd5b2fb4ea0eb29"><div class="ttname"><a href="namespaceWSMRadius.html#a579d7de887a3a5c00fd5b2fb4ea0eb29">WSMRadius::r2</a></div><div class="ttdeci">constexpr Real r2</div><div class="ttdef"><b>Definition:</b> ERF_WSMEffectiveRadius.H:35</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
+<div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
