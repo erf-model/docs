@@ -10,7 +10,7 @@ var classProblemBase =
     [ "erf_init_dens_hse_moist", "classProblemBase.html#ac4bc9d698664d1d45bdb83eb253fa11f", null ],
     [ "erf_init_rayleigh", "classProblemBase.html#aaf5cb14c8033c99df446fd943b1f2216", null ],
     [ "init_base_parms", "classProblemBase.html#abac6929cfbd9298447e721dfcbe5163f", null ],
-    [ "init_buildings_surface", "classProblemBase.html#a96b2ce1685de79fecbafe197709cb044", null ],
+    [ "init_buildings_surface", "classProblemBase.html#a7bd92df5299d9d010a3730f9e05025d0", null ],
     [ "init_custom_pert", "classProblemBase.html#aa8d0bb7e4a909d9d28017409bf0d9bf8", null ],
     [ "init_custom_pert_vels", "classProblemBase.html#add02b92e2d0ae5da69960a3933586d0b", null ],
     [ "init_custom_terrain", "classProblemBase.html#a76741b171f25de7cfdff5ba60962a81b", null ],

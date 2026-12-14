@@ -100,7 +100,7 @@ Collaboration diagram for TopographicShadingChoice:</div>
 <area shape="rect" title=" " alt="" coords="77,153,273,180"/>
 <area shape="rect" title=" " alt="" coords="5,5,44,32"/>
 <area shape="rect" title=" " alt="" coords="150,5,201,32"/>
-<area shape="rect" title=" " alt="" coords="269,5,319,32"/>
+<area shape="rect" title=" " alt="" coords="311,5,362,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -117,6 +117,8 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ab1db87b583278749d7e95b33ec76e74f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af67005d76e907059ae22a9750e052d04"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTopographicShadingChoice.html#af67005d76e907059ae22a9750e052d04">topo_shading</a> = false</td></tr>
 <tr class="separator:af67005d76e907059ae22a9750e052d04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78f6f63218fac17aa3f06d9eceee4833"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTopographicShadingChoice.html#a78f6f63218fac17aa3f06d9eceee4833">if_building_shading</a> = false</td></tr>
+<tr class="separator:a78f6f63218fac17aa3f06d9eceee4833"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7722d5ab426fab58869e027cfaf2862f"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a> = 25000</td></tr>
 <tr class="separator:a7722d5ab426fab58869e027cfaf2862f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa8fbf2239e575b59d253a456bd2410a0"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> = 0</td></tr>
@@ -155,7 +157,8 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structTopographicShadingChoice.html#ab1db87b583278749d7e95b33ec76e74f">slope_rad</a> || <a class="code" href="structTopographicShadingChoice.html#af67005d76e907059ae22a9750e052d04">topo_shading</a>; }</div>
+<div class="fragment"><div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structTopographicShadingChoice.html#ab1db87b583278749d7e95b33ec76e74f">slope_rad</a> || <a class="code" href="structTopographicShadingChoice.html#af67005d76e907059ae22a9750e052d04">topo_shading</a> || <a class="code" href="structTopographicShadingChoice.html#a78f6f63218fac17aa3f06d9eceee4833">if_building_shading</a>; }</div>
+<div class="ttc" id="astructTopographicShadingChoice_html_a78f6f63218fac17aa3f06d9eceee4833"><div class="ttname"><a href="structTopographicShadingChoice.html#a78f6f63218fac17aa3f06d9eceee4833">TopographicShadingChoice::if_building_shading</a></div><div class="ttdeci">bool if_building_shading</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:116</div></div>
 <div class="ttc" id="astructTopographicShadingChoice_html_ab1db87b583278749d7e95b33ec76e74f"><div class="ttname"><a href="structTopographicShadingChoice.html#ab1db87b583278749d7e95b33ec76e74f">TopographicShadingChoice::slope_rad</a></div><div class="ttdeci">bool slope_rad</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:114</div></div>
 <div class="ttc" id="astructTopographicShadingChoice_html_af67005d76e907059ae22a9750e052d04"><div class="ttname"><a href="structTopographicShadingChoice.html#af67005d76e907059ae22a9750e052d04">TopographicShadingChoice::topo_shading</a></div><div class="ttdeci">bool topo_shading</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:115</div></div>
 </div><!-- fragment -->
@@ -205,39 +208,40 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;    ParmParse <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>(prefix);</div>
 <div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;slope_rad&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#ab1db87b583278749d7e95b33ec76e74f">slope_rad</a>);</div>
 <div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;topo_shading&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#af67005d76e907059ae22a9750e052d04">topo_shading</a>);</div>
-<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active</a>()) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;shadlen&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a>);</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> has_azimuth = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;fixed_solar_azimuth_angle&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a>);</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a11a7faa755c9b007873635709cd70d2f">fixed_mu</a>;</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#adb8c1024981beb526335ee8d31ee2479">latitude</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a671e6e802237b68f1ce9cb92b17b9c49">latitude</a>;</div>
-<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#a9b66a7ab573e119f1b15215ed55b698b">longitude</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a8addd452024ee63088db7585ddc8424e">longitude</a>;</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#adb044cc86883bf1c297a0cfea00c0c60">radiation_interval</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a8b1837418bf91f613800c425e4a14079">radiation_interval</a>;</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(std::isfinite(<a class="code" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a>) &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a> &gt; 0,</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;        <span class="stringliteral">&quot;erf.shadlen must be a positive finite horizontal distance in meters&quot;</span>);</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(std::isfinite(<a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a>) &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> &lt;= 1,</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;        <span class="stringliteral">&quot;erf.fixed_solar_zenith_angle is a cosine and must not exceed 1&quot;</span>);</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(!has_azimuth || <a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> &gt; 0,</div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;        <span class="stringliteral">&quot;erf.fixed_solar_azimuth_angle requires a positive fixed_solar_zenith_angle&quot;</span>);</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> &lt;= 0 ||</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;        (has_azimuth &amp;&amp; std::isfinite(<a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a>) &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a> &gt;= 0 &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a> &lt; 360),</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;        <span class="stringliteral">&quot;Topographic radiation with fixed_solar_zenith_angle requires &quot;</span></div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;        <span class="stringliteral">&quot;fixed_solar_azimuth_angle in [0,360), clockwise from geographic north&quot;</span>);</div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="structTopographicShadingChoice.html#adb044cc86883bf1c297a0cfea00c0c60">radiation_interval</a> &gt; 0,</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        <span class="stringliteral">&quot;Topographic radiation requires erf.rad_freq_in_steps &gt; 0&quot;</span>);</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;}</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;if_building_shading&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#a78f6f63218fac17aa3f06d9eceee4833">if_building_shading</a>);</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active</a>()) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryAdd(<span class="stringliteral">&quot;shadlen&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a>);</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> has_azimuth = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;fixed_solar_azimuth_angle&quot;</span>, <a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a>);</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a11a7faa755c9b007873635709cd70d2f">fixed_mu</a>;</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#adb8c1024981beb526335ee8d31ee2479">latitude</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a671e6e802237b68f1ce9cb92b17b9c49">latitude</a>;</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#a9b66a7ab573e119f1b15215ed55b698b">longitude</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a8addd452024ee63088db7585ddc8424e">longitude</a>;</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <a class="code" href="structTopographicShadingChoice.html#adb044cc86883bf1c297a0cfea00c0c60">radiation_interval</a> = solar.<a class="code" href="structRRTMGPSolarChoice.html#a8b1837418bf91f613800c425e4a14079">radiation_interval</a>;</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(std::isfinite(<a class="code" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a>) &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">shadlen</a> &gt; 0,</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;        <span class="stringliteral">&quot;erf.shadlen must be a positive finite horizontal distance in meters&quot;</span>);</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(std::isfinite(<a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a>) &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> &lt;= 1,</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;        <span class="stringliteral">&quot;erf.fixed_solar_zenith_angle is a cosine and must not exceed 1&quot;</span>);</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(!has_azimuth || <a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> &gt; 0,</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;        <span class="stringliteral">&quot;erf.fixed_solar_azimuth_angle requires a positive fixed_solar_zenith_angle&quot;</span>);</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">fixed_mu</a> &lt;= 0 ||</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;        (has_azimuth &amp;&amp; std::isfinite(<a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a>) &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a> &gt;= 0 &amp;&amp; <a class="code" href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">fixed_azimuth</a> &lt; 360),</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;        <span class="stringliteral">&quot;Topographic radiation with fixed_solar_zenith_angle requires &quot;</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;        <span class="stringliteral">&quot;fixed_solar_azimuth_angle in [0,360), clockwise from geographic north&quot;</span>);</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(<a class="code" href="structTopographicShadingChoice.html#adb044cc86883bf1c297a0cfea00c0c60">radiation_interval</a> &gt; 0,</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;        <span class="stringliteral">&quot;Topographic radiation requires erf.rad_freq_in_steps &gt; 0&quot;</span>);</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
 <div class="ttc" id="aERF__InitCustomPert__AnelasticWallDiffusion_8H_html_a0ff1c019188789cc0c35749d6f523b86"><div class="ttname"><a href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT_WITH_MESSAGE(axis &gt;=0 &amp;&amp;axis&lt; AMREX_SPACEDIM, &quot;prob.axis must be 0, 1 or 2&quot;)</div></div>
 <div class="ttc" id="astructRRTMGPSolarChoice_html_a11a7faa755c9b007873635709cd70d2f"><div class="ttname"><a href="structRRTMGPSolarChoice.html#a11a7faa755c9b007873635709cd70d2f">RRTMGPSolarChoice::fixed_mu</a></div><div class="ttdeci">amrex::Real fixed_mu</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:84</div></div>
 <div class="ttc" id="astructRRTMGPSolarChoice_html_a671e6e802237b68f1ce9cb92b17b9c49"><div class="ttname"><a href="structRRTMGPSolarChoice.html#a671e6e802237b68f1ce9cb92b17b9c49">RRTMGPSolarChoice::latitude</a></div><div class="ttdeci">amrex::Real latitude</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:85</div></div>
 <div class="ttc" id="astructRRTMGPSolarChoice_html_a8addd452024ee63088db7585ddc8424e"><div class="ttname"><a href="structRRTMGPSolarChoice.html#a8addd452024ee63088db7585ddc8424e">RRTMGPSolarChoice::longitude</a></div><div class="ttdeci">amrex::Real longitude</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:86</div></div>
 <div class="ttc" id="astructRRTMGPSolarChoice_html_a8b1837418bf91f613800c425e4a14079"><div class="ttname"><a href="structRRTMGPSolarChoice.html#a8b1837418bf91f613800c425e4a14079">RRTMGPSolarChoice::radiation_interval</a></div><div class="ttdeci">int radiation_interval</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:87</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_a7722d5ab426fab58869e027cfaf2862f"><div class="ttname"><a href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">TopographicShadingChoice::shadlen</a></div><div class="ttdeci">amrex::Real shadlen</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:116</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_a865983480521bededd3e0f295ba3f1f2"><div class="ttname"><a href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">TopographicShadingChoice::active</a></div><div class="ttdeci">bool active() const</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:123</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_a9b66a7ab573e119f1b15215ed55b698b"><div class="ttname"><a href="structTopographicShadingChoice.html#a9b66a7ab573e119f1b15215ed55b698b">TopographicShadingChoice::longitude</a></div><div class="ttdeci">amrex::Real longitude</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:120</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_aa8fbf2239e575b59d253a456bd2410a0"><div class="ttname"><a href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">TopographicShadingChoice::fixed_mu</a></div><div class="ttdeci">amrex::Real fixed_mu</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:117</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_adb044cc86883bf1c297a0cfea00c0c60"><div class="ttname"><a href="structTopographicShadingChoice.html#adb044cc86883bf1c297a0cfea00c0c60">TopographicShadingChoice::radiation_interval</a></div><div class="ttdeci">int radiation_interval</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:121</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_adb8c1024981beb526335ee8d31ee2479"><div class="ttname"><a href="structTopographicShadingChoice.html#adb8c1024981beb526335ee8d31ee2479">TopographicShadingChoice::latitude</a></div><div class="ttdeci">amrex::Real latitude</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:119</div></div>
-<div class="ttc" id="astructTopographicShadingChoice_html_ae493f47336431ea838a0c93cd0f44f75"><div class="ttname"><a href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">TopographicShadingChoice::fixed_azimuth</a></div><div class="ttdeci">amrex::Real fixed_azimuth</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:118</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_a7722d5ab426fab58869e027cfaf2862f"><div class="ttname"><a href="structTopographicShadingChoice.html#a7722d5ab426fab58869e027cfaf2862f">TopographicShadingChoice::shadlen</a></div><div class="ttdeci">amrex::Real shadlen</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:117</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_a865983480521bededd3e0f295ba3f1f2"><div class="ttname"><a href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">TopographicShadingChoice::active</a></div><div class="ttdeci">bool active() const</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:124</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_a9b66a7ab573e119f1b15215ed55b698b"><div class="ttname"><a href="structTopographicShadingChoice.html#a9b66a7ab573e119f1b15215ed55b698b">TopographicShadingChoice::longitude</a></div><div class="ttdeci">amrex::Real longitude</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:121</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_aa8fbf2239e575b59d253a456bd2410a0"><div class="ttname"><a href="structTopographicShadingChoice.html#aa8fbf2239e575b59d253a456bd2410a0">TopographicShadingChoice::fixed_mu</a></div><div class="ttdeci">amrex::Real fixed_mu</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:118</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_adb044cc86883bf1c297a0cfea00c0c60"><div class="ttname"><a href="structTopographicShadingChoice.html#adb044cc86883bf1c297a0cfea00c0c60">TopographicShadingChoice::radiation_interval</a></div><div class="ttdeci">int radiation_interval</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:122</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_adb8c1024981beb526335ee8d31ee2479"><div class="ttname"><a href="structTopographicShadingChoice.html#adb8c1024981beb526335ee8d31ee2479">TopographicShadingChoice::latitude</a></div><div class="ttdeci">amrex::Real latitude</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:120</div></div>
+<div class="ttc" id="astructTopographicShadingChoice_html_ae493f47336431ea838a0c93cd0f44f75"><div class="ttname"><a href="structTopographicShadingChoice.html#ae493f47336431ea838a0c93cd0f44f75">TopographicShadingChoice::fixed_azimuth</a></div><div class="ttdeci">amrex::Real fixed_azimuth</div><div class="ttdef"><b>Definition:</b> ERF_RadStruct.H:119</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structSolverChoice.html#a76659aa69edd3370626e3648cbead9be">SolverChoice::init_params()</a>.</p>
 <div class="dynheader">
@@ -295,6 +299,22 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a78f6f63218fac17aa3f06d9eceee4833"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78f6f63218fac17aa3f06d9eceee4833">&#9670;&nbsp;</a></span>if_building_shading</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool TopographicShadingChoice::if_building_shading = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active()</a>, <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>, <a class="el" href="namespaceplotfile2d.html#aeb39831ce22b67e3631a8d20e60a3be9">plotfile2d::available_diagnostic_names()</a>, <a class="el" href="structSolverChoice.html#a76659aa69edd3370626e3648cbead9be">SolverChoice::init_params()</a>, and <a class="el" href="classTopographicShading.html#af6df655f797c995ea10fa9938bcc0927">TopographicShading::initialize_geometry()</a>.</p>
+
+</div>
+</div>
 <a id="adb8c1024981beb526335ee8d31ee2479"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adb8c1024981beb526335ee8d31ee2479">&#9670;&nbsp;</a></span>latitude</h2>
 
@@ -307,7 +327,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classTopographicShading.html#a8321eb7d33621a2ebc4bd387d104d3aa">TopographicShading::initialize_geometry()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTopographicShading.html#af6df655f797c995ea10fa9938bcc0927">TopographicShading::initialize_geometry()</a>.</p>
 
 </div>
 </div>
@@ -323,7 +343,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classTopographicShading.html#a8321eb7d33621a2ebc4bd387d104d3aa">TopographicShading::initialize_geometry()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTopographicShading.html#af6df655f797c995ea10fa9938bcc0927">TopographicShading::initialize_geometry()</a>.</p>
 
 </div>
 </div>
@@ -353,7 +373,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>, and <a class="el" href="classTopographicShading.html#a8321eb7d33621a2ebc4bd387d104d3aa">TopographicShading::initialize_geometry()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>, and <a class="el" href="classTopographicShading.html#af6df655f797c995ea10fa9938bcc0927">TopographicShading::initialize_geometry()</a>.</p>
 
 </div>
 </div>
@@ -369,7 +389,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active()</a>, and <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active()</a>, <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>, and <a class="el" href="structSolverChoice.html#a76659aa69edd3370626e3648cbead9be">SolverChoice::init_params()</a>.</p>
 
 </div>
 </div>
@@ -385,7 +405,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active()</a>, <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>, and <a class="el" href="classTopographicShading.html#a8321eb7d33621a2ebc4bd387d104d3aa">TopographicShading::initialize_geometry()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structTopographicShadingChoice.html#a865983480521bededd3e0f295ba3f1f2">active()</a>, <a class="el" href="classTopographicShading.html#a549e53336855e6526c368a694a0d597b">TopographicShading::apply()</a>, <a class="el" href="structSolverChoice.html#a76659aa69edd3370626e3648cbead9be">SolverChoice::init_params()</a>, and <a class="el" href="classTopographicShading.html#af6df655f797c995ea10fa9938bcc0927">TopographicShading::initialize_geometry()</a>.</p>
 
 </div>
 </div>

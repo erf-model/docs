@@ -1,5 +1,14 @@
 var NAVTREEINDEX37 =
 {
+"classPlaneAverage.html#aaf4e5c9b73f65af3eb0ccdc6a82e76f2":[2,0,170,14],
+"classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770":[2,0,170,19],
+"classPlaneAverage.html#ab65036a99da90fb854f7dfd33cd700b1":[2,0,170,13],
+"classPlaneAverage.html#abf7bfae5c1b6fed56ff09fd06368b12c":[2,0,170,6],
+"classPlaneAverage.html#ade7352e3a72a2e09561e031acd32cc8a":[2,0,170,20],
+"classPlaneAverage.html#ae021681bed8e81747b36dd6bcbd1a257":[2,0,170,1],
+"classPlaneAverage.html#ae359b042dfa8a0b951a3d34706c3c385":[2,0,170,22],
+"classPlaneAverage.html#ae90ae5492fc58db64f54c342c800f59a":[2,0,170,3],
+"classPlaneAverage.html#af07d85c4bd48f4bedc0b180001c728dc":[2,0,170,30],
 "classPlaneAverage.html#af12478c0cb46a8afc438846f8f24e949":[2,0,170,9],
 "classPlaneAverage.html#af2bdf5b94ffc67066949be787ab66be2":[2,0,170,23],
 "classProblemBase.html":[2,0,174],
@@ -17,9 +26,9 @@ var NAVTREEINDEX37 =
 "classProblemBase.html#a7522baa0571fb52f9d755ba67f81c456":[2,0,174,26],
 "classProblemBase.html#a761654dd04f2692667be973f9b1ce530":[2,0,174,5],
 "classProblemBase.html#a76741b171f25de7cfdff5ba60962a81b":[2,0,174,13],
+"classProblemBase.html#a7bd92df5299d9d010a3730f9e05025d0":[2,0,174,10],
 "classProblemBase.html#a8774496eb06b5273c0a34909ec7d02a3":[2,0,174,25],
 "classProblemBase.html#a94517723a078ff8753c794f608690f7d":[2,0,174,28],
-"classProblemBase.html#a96b2ce1685de79fecbafe197709cb044":[2,0,174,10],
 "classProblemBase.html#aa8d0bb7e4a909d9d28017409bf0d9bf8":[2,0,174,11],
 "classProblemBase.html#aaf5cb14c8033c99df446fd943b1f2216":[2,0,174,8],
 "classProblemBase.html#abac6929cfbd9298447e721dfcbe5163f":[2,0,174,9],
@@ -240,14 +249,5 @@ var NAVTREEINDEX37 =
 "classRadiationDiagnostics.html#aa7816209c4585ff072c0ee7a20fa55a5":[2,0,178,16],
 "classRadiationDiagnostics.html#ac38fd038b6247298d0ad20cb9b1f43e9":[2,0,178,2],
 "classRadiationDiagnostics.html#acb7493df97de269ffb24493e9291bb42":[2,0,178,14],
-"classRadiationDiagnostics.html#ace97bcb766bc37fddb180674aad277cf":[2,0,178,7],
-"classRadiationDiagnostics.html#ad4d3d359c4bc90b838706c816c3e3f63":[2,0,178,1],
-"classRadiationDiagnostics.html#ae518644fd00f676606eae12c200f876c":[2,0,178,6],
-"classRadiationDiagnostics.html#af7263c6151e9bad3726f4f8944b9a6fc":[2,0,178,8],
-"classRadiationSimple.html":[2,0,179],
-"classRadiationSimple.html#a13b86c821f1cd951bf75d70ec0de9d30":[2,0,179,5],
-"classRadiationSimple.html#a15a8b5b3a3f8fd76b260409616a3bfa7":[2,0,179,8],
-"classRadiationSimple.html#a2c353a5d2f2208f6520a58311b22169c":[2,0,179,24],
-"classRadiationSimple.html#a3261ac819e5ff4eae0c7535000b1d862":[2,0,179,21],
-"classRadiationSimple.html#a33916e849e305f54ca250cbe3593798f":[2,0,179,10]
+"classRadiationDiagnostics.html#ace97bcb766bc37fddb180674aad277cf":[2,0,178,7]
 };
