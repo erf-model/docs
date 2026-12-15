@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structForceRestoreSoilIce_1_1StepSums.html#a2f4bbf0571c913f71a509ae2492fd4ff":[2,0,107,0,6],
 "structForceRestoreSoilIce_1_1StepSums.html#a3d72231e4beb5fe31fafdae1d6fef627":[2,0,107,0,8],
 "structForceRestoreSoilIce_1_1StepSums.html#a902b54e4d5a78e7e61a50f064918cefc":[2,0,107,0,4],
 "structForceRestoreSoilIce_1_1StepSums.html#a93d1d192aa8f1ee8bc23920a29003a08":[2,0,107,0,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structLineSampler.html#a349f87aea8122cd4d45e1e7b3310d1b1":[2,0,130,45],
 "structLineSampler.html#a389625d49dc5c065f8472e5f56c16427":[2,0,130,17],
 "structLineSampler.html#a38fe677ba78e9f8c31b83cbce5df5d95":[2,0,130,37],
-"structLineSampler.html#a3a7f7cd0373f5d3f94e7bc3001d65aa1":[2,0,130,28],
-"structLineSampler.html#a476239818bdce4a7395f79bd78180b5c":[2,0,130,22]
+"structLineSampler.html#a3a7f7cd0373f5d3f94e7bc3001d65aa1":[2,0,130,28]
 };

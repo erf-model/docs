@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"structerf__grid__utils_1_1UniformGridMetadata.html":[2,0,8,0],
+"structerf__grid__utils_1_1UniformGridMetadata.html#a04df184d9d65f82de28bdca057765e4e":[2,0,8,0,1],
+"structerf__grid__utils_1_1UniformGridMetadata.html#a1c1d20869c2404c15d81a6f3dfebc557":[2,0,8,0,2],
 "structerf__grid__utils_1_1UniformGridMetadata.html#a8006fd34190ea699e3a5ec2c98780303":[2,0,8,0,3],
 "structerf__grid__utils_1_1UniformGridMetadata.html#a9fcfd67bff24624290a1eba98f2a8c84":[2,0,8,0,0],
 "structerf__grid__utils_1_1UniformGridMetadata.html#ab4eaff97166ce43e222276598e8c22b2":[2,0,8,0,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__sbm_1_1ParticleMixingConfig.html#ad65e9c46723a4f09c112c0cbbbb223bd":[2,0,15,26,0],
 "structerf__sbm_1_1ParticleMixingConfig.html#ae42362d828cc4db263b88b9ee9b85bfa":[2,0,15,26,2],
 "structerf__sbm_1_1PopulationLayout.html":[2,0,15,22],
-"structerf__sbm_1_1PopulationLayout.html#a589023ad3599eb71834ea2c02d48a064":[2,0,15,22,0],
-"structerf__sbm_1_1PopulationLayout.html#a85c4e7cdc23b85b38b25af883bd0bcc9":[2,0,15,22,10],
-"structerf__sbm_1_1PopulationLayout.html#a97753fa247607e48521e62632b429006":[2,0,15,22,5],
-"structerf__sbm_1_1PopulationLayout.html#aa6e06a532339ac22400f611da04e2f6c":[2,0,15,22,4]
+"structerf__sbm_1_1PopulationLayout.html#a589023ad3599eb71834ea2c02d48a064":[2,0,15,22,0]
 };

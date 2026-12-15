@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classFireEngineTemplate.html#a91598d7d4b29762e208ac5532e845c0a":[2,0,83,18],
 "classFireEngineTemplate.html#aa9a3687abee313a1a91ca1843e91f6f6":[2,0,83,17],
 "classFireEngineTemplate.html#ab08a27bd6638e5ae0eaa738b097cd810":[2,0,83,10],
 "classFireEngineTemplate.html#acdf6a9e234f542377fa370419acb2587":[2,0,83,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaa28282e8dcae25c51d0fadf84bbbaabed":[2,0,102,2,2],
 "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaa309700a37aeb6a605d5337b10db08db0":[2,0,102,2,3],
 "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaa927951d5add8cbcbbd1c08a75a3f97e5":[2,0,102,2,1],
-"classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaaf740a0fee95e86324d0cf9a4e4226145":[2,0,102,2,0],
-"classForceRestoreSnow.html#a757d48687b17690a8a14c47b40cfa3ef":[2,0,102,9]
+"classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaaf740a0fee95e86324d0cf9a4e4226145":[2,0,102,2,0]
 };

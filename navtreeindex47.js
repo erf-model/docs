@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#ae5863b8d00737916c483e44a465444d0":[2,0,32,0,4,4],
 "classrrtmgp_1_1amrex__port_1_1Random.html":[2,0,32,0,7],
 "classrrtmgp_1_1amrex__port_1_1Random.html#a34a931863cf83a9159c34f12d7bb152a":[2,0,32,0,7,7],
 "classrrtmgp_1_1amrex__port_1_1Random.html#a531e4badf94080a0405e1adcb0046cde":[2,0,32,0,7,4],
@@ -167,8 +168,8 @@ var NAVTREEINDEX47 =
 "functions_y.html":[2,3,0,24],
 "functions_z.html":[2,3,0,25],
 "functions_~.html":[2,3,0,26],
-"globals.html":[3,1,0],
 "globals.html":[3,1,0,0],
+"globals.html":[3,1,0],
 "globals_b.html":[3,1,0,1],
 "globals_c.html":[3,1,0,2],
 "globals_d.html":[3,1,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "globals_w.html":[3,1,0,22],
 "globals_x.html":[3,1,0,23],
 "globals_y.html":[3,1,0,24],
-"globals_z.html":[3,1,0,25],
-"hierarchy.html":[2,2]
+"globals_z.html":[3,1,0,25]
 };

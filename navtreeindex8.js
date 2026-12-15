@@ -1,5 +1,9 @@
 var NAVTREEINDEX8 =
 {
+"ERF__InitCustomPertVels__UserDefined_8H.html#acd69dd589ed4831828bc6de35ee45844":[3,0,1,23,50,9],
+"ERF__InitCustomPertVels__UserDefined_8H.html#ad3f35fb74a893ceb0d8afcc39e39a84b":[3,0,1,23,50,5],
+"ERF__InitCustomPertVels__UserDefined_8H.html#afcc136319159fcdf66beaff0b0782f93":[3,0,1,23,50,0],
+"ERF__InitCustomPertVels__UserDefined_8H_source.html":[3,0,1,23,50],
 "ERF__InitCustomPertVels__WitchOfAgnesi_8H.html":[3,0,1,23,51],
 "ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#a420d78bf983d6025fd797e5276faa2fb":[3,0,1,23,51,3],
 "ERF__InitCustomPertVels__WitchOfAgnesi_8H.html#a43ae77dd0457ed5fefa12e4ff2e72114":[3,0,1,23,51,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX8 =
 "ERF__InitCustomPert__DensityCurrent_8H.html#ac1dbd6625416ea8cf02b3973f2b50288":[3,0,1,23,12,2],
 "ERF__InitCustomPert__DensityCurrent_8H_source.html":[3,0,1,23,12],
 "ERF__InitCustomPert__EBPoiseuille_8H.html":[3,0,1,23,13],
-"ERF__InitCustomPert__EBPoiseuille_8H.html#a05a6cf5425ee9d277307ab329feed8df":[3,0,1,23,13,21],
-"ERF__InitCustomPert__EBPoiseuille_8H.html#a0e397d18692b178d5ebbf12a1df0c6d6":[3,0,1,23,13,12],
-"ERF__InitCustomPert__EBPoiseuille_8H.html#a174e791927c95979042df1f60ae0bde1":[3,0,1,23,13,26],
-"ERF__InitCustomPert__EBPoiseuille_8H.html#a1b82d131b2060ea0cb6c35fcb1ff1bb8":[3,0,1,23,13,15],
-"ERF__InitCustomPert__EBPoiseuille_8H.html#a20be64624d4f94cb6b431f5fe0061df9":[3,0,1,23,13,25]
+"ERF__InitCustomPert__EBPoiseuille_8H.html#a05a6cf5425ee9d277307ab329feed8df":[3,0,1,23,13,21]
 };

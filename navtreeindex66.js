@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structStretchedDiffusionBoundaryWeights.html":[2,0,256],
+"structStretchedDiffusionBoundaryWeights.html#a5e5cf65b6c2423dcebef14f6622200e8":[2,0,256,1],
+"structStretchedDiffusionBoundaryWeights.html#aa2a858a67e3646ea656669b3036f36b9":[2,0,256,2],
 "structStretchedDiffusionBoundaryWeights.html#af3bddd707bfe4157ae42679b29ecf891":[2,0,256,0],
 "structStructureFire.html":[2,0,257],
 "structStructureFire.html#a3803acb814134988cab1f7977256d8c9":[2,0,257,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structTurbChoice.html#ab28a44aa98246cc06c5c2834c6b396d9":[2,0,289,6],
 "structTurbChoice.html#ab49d632c5317d1547f9896a641746667":[2,0,289,52],
 "structTurbChoice.html#ab590130009872d18f149f502e2d20bdc":[2,0,289,69],
-"structTurbChoice.html#ab706d6a0e42c295cd161e199b4555dbf":[2,0,289,54],
-"structTurbChoice.html#abe266c565aa1ec84f9ef03a011bbeb2b":[2,0,289,17],
-"structTurbChoice.html#ac165dd9c01e74f82c11a574518014e3d":[2,0,289,18],
-"structTurbChoice.html#ac297b76d93508fcc8947e7445a8e24c8":[2,0,289,66]
+"structTurbChoice.html#ab706d6a0e42c295cd161e199b4555dbf":[2,0,289,54]
 };

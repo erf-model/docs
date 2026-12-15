@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__hit__anelastic.html#abdfb146294f62b6d88985e725e6a206b":[1,0,46,11],
 "namespaceerf__hit__anelastic.html#ac4f17a037c2d73fb916beaa21f3346a1":[1,0,46,21],
 "namespaceerf__hit__anelastic.html#ad1efb7643a850140c86f363f6404bbae":[1,0,46,10],
 "namespaceerf__hit__anelastic.html#aee586d9ad6402fe41905e8a82e6c46c2":[1,0,46,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer.html#aef1c7570ae9c7f9a69734141355777f4":[1,0,58,0,8],
 "namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer.html#af1b7589ae443b658f21a69db6005796d":[1,0,58,0,7],
 "namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer.html#af43e9d76390cac193409281ae62a35fe":[1,0,58,0,6],
-"namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer.html#afbc2e6dd26daa1483edc247486008d86":[1,0,58,0,0],
-"namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer.html#afbe638247e84606db093428c582ee6c4":[1,0,58,0,4]
+"namespaceerf__sbm_1_1erf__detail__SBMAMRTransfer.html#afbc2e6dd26daa1483edc247486008d86":[1,0,58,0,0]
 };

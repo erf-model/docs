@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"structObsNudgingStation.html#aba795a1c2deff47f2ea1d61eabda6c14":[2,0,161,9],
 "structObsNudgingStation.html#ae9daf55243a3088876c465a79a56cb36":[2,0,161,3],
 "structObsNudgingStation.html#aeb5603f0ae1e473f04eab6cb7d875b0a":[2,0,161,5],
 "structObsNudgingStation.html#af400fc61f712de60452fe5b105ddd054":[2,0,161,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "structSAMCloudPhaseChange.html#ac9dd29ba6b8c24c925a0fe7f156868d2":[2,0,188,4],
 "structSAMCoefficientRow.html":[2,0,189],
 "structSAMCoefficientRow.html#a009965343155295da5d9a8ddac755a2b":[2,0,189,5],
-"structSAMCoefficientRow.html#a0be100c0d3f5c0079e9664ac7d9e1e1c":[2,0,189,11],
-"structSAMCoefficientRow.html#a105aa71aa5a07c2368f7f17ea1d1f047":[2,0,189,4]
+"structSAMCoefficientRow.html#a0be100c0d3f5c0079e9664ac7d9e1e1c":[2,0,189,11]
 };

@@ -6,6 +6,7 @@ var dir_759b90b1f3ea3c20e13693c83a3534b7 =
     [ "ERF_AdvanceMicrophysics.cpp", "ERF__AdvanceMicrophysics_8cpp.html", "ERF__AdvanceMicrophysics_8cpp" ],
     [ "ERF_AdvanceRadiation.cpp", "ERF__AdvanceRadiation_8cpp.html", null ],
     [ "ERF_AdvanceUrban.cpp", "ERF__AdvanceUrban_8cpp.html", null ],
+    [ "ERF_BetaSStabilityLimit.H", "ERF__BetaSStabilityLimit_8H.html", "ERF__BetaSStabilityLimit_8H" ],
     [ "ERF_CFFluxHistory.cpp", "ERF__CFFluxHistory_8cpp.html", null ],
     [ "ERF_CloudChamberWallDtGuard.H", "ERF__CloudChamberWallDtGuard_8H.html", "ERF__CloudChamberWallDtGuard_8H" ],
     [ "ERF_CoarseFineZFaces.H", "ERF__CoarseFineZFaces_8H.html", "ERF__CoarseFineZFaces_8H" ],
@@ -33,6 +34,5 @@ var dir_759b90b1f3ea3c20e13693c83a3534b7 =
     [ "ERF_TI_slow_rhs_pre.H", "ERF__TI__slow__rhs__pre_8H.html", "ERF__TI__slow__rhs__pre_8H" ],
     [ "ERF_TI_substep_fun.H", "ERF__TI__substep__fun_8H.html", "ERF__TI__substep__fun_8H" ],
     [ "ERF_TI_utils.H", "ERF__TI__utils_8H.html", "ERF__TI__utils_8H" ],
-    [ "ERF_TimeStep.cpp", "ERF__TimeStep_8cpp.html", null ],
-    [ "ERF_VariableBetaSSwitch.H", "ERF__VariableBetaSSwitch_8H.html", "ERF__VariableBetaSSwitch_8H" ]
+    [ "ERF_TimeStep.cpp", "ERF__TimeStep_8cpp.html", null ]
 ];

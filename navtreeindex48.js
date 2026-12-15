@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"hierarchy.html":[2,2],
 "index.html":[],
 "index.html":[0],
 "index.html#Acknowledgement":[0,4],
@@ -10,13 +11,13 @@ var NAVTREEINDEX48 =
 "interfacemodule__libmassv_1_1vrec.html":[2,0,25,0],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,25,0,2],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,25,0,3],
-"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,25,0,0],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,25,0,1],
+"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,25,0,0],
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,25,1],
-"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,25,1,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,25,1,0],
-"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,25,1,3],
+"interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,25,1,1],
 "interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,25,1,2],
+"interfacemodule__libmassv_1_1vsqrt.html#af2424ea8f9fc20f93b3bee18bbde66bb":[2,0,25,1,3],
 "main_8cpp.html":[3,0,1,46],
 "main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,1,46,3],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,1,46,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceerf__actuator.html#a00e7c348945c299a5a37a5da2e69f85c":[1,0,10,12],
 "namespaceerf__actuator.html#a01c6a310f96ba146741c09a9bd439b79":[1,0,10,42],
 "namespaceerf__actuator.html#a06b44de01e958d41ce098e3fa9cac35c":[1,0,10,23],
-"namespaceerf__actuator.html#a12830997f2634d658b2dff5423cc4e07":[1,0,10,16],
-"namespaceerf__actuator.html#a1bbaa762f6a9af2bc9618b5137f3ba13":[1,0,10,11]
+"namespaceerf__actuator.html#a12830997f2634d658b2dff5423cc4e07":[1,0,10,16]
 };

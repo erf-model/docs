@@ -1,5 +1,9 @@
 var NAVTREEINDEX24 =
 {
+"ERF__UpdateWSubsidence__RICO_8H.html":[3,0,1,23,81],
+"ERF__UpdateWSubsidence__RICO_8H.html#a10051474073f195f0f1a21738ad67576":[3,0,1,23,81,3],
+"ERF__UpdateWSubsidence__RICO_8H.html#a343022aa079c8dd5767df8de5b49984f":[3,0,1,23,81,2],
+"ERF__UpdateWSubsidence__RICO_8H.html#a48b3817c0329c4f7ce8af2ba02365476":[3,0,1,23,81,4],
 "ERF__UpdateWSubsidence__RICO_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb":[3,0,1,23,81,1],
 "ERF__UpdateWSubsidence__RICO_8H.html#af29fe9389d296d430e7678db018af487":[3,0,1,23,81,0],
 "ERF__UpdateWSubsidence__RICO_8H_source.html":[3,0,1,23,81],
@@ -68,9 +72,6 @@ var NAVTREEINDEX24 =
 "ERF__Utils_8cpp.html#a81e410915ecae464b0108ade86e6ed95":[3,0,1,31,63,2],
 "ERF__Utils_8cpp.html#a91bab1e9e931065947d7c2a565afc0e2":[3,0,1,31,63,3],
 "ERF__Utils_8cpp.html#aabb9d66304d3cc9557d414a8f4d4bf21":[3,0,1,31,63,5],
-"ERF__VariableBetaSSwitch_8H.html":[3,0,1,28,32],
-"ERF__VariableBetaSSwitch_8H.html#a786ebf9844b47fafea35d09f6f288e50":[3,0,1,28,32,0],
-"ERF__VariableBetaSSwitch_8H_source.html":[3,0,1,28,32],
 "ERF__VelocityToMomentum_8cpp.html":[3,0,1,31,65],
 "ERF__VelocityToMomentum_8cpp.html#a4cfe9a7638d2010942da4394318216d3":[3,0,1,31,65,0],
 "ERF__VolWgtSum_8cpp.html":[3,0,1,31,66],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "ERF__module__mp__morr__two__moment_8F90.html#a5f5530f74219133cf5392217526c4e97":[3,0,1,17,2,3,23],
 "ERF__module__mp__morr__two__moment_8F90.html#a62e887887e1067db1d9fe2dcb7edcae5":[3,0,1,17,2,3,34],
 "ERF__module__mp__morr__two__moment_8F90.html#a649e184a5c5c6d2eef72a390c18eb4e4":[3,0,1,17,2,3,119],
-"ERF__module__mp__morr__two__moment_8F90.html#a64d1dbc60d88744cfc20429a0ed53a7c":[3,0,1,17,2,3,99],
-"ERF__module__mp__morr__two__moment_8F90.html#a653424210363bb2e25f48c07c4ac1f52":[3,0,1,17,2,3,100]
+"ERF__module__mp__morr__two__moment_8F90.html#a64d1dbc60d88744cfc20429a0ed53a7c":[3,0,1,17,2,3,99]
 };
