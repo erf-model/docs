@@ -1,5 +1,14 @@
 var NAVTREEINDEX37 =
 {
+"classPlaneAverage.html#a603aee4caf3a370d06bee77fddb0e33e":[2,0,170,4],
+"classPlaneAverage.html#a6933fa8d1b71a55f5276250050c54216":[2,0,170,17],
+"classPlaneAverage.html#a6a25218bd5754ec121caab7e4acfc537":[2,0,170,25],
+"classPlaneAverage.html#a6c29e3eafbbb7028e801c513b29a1c09":[2,0,170,21],
+"classPlaneAverage.html#a86402b90cf369ad0613ff325328e05b4":[2,0,170,8],
+"classPlaneAverage.html#a961decb14c2137f36e17ceeaf560b452":[2,0,170,2],
+"classPlaneAverage.html#a98ad1b7801e75ac43ddd3d06b0c5d7da":[2,0,170,29],
+"classPlaneAverage.html#a998ec98b248ea4bd71284a2bd919fb0d":[2,0,170,26],
+"classPlaneAverage.html#a9ed43e3c2cfd2ef0f3fb23d2097a1b6d":[2,0,170,18],
 "classPlaneAverage.html#aa58d4a708d46cd0d12120e9bf90d5de2":[2,0,170,16],
 "classPlaneAverage.html#aaf4e5c9b73f65af3eb0ccdc6a82e76f2":[2,0,170,14],
 "classPlaneAverage.html#ab1c325b8a1241cb446bad96fa558e770":[2,0,170,19],
@@ -240,14 +249,5 @@ var NAVTREEINDEX37 =
 "classRadiationDiagnostics.html#a11ec53b17d1c4075681945c63e6b481e":[2,0,178,10],
 "classRadiationDiagnostics.html#a4b3e35d3d4249bdcade6ddcf0549ca2e":[2,0,178,15],
 "classRadiationDiagnostics.html#a516733d8a37a1af70767a85126a6d2f2":[2,0,178,17],
-"classRadiationDiagnostics.html#a655a1bb07ef28791972c43900a455882":[2,0,178,11],
-"classRadiationDiagnostics.html#a68d29bbf08478755f7dafdf86d876423":[2,0,178,9],
-"classRadiationDiagnostics.html#a71bf26b52ea0db945de77f18d9c805ed":[2,0,178,4],
-"classRadiationDiagnostics.html#a74b5aa478d6e2648b475d2d5934e4390":[2,0,178,13],
-"classRadiationDiagnostics.html#a76638e7b4246a8f18b4cb3853cf3117a":[2,0,178,3],
-"classRadiationDiagnostics.html#a78007c9f4933177b5498968c17257818":[2,0,178,0],
-"classRadiationDiagnostics.html#aa335fb1b151abbb0c9655f9dad1aeada":[2,0,178,5],
-"classRadiationDiagnostics.html#aa7816209c4585ff072c0ee7a20fa55a5":[2,0,178,16],
-"classRadiationDiagnostics.html#ac38fd038b6247298d0ad20cb9b1f43e9":[2,0,178,2],
-"classRadiationDiagnostics.html#acb7493df97de269ffb24493e9291bb42":[2,0,178,14]
+"classRadiationDiagnostics.html#a655a1bb07ef28791972c43900a455882":[2,0,178,11]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70af2429e8de544f3ebd7c9668e3dbebaa8":[3,0,1,40,38,8],
 "ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70af8b942d20ed08b25df71ea1c87244210":[3,0,1,40,38,10],
 "ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9":[3,0,1,40,39],
 "ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9a03ee6de9fd100444c5c0567ea01bd538":[3,0,1,40,39,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "ERF__InitCustomPertVels__IsentropicVortex_8H.html#a44cb0df5234976159e854b6592f1ec96":[3,0,1,23,40,5],
 "ERF__InitCustomPertVels__IsentropicVortex_8H.html#a452cb7fe74e616d1c42256bea70249f0":[3,0,1,23,40,12],
 "ERF__InitCustomPertVels__IsentropicVortex_8H.html#a5e9caa74b9ef9befb527201d7e904801":[3,0,1,23,40,20],
-"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a7bfcbac61864ac586a487dbd01121849":[3,0,1,23,40,1],
-"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a8018075a8e3cd8009e0b612e414dbd30":[3,0,1,23,40,13]
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a7bfcbac61864ac586a487dbd01121849":[3,0,1,23,40,1]
 };

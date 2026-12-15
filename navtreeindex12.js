@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"ERF__MOSTStress_8H.html#a316d891d5bd4e2547fca83757b95b8e4":[3,0,1,2,19,20],
 "ERF__MOSTStress_8H_source.html":[3,0,1,2,19],
 "ERF__MOSTUtils_8H.html":[3,0,1,2,20],
 "ERF__MOSTUtils_8H.html#a0ce60c50cb38da027ce6fdcc3621b27c":[3,0,1,2,20,22],
@@ -23,8 +24,8 @@ var NAVTREEINDEX12 =
 "ERF__MOSTUtils_8H.html#ae78219294672d2d197289a2a9cf6d3f6":[3,0,1,2,20,19],
 "ERF__MOSTUtils_8H.html#aed7c2f1acc6eb30ffdd3e0c861a2613b":[3,0,1,2,20,6],
 "ERF__MOSTUtils_8H_source.html":[3,0,1,2,20],
-"ERF__MRI_8H.html":[3,0,1,28,17],
-"ERF__MRI_8H_source.html":[3,0,1,28,17],
+"ERF__MRI_8H.html":[3,0,1,28,18],
+"ERF__MRI_8H_source.html":[3,0,1,28,18],
 "ERF__MYNNEDMFColumn_8H.html":[3,0,1,21,0,0],
 "ERF__MYNNEDMFColumn_8H.html#a0459d27c8428b2911b9abc025c259805":[3,0,1,21,0,0,29],
 "ERF__MYNNEDMFColumn_8H.html#a0b11fc07f6e02e575e6d6f1a220e5317":[3,0,1,21,0,0,15],
@@ -151,8 +152,8 @@ var NAVTREEINDEX12 =
 "ERF__MYNNStruct_8H_source.html":[3,0,1,21,6],
 "ERF__MakeBuoyancy_8cpp.html":[3,0,1,26,14],
 "ERF__MakeBuoyancy_8cpp.html#a423dc40a9974cb9a38f75bf033f2a7ba":[3,0,1,26,14,0],
-"ERF__MakeFastCoeffs_8cpp.html":[3,0,1,28,15],
-"ERF__MakeFastCoeffs_8cpp.html#aabdf4e205a8420420ab316334c11f5a3":[3,0,1,28,15,0],
+"ERF__MakeFastCoeffs_8cpp.html":[3,0,1,28,16],
+"ERF__MakeFastCoeffs_8cpp.html#aabdf4e205a8420420ab316334c11f5a3":[3,0,1,28,16,0],
 "ERF__MakeGradP_8cpp.html":[3,0,1,26,15],
 "ERF__MakeGradP_8cpp.html#a696b524717ed1d6903ed96ea0c506a44":[3,0,1,26,15,7],
 "ERF__MakeGradP_8cpp.html#a696ecefa25720803c050fdb9fd9f0880":[3,0,1,26,15,0],
@@ -178,9 +179,9 @@ var NAVTREEINDEX12 =
 "ERF__MakeSources_8cpp.html":[3,0,1,26,17],
 "ERF__MakeSources_8cpp.html#a171977f28ff16ba1046ef18d4b59dc7e":[3,0,1,26,17,0],
 "ERF__MakeSubdomains_8cpp.html":[3,0,1,31,33],
-"ERF__MakeTauTerms_8cpp.html":[3,0,1,28,16],
-"ERF__MakeTauTerms_8cpp.html#a1c8f0f6a58bbb9836144fcfcd448b593":[3,0,1,28,16,0],
-"ERF__MakeTauTerms_8cpp.html#ad548cf38adcef782c0f1f90833f5d449":[3,0,1,28,16,1],
+"ERF__MakeTauTerms_8cpp.html":[3,0,1,28,17],
+"ERF__MakeTauTerms_8cpp.html#a1c8f0f6a58bbb9836144fcfcd448b593":[3,0,1,28,17,0],
+"ERF__MakeTauTerms_8cpp.html#ad548cf38adcef782c0f1f90833f5d449":[3,0,1,28,17,1],
 "ERF__MassSource_8H.html":[3,0,1,26,18],
 "ERF__MassSource_8H.html#a719a9110867e88964810eadd828d5068":[3,0,1,26,18,2],
 "ERF__MassSource_8H.html#a7e58718205d0727c77c13b63507b1b18":[3,0,1,26,18,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "ERF__MicrophysicsConstants_8H.html#a4e1c44dade7fcd7648d3e87ba5bba4c1":[3,0,1,17,15,14],
 "ERF__MicrophysicsConstants_8H.html#a583248545708b1481d513f2c9621f0ba":[3,0,1,17,15,42],
 "ERF__MicrophysicsConstants_8H.html#a5b9ceb4b022305781565b213273b24df":[3,0,1,17,15,7],
-"ERF__MicrophysicsConstants_8H.html#a65f78c57eaba4f35dc9183cd2f3e66e3":[3,0,1,17,15,15],
-"ERF__MicrophysicsConstants_8H.html#a6b49f5e9d61881c5a59656453a6c025f":[3,0,1,17,15,16]
+"ERF__MicrophysicsConstants_8H.html#a65f78c57eaba4f35dc9183cd2f3e66e3":[3,0,1,17,15,15]
 };

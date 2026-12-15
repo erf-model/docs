@@ -96,12 +96,15 @@ Collaboration diagram for CFFaceFluxes:</div>
 <div class="dyncontent">
 <div class="center"><img src="structCFFaceFluxes__coll__graph.png" border="0" usemap="#aCFFaceFluxes_coll__map" alt="Collaboration graph"/></div>
 <map name="aCFFaceFluxes_coll__map" id="aCFFaceFluxes_coll__map">
-<area shape="rect" title=" " alt="" coords="805,79,916,105"/>
-<area shape="rect" title=" " alt="" coords="492,123,732,165"/>
-<area shape="rect" title=" " alt="" coords="175,79,263,105"/>
-<area shape="rect" title=" " alt="" coords="496,189,728,230"/>
-<area shape="rect" title=" " alt="" coords="157,231,280,257"/>
-<area shape="rect" title=" " alt="" coords="5,231,44,257"/>
+<area shape="rect" title=" " alt="" coords="840,160,951,187"/>
+<area shape="rect" title=" " alt="" coords="492,125,732,166"/>
+<area shape="rect" title=" " alt="" coords="175,97,263,124"/>
+<area shape="rect" title=" " alt="" coords="496,255,728,297"/>
+<area shape="rect" title=" " alt="" coords="522,190,702,231"/>
+<area shape="rect" title=" " alt="" coords="157,339,280,365"/>
+<area shape="rect" title=" " alt="" coords="537,406,687,447"/>
+<area shape="rect" title=" " alt="" coords="5,339,44,365"/>
+<area shape="rect" title=" " alt="" coords="193,459,244,485"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -117,11 +120,47 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ae50bb08977c7aae647399125eee48f68"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc76f0828153ac46c819303d6628d41f"><td class="memItemLeft" align="right" valign="top">const amrex::MultiFab *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structCFFaceFluxes.html#adc76f0828153ac46c819303d6628d41f">tgt_w</a> = nullptr</td></tr>
 <tr class="separator:adc76f0828153ac46c819303d6628d41f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4bea1ac909a4effd60f23ea07a5ca041"><td class="memItemLeft" align="right" valign="top">std::array&lt; const amrex::MultiFab *, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structCFFaceFluxes.html#a4bea1ac909a4effd60f23ea07a5ca041">cmp</a> {{nullptr, nullptr}}</td></tr>
+<tr class="separator:a4bea1ac909a4effd60f23ea07a5ca041"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d93cb025c5d1493985633c74b80bc61"><td class="memItemLeft" align="right" valign="top">std::array&lt; amrex::Real, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structCFFaceFluxes.html#a4d93cb025c5d1493985633c74b80bc61">cmp_fac</a> {{amrex::Real(1), amrex::Real(1)}}</td></tr>
+<tr class="separator:a4d93cb025c5d1493985633c74b80bc61"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The coarse/fine face fluxes of the last RK stage, in the units the flux registers hold: (rho u)/m_uy, (rho v)/m_vx and the time-weighted (rho w)/(m_x m_y) without terrain; ax (rho u)/m_uy, ay (rho v)/m_vx and the time-weighted Omega/(m_x m_y) with it.</p>
 <p>A coarse level records in rec[dir] the flux each substep applied through every face, and in rec_w the vertical quantity its z-faces hold at the end of the substep &ndash; (rho w) without terrain, Omega with it &ndash; and in rec_w_old the same at the start of the substep. A fine level takes the fluxes in tgt[dir] (component 0) on the faces where component 1 is one &ndash; its coarse/fine faces &ndash; in place of its own, and tgt_w as that vertical quantity there at the end of the substep. The fine level's fluxes through its boundary then add up to the coarse ones. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
+<a id="a4bea1ac909a4effd60f23ea07a5ca041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bea1ac909a4effd60f23ea07a5ca041">&#9670;&nbsp;</a></span>cmp</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;const amrex::MultiFab*, 2&gt; CFFaceFluxes::cmp {{nullptr, nullptr}}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="ERF__Substep__NS_8cpp.html#a81252932a8a64c95870d39e40970a20e">erf_substep_NS()</a>.</p>
+
+</div>
+</div>
+<a id="a4d93cb025c5d1493985633c74b80bc61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d93cb025c5d1493985633c74b80bc61">&#9670;&nbsp;</a></span>cmp_fac</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;amrex::Real, 2&gt; CFFaceFluxes::cmp_fac {{amrex::Real(1), amrex::Real(1)}}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="ERF__Substep__NS_8cpp.html#a81252932a8a64c95870d39e40970a20e">erf_substep_NS()</a>.</p>
+
+</div>
+</div>
 <a id="a538ca49928afab6d7ccb3e65d5a52aeb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a538ca49928afab6d7ccb3e65d5a52aeb">&#9670;&nbsp;</a></span>rec</h2>
 

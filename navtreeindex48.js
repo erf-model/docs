@@ -1,5 +1,14 @@
 var NAVTREEINDEX48 =
 {
+"globals_vars_v.html":[3,1,2,21],
+"globals_vars_w.html":[3,1,2,22],
+"globals_vars_x.html":[3,1,2,23],
+"globals_vars_y.html":[3,1,2,24],
+"globals_vars_z.html":[3,1,2,25],
+"globals_w.html":[3,1,0,22],
+"globals_x.html":[3,1,0,23],
+"globals_y.html":[3,1,0,24],
+"globals_z.html":[3,1,0,25],
 "hierarchy.html":[2,2],
 "index.html":[],
 "index.html":[0],
@@ -9,10 +18,10 @@ var NAVTREEINDEX48 =
 "index.html#dev_model":[0,3],
 "index.html#getting_started":[0,2],
 "interfacemodule__libmassv_1_1vrec.html":[2,0,25,0],
-"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,25,0,2],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,25,0,3],
-"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,25,0,1],
+"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,25,0,2],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,25,0,0],
+"interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,25,0,1],
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,25,1],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,25,1,0],
 "interfacemodule__libmassv_1_1vsqrt.html#a65f162c2a46aa21ad3bbf5f9bc18056c":[2,0,25,1,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX48 =
 "namespacederived.html#ad6f8c334c680184a375cabfc25fd01a1":[1,0,7,2],
 "namespacederived.html#ad929c4aac97b7749e8f23c514f74cffb":[1,0,7,34],
 "namespacederived.html#add92f6727c3836e499820f2a0b1c4d5e":[1,0,7,0],
-"namespacederived.html#ae6e9ad3a313b09f32df4ca1125c9fb97":[1,0,7,41],
-"namespacederived.html#ae7aff8d5c152597cc23d8946c1f47766":[1,0,7,16],
-"namespacederived.html#aee8374cee1420bcd1da6e0e85ea8cae1":[1,0,7,19],
-"namespacederived.html#af1d55daa7759e72f93563e6ce899d375":[1,0,7,15],
-"namespacederived.html#af7605ac50148a29eecebcc9233d5c0cf":[1,0,7,28],
-"namespaceerf__actuator.html":[1,0,10],
-"namespaceerf__actuator.html#a00e7c348945c299a5a37a5da2e69f85c":[1,0,10,12],
-"namespaceerf__actuator.html#a01c6a310f96ba146741c09a9bd439b79":[1,0,10,42],
-"namespaceerf__actuator.html#a06b44de01e958d41ce098e3fa9cac35c":[1,0,10,23],
-"namespaceerf__actuator.html#a12830997f2634d658b2dff5423cc4e07":[1,0,10,16]
+"namespacederived.html#ae6e9ad3a313b09f32df4ca1125c9fb97":[1,0,7,41]
 };

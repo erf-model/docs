@@ -7,6 +7,7 @@ var dir_759b90b1f3ea3c20e13693c83a3534b7 =
     [ "ERF_AdvanceRadiation.cpp", "ERF__AdvanceRadiation_8cpp.html", null ],
     [ "ERF_AdvanceUrban.cpp", "ERF__AdvanceUrban_8cpp.html", null ],
     [ "ERF_BetaSStabilityLimit.H", "ERF__BetaSStabilityLimit_8H.html", "ERF__BetaSStabilityLimit_8H" ],
+    [ "ERF_CFFineMomentum.cpp", "ERF__CFFineMomentum_8cpp.html", null ],
     [ "ERF_CFFluxHistory.cpp", "ERF__CFFluxHistory_8cpp.html", null ],
     [ "ERF_CloudChamberWallDtGuard.H", "ERF__CloudChamberWallDtGuard_8H.html", "ERF__CloudChamberWallDtGuard_8H" ],
     [ "ERF_CoarseFineZFaces.H", "ERF__CoarseFineZFaces_8H.html", "ERF__CoarseFineZFaces_8H" ],

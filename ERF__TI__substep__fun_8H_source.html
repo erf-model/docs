@@ -264,234 +264,264 @@ $(document).ready(function(){initNavTree('ERF__TI__substep__fun_8H_source.html',
 <div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> cf_impose  = cf_stage &amp;&amp; (level &gt; 0) &amp;&amp; cf_flux_history_active(level-1);</div>
 <div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;        <span class="keywordflow">if</span> (cf_record) {</div>
 <div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> mom[AMREX_SPACEDIM] = {AMREX_D_DECL(<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad">IntVars::xmom</a>, <a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e60798bc45154a8f905b1aa228a24e5">IntVars::ymom</a>, <a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>)};</div>
-<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
-<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;                cf_rec[dir].define(S_data[mom[dir]].boxArray(), S_data[mom[dir]].DistributionMap(), 1, 0);</div>
-<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;                cf_fluxes.<a class="code" href="structCFFaceFluxes.html#a538ca49928afab6d7ccb3e65d5a52aeb">rec</a>[dir] = &amp;cf_rec[dir];</div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;            }</div>
-<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;            <span class="comment">// With terrain the z-faces hold Omega, which the substep records itself</span></div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            <span class="keywordflow">if</span> (cf_terrain) {</div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;                cf_rec_om.define(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].boxArray(), S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].DistributionMap(), 1, 0);</div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;                cf_fluxes.<a class="code" href="structCFFaceFluxes.html#aa622633b524d0877327d932379ee3340">rec_w</a> = &amp;cf_rec_om;</div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;                <span class="keywordflow">if</span> (fast_step == 0) {</div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;                    cf_rec_om_old.define(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].boxArray(), S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].DistributionMap(), 1, 0);</div>
-<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;                    cf_fluxes.<a class="code" href="structCFFaceFluxes.html#af6be99c0d369abd8d7e12ef3aa579a32">rec_w_old</a> = &amp;cf_rec_om_old;</div>
-<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;                }</div>
-<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;            }</div>
-<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;        }</div>
-<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;        <span class="keywordflow">if</span> (cf_impose) {</div>
-<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;            cf_flux_history_targets(level, <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(old_substep_time),</div>
-<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;                                           <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(new_substep_time));</div>
-<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;            CFFluxHistory&amp; <a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a> = cf_flux_history(level);</div>
-<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
-<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;                cf_fluxes.<a class="code" href="structCFFaceFluxes.html#ae50bb08977c7aae647399125eee48f68">tgt</a>[dir] = &amp;<a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a>.tgt[dir];</div>
-<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;            }</div>
-<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;            cf_fluxes.<a class="code" href="structCFFaceFluxes.html#adc76f0828153ac46c819303d6628d41f">tgt_w</a> = &amp;<a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a>.tgt_w;</div>
-<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;        }</div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160; </div>
-<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;        <span class="comment">// Lateral walls: faces through which no mass passes. The substeps keep the</span></div>
-<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;        <span class="comment">// normal momentum there at its stage value (a lateral surface layer sets the normal</span></div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        <span class="comment">// velocity to zero, as a slip wall does)</span></div>
-<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;        <span class="keyword">auto</span> is_wall = [&amp;] (<span class="keywordtype">int</span> ori) {</div>
-<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;            <span class="keyword">const</span> <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9">ERF_BC</a> <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> = phys_bc_type[ori];</div>
-<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9a03ee6de9fd100444c5c0567ea01bd538">ERF_BC::slip_wall</a> || <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9acb8c716b8d9b499d9bc323d8f8a410d3">ERF_BC::no_slip_wall</a> || <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9a40e712f30d56083318ab20a2402921d2">ERF_BC::symmetry</a> ||</div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;                   <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9af69483cb4bb9623dc65e76ce5bd0a3d5">ERF_BC::surface_layer</a>;</div>
-<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;        };</div>
-<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;        <span class="keyword">const</span> GpuArray&lt;bool,4&gt; lateral_walls{is_wall(Orientation::xlo()), is_wall(Orientation::xhi()),</div>
-<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;                                             is_wall(Orientation::ylo()), is_wall(Orientation::yhi())};</div>
-<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160; </div>
-<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;        <span class="keywordflow">if</span> ( solverChoice.terrain_type == TerrainType::MovingFittedMesh )</div>
-<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;        {</div>
-<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;            <a class="code" href="ERF__Substep__MT_8cpp.html#abf62dceda1218441d54eed220fc51df4">erf_substep_MT</a>(fast_step, nrk, level, finest_level,</div>
-<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;                           S_slow_rhs, Svec_to_use, S_stage, S_prim, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">qt</a>, pi_stage, p_stage, fast_coeffs,</div>
-<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;                           S_data, lagged_delta_rt[level], avg_xmom[level], avg_ymom[level], avg_zmom[level],</div>
-<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;                           cc_src, xmom_src, ymom_src, zmom_src,</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;                           fine_geom,</div>
-<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;                           solverChoice.gravity, solverChoice.use_lagged_delta_rt,</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;                           z_t_rk[level], z_t_pert.get(),</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;                           z_phys_nd[level], z_phys_nd_new[level], z_phys_nd_src[level],</div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;                             detJ_cc[level],   detJ_cc_new[level],   detJ_cc_src[level],</div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;                           dtau, inv_fac, mapfac[level],</div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;                           fr_as_crse, fr_as_fine, l_use_moisture, l_reflux, solverChoice.use_real_bcs,</div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;                           (l_rayleigh_implicit) ? d_sinesq_stag_ptrs[level].data() : <span class="keyword">nullptr</span>, l_damp_coef,</div>
-<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;                           solverChoice.beta_d, lateral_walls);</div>
-<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160; </div>
-<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (cf_terrain) {</div>
-<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160; </div>
-<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;            <a class="code" href="ERF__Substep__T_8cpp.html#a0d88cd87f6f12caac408036c2df1ee8e">erf_substep_T</a>(fast_step, nrk, level, finest_level,</div>
-<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;                          S_slow_rhs, Svec_to_use, S_stage, S_prim, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">qt</a>, pi_stage, fast_coeffs,</div>
-<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;                          S_data, lagged_delta_rt[level], avg_xmom[level], avg_ymom[level], avg_zmom[level],</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;                          cc_src, xmom_src, ymom_src, zmom_src,</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;                          fine_geom, solverChoice.gravity,</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;                          z_phys_nd[level], detJ_cc[level], *ax[level], *ay[level], dtau, inv_fac,</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;                          mapfac[level],</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;                          fr_as_crse, fr_as_fine, l_use_moisture, l_reflux, solverChoice.use_real_bcs,</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;                          (l_rayleigh_implicit) ? d_sinesq_stag_ptrs[level].data() : <span class="keyword">nullptr</span>, l_damp_coef,</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;                          solverChoice.beta_d, cf_fluxes, lateral_walls);</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160; </div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160; </div>
-<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;            <a class="code" href="ERF__Substep__NS_8cpp.html#a81252932a8a64c95870d39e40970a20e">erf_substep_NS</a>(fast_step, nrk, level, finest_level,</div>
-<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;                           S_slow_rhs, Svec_to_use, S_stage, S_prim, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">qt</a>, pi_stage, fast_coeffs,</div>
-<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;                           S_data, lagged_delta_rt[level], avg_xmom[level], avg_ymom[level], avg_zmom[level],</div>
-<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;                           cc_src, xmom_src, ymom_src, zmom_src,</div>
-<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;                           fine_geom, solverChoice.gravity, stretched_dz_d[level],</div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;                           dtau, inv_fac, mapfac[level],</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;                           fr_as_crse, fr_as_fine, l_use_moisture, l_reflux, solverChoice.use_real_bcs,</div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;                           (l_rayleigh_implicit) ? d_sinesq_stag_ptrs[level].data() : <span class="keyword">nullptr</span>, l_damp_coef,</div>
-<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;                           solverChoice.beta_d, cf_fluxes, lateral_walls);</div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;        }</div>
-<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
-<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;        <span class="comment">// The vertical quantity at the start and end of the substep: Omega, recorded by the</span></div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        <span class="comment">// substep, with terrain; (rho w) without it, where Svec_to_use holds (rho w) at the start</span></div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;        <span class="comment">// of the stage when fast_step is 0, the only substep at which the record reads it</span></div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;        <span class="keywordflow">if</span> (cf_record) {</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;            <span class="keyword">const</span> MultiFab&amp; w_old = (cf_terrain) ? ((fast_step == 0) ? cf_rec_om_old : cf_rec_om)</div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;                                                 : Svec_to_use[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>];</div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;            <span class="keyword">const</span> MultiFab&amp; w_new = (cf_terrain) ? cf_rec_om : S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>];</div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;            cf_flux_history_record(level, fast_step, n_sub,</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;                                   <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(old_substep_time), <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(new_substep_time),</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;                                   cf_rec, w_old, w_new);</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;        }</div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160; </div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;        <span class="comment">// Even if we update all the conserved variables we don&#39;t need</span></div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;        <span class="comment">// to fillpatch the slow ones every acoustic substep</span></div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160; </div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;        <span class="comment">// NOTE: Numerical diffusion is tested on in FillPatchIntermediate and dictates the size of the</span></div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;        <span class="comment">//       box over which VelocityToMomentum is computed. V2M requires one more ghost cell be</span></div>
-<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;        <span class="comment">//       filled for rho than velocity. This logical condition ensures we fill enough ghost cells</span></div>
-<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;        <span class="comment">//       when use_num_diff is true.</span></div>
-<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;        <span class="keywordtype">int</span> ng_cons = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>].nGrowVect().max() - 1;</div>
-<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;        <span class="keywordtype">int</span> ng_vel  = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad">IntVars::xmom</a>].nGrowVect().max();</div>
-<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;        <span class="keywordflow">if</span> (!solverChoice.use_num_diff) {</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;            ng_cons = 1;</div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;            ng_vel  = 1;</div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;        }</div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160; </div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;        <span class="keywordflow">if</span> ( (solverChoice.vert_implicit_fac[level][nrk] &gt; zero_d) &amp;&amp;</div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;             !solverChoice.implicit_before_substep                 &amp;&amp;</div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;             (fast_step == n_sub-1) )</div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;        {</div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;            <span class="comment">// The solves read the ghost cells of S_data: rho and the momenta at the walls and</span></div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;            <span class="comment">// above and below a column that ends at a coarse/fine boundary, and rho beside the</span></div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;            <span class="comment">// faces at a grid edge.  They are filled only at the end of each substep (below),</span></div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;            <span class="comment">// so here they still hold those of the previous substep -- or nothing at all in a</span></div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;            <span class="comment">// stage with a single substep.  Fill them at the time this substep reaches; the</span></div>
-<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;            <span class="comment">// fill at the end of the substep then refreshes them after the solves.</span></div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;            <a class="code" href="ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f">apply_bcs</a>(S_data, new_substep_time, ng_cons, ng_vel, fast_only=<span class="keyword">true</span>, vel_and_mom_synced=<span class="keyword">false</span>);</div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160; </div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;            <span class="comment">// The interval actually advanced by this RK stage -- NOT the full MRI timestep</span></div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;            <span class="keyword">const</span> Real stage_dt = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(n_sub * dtau);</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;            MultiFab scratch(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>], make_alias, 0, 2);</div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;            MultiFab scratch_xmom(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad">IntVars::xmom</a>], make_alias, 0, 1);</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;            MultiFab scratch_ymom(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e60798bc45154a8f905b1aa228a24e5">IntVars::ymom</a>], make_alias, 0, 1);</div>
-<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__ImplicitPre_8H.html">ERF_ImplicitPre.H</a>&quot;</span></div>
-<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160; </div>
-<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;            <span class="comment">// As in slow_rhs_fun_pre: in the stage whose fluxes are refluxed, add the implicit</span></div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;            <span class="comment">// part of the vertical (rho theta) diffusion to the flux registers</span></div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;            <span class="keywordflow">if</span> (solverChoice.do_implicit_thermal_diffusion(level)) {</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;                AddImplicitVerticalFluxesToRegisters(level, nrk, stage_dt, scratch,</div>
-<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;                                                     {<a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>}, fr_as_crse, fr_as_fine);</div>
-<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;            }</div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;        }</div>
-<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160; </div>
-<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;        <span class="comment">// Apply vertical velocity damping at the end of the timestep</span></div>
-<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;        <span class="keywordflow">if</span> ( (solverChoice.dampingChoice.w_damping) &amp;&amp;</div>
-<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;             (nrk == 2) &amp;&amp;</div>
-<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;             (fast_step == n_sub-1))</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;        {</div>
-<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;            amrex::Real w_damping_const = solverChoice.dampingChoice.w_damping_const;</div>
-<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;            amrex::Real w_damping_coeff = solverChoice.dampingChoice.w_damping_coeff;</div>
-<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;            amrex::Real cflw_lim        = solverChoice.dampingChoice.w_damping_cfl;</div>
-<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160; </div>
-<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;<span class="preprocessor">#ifndef AMREX_USE_GPU</span></div>
-<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;            <span class="comment">// Each tile collects its messages and they are printed in tile order after</span></div>
-<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;            <span class="comment">// the loop, so the output is the same whatever the number of threads</span></div>
-<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;            amrex::Vector&lt;std::string&gt; w_damping_msgs(</div>
-<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;                MFIter(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>],TilingIfNotGPU()).<a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a7817547f51392c7251d45619d61b1a39">length</a>());</div>
-<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160; </div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;<span class="preprocessor">#pragma omp parallel if (amrex::Gpu::notInLaunchRegion())</span></div>
-<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;            <span class="keywordflow">for</span> ( MFIter mfi(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>],TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
-<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;            {</div>
-<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;                Box tbz = mfi.nodaltilebox(2);</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;<span class="preprocessor">#ifndef AMREX_USE_GPU</span></div>
-<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;                std::string* tile_msgs = &amp;w_damping_msgs[mfi.tileIndex()];</div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160; </div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; z_nd_arr  = z_phys_nd[level]-&gt;const_array(mfi);</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160; </div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; cell_data = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>].const_array(mfi);</div>
-<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;                <span class="keyword">const</span> Array4&lt;      Real&gt;&amp; rho_w     = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].array(mfi);</div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;            <span class="comment">// A fine level that advances its x- and y- coarse/fine faces itself takes only the</span></div>
+<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;            <span class="comment">// z-fluxes (ERF_CFFineMomentum.cpp)</span></div>
+<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> dir_lo = cf_fine_momentum_active(level+1) ? 2 : 0;</div>
+<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = dir_lo; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
+<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;                cf_rec[dir].define(S_data[mom[dir]].boxArray(), S_data[mom[dir]].DistributionMap(), 1, 0);</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;                cf_fluxes.<a class="code" href="structCFFaceFluxes.html#a538ca49928afab6d7ccb3e65d5a52aeb">rec</a>[dir] = &amp;cf_rec[dir];</div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            }</div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;            <span class="comment">// With terrain the z-faces hold Omega, which the substep records itself</span></div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;            <span class="keywordflow">if</span> (cf_terrain) {</div>
+<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;                cf_rec_om.define(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].boxArray(), S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].DistributionMap(), 1, 0);</div>
+<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;                cf_fluxes.<a class="code" href="structCFFaceFluxes.html#aa622633b524d0877327d932379ee3340">rec_w</a> = &amp;cf_rec_om;</div>
+<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;                <span class="keywordflow">if</span> (fast_step == 0) {</div>
+<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;                    cf_rec_om_old.define(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].boxArray(), S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].DistributionMap(), 1, 0);</div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;                    cf_fluxes.<a class="code" href="structCFFaceFluxes.html#af6be99c0d369abd8d7e12ef3aa579a32">rec_w_old</a> = &amp;cf_rec_om_old;</div>
+<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;                }</div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;            }</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;        }</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;        <span class="keywordflow">if</span> (cf_impose) {</div>
+<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;            cf_flux_history_targets(level, <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(old_substep_time),</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;                                           <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(new_substep_time));</div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;            CFFluxHistory&amp; <a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a> = cf_flux_history(level);</div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;            <span class="comment">// A level that advances its x- and y- coarse/fine faces itself takes only the z-fluxes</span></div>
+<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = cf_fine_momentum_active(level) ? 2 : 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;                cf_fluxes.<a class="code" href="structCFFaceFluxes.html#ae50bb08977c7aae647399125eee48f68">tgt</a>[dir] = &amp;<a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a>.tgt[dir];</div>
+<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;            }</div>
+<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;            cf_fluxes.<a class="code" href="structCFFaceFluxes.html#adc76f0828153ac46c819303d6628d41f">tgt_w</a> = &amp;<a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a>.tgt_w;</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;        }</div>
+<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160; </div>
+<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;        <span class="comment">// On a flat mesh (ERF_CFFineMomentum.cpp) a fine level advances the momentum on its x- and</span></div>
+<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;        <span class="comment">// y- coarse/fine faces itself, in every stage, with the gradient from its first cell to the</span></div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;        <span class="comment">// coarse cell outside; a coarse level records those coarse cells</span></div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> cf_fine_mom     = (level &gt; 0) &amp;&amp; cf_fine_momentum_active(level);</div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> cf_record_cells = cf_stage &amp;&amp; cf_fine_momentum_active(level+1);</div>
+<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;        <span class="keywordflow">if</span> (cf_fine_mom) {</div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;            <span class="keywordflow">if</span> (nrk &gt; 0 || fast_step &gt; 0) {</div>
+<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;                cf_fine_momentum_targets(level, cf_stage_time, old_substep_time, dtau,</div>
+<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;                                         fast_step &gt; 0, solverChoice.beta_d, cf_stage);</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;                CFFluxHistory&amp; <a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a> = cf_flux_history(level);</div>
+<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;                <span class="keyword">const</span> IntVect <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a> = refRatio(level-1);</div>
+<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;                <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; 2; ++dir) {</div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;                    cf_fluxes.<a class="code" href="structCFFaceFluxes.html#a4bea1ac909a4effd60f23ea07a5ca041">cmp</a>[dir]     = &amp;<a class="code" href="ERF__InitCustomPert__MovingTerrain_8H.html#ab280e753a0670de3dafe2c7c796db834">H</a>.cmp[dir];</div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;                    cf_fluxes.<a class="code" href="structCFFaceFluxes.html#a4d93cb025c5d1493985633c74b80bc61">cmp_fac</a>[dir] = Real(2) / Real(<a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>[dir] + 1);</div>
+<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;                }</div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;            }</div>
+<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;        }</div>
+<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160; </div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;        <span class="comment">// Lateral walls: faces through which no mass passes. The substeps keep the</span></div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;        <span class="comment">// normal momentum there at its stage value (a lateral surface layer sets the normal</span></div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        <span class="comment">// velocity to zero, as a slip wall does)</span></div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;        <span class="keyword">auto</span> is_wall = [&amp;] (<span class="keywordtype">int</span> ori) {</div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;            <span class="keyword">const</span> <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9">ERF_BC</a> <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> = phys_bc_type[ori];</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9a03ee6de9fd100444c5c0567ea01bd538">ERF_BC::slip_wall</a> || <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9acb8c716b8d9b499d9bc323d8f8a410d3">ERF_BC::no_slip_wall</a> || <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9a40e712f30d56083318ab20a2402921d2">ERF_BC::symmetry</a> ||</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;                   <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> == <a class="code" href="ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9af69483cb4bb9623dc65e76ce5bd0a3d5">ERF_BC::surface_layer</a>;</div>
+<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;        };</div>
+<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;        <span class="keyword">const</span> GpuArray&lt;bool,4&gt; lateral_walls{is_wall(Orientation::xlo()), is_wall(Orientation::xhi()),</div>
+<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;                                             is_wall(Orientation::ylo()), is_wall(Orientation::yhi())};</div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160; </div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;        <span class="keywordflow">if</span> ( solverChoice.terrain_type == TerrainType::MovingFittedMesh )</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;        {</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;            <a class="code" href="ERF__Substep__MT_8cpp.html#abf62dceda1218441d54eed220fc51df4">erf_substep_MT</a>(fast_step, nrk, level, finest_level,</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;                           S_slow_rhs, Svec_to_use, S_stage, S_prim, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">qt</a>, pi_stage, p_stage, fast_coeffs,</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;                           S_data, lagged_delta_rt[level], avg_xmom[level], avg_ymom[level], avg_zmom[level],</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;                           cc_src, xmom_src, ymom_src, zmom_src,</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;                           fine_geom,</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;                           solverChoice.gravity, solverChoice.use_lagged_delta_rt,</div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;                           z_t_rk[level], z_t_pert.get(),</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;                           z_phys_nd[level], z_phys_nd_new[level], z_phys_nd_src[level],</div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;                             detJ_cc[level],   detJ_cc_new[level],   detJ_cc_src[level],</div>
+<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;                           dtau, inv_fac, mapfac[level],</div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;                           fr_as_crse, fr_as_fine, l_use_moisture, l_reflux, solverChoice.use_real_bcs,</div>
+<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;                           (l_rayleigh_implicit) ? d_sinesq_stag_ptrs[level].data() : <span class="keyword">nullptr</span>, l_damp_coef,</div>
+<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;                           solverChoice.beta_d, lateral_walls);</div>
+<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160; </div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (cf_terrain) {</div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160; </div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;            <a class="code" href="ERF__Substep__T_8cpp.html#a0d88cd87f6f12caac408036c2df1ee8e">erf_substep_T</a>(fast_step, nrk, level, finest_level,</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;                          S_slow_rhs, Svec_to_use, S_stage, S_prim, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">qt</a>, pi_stage, fast_coeffs,</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;                          S_data, lagged_delta_rt[level], avg_xmom[level], avg_ymom[level], avg_zmom[level],</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;                          cc_src, xmom_src, ymom_src, zmom_src,</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;                          fine_geom, solverChoice.gravity,</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;                          z_phys_nd[level], detJ_cc[level], *ax[level], *ay[level], dtau, inv_fac,</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;                          mapfac[level],</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;                          fr_as_crse, fr_as_fine, l_use_moisture, l_reflux, solverChoice.use_real_bcs,</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;                          (l_rayleigh_implicit) ? d_sinesq_stag_ptrs[level].data() : <span class="keyword">nullptr</span>, l_damp_coef,</div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;                          solverChoice.beta_d, cf_fluxes, lateral_walls);</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160; </div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160; </div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;            <a class="code" href="ERF__Substep__NS_8cpp.html#a81252932a8a64c95870d39e40970a20e">erf_substep_NS</a>(fast_step, nrk, level, finest_level,</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;                           S_slow_rhs, Svec_to_use, S_stage, S_prim, <a class="code" href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">qt</a>, pi_stage, fast_coeffs,</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;                           S_data, lagged_delta_rt[level], avg_xmom[level], avg_ymom[level], avg_zmom[level],</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;                           cc_src, xmom_src, ymom_src, zmom_src,</div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;                           fine_geom, solverChoice.gravity, stretched_dz_d[level],</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;                           dtau, inv_fac, mapfac[level],</div>
+<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;                           fr_as_crse, fr_as_fine, l_use_moisture, l_reflux, solverChoice.use_real_bcs,</div>
+<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;                           (l_rayleigh_implicit) ? d_sinesq_stag_ptrs[level].data() : <span class="keyword">nullptr</span>, l_damp_coef,</div>
+<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;                           solverChoice.beta_d, cf_fluxes, lateral_walls);</div>
+<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;        }</div>
+<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160; </div>
+<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;        <span class="comment">// The vertical quantity at the start and end of the substep: Omega, recorded by the</span></div>
+<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;        <span class="comment">// substep, with terrain; (rho w) without it, where Svec_to_use holds (rho w) at the start</span></div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;        <span class="comment">// of the stage when fast_step is 0, the only substep at which the record reads it</span></div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;        <span class="keywordflow">if</span> (cf_record) {</div>
+<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;            <span class="keyword">const</span> MultiFab&amp; w_old = (cf_terrain) ? ((fast_step == 0) ? cf_rec_om_old : cf_rec_om)</div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;                                                 : Svec_to_use[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>];</div>
+<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;            <span class="keyword">const</span> MultiFab&amp; w_new = (cf_terrain) ? cf_rec_om : S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>];</div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;            cf_flux_history_record(level, fast_step, n_sub,</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;                                   <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(old_substep_time), <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(new_substep_time),</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;                                   cf_rec, w_old, w_new);</div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;        }</div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160; </div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;        <span class="comment">// Even if we update all the conserved variables we don&#39;t need</span></div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;        <span class="comment">// to fillpatch the slow ones every acoustic substep</span></div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160; </div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;        <span class="comment">// NOTE: Numerical diffusion is tested on in FillPatchIntermediate and dictates the size of the</span></div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;        <span class="comment">//       box over which VelocityToMomentum is computed. V2M requires one more ghost cell be</span></div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        <span class="comment">//       filled for rho than velocity. This logical condition ensures we fill enough ghost cells</span></div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;        <span class="comment">//       when use_num_diff is true.</span></div>
+<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;        <span class="keywordtype">int</span> ng_cons = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>].nGrowVect().max() - 1;</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;        <span class="keywordtype">int</span> ng_vel  = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad">IntVars::xmom</a>].nGrowVect().max();</div>
+<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;        <span class="keywordflow">if</span> (!solverChoice.use_num_diff) {</div>
+<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;            ng_cons = 1;</div>
+<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;            ng_vel  = 1;</div>
+<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;        }</div>
+<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160; </div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;        <span class="keywordflow">if</span> ( (solverChoice.vert_implicit_fac[level][nrk] &gt; zero_d) &amp;&amp;</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;             !solverChoice.implicit_before_substep                 &amp;&amp;</div>
+<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;             (fast_step == n_sub-1) )</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;        {</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;            <span class="comment">// The solves read the ghost cells of S_data: rho and the momenta at the walls and</span></div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;            <span class="comment">// above and below a column that ends at a coarse/fine boundary, and rho beside the</span></div>
+<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;            <span class="comment">// faces at a grid edge.  They are filled only at the end of each substep (below),</span></div>
+<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;            <span class="comment">// so here they still hold those of the previous substep -- or nothing at all in a</span></div>
+<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;            <span class="comment">// stage with a single substep.  Fill them at the time this substep reaches; the</span></div>
+<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;            <span class="comment">// fill at the end of the substep then refreshes them after the solves.</span></div>
+<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;            <a class="code" href="ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f">apply_bcs</a>(S_data, new_substep_time, ng_cons, ng_vel, fast_only=<span class="keyword">true</span>, vel_and_mom_synced=<span class="keyword">false</span>);</div>
+<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160; </div>
+<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;            <span class="comment">// The interval actually advanced by this RK stage -- NOT the full MRI timestep</span></div>
+<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;            <span class="keyword">const</span> Real stage_dt = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(n_sub * dtau);</div>
+<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;            MultiFab scratch(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>], make_alias, 0, 2);</div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;            MultiFab scratch_xmom(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad">IntVars::xmom</a>], make_alias, 0, 1);</div>
+<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;            MultiFab scratch_ymom(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e60798bc45154a8f905b1aa228a24e5">IntVars::ymom</a>], make_alias, 0, 1);</div>
+<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="ERF__ImplicitPre_8H.html">ERF_ImplicitPre.H</a>&quot;</span></div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160; </div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;            <span class="comment">// As in slow_rhs_fun_pre: in the stage whose fluxes are refluxed, add the implicit</span></div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;            <span class="comment">// part of the vertical (rho theta) diffusion to the flux registers</span></div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;            <span class="keywordflow">if</span> (solverChoice.do_implicit_thermal_diffusion(level)) {</div>
+<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;                AddImplicitVerticalFluxesToRegisters(level, nrk, stage_dt, scratch,</div>
+<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;                                                     {<a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>}, fr_as_crse, fr_as_fine);</div>
+<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;            }</div>
+<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;        }</div>
+<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160; </div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <span class="comment">// Apply vertical velocity damping at the end of the timestep</span></div>
+<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;        <span class="keywordflow">if</span> ( (solverChoice.dampingChoice.w_damping) &amp;&amp;</div>
+<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;             (nrk == 2) &amp;&amp;</div>
+<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;             (fast_step == n_sub-1))</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;        {</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;            amrex::Real w_damping_const = solverChoice.dampingChoice.w_damping_const;</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;            amrex::Real w_damping_coeff = solverChoice.dampingChoice.w_damping_coeff;</div>
+<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;            amrex::Real cflw_lim        = solverChoice.dampingChoice.w_damping_cfl;</div>
 <div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160; </div>
-<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;                <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(tbz, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k)</div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;                {</div>
-<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;                    Real dzInv;</div>
-<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;                    <span class="keywordflow">if</span> (z_nd_arr) {</div>
-<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;                        <span class="comment">// average z_nd to face then diff</span></div>
-<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;                        <span class="keywordflow">if</span> (k == domain.smallEnd(2)) {</div>
-<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
-<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k)</div>
-<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k)</div>
-<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k)</div>
-<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k) );</div>
-<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;                        } <span class="keywordflow">else</span> <a class="code" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5">if</a> (k == domain.bigEnd(2)+1) {</div>
-<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
-<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;                                z_nd_arr(i  ,j  ,k) - z_nd_arr(i  ,j  ,k-1)</div>
-<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;                              + z_nd_arr(i+1,j  ,k) - z_nd_arr(i+1,j  ,k-1)</div>
-<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;                              + z_nd_arr(i  ,j+1,k) - z_nd_arr(i  ,j+1,k-1)</div>
-<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;                              + z_nd_arr(i+1,j+1,k) - z_nd_arr(i+1,j+1,k-1) );</div>
-<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;                        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;                            <span class="comment">// dz = myhalf * (dz[i,j,k] + dz[i,j,k+1])</span></div>
-<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;                            <span class="comment">//    = myhalf * (z_nd_face[i,j,k+1] - z_nd_face[i,j,k-1])</span></div>
-<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;                            dzInv = amrex::Real(8.0) / (</div>
-<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k-1)</div>
-<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k-1)</div>
-<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k-1)</div>
-<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k-1) );</div>
-<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;                        }</div>
-<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;                    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;                        dzInv = <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>[2];</div>
-<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;                    }</div>
-<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160; </div>
-<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;                    Real dt_adv = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_advance);</div>
-<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160; </div>
-<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;                    Real dampcoef = (w_damping_const &gt; 0) ? w_damping_const</div>
-<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;                                  : w_damping_coeff / (dzInv * dt_adv * dt_adv);</div>
-<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160; </div>
-<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;                    Real rho_on_w_face = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * ( cell_data(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) + cell_data(i,j,k-1,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) );</div>
-<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;                    Real wmag = std::abs(rho_w(i,j,k) / rho_on_w_face);</div>
-<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160; </div>
-<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;                    <span class="comment">// This is the dynamics timestep, not the slow or fast dt</span></div>
-<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;                    Real cflw = wmag * dt_adv * dzInv;</div>
-<div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160; </div>
-<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;                    <span class="keywordflow">if</span> (cflw &gt; cflw_lim) {</div>
-<div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;                        Real sgn_w = (rho_w(i,j,k) &gt; 0) ? <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> : -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
-<div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;                        rho_w(i, j, k) -= rho_on_w_face * sgn_w * dampcoef * (cflw - cflw_lim) * dt_adv;</div>
-<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;                        <span class="comment">// Note: These prints are not immediately flushed to screen</span></div>
-<div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_GPU</span></div>
-<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;                        AMREX_DEVICE_PRINTF(<span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
-<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
-<div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;<span class="preprocessor">#else</span></div>
-<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;                        <span class="keywordtype">char</span> msg[256];</div>
-<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;                        std::snprintf(msg, <span class="keyword">sizeof</span>(msg),</div>
-<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;                               <span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
-<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
-<div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;                        tile_msgs-&gt;append(msg);</div>
-<div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;                    }</div>
-<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;                });</div>
-<div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;            }</div>
-<div class="line"><a name="l00398"></a><span class="lineno">  398</span>&#160;<span class="preprocessor">#ifndef AMREX_USE_GPU</span></div>
-<div class="line"><a name="l00399"></a><span class="lineno">  399</span>&#160;            <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; tile_msgs : w_damping_msgs) {</div>
-<div class="line"><a name="l00400"></a><span class="lineno">  400</span>&#160;                <span class="keywordflow">if</span> (!tile_msgs.empty()) { std::fputs(tile_msgs.c_str(), stdout); }</div>
-<div class="line"><a name="l00401"></a><span class="lineno">  401</span>&#160;            }</div>
-<div class="line"><a name="l00402"></a><span class="lineno">  402</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;        }</div>
-<div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160; </div>
-<div class="line"><a name="l00405"></a><span class="lineno">  405</span>&#160;        <a class="code" href="ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f">apply_bcs</a>(S_data, new_substep_time, ng_cons, ng_vel, fast_only=<span class="keyword">true</span>, vel_and_mom_synced=<span class="keyword">false</span>);</div>
-<div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;};</div>
+<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;<span class="preprocessor">#ifndef AMREX_USE_GPU</span></div>
+<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;            <span class="comment">// Each tile collects its messages and they are printed in tile order after</span></div>
+<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;            <span class="comment">// the loop, so the output is the same whatever the number of threads</span></div>
+<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;            amrex::Vector&lt;std::string&gt; w_damping_msgs(</div>
+<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;                MFIter(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>],TilingIfNotGPU()).<a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a7817547f51392c7251d45619d61b1a39">length</a>());</div>
+<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160; </div>
+<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;<span class="preprocessor">#ifdef _OPENMP</span></div>
+<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;<span class="preprocessor">#pragma omp parallel if (amrex::Gpu::notInLaunchRegion())</span></div>
+<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160;            <span class="keywordflow">for</span> ( MFIter mfi(S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>],TilingIfNotGPU()); mfi.isValid(); ++mfi)</div>
+<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;            {</div>
+<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;                Box tbz = mfi.nodaltilebox(2);</div>
+<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;<span class="preprocessor">#ifndef AMREX_USE_GPU</span></div>
+<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;                std::string* tile_msgs = &amp;w_damping_msgs[mfi.tileIndex()];</div>
+<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160; </div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; z_nd_arr  = z_phys_nd[level]-&gt;const_array(mfi);</div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160; </div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;                <span class="keyword">const</span> Array4&lt;const Real&gt;&amp; cell_data = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>].const_array(mfi);</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;                <span class="keyword">const</span> Array4&lt;      Real&gt;&amp; rho_w     = S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caaab25f707cae69bfadac2abcd17a2188">IntVars::zmom</a>].array(mfi);</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160; </div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;                <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(tbz, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k)</div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;                {</div>
+<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;                    Real dzInv;</div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;                    <span class="keywordflow">if</span> (z_nd_arr) {</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;                        <span class="comment">// average z_nd to face then diff</span></div>
+<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;                        <span class="keywordflow">if</span> (k == domain.smallEnd(2)) {</div>
+<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k)</div>
+<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k)</div>
+<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k)</div>
+<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k) );</div>
+<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;                        } <span class="keywordflow">else</span> <a class="code" href="ERF__InitCustomPert__ABL_8H.html#ad9a15d481999f6a0d74a22d672a59fb5">if</a> (k == domain.bigEnd(2)+1) {</div>
+<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;                            dzInv = amrex::Real(4.0) / (</div>
+<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;                                z_nd_arr(i  ,j  ,k) - z_nd_arr(i  ,j  ,k-1)</div>
+<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;                              + z_nd_arr(i+1,j  ,k) - z_nd_arr(i+1,j  ,k-1)</div>
+<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;                              + z_nd_arr(i  ,j+1,k) - z_nd_arr(i  ,j+1,k-1)</div>
+<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;                              + z_nd_arr(i+1,j+1,k) - z_nd_arr(i+1,j+1,k-1) );</div>
+<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;                        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;                            <span class="comment">// dz = myhalf * (dz[i,j,k] + dz[i,j,k+1])</span></div>
+<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;                            <span class="comment">//    = myhalf * (z_nd_face[i,j,k+1] - z_nd_face[i,j,k-1])</span></div>
+<div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;                            dzInv = amrex::Real(8.0) / (</div>
+<div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;                                z_nd_arr(i  ,j  ,k+1) - z_nd_arr(i  ,j  ,k-1)</div>
+<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;                              + z_nd_arr(i+1,j  ,k+1) - z_nd_arr(i+1,j  ,k-1)</div>
+<div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;                              + z_nd_arr(i  ,j+1,k+1) - z_nd_arr(i  ,j+1,k-1)</div>
+<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;                              + z_nd_arr(i+1,j+1,k+1) - z_nd_arr(i+1,j+1,k-1) );</div>
+<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;                        }</div>
+<div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;                    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;                        dzInv = <a class="code" href="ERF__InitCustomPertVels__AcousticEnergy_8H.html#ae44ee844a27ad92e3e12a8cfc523ca15">dxInv</a>[2];</div>
+<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;                    }</div>
+<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160; </div>
+<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;                    Real dt_adv = <span class="keyword">static_cast&lt;</span>Real<span class="keyword">&gt;</span>(dt_advance);</div>
+<div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160; </div>
+<div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;                    Real dampcoef = (w_damping_const &gt; 0) ? w_damping_const</div>
+<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;                                  : w_damping_coeff / (dzInv * dt_adv * dt_adv);</div>
+<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160; </div>
+<div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;                    Real rho_on_w_face = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * ( cell_data(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) + cell_data(i,j,k-1,<a class="code" href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a>) );</div>
+<div class="line"><a name="l00398"></a><span class="lineno">  398</span>&#160;                    Real wmag = std::abs(rho_w(i,j,k) / rho_on_w_face);</div>
+<div class="line"><a name="l00399"></a><span class="lineno">  399</span>&#160; </div>
+<div class="line"><a name="l00400"></a><span class="lineno">  400</span>&#160;                    <span class="comment">// This is the dynamics timestep, not the slow or fast dt</span></div>
+<div class="line"><a name="l00401"></a><span class="lineno">  401</span>&#160;                    Real cflw = wmag * dt_adv * dzInv;</div>
+<div class="line"><a name="l00402"></a><span class="lineno">  402</span>&#160; </div>
+<div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;                    <span class="keywordflow">if</span> (cflw &gt; cflw_lim) {</div>
+<div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160;                        Real sgn_w = (rho_w(i,j,k) &gt; 0) ? <a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a> : -<a class="code" href="ERF__NumericalConstants_8H.html#a473379dfb979d62b5ecd9ca0a9c24baf">one</a>;</div>
+<div class="line"><a name="l00405"></a><span class="lineno">  405</span>&#160;                        rho_w(i, j, k) -= rho_on_w_face * sgn_w * dampcoef * (cflw - cflw_lim) * dt_adv;</div>
+<div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;                        <span class="comment">// Note: These prints are not immediately flushed to screen</span></div>
+<div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160;<span class="preprocessor">#ifdef AMREX_USE_GPU</span></div>
+<div class="line"><a name="l00408"></a><span class="lineno">  408</span>&#160;                        AMREX_DEVICE_PRINTF(<span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
+<div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
+<div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;<span class="preprocessor">#else</span></div>
+<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;                        <span class="keywordtype">char</span> msg[256];</div>
+<div class="line"><a name="l00412"></a><span class="lineno">  412</span>&#160;                        std::snprintf(msg, <span class="keyword">sizeof</span>(msg),</div>
+<div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;                               <span class="stringliteral">&quot;t=%f w-damping applied at (%d,%d,%d) for w-CFL = %f &gt; %f : %f --&gt; %f\n&quot;</span>,</div>
+<div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;                               old_time+dt_adv, i,j,k, cflw, cflw_lim, sgn_w*wmag, rho_w(i,j,k)/rho_on_w_face);</div>
+<div class="line"><a name="l00415"></a><span class="lineno">  415</span>&#160;                        tile_msgs-&gt;append(msg);</div>
+<div class="line"><a name="l00416"></a><span class="lineno">  416</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00417"></a><span class="lineno">  417</span>&#160;                    }</div>
+<div class="line"><a name="l00418"></a><span class="lineno">  418</span>&#160;                });</div>
+<div class="line"><a name="l00419"></a><span class="lineno">  419</span>&#160;            }</div>
+<div class="line"><a name="l00420"></a><span class="lineno">  420</span>&#160;<span class="preprocessor">#ifndef AMREX_USE_GPU</span></div>
+<div class="line"><a name="l00421"></a><span class="lineno">  421</span>&#160;            <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; tile_msgs : w_damping_msgs) {</div>
+<div class="line"><a name="l00422"></a><span class="lineno">  422</span>&#160;                <span class="keywordflow">if</span> (!tile_msgs.empty()) { std::fputs(tile_msgs.c_str(), stdout); }</div>
+<div class="line"><a name="l00423"></a><span class="lineno">  423</span>&#160;            }</div>
+<div class="line"><a name="l00424"></a><span class="lineno">  424</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00425"></a><span class="lineno">  425</span>&#160;        }</div>
+<div class="line"><a name="l00426"></a><span class="lineno">  426</span>&#160; </div>
+<div class="line"><a name="l00427"></a><span class="lineno">  427</span>&#160;        <span class="comment">// The coarse cells outside the x- and y- coarse/fine faces of the level above, at the end</span></div>
+<div class="line"><a name="l00428"></a><span class="lineno">  428</span>&#160;        <span class="comment">// of the substep (after the implicit solves of the last one); Svec_to_use holds the state</span></div>
+<div class="line"><a name="l00429"></a><span class="lineno">  429</span>&#160;        <span class="comment">// at the start of the stage when fast_step is 0, the only substep at which the record reads it</span></div>
+<div class="line"><a name="l00430"></a><span class="lineno">  430</span>&#160;        <span class="keywordflow">if</span> (cf_record_cells) {</div>
+<div class="line"><a name="l00431"></a><span class="lineno">  431</span>&#160;            cf_fine_momentum_record(level, fast_step, n_sub, old_substep_time, new_substep_time,</div>
+<div class="line"><a name="l00432"></a><span class="lineno">  432</span>&#160;                                    Svec_to_use[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>], S_data[<a class="code" href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42ca2e7100afbf5e7a39371f1cb29f6f570a">IntVars::cons</a>], <span class="keyword">true</span>);</div>
+<div class="line"><a name="l00433"></a><span class="lineno">  433</span>&#160;        }</div>
+<div class="line"><a name="l00434"></a><span class="lineno">  434</span>&#160; </div>
+<div class="line"><a name="l00435"></a><span class="lineno">  435</span>&#160;        <a class="code" href="ERF__TI__utils_8H.html#a5e7934b18ef63bc8c4c16db42277c52f">apply_bcs</a>(S_data, new_substep_time, ng_cons, ng_vel, fast_only=<span class="keyword">true</span>, vel_and_mom_synced=<span class="keyword">false</span>);</div>
+<div class="line"><a name="l00436"></a><span class="lineno">  436</span>&#160;};</div>
 <div class="ttc" id="aERF__ImplicitPre_8H_html"><div class="ttname"><a href="ERF__ImplicitPre_8H.html">ERF_ImplicitPre.H</a></div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a27dcc910aeb002a0fd44727954dc0e49"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a27dcc910aeb002a0fd44727954dc0e49">Rho_comp</a></div><div class="ttdeci">#define Rho_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:61</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a28f96fd04e1ff08fa7a8f53ccde0f877"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a></div><div class="ttdeci">#define RhoTheta_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:62</div></div>
@@ -528,14 +558,17 @@ $(document).ready(function(){initNavTree('ERF__TI__substep__fun_8H_source.html',
 <div class="ttc" id="anamespaceIntVars_html_a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad"><div class="ttname"><a href="namespaceIntVars.html#a674bd1aaafc1e0b27800363fe930c42caf661293a5a71ca532c214929b98c0bad">IntVars::xmom</a></div><div class="ttdeci">@ xmom</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:250</div></div>
 <div class="ttc" id="anamespaceLSM__Type_html_a1f91f464cdbd194aca5086999bc8368caa18cb2995cf0825da0134679265f2c75"><div class="ttname"><a href="namespaceLSM__Type.html#a1f91f464cdbd194aca5086999bc8368caa18cb2995cf0825da0134679265f2c75">LSM_Type::None</a></div><div class="ttdeci">@ None</div><div class="ttdef"><b>Definition:</b> ERF_LSM_Types.H:6</div></div>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a9f81c8a38dd25b5ae5821d48e8878b03">MicVar_Kess::qt</a></div><div class="ttdeci">@ qt</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:30</div></div>
+<div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_a649e184a5c5c6d2eef72a390c18eb4e4"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">module_mp_morr_two_moment::rr</a></div><div class="ttdeci">real(c_double), private rr</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:224</div></div>
 <div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_ae58541d74d21c2bf2d281dd74c3fb5f6"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">module_mp_morr_two_moment::bc</a></div><div class="ttdeci">real(c_double), private bc</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:182</div></div>
 <div class="ttc" id="astructCFFaceFluxes_html"><div class="ttname"><a href="structCFFaceFluxes.html">CFFaceFluxes</a></div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:28</div></div>
+<div class="ttc" id="astructCFFaceFluxes_html_a4bea1ac909a4effd60f23ea07a5ca041"><div class="ttname"><a href="structCFFaceFluxes.html#a4bea1ac909a4effd60f23ea07a5ca041">CFFaceFluxes::cmp</a></div><div class="ttdeci">std::array&lt; const amrex::MultiFab *, 2 &gt; cmp</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:37</div></div>
+<div class="ttc" id="astructCFFaceFluxes_html_a4d93cb025c5d1493985633c74b80bc61"><div class="ttname"><a href="structCFFaceFluxes.html#a4d93cb025c5d1493985633c74b80bc61">CFFaceFluxes::cmp_fac</a></div><div class="ttdeci">std::array&lt; amrex::Real, 2 &gt; cmp_fac</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:38</div></div>
 <div class="ttc" id="astructCFFaceFluxes_html_a538ca49928afab6d7ccb3e65d5a52aeb"><div class="ttname"><a href="structCFFaceFluxes.html#a538ca49928afab6d7ccb3e65d5a52aeb">CFFaceFluxes::rec</a></div><div class="ttdeci">std::array&lt; amrex::MultiFab *, AMREX_SPACEDIM &gt; rec</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:29</div></div>
 <div class="ttc" id="astructCFFaceFluxes_html_aa622633b524d0877327d932379ee3340"><div class="ttname"><a href="structCFFaceFluxes.html#aa622633b524d0877327d932379ee3340">CFFaceFluxes::rec_w</a></div><div class="ttdeci">amrex::MultiFab * rec_w</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:30</div></div>
 <div class="ttc" id="astructCFFaceFluxes_html_adc76f0828153ac46c819303d6628d41f"><div class="ttname"><a href="structCFFaceFluxes.html#adc76f0828153ac46c819303d6628d41f">CFFaceFluxes::tgt_w</a></div><div class="ttdeci">const amrex::MultiFab * tgt_w</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:33</div></div>
 <div class="ttc" id="astructCFFaceFluxes_html_ae50bb08977c7aae647399125eee48f68"><div class="ttname"><a href="structCFFaceFluxes.html#ae50bb08977c7aae647399125eee48f68">CFFaceFluxes::tgt</a></div><div class="ttdeci">std::array&lt; const amrex::MultiFab *, AMREX_SPACEDIM &gt; tgt</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:32</div></div>
 <div class="ttc" id="astructCFFaceFluxes_html_af6be99c0d369abd8d7e12ef3aa579a32"><div class="ttname"><a href="structCFFaceFluxes.html#af6be99c0d369abd8d7e12ef3aa579a32">CFFaceFluxes::rec_w_old</a></div><div class="ttdeci">amrex::MultiFab * rec_w_old</div><div class="ttdef"><b>Definition:</b> ERF_TI_fast_headers.H:31</div></div>
-<div class="ttc" id="astructSolverChoice_html_a6c7ccf82f261f51e0b963f54979c36c8"><div class="ttname"><a href="structSolverChoice.html#a6c7ccf82f261f51e0b963f54979c36c8">SolverChoice::mesh_type</a></div><div class="ttdeci">static MeshType mesh_type</div><div class="ttdoc">Vertical mesh representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3228</div></div>
+<div class="ttc" id="astructSolverChoice_html_a6c7ccf82f261f51e0b963f54979c36c8"><div class="ttname"><a href="structSolverChoice.html#a6c7ccf82f261f51e0b963f54979c36c8">SolverChoice::mesh_type</a></div><div class="ttdeci">static MeshType mesh_type</div><div class="ttdoc">Vertical mesh representation.</div><div class="ttdef"><b>Definition:</b> ERF_DataStruct.H:3231</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

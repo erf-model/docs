@@ -3,6 +3,8 @@ var structSolverChoice =
     [ "any_perturbation", "structSolverChoice.html#a4abdda72b8fccef36eaad930040768b7", null ],
     [ "build_coriolis_forcings_const_lat", "structSolverChoice.html#a261513d94d9fb4fdfe03b9778d53c590", null ],
     [ "building_immersed_forcing_resolution", "structSolverChoice.html#a4eb7beb6d0ab75fc008f890c9fe155e4", null ],
+    [ "cf_fine_momentum", "structSolverChoice.html#a623b9c233ab1ffade62b72a8d6b5c5b2", null ],
+    [ "cf_fine_momentum_mesh", "structSolverChoice.html#a68363a14d5e1d3b01849a5142769c782", null ],
     [ "check_params", "structSolverChoice.html#a1b4945bc6faec2f160d3f7175a685f47", null ],
     [ "display", "structSolverChoice.html#a1f02eb4a7e9ce2f0c675e8cbcc2de671", null ],
     [ "do_implicit_ke_diffusion", "structSolverChoice.html#ab27a045c049eecde78e4ad8911acf112", null ],

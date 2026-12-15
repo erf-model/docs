@@ -1,5 +1,6 @@
 var NAVTREEINDEX15 =
 {
+"ERF__Plotfile2DCatalog_8H.html#a58e5081c6d213eec172b5c439bed0441ae4bd66c40d91ac21131e17e018becc53":[3,0,1,13,20,1,5],
 "ERF__Plotfile2DCatalog_8H.html#a81399e854523fc42cd44a68d439260b6":[3,0,1,13,20,4],
 "ERF__Plotfile2DCatalog_8H.html#aa2c10fc17716a89573a1b7c8d82a1845":[3,0,1,13,20,3],
 "ERF__Plotfile2DCatalog_8H.html#aa2c10fc17716a89573a1b7c8d82a1845a10363b13cee27e8e704a9c64bd3b36b0":[3,0,1,13,20,3,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "ERF__PlotfileSelection_8H.html#a7f6d1e86b47b91cf5bb5f8151bed0ca3":[3,0,1,13,41,7],
 "ERF__PlotfileSelection_8H.html#a906e8c5c82c85c7ff6236b36efc45f06":[3,0,1,13,41,5],
 "ERF__PlotfileSelection_8H.html#a94e531d296bc7fdb658082f30086521d":[3,0,1,13,41,3],
-"ERF__PlotfileSelection_8H.html#ab55dc271098ed902b53a7f4090148b87":[3,0,1,13,41,9],
-"ERF__PlotfileSelection_8H.html#ac81e0b7ccab2ab9b895be8d5ec8a0d99":[3,0,1,13,41,4]
+"ERF__PlotfileSelection_8H.html#ab55dc271098ed902b53a7f4090148b87":[3,0,1,13,41,9]
 };

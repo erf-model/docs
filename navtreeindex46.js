@@ -1,5 +1,14 @@
 var NAVTREEINDEX46 =
 {
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a18fd9cf23e1ca3d6b4b889a591469259":[2,0,15,4,40],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a1c6d8f0a0fb76195df5635e768587cde":[2,0,15,4,34],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a2051462e867c016bd490ada0018e650d":[2,0,15,4,33],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a210c8b0678e8415e7ecef87b53831dcd":[2,0,15,4,38],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a27591a1531ec4666118bea2e55d5907a":[2,0,15,4,27],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a279c96c1ce869133020d64bed1af35f8":[2,0,15,4,45],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a2d470bf4f3cf3b103c2bf8f0c5e4555f":[2,0,15,4,26],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a2f7e160cfc57015b49e232fe1f9a6ff3":[2,0,15,4,2],
+"classerf__sbm_1_1SBMAMRFluxRegister.html#a37338d08e28e74c05063fa71edb7b40e":[2,0,15,4,41],
 "classerf__sbm_1_1SBMAMRFluxRegister.html#a3e605eb32c0ebdfc2b420734085a285a":[2,0,15,4,10],
 "classerf__sbm_1_1SBMAMRFluxRegister.html#a452c90adc1625d975a33285fe0e91229":[2,0,15,4,21],
 "classerf__sbm_1_1SBMAMRFluxRegister.html#a45a129425d6f327dcd49acd1cd89b94e":[2,0,15,4,16],
@@ -240,14 +249,5 @@ var NAVTREEINDEX46 =
 "classpolygon__.html#ad2a32b3fcf9c2c014834472601641be4":[2,0,173,1],
 "classpolygon__.html#ad2f931a8223ce05a3ad8cb20e34cf200":[2,0,173,0],
 "classpolygon__.html#ae432e46f27d065022a056deb0c0fbc23":[2,0,173,18],
-"classpolygon__.html#af9569a9cee1fabb0f38dfad19fa0b3f8":[2,0,173,24],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html":[2,0,32,0,4],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a1b5c3e1c09ad2587b2dc1f2cbb8d8ff8":[2,0,32,0,4,0],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a2621ad04e0ad7526c93a17f26f125e2a":[2,0,32,0,4,7],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a58c4ce40ff3271ef66490af132cfe6f0":[2,0,32,0,4,1],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a693377e35e74b616ccb7d4384b8ddf7b":[2,0,32,0,4,8],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#a6d44ff9082724b6b5d9abafc7d4a1563":[2,0,32,0,4,3],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#aac2c99fb57b93e7dfebeaa64c7609752":[2,0,32,0,4,5],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#abe31f2ef3691c24addf71a587357878a":[2,0,32,0,4,2],
-"classrrtmgp_1_1amrex__port_1_1DeviceArray.html#adaa4e1c60082eafbae8c33e93fcae117":[2,0,32,0,4,6]
+"classpolygon__.html#af9569a9cee1fabb0f38dfad19fa0b3f8":[2,0,173,24]
 };
