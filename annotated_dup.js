@@ -183,6 +183,13 @@ var annotated_dup =
       [ "ScalarTransfer", "structerf__wall__thermodynamics_1_1ScalarTransfer.html", "structerf__wall__thermodynamics_1_1ScalarTransfer" ],
       [ "FaceWall", "structerf__wall__thermodynamics_1_1FaceWall.html", "structerf__wall__thermodynamics_1_1FaceWall" ]
     ] ],
+    [ "erf_wrf_nest", "namespaceerf__wrf__nest.html", [
+      [ "WRFNestFileMeta", "structerf__wrf__nest_1_1WRFNestFileMeta.html", "structerf__wrf__nest_1_1WRFNestFileMeta" ],
+      [ "WRFNestNode", "structerf__wrf__nest_1_1WRFNestNode.html", "structerf__wrf__nest_1_1WRFNestNode" ],
+      [ "WRFNestHierarchy", "structerf__wrf__nest_1_1WRFNestHierarchy.html", "structerf__wrf__nest_1_1WRFNestHierarchy" ],
+      [ "NoahmpRestartEntry", "structerf__wrf__nest_1_1NoahmpRestartEntry.html", "structerf__wrf__nest_1_1NoahmpRestartEntry" ],
+      [ "NoahmpRestartNcMeta", "structerf__wrf__nest_1_1NoahmpRestartNcMeta.html", "structerf__wrf__nest_1_1NoahmpRestartNcMeta" ]
+    ] ],
     [ "ib_wall", "namespaceib__wall.html", [
       [ "WallCond", "structib__wall_1_1WallCond.html", "structib__wall_1_1WallCond" ],
       [ "WallState", "structib__wall_1_1WallState.html", "structib__wall_1_1WallState" ]
@@ -411,6 +418,7 @@ var annotated_dup =
     [ "NativeScalarDiffusionPolicy", "structNativeScalarDiffusionPolicy.html", "structNativeScalarDiffusionPolicy" ],
     [ "NDArray", "structNDArray.html", "structNDArray" ],
     [ "NOAHMP", "classNOAHMP.html", "classNOAHMP" ],
+    [ "NoahmpNestFootprint", "structNoahmpNestFootprint.html", "structNoahmpNestFootprint" ],
     [ "NoahMPSoilParams", "structNoahMPSoilParams.html", "structNoahMPSoilParams" ],
     [ "NoahMPVegetationParams", "structNoahMPVegetationParams.html", "structNoahMPVegetationParams" ],
     [ "NodalReconstruction", "classNodalReconstruction.html", "classNodalReconstruction" ],

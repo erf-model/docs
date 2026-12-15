@@ -208,17 +208,17 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00569"></a><span class="lineno">  569</span>&#160;{</div>
-<div class="line"><a name="l00570"></a><span class="lineno">  570</span>&#160;    Vector&lt;std::unique_ptr&lt;MultiFab&gt;&gt; saved;</div>
-<div class="line"><a name="l00571"></a><span class="lineno">  571</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i : <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a>) {</div>
-<div class="line"><a name="l00572"></a><span class="lineno">  572</span>&#160;        <span class="keyword">const</span> MultiFab* src = (i &lt; qmoist_lev.size()) ? qmoist_lev[i] : <span class="keyword">nullptr</span>;</div>
-<div class="line"><a name="l00573"></a><span class="lineno">  573</span>&#160;        <span class="keywordflow">if</span> (src == <span class="keyword">nullptr</span>) { saved.push_back(<span class="keyword">nullptr</span>); <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l00574"></a><span class="lineno">  574</span>&#160;        saved.push_back(std::make_unique&lt;MultiFab&gt;(src-&gt;boxArray(), src-&gt;DistributionMap(),</div>
-<div class="line"><a name="l00575"></a><span class="lineno">  575</span>&#160;                                                   src-&gt;nComp(), 0));</div>
-<div class="line"><a name="l00576"></a><span class="lineno">  576</span>&#160;        MultiFab::Copy(*saved.back(), *src, 0, 0, src-&gt;nComp(), 0);</div>
-<div class="line"><a name="l00577"></a><span class="lineno">  577</span>&#160;    }</div>
-<div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;    <span class="keywordflow">return</span> saved;</div>
-<div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00797"></a><span class="lineno">  797</span>&#160;{</div>
+<div class="line"><a name="l00798"></a><span class="lineno">  798</span>&#160;    Vector&lt;std::unique_ptr&lt;MultiFab&gt;&gt; saved;</div>
+<div class="line"><a name="l00799"></a><span class="lineno">  799</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i : <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a>) {</div>
+<div class="line"><a name="l00800"></a><span class="lineno">  800</span>&#160;        <span class="keyword">const</span> MultiFab* src = (i &lt; qmoist_lev.size()) ? qmoist_lev[i] : <span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00801"></a><span class="lineno">  801</span>&#160;        <span class="keywordflow">if</span> (src == <span class="keyword">nullptr</span>) { saved.push_back(<span class="keyword">nullptr</span>); <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l00802"></a><span class="lineno">  802</span>&#160;        saved.push_back(std::make_unique&lt;MultiFab&gt;(src-&gt;boxArray(), src-&gt;DistributionMap(),</div>
+<div class="line"><a name="l00803"></a><span class="lineno">  803</span>&#160;                                                   src-&gt;nComp(), 0));</div>
+<div class="line"><a name="l00804"></a><span class="lineno">  804</span>&#160;        MultiFab::Copy(*saved.back(), *src, 0, 0, src-&gt;nComp(), 0);</div>
+<div class="line"><a name="l00805"></a><span class="lineno">  805</span>&#160;    }</div>
+<div class="line"><a name="l00806"></a><span class="lineno">  806</span>&#160;    <span class="keywordflow">return</span> saved;</div>
+<div class="line"><a name="l00807"></a><span class="lineno">  807</span>&#160;}</div>
 <div class="ttc" id="aERF__InitForEnsemble_8cpp_html_a221b1f8dc1b747f1e88990c65e3681de"><div class="ttname"><a href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE int idx(int i, int j, int k, int nx, int ny)</div><div class="ttdef"><b>Definition:</b> ERF_InitForEnsemble.cpp:404</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#aae7a3a76e08e54c618cf79b30ed2d73d">ERF::RemakeLevel()</a>.</p>

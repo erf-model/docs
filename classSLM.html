@@ -339,6 +339,12 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a3f78d2f7f4868fbefd35b9e4b22c85e0 inherit pub_methods_classNullSurf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad91a324287147f1154d361f023242c34 inherit pub_methods_classNullSurf"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#ad91a324287147f1154d361f023242c34">Read_Lsm_Restart</a> (const std::string &amp;)</td></tr>
 <tr class="separator:ad91a324287147f1154d361f023242c34 inherit pub_methods_classNullSurf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7d199ad9edeaf1cbcc054d2fc6b3291 inherit pub_methods_classNullSurf"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#aa7d199ad9edeaf1cbcc054d2fc6b3291">Read_Lsm_Restart</a> (const std::string &amp;dir, const amrex::Vector&lt; int &gt; &amp;)</td></tr>
+<tr class="separator:aa7d199ad9edeaf1cbcc054d2fc6b3291 inherit pub_methods_classNullSurf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34a8ee5b7194ddf5f26fa8c38edb12ba inherit pub_methods_classNullSurf"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; <a class="el" href="structerf__wrf__nest_1_1NoahmpRestartEntry.html">erf_wrf_nest::NoahmpRestartEntry</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#a34a8ee5b7194ddf5f26fa8c38edb12ba">Get_Lsm_Restart_Entries</a> () const</td></tr>
+<tr class="separator:a34a8ee5b7194ddf5f26fa8c38edb12ba inherit pub_methods_classNullSurf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a6e71a1d2022c36864b6ff0fe80c83f inherit pub_methods_classNullSurf"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#a0a6e71a1d2022c36864b6ff0fe80c83f">Set_WRF_Nest_Hierarchy</a> (const <a class="el" href="structerf__wrf__nest_1_1WRFNestHierarchy.html">erf_wrf_nest::WRFNestHierarchy</a> *)</td></tr>
+<tr class="separator:a0a6e71a1d2022c36864b6ff0fe80c83f inherit pub_methods_classNullSurf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -2809,7 +2815,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;                                                       { }</div>
+<div class="fragment"><div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;                                                       { }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -3441,12 +3447,12 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    {</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;        <a class="code" href="classSLM.html#a1f3524fc1bb0b983978b1bf17b67cf5c">Init</a>(lev, cons_in, geom, geom0,</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;             domain_bcs_type, refRatio, dt_advance,</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;             nc_init_file);</div>
-<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    }</div>
-<div class="ttc" id="aclassSLM_html_a1f3524fc1bb0b983978b1bf17b67cf5c"><div class="ttname"><a href="classSLM.html#a1f3524fc1bb0b983978b1bf17b67cf5c">SLM::Init</a></div><div class="ttdeci">virtual void Init(const int &amp;, const amrex::MultiFab &amp;, const amrex::Geometry &amp;, const amrex::Geometry &amp;, amrex::Vector&lt; amrex::BCRec &gt; &amp;, amrex::IntVect &amp;, const amrex::Real &amp;, amrex::Vector&lt; amrex::Vector&lt; std::string &gt;&gt; &amp;)</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:27</div></div>
+<div class="fragment"><div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    {</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;        <a class="code" href="classSLM.html#a1f3524fc1bb0b983978b1bf17b67cf5c">Init</a>(lev, cons_in, geom, geom0,</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;             domain_bcs_type, refRatio, dt_advance,</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;             nc_init_file);</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    }</div>
+<div class="ttc" id="aclassSLM_html_a1f3524fc1bb0b983978b1bf17b67cf5c"><div class="ttname"><a href="classSLM.html#a1f3524fc1bb0b983978b1bf17b67cf5c">SLM::Init</a></div><div class="ttdeci">virtual void Init(const int &amp;, const amrex::MultiFab &amp;, const amrex::Geometry &amp;, const amrex::Geometry &amp;, amrex::Vector&lt; amrex::BCRec &gt; &amp;, amrex::IntVect &amp;, const amrex::Real &amp;, amrex::Vector&lt; amrex::Vector&lt; std::string &gt;&gt; &amp;)</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:28</div></div>
 </div><!-- fragment -->
 </div>
 </div>

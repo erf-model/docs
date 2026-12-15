@@ -375,9 +375,11 @@ var namespaces_dup =
     [ "erf_topography", "namespaceerf__topography.html", "namespaceerf__topography" ],
     [ "erf_wall_scalar_bc", "namespaceerf__wall__scalar__bc.html", "namespaceerf__wall__scalar__bc" ],
     [ "erf_wall_thermodynamics", "namespaceerf__wall__thermodynamics.html", "namespaceerf__wall__thermodynamics" ],
+    [ "erf_wrf_nest", "namespaceerf__wrf__nest.html", "namespaceerf__wrf__nest" ],
     [ "erf_wrfinput", "namespaceerf__wrfinput.html", [
       [ "file_box_to_erf", "namespaceerf__wrfinput.html#ac74ada2a2c4d1c4276d958a0f6ec9289", null ],
-      [ "file_to_erf_shift", "namespaceerf__wrfinput.html#a4724c958184cb8602bf20d2750100f10", null ]
+      [ "file_to_erf_shift", "namespaceerf__wrfinput.html#a4724c958184cb8602bf20d2750100f10", null ],
+      [ "subdomain_fill_box", "namespaceerf__wrfinput.html#a205e68a0ef8f90031e58f4c53c1f28a2", null ]
     ] ],
     [ "ERFBCType", "namespaceERFBCType.html", [
       [ "mathematicalBndryTypes", "namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01c", [

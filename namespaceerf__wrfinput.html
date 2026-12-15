@@ -95,6 +95,8 @@ Functions</h2></td></tr>
 <tr class="separator:a4724c958184cb8602bf20d2750100f10"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac74ada2a2c4d1c4276d958a0f6ec9289"><td class="memItemLeft" align="right" valign="top">amrex::Box&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__wrfinput.html#ac74ada2a2c4d1c4276d958a0f6ec9289">file_box_to_erf</a> (amrex::Box file_box, const amrex::IntVect &amp;shift)</td></tr>
 <tr class="separator:ac74ada2a2c4d1c4276d958a0f6ec9289"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a205e68a0ef8f90031e58f4c53c1f28a2"><td class="memItemLeft" align="right" valign="top">amrex::Box&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__wrfinput.html#a205e68a0ef8f90031e58f4c53c1f28a2">subdomain_fill_box</a> (const amrex::Box &amp;gbx, const amrex::Box &amp;vbx, const amrex::Box &amp;sub_typed)</td></tr>
+<tr class="separator:a205e68a0ef8f90031e58f4c53c1f28a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ac74ada2a2c4d1c4276d958a0f6ec9289"></a>
@@ -178,6 +180,71 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;    shift[1] = erf_file_box.smallEnd(1) - file_subdomain.smallEnd(1);</div>
 <div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    <span class="keywordflow">return</span> shift;</div>
 <div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a205e68a0ef8f90031e58f4c53c1f28a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a205e68a0ef8f90031e58f4c53c1f28a2">&#9670;&nbsp;</a></span>subdomain_fill_box()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Box erf_wrfinput::subdomain_fill_box </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>gbx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>vbx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Box &amp;&#160;</td>
+          <td class="paramname"><em>sub_typed</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Restrict a MultiFab box's fill region <code>gbx</code> (valid + ghosts) to the horizontal footprint of one wrfinput file's <code>sub_typed</code> (sharing its x,y index type).</p>
+<p>Returns an empty Box when <code>vbx</code> does not intersect <code>sub_typed</code> horizontally (i.e., the box belongs to a different sibling nest). When <code>vbx</code> lies inside <code>sub_typed</code> (single-nest or disjoint sibling nests), returns <code>gbx</code> unchanged so lateral ghosts clamp to the nest edge. When <code>vbx</code> spans touching sibling nests, clips only the interior seam so adjacent nests are not overwritten. </p>
+<div class="fragment"><div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;{</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    amrex::Box vbx2d(vbx);</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    amrex::Box sub2d(sub_typed);</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    vbx2d.setRange(2, 0);</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    sub2d.setRange(2, 0);</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="keywordflow">if</span> (!(vbx2d &amp; sub2d).ok()) {</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;        <span class="keywordflow">return</span> amrex::Box();</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    }</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160; </div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    amrex::Box fill_bx = gbx;</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = 0; <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> &lt; 2; ++<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) {</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        <span class="keywordflow">if</span> (vbx.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) &lt; sub_typed.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)) {</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;            fill_bx.setSmall(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::max(fill_bx.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>), sub_typed.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)));</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        }</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <span class="keywordflow">if</span> (vbx.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) &gt; sub_typed.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)) {</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;            fill_bx.setBig(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::min(fill_bx.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>), sub_typed.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)));</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        }</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    }</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    <span class="keywordflow">return</span> fill_bx;</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;}</div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment -->
 </div>
 </div>

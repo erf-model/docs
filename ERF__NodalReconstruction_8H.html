@@ -529,28 +529,46 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l01411"></a><span class="lineno"> 1411</span>&#160;    <span class="keyword">auto</span> <span class="keyword">const</span> z_slice_arr = z_nd_slice.const_array();</div>
 <div class="line"><a name="l01412"></a><span class="lineno"> 1412</span>&#160; </div>
 <div class="line"><a name="l01413"></a><span class="lineno"> 1413</span>&#160;    <span class="keywordflow">for</span> ( amrex::MFIter mfi(z_phys_nd); mfi.isValid(); ++mfi ) {</div>
-<div class="line"><a name="l01414"></a><span class="lineno"> 1414</span>&#160;        amrex::Box gbx = mfi.growntilebox();</div>
-<div class="line"><a name="l01415"></a><span class="lineno"> 1415</span>&#160; </div>
-<div class="line"><a name="l01416"></a><span class="lineno"> 1416</span>&#160;        <span class="comment">// Boxes that do not reach this level get their surface data from the</span></div>
-<div class="line"><a name="l01417"></a><span class="lineno"> 1417</span>&#160;        <span class="comment">// ParallelCopy in make_terrain_fitted_coords</span></div>
-<div class="line"><a name="l01418"></a><span class="lineno"> 1418</span>&#160;        <span class="keywordflow">if</span> (klev &lt; gbx.smallEnd(2) || klev &gt; gbx.bigEnd(2)) { <span class="keywordflow">continue</span>; }</div>
-<div class="line"><a name="l01419"></a><span class="lineno"> 1419</span>&#160; </div>
-<div class="line"><a name="l01420"></a><span class="lineno"> 1420</span>&#160;        amrex::Box sbx = amrex::makeSlab(gbx, 2, klev);</div>
-<div class="line"><a name="l01421"></a><span class="lineno"> 1421</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span> z_arr = z_phys_nd.array(mfi);</div>
-<div class="line"><a name="l01422"></a><span class="lineno"> 1422</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(sbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l01423"></a><span class="lineno"> 1423</span>&#160;        {</div>
-<div class="line"><a name="l01424"></a><span class="lineno"> 1424</span>&#160;            <span class="keywordtype">int</span> <span class="keyword">const</span> ii = amrex::max(amrex::min(i,ihi),ilo);</div>
-<div class="line"><a name="l01425"></a><span class="lineno"> 1425</span>&#160;            <span class="keywordtype">int</span> <span class="keyword">const</span> jj = amrex::max(amrex::min(j,jhi),jlo);</div>
-<div class="line"><a name="l01426"></a><span class="lineno"> 1426</span>&#160;            z_arr(i,j,k) = z_slice_arr(ii,jj,0);</div>
-<div class="line"><a name="l01427"></a><span class="lineno"> 1427</span>&#160;        });</div>
-<div class="line"><a name="l01428"></a><span class="lineno"> 1428</span>&#160;    }</div>
-<div class="line"><a name="l01429"></a><span class="lineno"> 1429</span>&#160; </div>
-<div class="line"><a name="l01430"></a><span class="lineno"> 1430</span>&#160;    <span class="comment">// The kernels above read z_nd_slice, which every caller destroys as soon as</span></div>
-<div class="line"><a name="l01431"></a><span class="lineno"> 1431</span>&#160;    <span class="comment">// this returns.  Freeing it while the launch is still queued would hand its</span></div>
-<div class="line"><a name="l01432"></a><span class="lineno"> 1432</span>&#160;    <span class="comment">// bytes back to the arena for reuse under a running kernel.</span></div>
-<div class="line"><a name="l01433"></a><span class="lineno"> 1433</span>&#160;    amrex::Gpu::streamSynchronize();</div>
-<div class="line"><a name="l01434"></a><span class="lineno"> 1434</span>&#160;}</div>
+<div class="line"><a name="l01414"></a><span class="lineno"> 1414</span>&#160;        amrex::Box <span class="keyword">const</span>&amp; vbx = mfi.validbox();</div>
+<div class="line"><a name="l01415"></a><span class="lineno"> 1415</span>&#160;        amrex::Box gbx = mfi.growntilebox();</div>
+<div class="line"><a name="l01416"></a><span class="lineno"> 1416</span>&#160; </div>
+<div class="line"><a name="l01417"></a><span class="lineno"> 1417</span>&#160;        <span class="comment">// Boxes that do not reach this level get their surface data from the</span></div>
+<div class="line"><a name="l01418"></a><span class="lineno"> 1418</span>&#160;        <span class="comment">// ParallelCopy in make_terrain_fitted_coords</span></div>
+<div class="line"><a name="l01419"></a><span class="lineno"> 1419</span>&#160;        <span class="keywordflow">if</span> (klev &lt; gbx.smallEnd(2) || klev &gt; gbx.bigEnd(2)) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l01420"></a><span class="lineno"> 1420</span>&#160; </div>
+<div class="line"><a name="l01421"></a><span class="lineno"> 1421</span>&#160;        <span class="comment">// Skip boxes outside z_nd_slice&#39;s horizontal footprint (e.g. a sibling nest</span></div>
+<div class="line"><a name="l01422"></a><span class="lineno"> 1422</span>&#160;        <span class="comment">// on the same level), and clip interior seams if a box spans touching nests.</span></div>
+<div class="line"><a name="l01423"></a><span class="lineno"> 1423</span>&#160;        amrex::Box vbx2d(vbx);</div>
+<div class="line"><a name="l01424"></a><span class="lineno"> 1424</span>&#160;        vbx2d.setRange(2, 0);</div>
+<div class="line"><a name="l01425"></a><span class="lineno"> 1425</span>&#160;        <span class="keywordflow">if</span> (!(vbx2d &amp; nd_box).ok()) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l01426"></a><span class="lineno"> 1426</span>&#160; </div>
+<div class="line"><a name="l01427"></a><span class="lineno"> 1427</span>&#160;        amrex::Box sbx = amrex::makeSlab(gbx, 2, klev);</div>
+<div class="line"><a name="l01428"></a><span class="lineno"> 1428</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = 0; <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> &lt; 2; ++<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) {</div>
+<div class="line"><a name="l01429"></a><span class="lineno"> 1429</span>&#160;            <span class="keywordflow">if</span> (vbx.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) &lt; nd_box.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)) {</div>
+<div class="line"><a name="l01430"></a><span class="lineno"> 1430</span>&#160;                sbx.setSmall(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::max(sbx.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>), nd_box.smallEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)));</div>
+<div class="line"><a name="l01431"></a><span class="lineno"> 1431</span>&#160;            }</div>
+<div class="line"><a name="l01432"></a><span class="lineno"> 1432</span>&#160;            <span class="keywordflow">if</span> (vbx.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) &gt; nd_box.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)) {</div>
+<div class="line"><a name="l01433"></a><span class="lineno"> 1433</span>&#160;                sbx.setBig(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>, amrex::min(sbx.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>), nd_box.bigEnd(<a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>)));</div>
+<div class="line"><a name="l01434"></a><span class="lineno"> 1434</span>&#160;            }</div>
+<div class="line"><a name="l01435"></a><span class="lineno"> 1435</span>&#160;        }</div>
+<div class="line"><a name="l01436"></a><span class="lineno"> 1436</span>&#160;        <span class="keywordflow">if</span> (!sbx.ok()) { <span class="keywordflow">continue</span>; }</div>
+<div class="line"><a name="l01437"></a><span class="lineno"> 1437</span>&#160; </div>
+<div class="line"><a name="l01438"></a><span class="lineno"> 1438</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span> z_arr = z_phys_nd.array(mfi);</div>
+<div class="line"><a name="l01439"></a><span class="lineno"> 1439</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">amrex::ParallelFor</a>(sbx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l01440"></a><span class="lineno"> 1440</span>&#160;        {</div>
+<div class="line"><a name="l01441"></a><span class="lineno"> 1441</span>&#160;            <span class="keywordtype">int</span> <span class="keyword">const</span> ii = amrex::max(amrex::min(i,ihi),ilo);</div>
+<div class="line"><a name="l01442"></a><span class="lineno"> 1442</span>&#160;            <span class="keywordtype">int</span> <span class="keyword">const</span> jj = amrex::max(amrex::min(j,jhi),jlo);</div>
+<div class="line"><a name="l01443"></a><span class="lineno"> 1443</span>&#160;            z_arr(i,j,k) = z_slice_arr(ii,jj,0);</div>
+<div class="line"><a name="l01444"></a><span class="lineno"> 1444</span>&#160;        });</div>
+<div class="line"><a name="l01445"></a><span class="lineno"> 1445</span>&#160;    }</div>
+<div class="line"><a name="l01446"></a><span class="lineno"> 1446</span>&#160; </div>
+<div class="line"><a name="l01447"></a><span class="lineno"> 1447</span>&#160;    <span class="comment">// The kernels above read z_nd_slice, which every caller destroys as soon as</span></div>
+<div class="line"><a name="l01448"></a><span class="lineno"> 1448</span>&#160;    <span class="comment">// this returns.  Freeing it while the launch is still queued would hand its</span></div>
+<div class="line"><a name="l01449"></a><span class="lineno"> 1449</span>&#160;    <span class="comment">// bytes back to the arena for reuse under a running kernel.</span></div>
+<div class="line"><a name="l01450"></a><span class="lineno"> 1450</span>&#160;    amrex::Gpu::streamSynchronize();</div>
+<div class="line"><a name="l01451"></a><span class="lineno"> 1451</span>&#160;}</div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
+<div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

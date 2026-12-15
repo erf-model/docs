@@ -331,6 +331,7 @@ var classERF =
     [ "refinement_criteria_setup", "classERF.html#aa90c9756f684404f8b69b8a23568b535", null ],
     [ "RegisterCoarseMomentumCF", "classERF.html#a3a852c089fe874e5fdf56e380273febd", null ],
     [ "RegisterCoarseZMomentumCF", "classERF.html#a185f42d12097bcea971fe6f0ca399dc2", null ],
+    [ "regrid", "classERF.html#a138528aef5aa8642103aa0ddb8a956a3", null ],
     [ "remake_sbm_level", "classERF.html#ac966e0ac67a6252e1089dbfef8c44cd4", null ],
     [ "remake_zphys", "classERF.html#a691172d44ab3e8b4d6fb18c068cc1ab4", null ],
     [ "RemakeLevel", "classERF.html#aae7a3a76e08e54c618cf79b30ed2d73d", null ],

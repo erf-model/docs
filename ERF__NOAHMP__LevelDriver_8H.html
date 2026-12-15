@@ -83,12 +83,25 @@ $(document).ready(function(){initNavTree('ERF__NOAHMP__LevelDriver_8H.html','');
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle">
 <div class="title">ERF_NOAHMP_LevelDriver.H File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><div class="dynheader">
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Include dependency graph for ERF_NOAHMP_LevelDriver.H:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__NOAHMP__LevelDriver_8H__incl.png" border="0" usemap="#aSource_2LandSurfaceModel_2Noah-MP_2ERF__NOAHMP__LevelDriver_8H" alt=""/></div>
+<map name="aSource_2LandSurfaceModel_2Noah-MP_2ERF__NOAHMP__LevelDriver_8H" id="aSource_2LandSurfaceModel_2Noah-MP_2ERF__NOAHMP__LevelDriver_8H">
+<area shape="rect" title=" " alt="" coords="5,5,280,47"/>
+<area shape="rect" title=" " alt="" coords="62,95,133,121"/>
+<area shape="rect" title=" " alt="" coords="157,95,219,121"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__NOAHMP__LevelDriver_8H__dep__incl.png" border="0" usemap="#aSource_2LandSurfaceModel_2Noah-MP_2ERF__NOAHMP__LevelDriver_8Hdep" alt=""/></div>
@@ -100,11 +113,20 @@ This graph shows which files directly or indirectly include this file:</div>
 </div>
 <p><a href="ERF__NOAHMP__LevelDriver_8H_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahmpNestFootprint.html">NoahmpNestFootprint</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ae162f6314b1054389e6a710e98bf62f2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__NOAHMP__LevelDriver_8H.html#ae162f6314b1054389e6a710e98bf62f2">noahmp_level_runs_driver</a> (int lev, bool has_init_file, bool idealized_init, bool namelist_names_setup) noexcept</td></tr>
 <tr class="memdesc:ae162f6314b1054389e6a710e98bf62f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether Noah-MP at AMR level lev runs the land model on a setup file of its own.  <a href="ERF__NOAHMP__LevelDriver_8H.html#ae162f6314b1054389e6a710e98bf62f2">More...</a><br /></td></tr>
 <tr class="separator:ae162f6314b1054389e6a710e98bf62f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46529152a604354cfbf781e9ed519ef5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__NOAHMP__LevelDriver_8H.html#a46529152a604354cfbf781e9ed519ef5">noahmp_nests_overlap</a> (const std::vector&lt; <a class="el" href="structNoahmpNestFootprint.html">NoahmpNestFootprint</a> &gt; &amp;nests) noexcept</td></tr>
+<tr class="separator:a46529152a604354cfbf781e9ed519ef5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63bf2007af6e2a468b0034b7367c75f8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__NOAHMP__LevelDriver_8H.html#a63bf2007af6e2a468b0034b7367c75f8">noahmp_match_box_to_nest</a> (const std::vector&lt; <a class="el" href="structNoahmpNestFootprint.html">NoahmpNestFootprint</a> &gt; &amp;nests, int bx_lo_x, int bx_lo_y, int bx_hi_x, int bx_hi_y) noexcept</td></tr>
+<tr class="separator:a63bf2007af6e2a468b0034b7367c75f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ae162f6314b1054389e6a710e98bf62f2"></a>
@@ -168,10 +190,10 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;{</div>
-<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    <span class="keywordflow">if</span> (lev == 0 || has_init_file) { <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
-<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;    <span class="keywordflow">return</span> idealized_init &amp;&amp; namelist_names_setup;</div>
-<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;{</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    <span class="keywordflow">if</span> (lev == 0 || has_init_file) { <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    <span class="keywordflow">return</span> idealized_init &amp;&amp; namelist_names_setup;</div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classNOAHMP.html#a46e30153bacad3c8fcb61002a97e89ea">NOAHMP::Init()</a>.</p>
 <div class="dynheader">
@@ -184,6 +206,118 @@ Here is the caller graph for this function:</div>
 </map>
 </div>
 
+</div>
+</div>
+<a id="a63bf2007af6e2a468b0034b7367c75f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63bf2007af6e2a468b0034b7367c75f8">&#9670;&nbsp;</a></span>noahmp_match_box_to_nest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int noahmp_match_box_to_nest </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structNoahmpNestFootprint.html">NoahmpNestFootprint</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>nests</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>bx_lo_x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>bx_lo_y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>bx_hi_x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>bx_hi_y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Match a 2D AMReX box to the unique sibling nest footprint that completely contains it.</p>
+<p>Returns the 0-based nest index on a unique match, -1 if no nest contains the box (outside all nests or spanning across disjoint nests), or -2 if more than one nest contains the box (overlapping footprints). </p>
+<div class="fragment"><div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;{</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <span class="keywordtype">int</span> match = -1;</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; nests.size(); ++i) {</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        <span class="keywordflow">if</span> (nests[i].contains(bx_lo_x, bx_lo_y, bx_hi_x, bx_hi_y)) {</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <span class="keywordflow">if</span> (match &gt;= 0) { <span class="keywordflow">return</span> -2; }</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;            match = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(i);</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        }</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    }</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keywordflow">return</span> match;</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classNOAHMP.html#a46e30153bacad3c8fcb61002a97e89ea">NOAHMP::Init()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__NOAHMP__LevelDriver_8H_a63bf2007af6e2a468b0034b7367c75f8_icgraph.png" border="0" usemap="#aERF__NOAHMP__LevelDriver_8H_a63bf2007af6e2a468b0034b7367c75f8_icgraph" alt=""/></div>
+<map name="aERF__NOAHMP__LevelDriver_8H_a63bf2007af6e2a468b0034b7367c75f8_icgraph" id="aERF__NOAHMP__LevelDriver_8H_a63bf2007af6e2a468b0034b7367c75f8_icgraph">
+<area shape="rect" title=" " alt="" coords="164,5,373,32"/>
+<area shape="rect" href="classNOAHMP.html#a46e30153bacad3c8fcb61002a97e89ea" title=" " alt="" coords="5,5,116,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a46529152a604354cfbf781e9ed519ef5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46529152a604354cfbf781e9ed519ef5">&#9670;&nbsp;</a></span>noahmp_nests_overlap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool noahmp_nests_overlap </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structNoahmpNestFootprint.html">NoahmpNestFootprint</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>nests</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Return true if any pair of sibling nest footprints on the same level overlap. </p>
+<div class="fragment"><div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;{</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; nests.size(); ++i) {</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;        <span class="keywordflow">for</span> (std::size_t j = i + 1; j &lt; nests.size(); ++j) {</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;            <span class="keywordflow">if</span> (nests[i].overlaps(nests[j])) { <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;        }</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    }</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;}</div>
+</div><!-- fragment -->
 </div>
 </div>
 </div><!-- contents -->
