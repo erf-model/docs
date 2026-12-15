@@ -121,6 +121,8 @@ Functions</h2></td></tr>
 <tr class="separator:a805a562b6c9271bf51a9b75252174d4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9cb78ab1242bbb7cd3f1f07b96c21626"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a9cb78ab1242bbb7cd3f1f07b96c21626">two_source_surface_mixing_ratio</a> (const amrex::Real r_a, const amrex::Real <a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>, const amrex::Real r_soil, const amrex::Real f_veg, const amrex::Real q_sat, const amrex::Real rh_ground, const amrex::Real q_air)</td></tr>
 <tr class="separator:a9cb78ab1242bbb7cd3f1f07b96c21626"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af393e50806c23413cc3f742a04e0922e"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e">two_source_ground_share</a> (const amrex::Real r_a, const amrex::Real <a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>, const amrex::Real r_soil, const amrex::Real f_veg, const amrex::Real q_sat, const amrex::Real rh_ground, const amrex::Real q_air)</td></tr>
+<tr class="separator:af393e50806c23413cc3f742a04e0922e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
 Variables</h2></td></tr>
@@ -453,6 +455,95 @@ Here is the call graph for this function:</div>
 </div><!-- fragment -->
 </div>
 </div>
+<a id="af393e50806c23413cc3f742a04e0922e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af393e50806c23413cc3f742a04e0922e">&#9670;&nbsp;</a></span>two_source_ground_share()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real erf_surface_moisture::two_source_ground_share </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>r_a</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>r_c</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>r_soil</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>f_veg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>q_sat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>rh_ground</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>q_air</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The bare-soil share of the two-source flux of two_source_surface_mixing_ratio:</p>
+<p>E_g / E = g / (g + c), g = (1 - f_veg) (rh_ground q_sat - q_air) / (r_a + r_soil), c = f_veg (q_sat - q_air) / (r_a + r_c),</p>
+<p>1 without a canopy (f_veg = 0). The force-restore surface water takes C1 on this part of the latent heat only (Noilhan and Planton 1989, Eq. 11). s E = g / (g + c) E is the bare-soil flux, bounded as the total E (proportional to g + c) goes to zero; where the two parts cancel (the soil takes up the vapor the canopy gives off) the ratio itself is regularized continuously,</p>
+<p>s = g (g + c) / ((g + c)^2 + eps^2), eps = 1e-3 (|g| + |c|),</p>
+<p>which differs from g / (g + c) by a relative 1e-6 where |g + c| &gt;= |g| + |c| / 1000 and is 0 where g + c = 0, and where neither part carries a flux. s is negative when the soil takes up vapor while the canopy transpires, and above 1 when it takes up more than the net dew. </p>
+<div class="fragment"><div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;{</div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;    <span class="keywordflow">if</span> (!(f &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(1.0); }</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> = (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil);</div>
+<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;    <span class="keyword">const</span> amrex::Real c = f * (q_sat - q_air) / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>);</div>
+<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;    <span class="keyword">const</span> amrex::Real sum = <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> + c;</div>
+<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> = amrex::Real(1.0e-3) * (std::abs(<a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>) + std::abs(c));</div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> = sum * sum + <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> * <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a>;</div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) || !(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    <span class="keyword">const</span> amrex::Real s = <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> * sum / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>;</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;    <span class="keywordflow">return</span> amrex::Math::isfinite(s) ? s : amrex::Real(0.0);</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;}</div>
+<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a999c9f8e87c5af5341310a89dbc54e13"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a></div><div class="ttdeci">Real r_c</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:57</div></div>
+<div class="ttc" id="anamespaceSLMDefaultParams_html_a86ce9524d36af5c77685da73721ceb5f"><div class="ttname"><a href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">SLMDefaultParams::den</a></div><div class="ttdeci">constexpr std::array&lt; amrex::Real, num_veg_params &gt; den</div><div class="ttdef"><b>Definition:</b> ERF_SLM_DefaultParams.H:16</div></div>
+<div class="ttc" id="anamespaceerf__detail__ShocMoments_html_abdca3961c578b7fe0332cd971f9dea6d"><div class="ttname"><a href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">erf_detail_ShocMoments::eps</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE Real eps()</div><div class="ttdef"><b>Definition:</b> ERF_ShocMoments.cpp:19</div></div>
+<div class="ttc" id="anamespacemodule__model__constants_html_a1f0c74f0fd17b1b38de53299cadb3fdf"><div class="ttname"><a href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">module_model_constants::g</a></div><div class="ttdeci">real(c_double), parameter g</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:19</div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_cgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_cgraph" alt=""/></div>
+<map name="anamespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_cgraph" id="anamespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,204,47"/>
+<area shape="rect" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d" title=" " alt="" coords="252,13,467,39"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a9cb78ab1242bbb7cd3f1f07b96c21626"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9cb78ab1242bbb7cd3f1f07b96c21626">&#9670;&nbsp;</a></span>two_source_surface_mixing_ratio()</h2>
 
@@ -519,7 +610,6 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;    <span class="keywordflow">return</span> q_air + r_a * (f * (q_sat - q_air) / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>) +</div>
 <div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;                          (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil));</div>
 <div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;}</div>
-<div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a999c9f8e87c5af5341310a89dbc54e13"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a></div><div class="ttdeci">Real r_c</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:57</div></div>
 </div><!-- fragment -->
 </div>
 </div>

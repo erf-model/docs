@@ -431,6 +431,8 @@ var hierarchy =
     [ "SDSampledWeight", "structSDSampledWeight.html", null ],
     [ "SEBAbovePorosity", "structSEBAbovePorosity.html", null ],
     [ "SEBLandMaskView", "structSEBLandMaskView.html", null ],
+    [ "SEBMoistureC1", "structSEBMoistureC1.html", null ],
+    [ "SEBMoistureTendency", "structSEBMoistureTendency.html", null ],
     [ "SEBSkinInitReport", "structSEBSkinInitReport.html", null ],
     [ "SEBSoilColumnParams", "structSEBSoilColumnParams.html", null ],
     [ "SEBSoilInitReport", "structSEBSoilInitReport.html", null ],

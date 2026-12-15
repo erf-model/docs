@@ -365,6 +365,7 @@ var namespaces_dup =
       [ "canopy_resistance", "namespaceerf__surface__moisture.html#a5f903861ac3af3cfbc90e09e950f4cb6", null ],
       [ "surface_layer_aerodynamic_resistance", "namespaceerf__surface__moisture.html#a805a562b6c9271bf51a9b75252174d4d", null ],
       [ "surface_mixing_ratio", "namespaceerf__surface__moisture.html#a08aa991026634aa9c133cb8c4988805a", null ],
+      [ "two_source_ground_share", "namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e", null ],
       [ "two_source_surface_mixing_ratio", "namespaceerf__surface__moisture.html#a9cb78ab1242bbb7cd3f1f07b96c21626", null ],
       [ "vapor_deficit_factor", "namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31", null ],
       [ "no_flux_resistance", "namespaceerf__surface__moisture.html#aa07504dfbf19402354c996f1b486de45", null ]
