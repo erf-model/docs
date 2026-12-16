@@ -1,5 +1,14 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__detail__SurfaceLayer.html":[1,0,38],
+"namespaceerf__detail__SurfaceLayer.html#a008eec9505de7b0b6fc227c57221813f":[1,0,38,3],
+"namespaceerf__detail__SurfaceLayer.html#a7152b09b37474df8e449786c33d3d9e2":[1,0,38,6],
+"namespaceerf__detail__SurfaceLayer.html#ac487d53483efd01da0775e5bef28f10c":[1,0,38,4],
+"namespaceerf__detail__SurfaceLayer.html#ad5b7690018b26c45d7589c879cd47ddd":[1,0,38,5],
+"namespaceerf__detail__TopographicShading.html":[1,0,40],
+"namespaceerf__detail__TopographicShading.html#a544c74e00f47f9045a5d8b2f993ce31e":[1,0,40,2],
+"namespaceerf__detail__TopographicShading.html#ab6847ef56327c4b0e9ee120f59494d72":[1,0,40,0],
+"namespaceerf__detail__TopographicShading.html#adc5d5fb332ed2f35b6e78915dcfb9188":[1,0,40,1],
 "namespaceerf__detail__WRFSurfaceFields.html":[1,0,41],
 "namespaceerf__detail__WRFSurfaceFields.html#a320626301bd9901c3652be7be76b6a6c":[1,0,41,3],
 "namespaceerf__detail__WRFSurfaceFields.html#a4fd6dc0d235fceb0835d57966f483cb3":[1,0,41,2],
@@ -240,14 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__sbm.html#a7a2d0bbc1fe5a3abaa25911b46fab503":[1,0,58,110],
 "namespaceerf__sbm.html#a7be40ff462ba09350fcdcfe2475bf422":[1,0,58,146],
 "namespaceerf__sbm.html#a7cfe63aa055190432c624410f97f902d":[1,0,58,124],
-"namespaceerf__sbm.html#a7f59152e618498d33e89c2fad84dfc26":[1,0,58,56],
-"namespaceerf__sbm.html#a7f59152e618498d33e89c2fad84dfc26a7b3c1f15e2215f5080ffc55047412241":[1,0,58,56,1],
-"namespaceerf__sbm.html#a7f59152e618498d33e89c2fad84dfc26ad99e89d4dc3240dd5f4ed719b75dcb62":[1,0,58,56,0],
-"namespaceerf__sbm.html#a7fbc7329e4c88533551abc73561e2378":[1,0,58,80],
-"namespaceerf__sbm.html#a8422dbc94a0d04ac89af28431bdaf57c":[1,0,58,131],
-"namespaceerf__sbm.html#a8c51b19c29c8ad286b0664759b0fe3f3":[1,0,58,91],
-"namespaceerf__sbm.html#a8db9ce4b5f9d8048888819792fd324c3":[1,0,58,58],
-"namespaceerf__sbm.html#a8db9ce4b5f9d8048888819792fd324c3a024a9a9d33cf6e30803c201d26383c10":[1,0,58,58,2],
-"namespaceerf__sbm.html#a8db9ce4b5f9d8048888819792fd324c3a5635bf596d97c1c2e7afe481ed060774":[1,0,58,58,0],
-"namespaceerf__sbm.html#a8db9ce4b5f9d8048888819792fd324c3a583d6a9fe10d672474e2cdca476113b7":[1,0,58,58,1]
+"namespaceerf__sbm.html#a7f59152e618498d33e89c2fad84dfc26":[1,0,58,56]
 };

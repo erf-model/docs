@@ -1,5 +1,14 @@
 var NAVTREEINDEX64 =
 {
+"structSDInputs.html#a499b1836ab51581ff11c2f2363ba303c":[2,0,217,2],
+"structSDInputs.html#a5c2e207f31b84b32b2050d238da4d6cc":[2,0,217,8],
+"structSDInputs.html#a989b771e3dd94ce6194634e5c142cb5b":[2,0,217,7],
+"structSDInputs.html#ad2d260925c93d9998108843e8bb3cf50":[2,0,217,4],
+"structSDInputs.html#ad2f17e183db3ccd0569ac08ced0017f6":[2,0,217,3],
+"structSDInputs.html#add1ef4667aa2f6f27c029f13f8c95fe8":[2,0,217,5],
+"structSDInputs.html#aeb2972176a29b1d94b2078056d6bba0b":[2,0,217,1],
+"structSDSampledWeight.html":[2,0,218],
+"structSDSampledWeight.html#a1710e631fe1d742ab00ad6e39745e7ca":[2,0,218,0],
 "structSDSampledWeight.html#a554dc546eaa78dce941b2354e4365c18":[2,0,218,1],
 "structSDSampledWeight.html#a8787f787193f56681ec41f51243c57c3":[2,0,218,3],
 "structSDSampledWeight.html#a91a2daecc3d3f51e40e70977975e83e3":[2,0,218,2],
@@ -240,14 +249,5 @@ var NAVTREEINDEX64 =
 "structShocRuntimeOptions.html#a1bfae4bcdf17f52b6145691ad6f1753a":[2,0,244,27],
 "structShocRuntimeOptions.html#a1e15318556fe88d4462c1092cc80f867":[2,0,244,10],
 "structShocRuntimeOptions.html#a29c8fff0bc9665dfbeede5f5f2a0d80f":[2,0,244,2],
-"structShocRuntimeOptions.html#a2a594a0c2bbcad5720f33b8c14640232":[2,0,244,30],
-"structShocRuntimeOptions.html#a2d923a4a4feb43973d2da701f43f9d43":[2,0,244,11],
-"structShocRuntimeOptions.html#a2e6dba0ec947acf44c05c8ef38c2b8fc":[2,0,244,19],
-"structShocRuntimeOptions.html#a487c81ee3eb35946163ba760996311cc":[2,0,244,33],
-"structShocRuntimeOptions.html#a4e22ebcbb77314e6b92462bca22878fc":[2,0,244,9],
-"structShocRuntimeOptions.html#a4f3f1842fc6deb790ad9ddd79e317b21":[2,0,244,26],
-"structShocRuntimeOptions.html#a59316dca37611807bcdda91243f917ba":[2,0,244,14],
-"structShocRuntimeOptions.html#a5c9fc07fda806629e01a1767447de278":[2,0,244,1],
-"structShocRuntimeOptions.html#a60ee08c3c029f6e2b0a8c41744f0dc21":[2,0,244,24],
-"structShocRuntimeOptions.html#a6292ac7af6b94cb3d044e5be68061ec0":[2,0,244,4]
+"structShocRuntimeOptions.html#a2a594a0c2bbcad5720f33b8c14640232":[2,0,244,30]
 };

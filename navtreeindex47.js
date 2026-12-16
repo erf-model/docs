@@ -1,5 +1,14 @@
 var NAVTREEINDEX47 =
 {
+"classerf__sbm_1_1SpectralGrid.html#a1157a36c97b3be492191514fb8dff1cc":[2,0,15,49,6],
+"classerf__sbm_1_1SpectralGrid.html#a2868f9105a679eaab5e8bcc48b38d60c":[2,0,15,49,8],
+"classerf__sbm_1_1SpectralGrid.html#a32323f8af1038026a31b46c1bfb7f09b":[2,0,15,49,7],
+"classerf__sbm_1_1SpectralGrid.html#a3a6bf953cc53af6c0426697d50802f4e":[2,0,15,49,9],
+"classerf__sbm_1_1SpectralGrid.html#a3f4931e7137f29dbf4aa998190064e04":[2,0,15,49,0],
+"classerf__sbm_1_1SpectralGrid.html#a6c2ead9f3fd31174d1a9e7c4a3370217":[2,0,15,49,4],
+"classerf__sbm_1_1SpectralGrid.html#a74d63908d01cdc8d63e6159856e91906":[2,0,15,49,1],
+"classerf__sbm_1_1SpectralGrid.html#a8bcdf6beaf406565aa75fb218fd63ee9":[2,0,15,49,12],
+"classerf__sbm_1_1SpectralGrid.html#abaa5e6c89072acd88f03092458fb22e2":[2,0,15,49,10],
 "classerf__sbm_1_1SpectralGrid.html#ac821171de1ede9b309bd8c70fa7101cf":[2,0,15,49,11],
 "classerf__sbm_1_1SpectralGrid.html#ad34a466e6f37434423baff4fa40526be":[2,0,15,49,2],
 "classerf__sbm_1_1SpectralGrid.html#ad6c28f446e0cbf5acafb38c9c900c828":[2,0,15,49,3],
@@ -206,8 +215,8 @@ var NAVTREEINDEX47 =
 "functions_type.html":[2,3,3],
 "functions_u.html":[2,3,0,20],
 "functions_v.html":[2,3,0,21],
-"functions_vars.html":[2,3,2,0],
 "functions_vars.html":[2,3,2],
+"functions_vars.html":[2,3,2,0],
 "functions_vars_b.html":[2,3,2,1],
 "functions_vars_c.html":[2,3,2,2],
 "functions_vars_d.html":[2,3,2,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX47 =
 "functions_~.html":[2,3,0,26],
 "globals.html":[3,1,0],
 "globals.html":[3,1,0,0],
-"globals_b.html":[3,1,0,1],
-"globals_c.html":[3,1,0,2],
-"globals_d.html":[3,1,0,3],
-"globals_defs.html":[3,1,6],
-"globals_e.html":[3,1,0,4],
-"globals_enum.html":[3,1,4],
-"globals_eval.html":[3,1,5],
-"globals_f.html":[3,1,0,5],
-"globals_func.html":[3,1,1],
-"globals_func.html":[3,1,1,0]
+"globals_b.html":[3,1,0,1]
 };

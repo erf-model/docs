@@ -35,15 +35,19 @@ var classTopographicShading =
       [ "Longwave", "classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69a7ee20c99bb6e97388e00e981b99a5b3a", null ],
       [ "NRad", "classTopographicShading.html#ad9b3a9240702678f3076c1c24fd75a69adeb474be2a2e49037f8e450d0544f282", null ]
     ] ],
-    [ "apply", "classTopographicShading.html#a549e53336855e6526c368a694a0d597b", null ],
+    [ "apply", "classTopographicShading.html#a1d5e6210c25d9641dc8c0b188537c80a", null ],
     [ "define_level", "classTopographicShading.html#ade36907b1521a0a78cb878f352b74312", null ],
     [ "diagnostics", "classTopographicShading.html#ad1ab196a69d119eb3cdda5beba7bbcff", null ],
     [ "forcing_ready", "classTopographicShading.html#aff7024e81e4a77d458129fd7017b9d4f", null ],
     [ "geometry_ready", "classTopographicShading.html#a386c361eb884fec98249ccddeb3dc231", null ],
+    [ "has_direct_sun", "classTopographicShading.html#a5eec104a9d44023df6c418eaa077c8ec", null ],
     [ "initialize_geometry", "classTopographicShading.html#af6df655f797c995ea10fa9938bcc0927", null ],
     [ "interpolate_from_coarse", "classTopographicShading.html#a793d05cb80104a0e64327a89d5ad0712", null ],
+    [ "mark_shadows_updated", "classTopographicShading.html#a1d3d24953d927910975ee01bdec9a12b", null ],
     [ "raw", "classTopographicShading.html#a1ef2b751a8a8ad6ff6772cc9e6a15ca8", null ],
     [ "raw_fields", "classTopographicShading.html#a6f8b9a6fd2feec61fba53ebd1d633dcc", null ],
+    [ "set_raw_from_two_stream", "classTopographicShading.html#ada2134195a9a8918d5aafe946cb0f2da", null ],
     [ "set_sun", "classTopographicShading.html#a8ad5074d272180e506262190e44ac3d6", null ],
+    [ "shadows_need_update", "classTopographicShading.html#ab3a44edfca6f24e01336eb5f0b906a0c", null ],
     [ "m_levels", "classTopographicShading.html#a1467585ab1d0025fd5268ad8f63d37c1", null ]
 ];
