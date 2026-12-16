@@ -155,15 +155,14 @@ Functions</h2></td></tr>
 <div class="line"><a name="l00854"></a><span class="lineno">  854</span>&#160;    <span class="keywordflow">if</span> (crse_mf != <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a name="l00855"></a><span class="lineno">  855</span>&#160;        Vector&lt;BCRec&gt; bcs(1); <span class="comment">// unused by pc_interp, which needs no coarse ghost cells</span></div>
 <div class="line"><a name="l00856"></a><span class="lineno">  856</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
-<div class="line"><a name="l00857"></a><span class="lineno">  857</span>&#160;            bcs[0].setLo(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
-<div class="line"><a name="l00858"></a><span class="lineno">  858</span>&#160;            bcs[0].setHi(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
+<div class="line"><a name="l00857"></a><span class="lineno">  857</span>&#160;            bcs[0].setLo(dir, BCType::foextrap);</div>
+<div class="line"><a name="l00858"></a><span class="lineno">  858</span>&#160;            bcs[0].setHi(dir, BCType::foextrap);</div>
 <div class="line"><a name="l00859"></a><span class="lineno">  859</span>&#160;        }</div>
 <div class="line"><a name="l00860"></a><span class="lineno">  860</span>&#160;        InterpFromCoarseLevel(dst, IntVect(0), IntVect(0), *crse_mf, 0, 0, 1,</div>
 <div class="line"><a name="l00861"></a><span class="lineno">  861</span>&#160;                              crse_geom, fine_geom, ratio, &amp;pc_interp, bcs, 0);</div>
 <div class="line"><a name="l00862"></a><span class="lineno">  862</span>&#160;    }</div>
 <div class="line"><a name="l00863"></a><span class="lineno">  863</span>&#160;    <span class="keywordflow">if</span> (old_mf != <span class="keyword">nullptr</span>) { dst.ParallelCopy(*old_mf, 0, 0, 1); }</div>
 <div class="line"><a name="l00864"></a><span class="lineno">  864</span>&#160;}</div>
-<div class="ttc" id="anamespaceERFBCType_html_a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846"><div class="ttname"><a href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">ERFBCType::foextrap</a></div><div class="ttdeci">@ foextrap</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:320</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#abb6175c28b36d23f5dda2994ca4a85e7">ERF::MakeNewLevelFromCoarse()</a>, and <a class="el" href="classERF.html#aae7a3a76e08e54c618cf79b30ed2d73d">ERF::RemakeLevel()</a>.</p>
 <div class="dynheader">
@@ -235,8 +234,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00820"></a><span class="lineno">  820</span>&#160;        Vector&lt;BCRec&gt; bcs(ncomp); <span class="comment">// unused by pc_interp, which needs no coarse ghost cells</span></div>
 <div class="line"><a name="l00821"></a><span class="lineno">  821</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; ncomp; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
 <div class="line"><a name="l00822"></a><span class="lineno">  822</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
-<div class="line"><a name="l00823"></a><span class="lineno">  823</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setLo(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
-<div class="line"><a name="l00824"></a><span class="lineno">  824</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setHi(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
+<div class="line"><a name="l00823"></a><span class="lineno">  823</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setLo(dir, BCType::foextrap);</div>
+<div class="line"><a name="l00824"></a><span class="lineno">  824</span>&#160;                bcs[<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>].setHi(dir, BCType::foextrap);</div>
 <div class="line"><a name="l00825"></a><span class="lineno">  825</span>&#160;            }</div>
 <div class="line"><a name="l00826"></a><span class="lineno">  826</span>&#160;        }</div>
 <div class="line"><a name="l00827"></a><span class="lineno">  827</span>&#160;        InterpFromCoarseLevel(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a381cd8133166e8909183cb00eaec8da1">tmp</a>, IntVect(0), IntVect(0), *crse_mf, 0, 0, ncomp,</div>
@@ -359,8 +358,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;        Vector&lt;BCRec&gt; bcs(ncomp);</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a> : bcs) {</div>
 <div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> dir = 0; dir &lt; AMREX_SPACEDIM; ++dir) {</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;                <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a>.setLo(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;                <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a>.setHi(dir, <a class="code" href="namespaceERFBCType.html#a40fbdd5a379a92debb4bcaaccac6e01ca4a8d85af949a1ce567934e55c69c2846">BCType::foextrap</a>);</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;                <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a>.setLo(dir, BCType::foextrap);</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;                <a class="code" href="namespacemodule__mp__morr__two__moment.html#ae58541d74d21c2bf2d281dd74c3fb5f6">bc</a>.setHi(dir, BCType::foextrap);</div>
 <div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;            }</div>
 <div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;        }</div>
 <div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;        InterpFromCoarseLevel(new_sum, IntVect(0), IntVect(0), crse_scaled, 0, 0, ncomp,</div>

@@ -1070,6 +1070,22 @@ var namespaces_dup =
       [ "compute_saturation_vapfrac_null", "namespacesaturation__funcs.html#a9bd43c8bbe5f9fe965027489b52e6441", null ],
       [ "compute_saturation_vapfrac_null", "namespacesaturation__funcs.html#a3457f65a811cff737b96b5ff40332063", null ]
     ] ],
+    [ "SDAdvection", "namespaceSDAdvection.html", [
+      [ "advectionIntegratorName", "namespaceSDAdvection.html#ac15218768a70a7ce71caf239a0e34aff", null ],
+      [ "clampProbePositionForVel", "namespaceSDAdvection.html#a2331d5002d3a4a82cdc2fbb5ef267945", null ],
+      [ "isImpermeableWallBC", "namespaceSDAdvection.html#a4d0bfc8c4b475b453cf4b6a85e5ddcc7", null ],
+      [ "isNoSlipOrSurfaceLayerBC", "namespaceSDAdvection.html#ac27bc282d05100c6adee8baa8f29929b", null ],
+      [ "macGhostStoresWallVelocity", "namespaceSDAdvection.html#ad1c57c463ff2ce1e9ee1de4af08251fe", null ],
+      [ "normalWeights1D", "namespaceSDAdvection.html#a353d1bfde8136b2b2ce73709ee2671e6", null ],
+      [ "parseAdvectionIntegrator", "namespaceSDAdvection.html#afaa8f4c25973e37cdd44a68a17a8f790", null ],
+      [ "parseWallNormalInterp", "namespaceSDAdvection.html#a171d2e48c69781ebf3c11e772122e352", null ],
+      [ "parseWallTangentialInterp", "namespaceSDAdvection.html#ae31570398396305464731277a6502f86", null ],
+      [ "resolveAndValidateWallInterp", "namespaceSDAdvection.html#a0b6e7080e92ca9c43f6dacc2bfbc0ee2", null ],
+      [ "sd_mac_interpolate", "namespaceSDAdvection.html#afe67e86078895b900d1e9441eb840ee2", null ],
+      [ "tangentialWeights1D", "namespaceSDAdvection.html#a71366d6b9bf1756f31e6f966eafb626b", null ],
+      [ "wallNormalInterpName", "namespaceSDAdvection.html#ac5d774c285876fe3c033e2e78d44387d", null ],
+      [ "wallTangentialInterpName", "namespaceSDAdvection.html#a6738c5a4f356f7fa15c968be300e1885", null ]
+    ] ],
     [ "sea_level_pressure_diagnostics", "namespacesea__level__pressure__diagnostics.html", [
       [ "apply_shuell_correction", "namespacesea__level__pressure__diagnostics.html#a1f28d2771d140c2ac73836695eee9ed0", null ],
       [ "compute_from_erf_lowest_level_state", "namespacesea__level__pressure__diagnostics.html#af58b20b1a6675aed4a5d01200e3eeb7e", null ],
