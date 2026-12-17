@@ -244,6 +244,7 @@ var namespaces_dup =
     [ "erf_detail_SurfaceLayer", "namespaceerf__detail__SurfaceLayer.html", "namespaceerf__detail__SurfaceLayer" ],
     [ "erf_detail_to_REMORA", "namespaceerf__detail__to__REMORA.html", [
       [ "ApplyConservativeRemap", "namespaceerf__detail__to__REMORA.html#a473c9b9a2fd9cfcde8eadf24899eacfe", null ],
+      [ "ApplyFinerOceanFields", "namespaceerf__detail__to__REMORA.html#ab95296a3889a38706a87623de5de73dc", null ],
       [ "DefineOnSurfaceLayout", "namespaceerf__detail__to__REMORA.html#a8b3604949790c7202a5e6604711046f2", null ],
       [ "FillEastNorth", "namespaceerf__detail__to__REMORA.html#ae3d5b38497040d5a55ac10992e007d9d", null ],
       [ "FillFromCoarser", "namespaceerf__detail__to__REMORA.html#a1bf3bc4dac9ec4291fc35a1124d6ffc7", null ],

@@ -1,5 +1,10 @@
 var NAVTREEINDEX42 =
 {
+"classSurfaceLayer.html#a7c9e3980958aabd3b95a81fdc325411d":[2,0,282,206],
+"classSurfaceLayer.html#a7f7445d3fa3b3015b3db61ec78ce9c31":[2,0,282,108],
+"classSurfaceLayer.html#a7faee03e46d3adf23aaa8a43e7edd539":[2,0,282,193],
+"classSurfaceLayer.html#a7faf9946493893cfdebea2ab7fe4caee":[2,0,282,170],
+"classSurfaceLayer.html#a80b9a576d4db08489467f8ed04c549e6":[2,0,282,185],
 "classSurfaceLayer.html#a840dbc7f009282fdf8951863d37c6db7":[2,0,282,1],
 "classSurfaceLayer.html#a840dbc7f009282fdf8951863d37c6db7a0525d4394471c332f3c0a497584923d5":[2,0,282,1,0],
 "classSurfaceLayer.html#a840dbc7f009282fdf8951863d37c6db7a31b342f23cb16952131736824b9ccdd1":[2,0,282,1,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX42 =
 "classTerrainIF.html#adbdb5e110b8db7c013d34b8ecd3e7576":[2,0,289,24],
 "classTerrainIF.html#aecd6581c288aa552c200147254af5f80":[2,0,289,9],
 "classTerrainIF.html#af34c8abff7e400498701029213ad57e2":[2,0,289,18],
-"classTerrainIF.html#affb42a483802250af5defcc55a01e604":[2,0,289,22],
-"classTerrainIF.html#affefbab70d287964ee66805a0e62c7db":[2,0,289,6],
-"classTopographicShading.html":[2,0,291],
-"classTopographicShading.html#a1467585ab1d0025fd5268ad8f63d37c1":[2,0,291,18],
-"classTopographicShading.html#a1d3d24953d927910975ee01bdec9a12b":[2,0,291,12],
-"classTopographicShading.html#a1d5e6210c25d9641dc8c0b188537c80a":[2,0,291,4]
+"classTerrainIF.html#affb42a483802250af5defcc55a01e604":[2,0,289,22]
 };

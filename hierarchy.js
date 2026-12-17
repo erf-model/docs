@@ -1,5 +1,6 @@
 var hierarchy =
 [
+    [ "ERF::A2OPrecipSnapshot", "structERF_1_1A2OPrecipSnapshot.html", null ],
     [ "erf_actuator::ActuatorDeviceBuffers", "structerf__actuator_1_1ActuatorDeviceBuffers.html", null ],
     [ "adiabatic", "structadiabatic.html", null ],
     [ "adiabatic_charnock", "structadiabatic__charnock.html", null ],
@@ -119,6 +120,7 @@ var hierarchy =
     [ "surface_layer_stress::FaceStressResult", "structsurface__layer__stress_1_1FaceStressResult.html", null ],
     [ "erf_wall_thermodynamics::FaceWall", "structerf__wall__thermodynamics_1_1FaceWall.html", null ],
     [ "SurfaceModel::Field", "structSurfaceModel_1_1Field.html", null ],
+    [ "ERF::FinerOceanState", "structERF_1_1FinerOceanState.html", null ],
     [ "FireCoupler", "classFireCoupler.html", null ],
     [ "FireCouplingParams", "structFireCouplingParams.html", null ],
     [ "FireEngine", "classFireEngine.html", [
