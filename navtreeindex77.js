@@ -1,5 +1,12 @@
 var NAVTREEINDEX77 =
 {
+"structsurface__flux.html#a2b0de1c0098d3622e448a2d3e3049ebd":[2,0,266,8],
+"structsurface__flux.html#a444ce369ab47357482755d6984a1462a":[2,0,266,2],
+"structsurface__flux.html#a615988d983ab1eabfc02db6a684a7531":[2,0,266,0],
+"structsurface__flux.html#a6327a8246ae840acf1e96863ae767713":[2,0,266,1],
+"structsurface__flux.html#a6f66a7f868790814d4c30aee5c2502e5":[2,0,266,9],
+"structsurface__flux.html#a960909fe387424192cf802afccdc7bed":[2,0,266,4],
+"structsurface__flux.html#abd16b92a75ae384f9fe490b59f046b6a":[2,0,266,7],
 "structsurface__flux.html#ac390457058342bc443f62da67e0c96b0":[2,0,266,3],
 "structsurface__flux.html#acfc12e25aa94bb1cda85f4ed4cd59bcb":[2,0,266,6],
 "structsurface__flux__charnock.html":[2,0,267],

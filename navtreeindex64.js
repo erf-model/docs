@@ -1,5 +1,12 @@
 var NAVTREEINDEX64 =
 {
+"structSAMPrecipFaceState.html#a98961b345d25e32e69a6709f3dde99fc":[2,0,197,7],
+"structSAMPrecipFaceState.html#ad2bfe279784b592c7b85ee6c40a8fc51":[2,0,197,1],
+"structSAMPrecipFluxComponents.html":[2,0,198],
+"structSAMPrecipFluxComponents.html#a40101502c2211cf0001012f0e03f76af":[2,0,198,2],
+"structSAMPrecipFluxComponents.html#ae8edc029b5764e27edb4cc2ec82fb4a1":[2,0,198,1],
+"structSAMPrecipFluxComponents.html#af1ea00ef16467afaf9c369d15b24663f":[2,0,198,0],
+"structSAMPrecipSources.html":[2,0,199],
 "structSAMPrecipSources.html#a0e4ce1ba9e2029ac42a565f6f9e4597f":[2,0,199,10],
 "structSAMPrecipSources.html#a1b4023951fd2d53fbbca6e5b60dc9d08":[2,0,199,0],
 "structSAMPrecipSources.html#a47aed92133370513538f3e48a99dc2cf":[2,0,199,6],
@@ -242,12 +249,5 @@ var NAVTREEINDEX64 =
 "structShocColumnData.html#a2f07668d1ddf205bc42d1d9154ee2112":[2,0,234,61],
 "structShocColumnData.html#a306c5e03896f4c1c0e56d26b3518fc2a":[2,0,234,45],
 "structShocColumnData.html#a3303135724099955d94c16124ae6e087":[2,0,234,60],
-"structShocColumnData.html#a3a954609570ba3de080d4eab899ddf8a":[2,0,234,58],
-"structShocColumnData.html#a3c410d0cefc4b0028cd93d316845d12f":[2,0,234,33],
-"structShocColumnData.html#a3cd9317196f1fe648c1f00cb0d0a1274":[2,0,234,53],
-"structShocColumnData.html#a3ff60ca9bf142fb71c1e92e74a70e476":[2,0,234,29],
-"structShocColumnData.html#a401443c47a4b5417ca467483e46ef644":[2,0,234,30],
-"structShocColumnData.html#a40f8b829913c9cde4d591f5f8cb07730":[2,0,234,56],
-"structShocColumnData.html#a4da501b0b44e1cf8ec063965f6a58e1f":[2,0,234,65],
-"structShocColumnData.html#a5b6a4bffca3c0253270cd43cecbbcac6":[2,0,234,26]
+"structShocColumnData.html#a3a954609570ba3de080d4eab899ddf8a":[2,0,234,58]
 };

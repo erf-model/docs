@@ -1,5 +1,12 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__detail__ShocMoments.html#a286624a4c4fb8ce795c36a5096ae3d25":[1,0,34,5],
+"namespaceerf__detail__ShocMoments.html#a32c0d559f5ac5d94eec4b7a57ad6feac":[1,0,34,6],
+"namespaceerf__detail__ShocMoments.html#a3a7f4075a701063a20774c56ef0fe411":[1,0,34,1],
+"namespaceerf__detail__ShocMoments.html#a88bbe82786a88457c890e5d2e1c014bb":[1,0,34,15],
+"namespaceerf__detail__ShocMoments.html#a8b69e27c2b3f250ccca3500fc9cc0461":[1,0,34,2],
+"namespaceerf__detail__ShocMoments.html#a8e805cea1d738fe1510d88affebcb7d7":[1,0,34,11],
+"namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d":[1,0,34,4],
 "namespaceerf__detail__ShocMoments.html#ad621f50a74127c7956f0e1d3c89cb4d6":[1,0,34,0],
 "namespaceerf__detail__ShocMoments.html#ad77629ea0f2a15ac1efdec807cabd6cc":[1,0,34,13],
 "namespaceerf__detail__ShocMoments.html#ae1ab5ac8a786dbb2a6c642d1c0dd2cd0":[1,0,34,12],
@@ -242,12 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284e":[1,0,58,55],
 "namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284ea23c38a1f05a85a9c6707ec8cf9c83b80":[1,0,58,55,0],
 "namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284ea94e8a499539d1a472f3b5dbbb85508c0":[1,0,58,55,5],
-"namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284eabff5afef897fa400b1e441264555c0ef":[1,0,58,55,4],
-"namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284eac9fc4714730359980e89007f327c5b7d":[1,0,58,55,1],
-"namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284eae234de581c9c5ef91322f1469a585f9e":[1,0,58,55,6],
-"namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284eaeb633ae831f05ff0ad42ce6bfa01e499":[1,0,58,55,3],
-"namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284eaf31bbdd1b3e85bccd652680e16935819":[1,0,58,55,2],
-"namespaceerf__sbm.html#a1383fa5262d1490606d917f065e5c64b":[1,0,58,94],
-"namespaceerf__sbm.html#a181e3d55ad4eb4f53244a260bbd2d2a8":[1,0,58,84],
-"namespaceerf__sbm.html#a196324656da9600ee64b63799251386f":[1,0,58,112]
+"namespaceerf__sbm.html#a10d359268234c0d8706f5a89a54b284eabff5afef897fa400b1e441264555c0ef":[1,0,58,55,4]
 };

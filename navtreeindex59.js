@@ -1,5 +1,12 @@
 var NAVTREEINDEX59 =
 {
+"namespacesurface__diagnostics.html#a9122f8c636e3844b424279a993fa59b3":[1,0,130,1],
+"namespacesurface__diagnostics.html#a9ae90a5f756a64856f03db4f80fe1f78":[1,0,130,3],
+"namespacesurface__flux__diagnostics.html":[1,0,131],
+"namespacesurface__flux__diagnostics.html#a5c7726fdd46761f6211dd3e2e5cd5e0a":[1,0,131,1],
+"namespacesurface__flux__diagnostics.html#ab88d6e67865e46b0acde14fdb5411e5f":[1,0,131,0],
+"namespacesurface__layer__stress.html":[1,0,132],
+"namespacesurface__layer__stress.html#a5a26fea3011e6a5d2d9bbe1c770c98dd":[1,0,132,2],
 "namespacesurface__layer__stress.html#a9a45b74e34f33537f0c28bb17da95cdd":[1,0,132,1],
 "namespacewdm6__isohelper.html":[1,0,135],
 "namespacewdm6__isohelper.html#a7aaba4a33a422ebc4e58996cd82782fc":[1,0,135,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX59 =
 "structERF_1_1CFZFaceLayout.html#ad15a69cd6fe229d6a6444d9917fee846":[2,0,71,2,12],
 "structERF_1_1CFZFaceLayout.html#adc69dfbc498a39f96d34417931234c28":[2,0,71,2,14],
 "structERF_1_1CFZFaceLayout.html#ae3d2e39e63fbae94d6ca31f41c6336fb":[2,0,71,2,5],
-"structERF_1_1CFZFaceLayout.html#ae7cdff03adb35fecbbdab5f8b77c6173":[2,0,71,2,7],
-"structERF_1_1CFZFaceLayout.html#af38ac4bf1798dd4c287626bdfb954804":[2,0,71,2,0],
-"structERF_1_1CoupledSurfaceFieldsOnLevel.html":[2,0,71,3],
-"structERF_1_1CoupledSurfaceFieldsOnLevel.html#a03731fb17f64cc899a80c11aa4d8fbb0":[2,0,71,3,4],
-"structERF_1_1CoupledSurfaceFieldsOnLevel.html#a44ae65df30045c60b90b437bd078bcfd":[2,0,71,3,3],
-"structERF_1_1CoupledSurfaceFieldsOnLevel.html#a84cf740eadac235f2805e30ee9db2e81":[2,0,71,3,1],
-"structERF_1_1CoupledSurfaceFieldsOnLevel.html#a8d44806b0483612ddbaba1bf4ced52c6":[2,0,71,3,2],
-"structERF_1_1CoupledSurfaceFieldsOnLevel.html#abe32e98eb80f1963da15301b292dbbda":[2,0,71,3,0]
+"structERF_1_1CFZFaceLayout.html#ae7cdff03adb35fecbbdab5f8b77c6173":[2,0,71,2,7]
 };

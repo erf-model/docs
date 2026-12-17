@@ -1,5 +1,12 @@
 var NAVTREEINDEX76 =
 {
+"structplotfile2d_1_1SelectedWaterPathComponents.html#a5ad7ae94132de9a36e7ecfbe7ef19c9b":[2,0,32,16,1],
+"structplotfile2d_1_1SelectedWaterPathComponents.html#a7d9967551f6fecfb49b42f9314927d56":[2,0,32,16,2],
+"structplotfile2d_1_1WaterPathDescriptor.html":[2,0,32,15],
+"structplotfile2d_1_1WaterPathDescriptor.html#a428e413376e7e580ebe2a1c5c49c41cc":[2,0,32,15,0],
+"structplotfile2d_1_1WaterPathDescriptor.html#a430cc11ee9c944948145ecba0ea90f15":[2,0,32,15,2],
+"structplotfile2d_1_1WaterPathDescriptor.html#a84095135b3bc8cf2a491d35a4140139d":[2,0,32,15,1],
+"structplotfile2d_1_1erf__detail__Plotfile2DInterpolator_1_1SampledEarthWind.html":[2,0,32,0,0],
 "structplotfile2d_1_1erf__detail__Plotfile2DInterpolator_1_1SampledEarthWind.html#a1ede3ae58f1c93f10a337791ea9a1a93":[2,0,32,0,0,2],
 "structplotfile2d_1_1erf__detail__Plotfile2DInterpolator_1_1SampledEarthWind.html#aa74c7de2fbc416073258afcd485b442c":[2,0,32,0,0,0],
 "structplotfile2d_1_1erf__detail__Plotfile2DInterpolator_1_1SampledEarthWind.html#ae75efed2aa140a9dbb3128002bb8f5b9":[2,0,32,0,0,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX76 =
 "structsimilarity__funs.html#af2d77e837d453feccf9d5de094e1653b":[2,0,247,7],
 "structsimilarity__funs.html#af5408e8f3bea9ccdf4efe16d79dc783b":[2,0,247,19],
 "structsurface__flux.html":[2,0,266],
-"structsurface__flux.html#a01e8827b2f7e84c4d72496993822d806":[2,0,266,5],
-"structsurface__flux.html#a2b0de1c0098d3622e448a2d3e3049ebd":[2,0,266,8],
-"structsurface__flux.html#a444ce369ab47357482755d6984a1462a":[2,0,266,2],
-"structsurface__flux.html#a615988d983ab1eabfc02db6a684a7531":[2,0,266,0],
-"structsurface__flux.html#a6327a8246ae840acf1e96863ae767713":[2,0,266,1],
-"structsurface__flux.html#a6f66a7f868790814d4c30aee5c2502e5":[2,0,266,9],
-"structsurface__flux.html#a960909fe387424192cf802afccdc7bed":[2,0,266,4],
-"structsurface__flux.html#abd16b92a75ae384f9fe490b59f046b6a":[2,0,266,7]
+"structsurface__flux.html#a01e8827b2f7e84c4d72496993822d806":[2,0,266,5]
 };

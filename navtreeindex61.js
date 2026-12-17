@@ -1,5 +1,12 @@
 var NAVTREEINDEX61 =
 {
+"structIBSEBParams.html#a5b9457e0edb9947687397c0c35e2d85e":[2,0,117,58],
+"structIBSEBParams.html#a5f9cea745cdc1efe02cf19c7fdde8408":[2,0,117,36],
+"structIBSEBParams.html#a64b5546adcfca78c83d1937fef379511":[2,0,117,41],
+"structIBSEBParams.html#a66b2d3e67cee8ec8820392c416627c27":[2,0,117,5],
+"structIBSEBParams.html#a67dda7c7b0552b163997d3c029343d62":[2,0,117,35],
+"structIBSEBParams.html#a725489912ee4e6c71039eab3a1927057":[2,0,117,19],
+"structIBSEBParams.html#a73461c5d7f10d03ad53af3cf84000dea":[2,0,117,59],
 "structIBSEBParams.html#a74d9dc40f8dd465cc7a24da3a31910c4":[2,0,117,22],
 "structIBSEBParams.html#a76df8890d3abd0dadc131b630befea3b":[2,0,117,21],
 "structIBSEBParams.html#a8613e5c63a4f6cd0ad4247553a54d96e":[2,0,117,2],
@@ -242,12 +249,5 @@ var NAVTREEINDEX61 =
 "structMYNNLevel2.html#a2c96a00a9adfdf0247139127ec62e75a":[2,0,148,13],
 "structMYNNLevel2.html#a2d226d66711e6659f0428210f8283f9d":[2,0,148,6],
 "structMYNNLevel2.html#a324abb3040e8337972d976fa6689bab5":[2,0,148,17],
-"structMYNNLevel2.html#a5e7e202941dd61d8aa7f3367031c9b8f":[2,0,148,2],
-"structMYNNLevel2.html#a603d910b71e93ffc0201ceb728d071fc":[2,0,148,9],
-"structMYNNLevel2.html#a7363ba486b0015097a4ce5d3dc47c87d":[2,0,148,16],
-"structMYNNLevel2.html#a75e52da99ede6eb7b361e3ae12c08b1e":[2,0,148,1],
-"structMYNNLevel2.html#a8be91cd073c493f390653b79f0a8706c":[2,0,148,7],
-"structMYNNLevel2.html#a9db4e0ee0f3a124e8d702e806a361ef3":[2,0,148,15],
-"structMYNNLevel2.html#aaab2f004c0ddd5b3fce84004d9d450b6":[2,0,148,3],
-"structMYNNLevel2.html#ab4b88d6873a172ac886f94ea35c26a98":[2,0,148,4]
+"structMYNNLevel2.html#a5e7e202941dd61d8aa7f3367031c9b8f":[2,0,148,2]
 };

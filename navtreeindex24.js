@@ -1,5 +1,7 @@
 var NAVTREEINDEX24 =
 {
+"ERF__UpdateRhoThetaSources__SineMassFlux_8H.html":[3,0,1,23,76],
+"ERF__UpdateRhoThetaSources__SineMassFlux_8H.html#a074f996b9d4de4a7c5ded5ecde19a4b9":[3,0,1,23,76,7],
 "ERF__UpdateRhoThetaSources__SineMassFlux_8H.html#a45f695eec02e78435d0b4bc9226cb9ca":[3,0,1,23,76,5],
 "ERF__UpdateRhoThetaSources__SineMassFlux_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb":[3,0,1,23,76,1],
 "ERF__UpdateRhoThetaSources__SineMassFlux_8H.html#a558c29f4eee2cbf555fae643674b3aad":[3,0,1,23,76,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX24 =
 "ERF__WriteERFBdy_8H.html":[3,0,1,13,65],
 "ERF__WriteERFBdy_8H.html#a35945577595a7e7e572c8736a5853b86":[3,0,1,13,65,0],
 "ERF__WriteERFBdy_8H.html#a4ba4c9f003c9d6d1e09a4f224081ee53":[3,0,1,13,65,1],
-"ERF__WriteERFBdy_8H_source.html":[3,0,1,13,65],
-"ERF__WriteERFBdy_8cpp.html":[3,0,1,13,64],
-"ERF__WriteERFBdy_8cpp.html#acfa5f40e12f677468e3be4eb5fa82021":[3,0,1,13,64,0]
+"ERF__WriteERFBdy_8H_source.html":[3,0,1,13,65]
 };
