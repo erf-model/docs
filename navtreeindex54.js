@@ -1,5 +1,8 @@
 var NAVTREEINDEX54 =
 {
+"namespacemembers_func_p.html":[1,1,1,14],
+"namespacemembers_func_q.html":[1,1,1,15],
+"namespacemembers_func_r.html":[1,1,1,16],
 "namespacemembers_func_s.html":[1,1,1,17],
 "namespacemembers_func_t.html":[1,1,1,18],
 "namespacemembers_func_u.html":[1,1,1,19],
@@ -246,8 +249,5 @@ var NAVTREEINDEX54 =
 "namespacemodule__mp__morr__two__moment.html#a95b71c271b15479da45b7a88fde22e28":[1,0,97,35],
 "namespacemodule__mp__morr__two__moment.html#a95f7260eb26204385ba49fba8ea3fc06":[1,0,97,51],
 "namespacemodule__mp__morr__two__moment.html#a98fe6be53c8675061ed832c89cd4849e":[1,0,97,105],
-"namespacemodule__mp__morr__two__moment.html#a9a4ea1f7914e4c10c6eed275bcdd2410":[1,0,97,59],
-"namespacemodule__mp__morr__two__moment.html#a9ae256ecb27e810f6f108dd7e2b02b21":[1,0,97,116],
-"namespacemodule__mp__morr__two__moment.html#aa330873e417d10d5ba845f3d2ffface0":[1,0,97,78],
-"namespacemodule__mp__morr__two__moment.html#aa6446f0a5f0290a99fd1a5bc224c8245":[1,0,97,90]
+"namespacemodule__mp__morr__two__moment.html#a9a4ea1f7914e4c10c6eed275bcdd2410":[1,0,97,59]
 };

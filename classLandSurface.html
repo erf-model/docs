@@ -200,6 +200,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a9090edb82f819307c0b8279b8cf4b2af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aec9cf6040952676dc5f2c00518411f98"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLandSurface.html#aec9cf6040952676dc5f2c00518411f98">set_LSM_terrain_inputs</a> (const int &amp;lev, const amrex::Vector&lt; amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt;&gt; &amp;sst_in, const amrex::Vector&lt; amrex::Vector&lt; std::unique_ptr&lt; amrex::iMultiFab &gt;&gt;&gt; &amp;lmask_in)</td></tr>
 <tr class="separator:aec9cf6040952676dc5f2c00518411f98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20f1b448bc7ce71efe55aba424ef19ba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLandSurface.html#a20f1b448bc7ce71efe55aba424ef19ba">set_LSM_latitude_input</a> (const int &amp;lev, const amrex::MultiFab *latitude_in)</td></tr>
+<tr class="separator:a20f1b448bc7ce71efe55aba424ef19ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3afba8302e18341bf3ecb62202704817"><td class="memTemplParams" colspan="2">template&lt;class SurfModelType &gt; </td></tr>
 <tr class="memitem:a3afba8302e18341bf3ecb62202704817"><td class="memTemplItemLeft" align="right" valign="top">SurfModelType *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classLandSurface.html#a3afba8302e18341bf3ecb62202704817">get_model_lev</a> (const int &amp;lev)</td></tr>
 <tr class="separator:a3afba8302e18341bf3ecb62202704817"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -376,7 +378,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;                                             time, dt_advance, nstep,</div>
 <div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;                                             updated_lev0, z_nd);</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    }</div>
-<div class="ttc" id="aclassLandSurface_html_a7415e46b046f76ef34902fa6ef1ef628"><div class="ttname"><a href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">LandSurface::m_lsm_model</a></div><div class="ttdeci">amrex::Vector&lt; std::unique_ptr&lt; NullSurf &gt; &gt; m_lsm_model</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:489</div></div>
+<div class="ttc" id="aclassLandSurface_html_a7415e46b046f76ef34902fa6ef1ef628"><div class="ttname"><a href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">LandSurface::m_lsm_model</a></div><div class="ttdeci">amrex::Vector&lt; std::unique_ptr&lt; NullSurf &gt; &gt; m_lsm_model</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:494</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1170,9 +1172,9 @@ template&lt;class SurfModelType &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00456"></a><span class="lineno">  456</span>&#160;                                                  {</div>
-<div class="line"><a name="l00457"></a><span class="lineno">  457</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>SurfModelType*<span class="keyword">&gt;</span>(<a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev].get());</div>
-<div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;                                                  {</div>
+<div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>SurfModelType*<span class="keyword">&gt;</span>(<a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev].get());</div>
+<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1648,11 +1650,11 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00439"></a><span class="lineno">  439</span>&#160;        }</div>
 <div class="line"><a name="l00440"></a><span class="lineno">  440</span>&#160;    }</div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
-<div class="ttc" id="aclassLandSurface_html_a06a0bb4f12e604dbbd844bd4d2b0903f"><div class="ttname"><a href="classLandSurface.html#a06a0bb4f12e604dbbd844bd4d2b0903f">LandSurface::m_lsm_geom_lev</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Geometry &gt; m_lsm_geom_lev</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:495</div></div>
+<div class="ttc" id="aclassLandSurface_html_a06a0bb4f12e604dbbd844bd4d2b0903f"><div class="ttname"><a href="classLandSurface.html#a06a0bb4f12e604dbbd844bd4d2b0903f">LandSurface::m_lsm_geom_lev</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Geometry &gt; m_lsm_geom_lev</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:500</div></div>
 <div class="ttc" id="aclassLandSurface_html_a368a57f198d060805dcd615677366c3c"><div class="ttname"><a href="classLandSurface.html#a368a57f198d060805dcd615677366c3c">LandSurface::Get_Lsm_Geom</a></div><div class="ttdeci">amrex::Geometry Get_Lsm_Geom(const int &amp;lev)</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:159</div></div>
-<div class="ttc" id="aclassLandSurface_html_a5a134e93d42328bfaa9611a9e625e1bb"><div class="ttname"><a href="classLandSurface.html#a5a134e93d42328bfaa9611a9e625e1bb">LandSurface::m_lsm_data_lev</a></div><div class="ttdeci">amrex::Vector&lt; amrex::MultiFab &gt; m_lsm_data_lev</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:498</div></div>
+<div class="ttc" id="aclassLandSurface_html_a5a134e93d42328bfaa9611a9e625e1bb"><div class="ttname"><a href="classLandSurface.html#a5a134e93d42328bfaa9611a9e625e1bb">LandSurface::m_lsm_data_lev</a></div><div class="ttdeci">amrex::Vector&lt; amrex::MultiFab &gt; m_lsm_data_lev</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:503</div></div>
 <div class="ttc" id="aclassLandSurface_html_af125bc0c5860b3564afdfce10ec253ea"><div class="ttname"><a href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea">LandSurface::Get_Data_Ptr</a></div><div class="ttdeci">amrex::MultiFab * Get_Data_Ptr(const int &amp;lev, const int &amp;varIdx)</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:142</div></div>
-<div class="ttc" id="aclassLandSurface_html_af9c26970ce04b58725b9529fcc2fc62f"><div class="ttname"><a href="classLandSurface.html#af9c26970ce04b58725b9529fcc2fc62f">LandSurface::plot_file_lsm</a></div><div class="ttdeci">std::string plot_file_lsm</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:492</div></div>
+<div class="ttc" id="aclassLandSurface_html_af9c26970ce04b58725b9529fcc2fc62f"><div class="ttname"><a href="classLandSurface.html#af9c26970ce04b58725b9529fcc2fc62f">LandSurface::plot_file_lsm</a></div><div class="ttdeci">std::string plot_file_lsm</div><div class="ttdef"><b>Definition:</b> ERF_LandSurface.H:497</div></div>
 <div class="ttc" id="aclassSLM_html"><div class="ttname"><a href="classSLM.html">SLM</a></div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:226</div></div>
 <div class="ttc" id="anamespaceLSM__Type_html_a1f91f464cdbd194aca5086999bc8368ca3e1d8e64ee857df91bf47ac8b2340e4d"><div class="ttname"><a href="namespaceLSM__Type.html#a1f91f464cdbd194aca5086999bc8368ca3e1d8e64ee857df91bf47ac8b2340e4d">LSM_Type::SLM</a></div><div class="ttdeci">@ SLM</div><div class="ttdef"><b>Definition:</b> ERF_LSM_Types.H:8</div></div>
 <div class="ttc" id="anamespaceMicVar__Morr_html_a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821"><div class="ttname"><a href="namespaceMicVar__Morr.html#a5242c3427ed445ca47a525b6f49f0ecda281c2ff050bdb2a9349d3408926af821">MicVar_Morr::ng</a></div><div class="ttdeci">@ ng</div><div class="ttdef"><b>Definition:</b> ERF_Morrison.H:51</div></div>
@@ -1786,9 +1788,9 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00466"></a><span class="lineno">  466</span>&#160;    {</div>
-<div class="line"><a name="l00467"></a><span class="lineno">  467</span>&#160;        <a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev]-&gt;ReadCheckpoint(lev, checkpointname);</div>
-<div class="line"><a name="l00468"></a><span class="lineno">  468</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00471"></a><span class="lineno">  471</span>&#160;    {</div>
+<div class="line"><a name="l00472"></a><span class="lineno">  472</span>&#160;        <a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev]-&gt;ReadCheckpoint(lev, checkpointname);</div>
+<div class="line"><a name="l00473"></a><span class="lineno">  473</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2084,6 +2086,45 @@ Here is the call graph for this function:</div>
 </map>
 </div>
 
+</div>
+</div>
+<a id="a20f1b448bc7ce71efe55aba424ef19ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20f1b448bc7ce71efe55aba424ef19ba">&#9670;&nbsp;</a></span>set_LSM_latitude_input()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LandSurface::set_LSM_latitude_input </td>
+          <td>(</td>
+          <td class="paramtype">const int &amp;&#160;</td>
+          <td class="paramname"><em>lev</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::MultiFab *&#160;</td>
+          <td class="paramname"><em>latitude_in</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00456"></a><span class="lineno">  456</span>&#160;    {</div>
+<div class="line"><a name="l00457"></a><span class="lineno">  457</span>&#160;        <a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev]-&gt;set_latitude_input(latitude_in);</div>
+<div class="line"><a name="l00458"></a><span class="lineno">  458</span>&#160;    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a9090edb82f819307c0b8279b8cf4b2af"></a>
@@ -2565,9 +2606,9 @@ template&lt;class NewSurfModel &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00461"></a><span class="lineno">  461</span>&#160;    {</div>
-<div class="line"><a name="l00462"></a><span class="lineno">  462</span>&#160;        <a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev]-&gt;WriteCheckpoint(lev, checkpointname);</div>
-<div class="line"><a name="l00463"></a><span class="lineno">  463</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00466"></a><span class="lineno">  466</span>&#160;    {</div>
+<div class="line"><a name="l00467"></a><span class="lineno">  467</span>&#160;        <a class="code" href="classLandSurface.html#a7415e46b046f76ef34902fa6ef1ef628">m_lsm_model</a>[lev]-&gt;WriteCheckpoint(lev, checkpointname);</div>
+<div class="line"><a name="l00468"></a><span class="lineno">  468</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2640,7 +2681,7 @@ template&lt;class NewSurfModel &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="classLandSurface.html#a9ed6bc426a394b9f5804dd7c36054928">Advance()</a>, <a class="el" href="classLandSurface.html#ae2087847b83c6a9e4453ccaa110134ce">Define()</a>, <a class="el" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea">Get_Data_Ptr()</a>, <a class="el" href="classLandSurface.html#a2652af07555cc98d15d3516371fa42e6">Get_Data_Size()</a>, <a class="el" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d">Get_DataIdx()</a>, <a class="el" href="classLandSurface.html#a5f7107ef18334fd2dfcfcdf884ee18e5">Get_DataName()</a>, <a class="el" href="classLandSurface.html#a54efce4a3efcacd5399c6a608f67be9c">Get_DataNames()</a>, <a class="el" href="classLandSurface.html#a967a4b0772dc721d0242d38613ac430e">Get_Flux_Ptr()</a>, <a class="el" href="classLandSurface.html#ae21d7d4affc90b75f46bc1694a93d9fb">Get_Flux_Size()</a>, <a class="el" href="classLandSurface.html#a0a6643abe1f8bec54491e11b34961fe9">Get_FluxIdx()</a>, <a class="el" href="classLandSurface.html#a733b31ba358415cae19737ef499a1214">Get_FluxName()</a>, <a class="el" href="classLandSurface.html#a368a57f198d060805dcd615677366c3c">Get_Lsm_Geom()</a>, <a class="el" href="classLandSurface.html#a5370b1361bf2d397846db8f591a2c39f">Get_Lsm_Restart_Entries()</a>, <a class="el" href="classLandSurface.html#a64b3d7cf4056f77863c66724c460c834">Get_LSM_Step()</a>, <a class="el" href="classLandSurface.html#ab87eef475d975085cffffec277ecbdff">Get_LSM_Update_Status()</a>, <a class="el" href="classLandSurface.html#a3afba8302e18341bf3ecb62202704817">get_model_lev()</a>, <a class="el" href="classLandSurface.html#a09b7ee5d357ed95f7ddf64223ecccaa5">Get_WRFInputNames()</a>, <a class="el" href="classLandSurface.html#af9a3276f0bdb9a0345fb2c851ccf24d6">Has_Model()</a>, <a class="el" href="classLandSurface.html#a4561aef7fd4582be843cec880d1907cd">Init()</a>, <a class="el" href="classLandSurface.html#ab24f1618bb8d0bdb4c91ecd3addde230">Initialize_From_Source()</a>, <a class="el" href="classLandSurface.html#a4ee0eb34736ea67b8de898bc3dc045ce">Plot()</a>, <a class="el" href="classLandSurface.html#a1f2d63b59fabcadc126cdf5b00293c36">Plot_Lsm_Data()</a>, <a class="el" href="classLandSurface.html#a3bdcd06d33be9f3fde998de23c1530ba">Read_Lsm_Restart()</a>, <a class="el" href="classLandSurface.html#a95b3479e2cb47aab8992e5f187a472a5">ReadCheckpoint()</a>, <a class="el" href="classLandSurface.html#a138116d2fa2b98eeb1a12aa49fd5b33e">Remake_Level()</a>, <a class="el" href="classLandSurface.html#a58bc8a6e1b1369cd863f8b4f424a6270">ReSize()</a>, <a class="el" href="classLandSurface.html#a1775ba7a317c534e5fd8ddabfb3cdcde">Runs_Own_Land_Driver()</a>, <a class="el" href="classLandSurface.html#a5408c8431b8d66558ce3a689e899dae1">Set_Lev0_Data_Ptr()</a>, <a class="el" href="classLandSurface.html#ad3b6c30e50dcd0ff5dae2027cd7a6fc1">Set_Lev0_Flux_Ptr()</a>, <a class="el" href="classLandSurface.html#a9090edb82f819307c0b8279b8cf4b2af">set_LSM_precip_input()</a>, <a class="el" href="classLandSurface.html#a7f95e61b99bae607f988afa5cf7b831c">Set_LSM_Step()</a>, <a class="el" href="classLandSurface.html#aec9cf6040952676dc5f2c00518411f98">set_LSM_terrain_inputs()</a>, <a class="el" href="classLandSurface.html#a5ca29ff5c3233c3cece9e1cb3675a254">Set_Source_Ptrs()</a>, <a class="el" href="classLandSurface.html#a847d9928ab69c10a663de46b10c1e056">Set_WRF_Nest_Hierarchy()</a>, <a class="el" href="classLandSurface.html#a91df3382b60a6566b78a23c87b46f065">SetModel()</a>, <a class="el" href="classLandSurface.html#a3b3e9689bfbf433e3ba995ee3c7ff356">Update_Lsm_Vars_Lev()</a>, <a class="el" href="classLandSurface.html#afcb150f2d64cc46a8fbdc817d6fb9872">Update_Micro_Vars_Lev()</a>, <a class="el" href="classLandSurface.html#adc42b59dad9dc817ee882778a2b3d273">Update_State_Vars_Lev()</a>, <a class="el" href="classLandSurface.html#af47bbf3ff714cedf5bc64705f2e26023">Write_Lsm_Restart()</a>, and <a class="el" href="classLandSurface.html#a48ceaa918d97e2e3c65e984a32b8974b">WriteCheckpoint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classLandSurface.html#a9ed6bc426a394b9f5804dd7c36054928">Advance()</a>, <a class="el" href="classLandSurface.html#ae2087847b83c6a9e4453ccaa110134ce">Define()</a>, <a class="el" href="classLandSurface.html#af125bc0c5860b3564afdfce10ec253ea">Get_Data_Ptr()</a>, <a class="el" href="classLandSurface.html#a2652af07555cc98d15d3516371fa42e6">Get_Data_Size()</a>, <a class="el" href="classLandSurface.html#a98f17de631a0ea055d788ed04c928f0d">Get_DataIdx()</a>, <a class="el" href="classLandSurface.html#a5f7107ef18334fd2dfcfcdf884ee18e5">Get_DataName()</a>, <a class="el" href="classLandSurface.html#a54efce4a3efcacd5399c6a608f67be9c">Get_DataNames()</a>, <a class="el" href="classLandSurface.html#a967a4b0772dc721d0242d38613ac430e">Get_Flux_Ptr()</a>, <a class="el" href="classLandSurface.html#ae21d7d4affc90b75f46bc1694a93d9fb">Get_Flux_Size()</a>, <a class="el" href="classLandSurface.html#a0a6643abe1f8bec54491e11b34961fe9">Get_FluxIdx()</a>, <a class="el" href="classLandSurface.html#a733b31ba358415cae19737ef499a1214">Get_FluxName()</a>, <a class="el" href="classLandSurface.html#a368a57f198d060805dcd615677366c3c">Get_Lsm_Geom()</a>, <a class="el" href="classLandSurface.html#a5370b1361bf2d397846db8f591a2c39f">Get_Lsm_Restart_Entries()</a>, <a class="el" href="classLandSurface.html#a64b3d7cf4056f77863c66724c460c834">Get_LSM_Step()</a>, <a class="el" href="classLandSurface.html#ab87eef475d975085cffffec277ecbdff">Get_LSM_Update_Status()</a>, <a class="el" href="classLandSurface.html#a3afba8302e18341bf3ecb62202704817">get_model_lev()</a>, <a class="el" href="classLandSurface.html#a09b7ee5d357ed95f7ddf64223ecccaa5">Get_WRFInputNames()</a>, <a class="el" href="classLandSurface.html#af9a3276f0bdb9a0345fb2c851ccf24d6">Has_Model()</a>, <a class="el" href="classLandSurface.html#a4561aef7fd4582be843cec880d1907cd">Init()</a>, <a class="el" href="classLandSurface.html#ab24f1618bb8d0bdb4c91ecd3addde230">Initialize_From_Source()</a>, <a class="el" href="classLandSurface.html#a4ee0eb34736ea67b8de898bc3dc045ce">Plot()</a>, <a class="el" href="classLandSurface.html#a1f2d63b59fabcadc126cdf5b00293c36">Plot_Lsm_Data()</a>, <a class="el" href="classLandSurface.html#a3bdcd06d33be9f3fde998de23c1530ba">Read_Lsm_Restart()</a>, <a class="el" href="classLandSurface.html#a95b3479e2cb47aab8992e5f187a472a5">ReadCheckpoint()</a>, <a class="el" href="classLandSurface.html#a138116d2fa2b98eeb1a12aa49fd5b33e">Remake_Level()</a>, <a class="el" href="classLandSurface.html#a58bc8a6e1b1369cd863f8b4f424a6270">ReSize()</a>, <a class="el" href="classLandSurface.html#a1775ba7a317c534e5fd8ddabfb3cdcde">Runs_Own_Land_Driver()</a>, <a class="el" href="classLandSurface.html#a5408c8431b8d66558ce3a689e899dae1">Set_Lev0_Data_Ptr()</a>, <a class="el" href="classLandSurface.html#ad3b6c30e50dcd0ff5dae2027cd7a6fc1">Set_Lev0_Flux_Ptr()</a>, <a class="el" href="classLandSurface.html#a20f1b448bc7ce71efe55aba424ef19ba">set_LSM_latitude_input()</a>, <a class="el" href="classLandSurface.html#a9090edb82f819307c0b8279b8cf4b2af">set_LSM_precip_input()</a>, <a class="el" href="classLandSurface.html#a7f95e61b99bae607f988afa5cf7b831c">Set_LSM_Step()</a>, <a class="el" href="classLandSurface.html#aec9cf6040952676dc5f2c00518411f98">set_LSM_terrain_inputs()</a>, <a class="el" href="classLandSurface.html#a5ca29ff5c3233c3cece9e1cb3675a254">Set_Source_Ptrs()</a>, <a class="el" href="classLandSurface.html#a847d9928ab69c10a663de46b10c1e056">Set_WRF_Nest_Hierarchy()</a>, <a class="el" href="classLandSurface.html#a91df3382b60a6566b78a23c87b46f065">SetModel()</a>, <a class="el" href="classLandSurface.html#a3b3e9689bfbf433e3ba995ee3c7ff356">Update_Lsm_Vars_Lev()</a>, <a class="el" href="classLandSurface.html#afcb150f2d64cc46a8fbdc817d6fb9872">Update_Micro_Vars_Lev()</a>, <a class="el" href="classLandSurface.html#adc42b59dad9dc817ee882778a2b3d273">Update_State_Vars_Lev()</a>, <a class="el" href="classLandSurface.html#af47bbf3ff714cedf5bc64705f2e26023">Write_Lsm_Restart()</a>, and <a class="el" href="classLandSurface.html#a48ceaa918d97e2e3c65e984a32b8974b">WriteCheckpoint()</a>.</p>
 
 </div>
 </div>

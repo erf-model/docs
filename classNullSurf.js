@@ -46,6 +46,7 @@ var classNullSurf =
     [ "Read_Lsm_Restart", "classNullSurf.html#aa7d199ad9edeaf1cbcc054d2fc6b3291", null ],
     [ "ReadCheckpoint", "classNullSurf.html#adb88bd4cb3c6837832fc1687ee5c69b8", null ],
     [ "Runs_Own_Land_Driver", "classNullSurf.html#a175d1bfd716c2ea84d581d5a1b468b19", null ],
+    [ "set_latitude_input", "classNullSurf.html#a268b146e210e9526129f4c12a504f1f2", null ],
     [ "Set_LSM_Step", "classNullSurf.html#a3943b8ca0bfd25215d05cdc33a5efa5a", null ],
     [ "set_precip_input", "classNullSurf.html#a918a0746f1530fd980e35eb9f6d05c21", null ],
     [ "set_terrain_inputs", "classNullSurf.html#a620d896055f61f067ca8ee7d0cf175aa", null ],

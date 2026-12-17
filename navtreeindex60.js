@@ -1,5 +1,8 @@
 var NAVTREEINDEX60 =
 {
+"structERF_1_1CoupledSurfaceFieldsOnLevel.html#ac0abd7cf033e935d99e74b1b29883f12":[2,0,71,3,5],
+"structERF_1_1CoupledSurfaceFieldsOnLevel.html#ae5596c30b52428d40c8dc41531c2ccce":[2,0,71,3,6],
+"structERF_1_1DtEstimateInfo.html":[2,0,71,4],
 "structERF_1_1DtEstimateInfo.html#a30a2ea55f30f11e4385e95d4967c2e4f":[2,0,71,4,0],
 "structERF_1_1DtEstimateInfo.html#a3c0701dd50792df53031db19fd997a70":[2,0,71,4,1],
 "structERF_1_1DtEstimateInfo.html#a4fdf4cb05d5a0b35fa78f0a0bbfa041c":[2,0,71,4,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX60 =
 "structIBSEBParams.html#a66b2d3e67cee8ec8820392c416627c27":[2,0,117,5],
 "structIBSEBParams.html#a67dda7c7b0552b163997d3c029343d62":[2,0,117,35],
 "structIBSEBParams.html#a725489912ee4e6c71039eab3a1927057":[2,0,117,19],
-"structIBSEBParams.html#a73461c5d7f10d03ad53af3cf84000dea":[2,0,117,59],
-"structIBSEBParams.html#a74d9dc40f8dd465cc7a24da3a31910c4":[2,0,117,22],
-"structIBSEBParams.html#a76df8890d3abd0dadc131b630befea3b":[2,0,117,21],
-"structIBSEBParams.html#a8613e5c63a4f6cd0ad4247553a54d96e":[2,0,117,2]
+"structIBSEBParams.html#a73461c5d7f10d03ad53af3cf84000dea":[2,0,117,59]
 };

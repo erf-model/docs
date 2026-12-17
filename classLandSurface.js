@@ -36,6 +36,7 @@ var classLandSurface =
     [ "Runs_Own_Land_Driver", "classLandSurface.html#a1775ba7a317c534e5fd8ddabfb3cdcde", null ],
     [ "Set_Lev0_Data_Ptr", "classLandSurface.html#a5408c8431b8d66558ce3a689e899dae1", null ],
     [ "Set_Lev0_Flux_Ptr", "classLandSurface.html#ad3b6c30e50dcd0ff5dae2027cd7a6fc1", null ],
+    [ "set_LSM_latitude_input", "classLandSurface.html#a20f1b448bc7ce71efe55aba424ef19ba", null ],
     [ "set_LSM_precip_input", "classLandSurface.html#a9090edb82f819307c0b8279b8cf4b2af", null ],
     [ "Set_LSM_Step", "classLandSurface.html#a7f95e61b99bae607f988afa5cf7b831c", null ],
     [ "set_LSM_terrain_inputs", "classLandSurface.html#aec9cf6040952676dc5f2c00518411f98", null ],

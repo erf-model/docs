@@ -1,5 +1,8 @@
 var NAVTREEINDEX49 =
 {
+"namespaceSDAdvection.html#ad1c57c463ff2ce1e9ee1de4af08251fe":[1,0,119,4],
+"namespaceSDAdvection.html#ae31570398396305464731277a6502f86":[1,0,119,8],
+"namespaceSDAdvection.html#afaa8f4c25973e37cdd44a68a17a8f790":[1,0,119,6],
 "namespaceSDAdvection.html#afe67e86078895b900d1e9441eb840ee2":[1,0,119,10],
 "namespaceSLMDefaultParams.html":[1,0,126],
 "namespaceSLMDefaultParams.html#a1b7ccb6fd49624362712db8fc78092a2":[1,0,126,13],
@@ -246,8 +249,5 @@ var NAVTREEINDEX49 =
 "namespaceerf__auxiliary.html#aed47fb1b2c0b515b847565a133a3a78c":[1,0,11,38],
 "namespaceerf__auxiliary.html#af28d0ab356c63f806da09e7b3b09267e":[1,0,11,39],
 "namespaceerf__auxiliary.html#af88d6cddb925fe25cb4fdd914f012777":[1,0,11,50],
-"namespaceerf__auxiliary.html#af8b38e575d2e3ef2765351ec709f60f4":[1,0,11,61],
-"namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html":[1,0,11,0],
-"namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html#a136f844fde7597a3aac85f1b2a6fa0b8":[1,0,11,0,0],
-"namespaceerf__auxiliary_1_1erf__detail__AuxiliaryDiffusion.html#a4bbbbd63de66963fe556facf00763edf":[1,0,11,0,3]
+"namespaceerf__auxiliary.html#af8b38e575d2e3ef2765351ec709f60f4":[1,0,11,61]
 };

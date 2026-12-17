@@ -153,6 +153,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a918a0746f1530fd980e35eb9f6d05c21"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a620d896055f61f067ca8ee7d0cf175aa"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#a620d896055f61f067ca8ee7d0cf175aa">set_terrain_inputs</a> (const amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;, const amrex::Vector&lt; std::unique_ptr&lt; amrex::iMultiFab &gt;&gt; &amp;)</td></tr>
 <tr class="separator:a620d896055f61f067ca8ee7d0cf175aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a268b146e210e9526129f4c12a504f1f2"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#a268b146e210e9526129f4c12a504f1f2">set_latitude_input</a> (const amrex::MultiFab *)</td></tr>
+<tr class="separator:a268b146e210e9526129f4c12a504f1f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a232e36cf53d8a696b99b2888e24173e4"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#a232e36cf53d8a696b99b2888e24173e4">Lsm_Type</a> ()</td></tr>
 <tr class="separator:a232e36cf53d8a696b99b2888e24173e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a090559e50a832298f7dfa297bd2d122f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullSurf.html#a090559e50a832298f7dfa297bd2d122f">WriteCheckpoint</a> (const int &amp;, const std::string &amp;) const</td></tr>
@@ -523,7 +525,7 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -595,7 +597,7 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -652,7 +654,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#a737f18561f6b8de7fe3da1d22bf74a6c">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;{ <span class="keywordflow">return</span> {}; }</div>
+<div class="fragment"><div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;{ <span class="keywordflow">return</span> {}; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -680,7 +682,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#a348cd5be86064baca3a2ecc09ba1d14b">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
+<div class="fragment"><div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -708,7 +710,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ad2129ba7d472088db4c01c20b644c040">SLM</a>, and <a class="el" href="classNOAHMP.html#a52bc16ee1108070e6097f862df4ccc05">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -930,8 +932,8 @@ Here is the call graph for this function:</div>
 <p>Returns the atmospheric geometry used by coupling fields. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ade04a281a6a692f49b1614274a8194fa">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#ac722d317f14ff1793ce7a38362987513">m_lsm_geom</a>; }</div>
-<div class="ttc" id="aclassNullSurf_html_ac722d317f14ff1793ce7a38362987513"><div class="ttname"><a href="classNullSurf.html#ac722d317f14ff1793ce7a38362987513">NullSurf::m_lsm_geom</a></div><div class="ttdeci">amrex::Geometry m_lsm_geom</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:321</div></div>
+<div class="fragment"><div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#ac722d317f14ff1793ce7a38362987513">m_lsm_geom</a>; }</div>
+<div class="ttc" id="aclassNullSurf_html_ac722d317f14ff1793ce7a38362987513"><div class="ttname"><a href="classNullSurf.html#ac722d317f14ff1793ce7a38362987513">NullSurf::m_lsm_geom</a></div><div class="ttdeci">amrex::Geometry m_lsm_geom</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:322</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -960,7 +962,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a900ca60e28871a22974a9f9267c8a4ab">SLM</a>, and <a class="el" href="classNOAHMP.html#ac42a2aebccae893030a21d75de5f0f72">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -988,8 +990,8 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#accf5369cbeeab014dd8aab4ed28c3516">SLM</a>, and <a class="el" href="classNOAHMP.html#a55eed6ab58df45bbbc5c47392608e8aa">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#a00480a80b00d313460c898669225b2ef">NullSurf::m_lsm_size</a>; }</div>
-<div class="ttc" id="aclassNullSurf_html_a00480a80b00d313460c898669225b2ef"><div class="ttname"><a href="classNullSurf.html#a00480a80b00d313460c898669225b2ef">NullSurf::m_lsm_size</a></div><div class="ttdeci">int m_lsm_size</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:320</div></div>
+<div class="fragment"><div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#a00480a80b00d313460c898669225b2ef">NullSurf::m_lsm_size</a>; }</div>
+<div class="ttc" id="aclassNullSurf_html_a00480a80b00d313460c898669225b2ef"><div class="ttname"><a href="classNullSurf.html#a00480a80b00d313460c898669225b2ef">NullSurf::m_lsm_size</a></div><div class="ttdeci">int m_lsm_size</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:321</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1018,7 +1020,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a2035768824f67d7bd553c86292909376">SLM</a>, and <a class="el" href="classNOAHMP.html#a3cd82ff36552a3ec31a1e646b21b3395">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;{ <span class="keywordflow">return</span> (-1); }</div>
+<div class="fragment"><div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;{ <span class="keywordflow">return</span> (-1); }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1047,8 +1049,8 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#aa184e09e8d8e0c1123e5b1f79574dda1">SLM</a>, and <a class="el" href="classNOAHMP.html#a05bc395e7bba1c8a19c37b5bfe95160a">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#af3849ee01ca4299dc35079c60b91c017">dataname</a>; }</div>
-<div class="ttc" id="aclassNullSurf_html_af3849ee01ca4299dc35079c60b91c017"><div class="ttname"><a href="classNullSurf.html#af3849ee01ca4299dc35079c60b91c017">NullSurf::dataname</a></div><div class="ttdeci">std::string dataname</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:322</div></div>
+<div class="fragment"><div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#af3849ee01ca4299dc35079c60b91c017">dataname</a>; }</div>
+<div class="ttc" id="aclassNullSurf_html_af3849ee01ca4299dc35079c60b91c017"><div class="ttname"><a href="classNullSurf.html#af3849ee01ca4299dc35079c60b91c017">NullSurf::dataname</a></div><div class="ttdeci">std::string dataname</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:323</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1077,7 +1079,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a0f620560951627b138e0d6311fd47caa">SLM</a>, and <a class="el" href="classNOAHMP.html#af532cd1d9c164e48a41197058abce6f9">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1105,7 +1107,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a8dd77244163b032e22f1bf7ecc6e0eda">SLM</a>, and <a class="el" href="classNOAHMP.html#a5225d1e21e4974e966f4410f9560a5cf">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#a00480a80b00d313460c898669225b2ef">NullSurf::m_lsm_size</a>; }</div>
+<div class="fragment"><div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#a00480a80b00d313460c898669225b2ef">NullSurf::m_lsm_size</a>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1134,7 +1136,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a86950b6e9bd771a606c618517fdaa515">SLM</a>, and <a class="el" href="classNOAHMP.html#aae89aa43ead6e46507a8a2aca6ae14b5">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;{ <span class="keywordflow">return</span> (-1); }</div>
+<div class="fragment"><div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;{ <span class="keywordflow">return</span> (-1); }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1163,8 +1165,8 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ac39c8fa006d56c4248f5608666dfff54">SLM</a>, and <a class="el" href="classNOAHMP.html#a15624320849a5fffe20fec9afb86b06e">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#a6e0f0ff82e70b6126db8ed148b512ea2">fluxname</a>; }</div>
-<div class="ttc" id="aclassNullSurf_html_a6e0f0ff82e70b6126db8ed148b512ea2"><div class="ttname"><a href="classNullSurf.html#a6e0f0ff82e70b6126db8ed148b512ea2">NullSurf::fluxname</a></div><div class="ttdeci">std::string fluxname</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:323</div></div>
+<div class="fragment"><div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#a6e0f0ff82e70b6126db8ed148b512ea2">fluxname</a>; }</div>
+<div class="ttc" id="aclassNullSurf_html_a6e0f0ff82e70b6126db8ed148b512ea2"><div class="ttname"><a href="classNullSurf.html#a6e0f0ff82e70b6126db8ed148b512ea2">NullSurf::fluxname</a></div><div class="ttdeci">std::string fluxname</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:324</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1192,7 +1194,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a8f171cb4d7b8c32b5158f7ac7d518ad7">SLM</a>, and <a class="el" href="classNOAHMP.html#a58ac548922dda67e399d270c7eb2e85e">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#ac722d317f14ff1793ce7a38362987513">m_lsm_geom</a>; }</div>
+<div class="fragment"><div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#ac722d317f14ff1793ce7a38362987513">m_lsm_geom</a>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1221,7 +1223,7 @@ Here is the call graph for this function:</div>
 <p>Returns whether the reference-level atmospheric fields have been filled. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a2eb4c166e65e7ecb888ac3c53d4e1278">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1273,7 +1275,7 @@ Here is the call graph for this function:</div>
 <p>Transfers exposed state from a source AMR level. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a0bce778ff8b9e5b4cea59240ba312f27">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1391,7 +1393,7 @@ Here is the call graph for this function:</div>
 <p>Rebuilds a land-surface level after its atmospheric grid changes. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ac5df3dd4e41fc1523c53da90964e5b38">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1430,7 +1432,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#ac1d2918078c0bc61650383dab13966a9">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1469,7 +1471,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#ab6aea8619bf47a1f2dc0e6cbbde6b2ec">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1509,7 +1511,7 @@ Here is the call graph for this function:</div>
 <p>Registers an exposed source data field. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ac4f9c5a94062db21082cc7eb1ef0d3bd">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1549,7 +1551,7 @@ Here is the call graph for this function:</div>
 <p>Registers an exposed source flux field. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a9cd3b475a197c5b9d94dbe1de19ec0c9">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1579,7 +1581,7 @@ Here is the call graph for this function:</div>
 <p>Registers whether the source level's atmospheric fields have been filled. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ac902b51925fe2e521a0132dadb225de3">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;{}</div>
+<div class="fragment"><div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;{}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1619,7 +1621,7 @@ Here is the call graph for this function:</div>
 <p>Registers a 2D surface state field of the source level. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ae3900ae28496012c14e4c1c466e26433">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1659,7 +1661,7 @@ Here is the call graph for this function:</div>
 <p>Registers a private source state field. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a76c745dc3ab4f0cfd5cc6f77e46fde68">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;    {}</div>
+<div class="fragment"><div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;    {}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1689,7 +1691,7 @@ Here is the call graph for this function:</div>
 <p>Returns a 2D surface state field required for transfer. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a7d1ff9d33208d30a1ac9ae701dc5119c">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1718,7 +1720,7 @@ Here is the call graph for this function:</div>
 <p>Returns the number of 2D surface state fields kept outside lsm_data that carry state from one step to the next, and so are transferred when a level is made or remade. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a2d27cc1677119e290eeaa4b729b87a8e">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
+<div class="fragment"><div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1746,7 +1748,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a9e0d7af753788bbb8f9ff445f9c85367">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
+<div class="fragment"><div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1776,7 +1778,7 @@ Here is the call graph for this function:</div>
 <p>Returns a private state field required for transfer. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#ac72519c5323204c95a7a8628035996a1">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1805,7 +1807,7 @@ Here is the call graph for this function:</div>
 <p>Returns the number of private state fields required for transfer. </p>
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a2bd8147bcb5944d7a2e43034b5238e50">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
+<div class="fragment"><div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;{ <span class="keywordflow">return</span> 0; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1833,8 +1835,8 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a16d679cc05ce9839175dee5e3194c7cc">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#af72223f3e91bdf350ca767a706d9974d">wrfinput_map</a>; }</div>
-<div class="ttc" id="aclassNullSurf_html_af72223f3e91bdf350ca767a706d9974d"><div class="ttname"><a href="classNullSurf.html#af72223f3e91bdf350ca767a706d9974d">NullSurf::wrfinput_map</a></div><div class="ttdeci">std::unordered_map&lt; std::string, std::string &gt; wrfinput_map</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:325</div></div>
+<div class="fragment"><div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="classNullSurf.html#af72223f3e91bdf350ca767a706d9974d">wrfinput_map</a>; }</div>
+<div class="ttc" id="aclassNullSurf_html_af72223f3e91bdf350ca767a706d9974d"><div class="ttname"><a href="classNullSurf.html#af72223f3e91bdf350ca767a706d9974d">NullSurf::wrfinput_map</a></div><div class="ttdeci">std::unordered_map&lt; std::string, std::string &gt; wrfinput_map</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:326</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1892,7 +1894,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#a60f3cea25a3041d994c36c69ec0685b8">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;{ }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classNullSurf.html#aa7d199ad9edeaf1cbcc054d2fc6b3291">Read_Lsm_Restart()</a>.</p>
 <div class="dynheader">
@@ -1942,10 +1944,10 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#a7ff4c6771c50b4818187b188992baad5">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    {</div>
-<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;        <a class="code" href="classNullSurf.html#ad91a324287147f1154d361f023242c34">Read_Lsm_Restart</a>(dir);</div>
-<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    }</div>
-<div class="ttc" id="aclassNullSurf_html_ad91a324287147f1154d361f023242c34"><div class="ttname"><a href="classNullSurf.html#ad91a324287147f1154d361f023242c34">NullSurf::Read_Lsm_Restart</a></div><div class="ttdeci">virtual void Read_Lsm_Restart(const std::string &amp;)</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:302</div></div>
+<div class="fragment"><div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;    {</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;        <a class="code" href="classNullSurf.html#ad91a324287147f1154d361f023242c34">Read_Lsm_Restart</a>(dir);</div>
+<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    }</div>
+<div class="ttc" id="aclassNullSurf_html_ad91a324287147f1154d361f023242c34"><div class="ttname"><a href="classNullSurf.html#ad91a324287147f1154d361f023242c34">NullSurf::Read_Lsm_Restart</a></div><div class="ttdeci">virtual void Read_Lsm_Restart(const std::string &amp;)</div><div class="ttdef"><b>Definition:</b> ERF_NullSurf.H:303</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1993,7 +1995,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a9bc2b90497aadf876bc2d593056e9a9c">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2021,7 +2023,36 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#adf01af6f8ca375aa56b66a68da72d6be">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;{ <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a268b146e210e9526129f4c12a504f1f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a268b146e210e9526129f4c12a504f1f2">&#9670;&nbsp;</a></span>set_latitude_input()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void NullSurf::set_latitude_input </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::MultiFab *&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented in <a class="el" href="classSLM.html#aa0a8a82b8ebaf12b7914e9bff134d597">SLM</a>.</p>
+<div class="fragment"><div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2050,7 +2081,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#ac2c06f896a91768d2e0ed99216a68268">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2147,7 +2178,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#a01da5b8be1f93eead298749bda2257f4">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2277,7 +2308,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classNOAHMP.html#a354150974c9660e4196eab7986a8d169">NOAHMP</a>.</p>
-<div class="fragment"><div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2316,7 +2347,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classSLM.html#a4c603b404212f35ee551589ba68e7934">SLM</a>.</p>
-<div class="fragment"><div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;{ }</div>
+<div class="fragment"><div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;{ }</div>
 </div><!-- fragment -->
 </div>
 </div>

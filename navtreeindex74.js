@@ -1,5 +1,9 @@
 var NAVTREEINDEX74 =
 {
+"structmoeng__flux__eb.html#a8380f8f3dbd4f6ed5bc8b93d00646e04":[2,0,139,2],
+"structmoeng__flux__eb.html#a8f982115ffb0a0874df9781ef9aba5e4":[2,0,139,4],
+"structmoeng__flux__eb.html#aac739cb1b91c92c0306c58ad00a394c7":[2,0,139,1],
+"structmoeng__flux__eb.html#ae87b9cba8e39106cccc46d20031f0d15":[2,0,139,5],
 "structmost__aitken.html":[2,0,143],
 "structmost__aitken.html#a1fd176ed350fb64ebc889093ec523217":[2,0,143,6],
 "structmost__aitken.html#a2f35837b6031ef7fcc9100c10f55edf3":[2,0,143,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX74 =
 "structmynnedmf_1_1MYNNTendMassFlux.html#a1d42579b97cc56c4d249bf5dfbcb01e3":[2,0,27,16,24],
 "structmynnedmf_1_1MYNNTendMassFlux.html#a291887457b63fadf440483bbcb98ca68":[2,0,27,16,19],
 "structmynnedmf_1_1MYNNTendMassFlux.html#a3eb6fcb5e292abb496b849559124f5f3":[2,0,27,16,16],
-"structmynnedmf_1_1MYNNTendMassFlux.html#a493c6ffcc8566b70fd00bb272fbf5725":[2,0,27,16,11],
-"structmynnedmf_1_1MYNNTendMassFlux.html#a4a783e09a4c7729672f14e4d96fe611d":[2,0,27,16,27],
-"structmynnedmf_1_1MYNNTendMassFlux.html#a59cd2e2a03db072d08f22b1eb9baf3a6":[2,0,27,16,15],
-"structmynnedmf_1_1MYNNTendMassFlux.html#a5f32a983689d91dadde26b8c65a75d70":[2,0,27,16,20],
-"structmynnedmf_1_1MYNNTendMassFlux.html#a6eccdb8484260bb9a8e4d9bb9d936f8c":[2,0,27,16,3]
+"structmynnedmf_1_1MYNNTendMassFlux.html#a493c6ffcc8566b70fd00bb272fbf5725":[2,0,27,16,11]
 };

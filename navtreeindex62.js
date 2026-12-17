@@ -1,5 +1,8 @@
 var NAVTREEINDEX62 =
 {
+"structMYNNLevel2.html#abc9b48297d9605827e5cb375ba714050":[2,0,148,11],
+"structMYNNLevel2.html#adf860e39bf0bada5d9f10d92282f3e1c":[2,0,148,14],
+"structMYNNLevel2.html#afcbf928ab13e2f21e0491d99cb0d4daf":[2,0,148,10],
 "structMYNNLevel25.html":[2,0,149],
 "structMYNNLevel25.html#a183889654d8da15f165f6385f05bb5ba":[2,0,149,14],
 "structMYNNLevel25.html#a1f85d50fe35885cc85198ca50d0e9bd6":[2,0,149,12],
@@ -246,8 +249,5 @@ var NAVTREEINDEX62 =
 "structPlaneSampler.html#aba5c1bc221aa7f01fa2c38c659aba9f7":[2,0,174,10],
 "structPlaneSampler.html#aee3fbd4f1d9d51e77a7448402ce446b2":[2,0,174,1],
 "structProbParmDefaults.html":[2,0,177],
-"structProbParmDefaults.html#a16db7fa78b123f2a956bacbce26f32c6":[2,0,177,1],
-"structProbParmDefaults.html#af75997d9e4a94ab3b221657799ef720f":[2,0,177,0],
-"structRRTMGPSolarChoice.html":[2,0,188],
-"structRRTMGPSolarChoice.html#a11a7faa755c9b007873635709cd70d2f":[2,0,188,1]
+"structProbParmDefaults.html#a16db7fa78b123f2a956bacbce26f32c6":[2,0,177,1]
 };

@@ -163,6 +163,7 @@ var structSolverChoice =
     [ "is_land", "structSolverChoice.html#aaa8cc5fbba74165646c04cc362e6e67e", null ],
     [ "lagged_mp_heating", "structSolverChoice.html#a2322cbb1eacc4328784dc3d9a9315784", null ],
     [ "large_scale_forcing", "structSolverChoice.html#aa3de088f6f966076c86eccf17a01c60e", null ],
+    [ "latitude", "structSolverChoice.html#a4332b70fddf073ead852859b546cabca", null ],
     [ "lsf_file", "structSolverChoice.html#ac779df5bf3176c665c23ae2a7d810a07", null ],
     [ "lsf_timescale", "structSolverChoice.html#a8a7262c60b43f1cf6b0463a7ffdca1fd", null ],
     [ "lsm_type", "structSolverChoice.html#aa259b30ab75647be9fcd4618fc409b0b", null ],
