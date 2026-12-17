@@ -22,6 +22,7 @@ var classWindFarm =
     [ "set_turb_spec", "classWindFarm.html#aabf18956cad4a8546eb60ff8300c94c8", null ],
     [ "set_turb_spec_extra", "classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e", null ],
     [ "set_turb_zloc", "classWindFarm.html#a96dece68a0162ab67e1217e252076c09", null ],
+    [ "set_write_power_output", "classWindFarm.html#adeb9c7c7a0341e0f76151f8123a642e6", null ],
     [ "SetModel", "classWindFarm.html#a638bdc717e37526689d507a5cd36735e", null ],
     [ "write_actuator_disks_vtk", "classWindFarm.html#a759d6e1b93757a50ff7001382399ae9c", null ],
     [ "write_turbine_locations_vtk", "classWindFarm.html#ad777d1138832963ea3158ec66c86e0c7", null ],

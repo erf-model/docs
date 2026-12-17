@@ -7,6 +7,11 @@ var classForceRestoreSnow =
       [ "FreshSnow", "classForceRestoreSnow.html#a247e1eb4bdade1758185e21404cb1427ab8776e5ad2eb99545338a5d359ccc6a0", null ],
       [ "NumAge", "classForceRestoreSnow.html#a247e1eb4bdade1758185e21404cb1427abd30266f700b0dae6c62e4cdbd4ed01c", null ]
     ] ],
+    [ "SoilWater", "classForceRestoreSnow.html#aa67fe641b8b8d06dc42577097fadfd1e", [
+      [ "SoilWaterTotal", "classForceRestoreSnow.html#aa67fe641b8b8d06dc42577097fadfd1ea3fd35cee367d3d0d2bf78fe4ed413021", null ],
+      [ "SoilWaterSublimation", "classForceRestoreSnow.html#aa67fe641b8b8d06dc42577097fadfd1ea063275cecada7abe44f455a416c44ebd", null ],
+      [ "NumSoilWater", "classForceRestoreSnow.html#aa67fe641b8b8d06dc42577097fadfd1ea2de103406a0639cc5633ae3a7a66d5bf", null ]
+    ] ],
     [ "Total", "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aa", [
       [ "Snowfall", "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaaf740a0fee95e86324d0cf9a4e4226145", null ],
       [ "Sublimation", "classForceRestoreSnow.html#a735c34830f8d7e5c6b77d213171fc4aaa927951d5add8cbcbbd1c08a75a3f97e5", null ],

@@ -77,6 +77,7 @@ var classERF =
     [ "check_rad_level_grids", "classERF.html#ae38217bdf130e7cc35688c5198256286", null ],
     [ "check_seb_surface_layer", "classERF.html#afb0f37192883950818394d7d3a0e114d", null ],
     [ "check_state_for_nans", "classERF.html#a8dff955c86d8e0c2e4ed81c045440f85", null ],
+    [ "check_topo_ground_nest", "classERF.html#a243b5137966eb19299989e228eca58c0", null ],
     [ "check_vels_for_nans", "classERF.html#a0b24b45ed078134ee80c1d32fa5e36bc", null ],
     [ "CheckBetaSStability", "classERF.html#a30826821e30b5389c11d8d699d26014a", null ],
     [ "CheckFixedDtCFLLimit", "classERF.html#acf123eb5beae83fe7e5641b3498199fb", null ],

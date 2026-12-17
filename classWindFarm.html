@@ -111,13 +111,14 @@ Collaboration diagram for WindFarm:</div>
 <div class="dyncontent">
 <div class="center"><img src="classWindFarm__coll__graph.png" border="0" usemap="#aWindFarm_coll__map" alt="Collaboration graph"/></div>
 <map name="aWindFarm_coll__map" id="aWindFarm_coll__map">
-<area shape="rect" title="Manage a collection of wind turbine models." alt="" coords="752,489,839,516"/>
-<area shape="rect" href="classNullWindFarm.html" title=" " alt="" coords="421,433,535,460"/>
-<area shape="rect" title=" " alt="" coords="7,383,176,425"/>
-<area shape="rect" title=" " alt="" coords="5,216,177,243"/>
-<area shape="rect" title=" " alt="" coords="66,540,117,567"/>
-<area shape="rect" title=" " alt="" coords="459,624,497,651"/>
-<area shape="rect" title=" " alt="" coords="387,675,569,717"/>
+<area shape="rect" title="Manage a collection of wind turbine models." alt="" coords="752,535,839,561"/>
+<area shape="rect" href="classNullWindFarm.html" title=" " alt="" coords="421,460,535,487"/>
+<area shape="rect" title=" " alt="" coords="7,359,176,401"/>
+<area shape="rect" title=" " alt="" coords="66,460,117,487"/>
+<area shape="rect" title=" " alt="" coords="5,291,177,317"/>
+<area shape="rect" title=" " alt="" coords="66,585,117,612"/>
+<area shape="rect" title=" " alt="" coords="459,669,497,696"/>
+<area shape="rect" title=" " alt="" coords="387,721,569,762"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -183,6 +184,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aed4eeef484f5e77b3c3038a1606f1875"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classWindFarm.html#aed4eeef484f5e77b3c3038a1606f1875">set_turb_disk_angle</a> (const amrex::Real &amp;a_turb_disk_angle) override</td></tr>
 <tr class="memdesc:aed4eeef484f5e77b3c3038a1606f1875"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the turbine disk angle.  <a href="classWindFarm.html#aed4eeef484f5e77b3c3038a1606f1875">More...</a><br /></td></tr>
 <tr class="separator:aed4eeef484f5e77b3c3038a1606f1875"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adeb9c7c7a0341e0f76151f8123a642e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classWindFarm.html#adeb9c7c7a0341e0f76151f8123a642e6">set_write_power_output</a> (bool a_write_power_output) override</td></tr>
+<tr class="memdesc:adeb9c7c7a0341e0f76151f8123a642e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set whether the next call to advance writes the power output.  <a href="classWindFarm.html#adeb9c7c7a0341e0f76151f8123a642e6">More...</a><br /></td></tr>
+<tr class="separator:adeb9c7c7a0341e0f76151f8123a642e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6206e875bd0ab78e9b997d115a6c7b33"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classWindFarm.html#a6206e875bd0ab78e9b997d115a6c7b33">set_blade_spec</a> (const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_rad_loc, const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_twist, const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_chord) override</td></tr>
 <tr class="memdesc:a6206e875bd0ab78e9b997d115a6c7b33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set blade specifications.  <a href="classWindFarm.html#a6206e875bd0ab78e9b997d115a6c7b33">More...</a><br /></td></tr>
 <tr class="separator:a6206e875bd0ab78e9b997d115a6c7b33"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -274,6 +278,8 @@ Protected Attributes</h2></td></tr>
 <tr class="separator:a71c1800c4886d596ba56534b1e6f709a inherit pro_attribs_classNullWindFarm"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3b3156bf79da131a833a2a6a96b27421 inherit pro_attribs_classNullWindFarm"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullWindFarm.html#a3b3156bf79da131a833a2a6a96b27421">m_turb_disk_angle</a></td></tr>
 <tr class="separator:a3b3156bf79da131a833a2a6a96b27421 inherit pro_attribs_classNullWindFarm"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06680445080599c0ba40499f0eb6cde8 inherit pro_attribs_classNullWindFarm"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullWindFarm.html#a06680445080599c0ba40499f0eb6cde8">m_write_power_output</a> = true</td></tr>
+<tr class="separator:a06680445080599c0ba40499f0eb6cde8 inherit pro_attribs_classNullWindFarm"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad403f4133b2292495e5dd949fcc59207 inherit pro_attribs_classNullWindFarm"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullWindFarm.html#ad403f4133b2292495e5dd949fcc59207">m_hub_height</a></td></tr>
 <tr class="separator:ad403f4133b2292495e5dd949fcc59207 inherit pro_attribs_classNullWindFarm"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06d46ff7212efd7893e94b99fa981b9d inherit pro_attribs_classNullWindFarm"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classNullWindFarm.html#a06d46ff7212efd7893e94b99fa981b9d">m_rotor_rad</a></td></tr>
@@ -431,7 +437,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;            amrex::Abort(<span class="stringliteral">&quot;WindFarm: Dont know this windfarm_type!&quot;</span>) ;</div>
 <div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;        }</div>
 <div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    }</div>
-<div class="ttc" id="aclassWindFarm_html_af3953694e6a246585c20f50436a65123"><div class="ttname"><a href="classWindFarm.html#af3953694e6a246585c20f50436a65123">WindFarm::m_windfarm_model</a></div><div class="ttdeci">amrex::Vector&lt; std::unique_ptr&lt; NullWindFarm &gt; &gt; m_windfarm_model</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:319</div></div>
+<div class="ttc" id="aclassWindFarm_html_af3953694e6a246585c20f50436a65123"><div class="ttname"><a href="classWindFarm.html#af3953694e6a246585c20f50436a65123">WindFarm::m_windfarm_model</a></div><div class="ttdeci">amrex::Vector&lt; std::unique_ptr&lt; NullWindFarm &gt; &gt; m_windfarm_model</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:328</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -737,10 +743,10 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_acc64e1753972a11f986bfc7ac9bd9103"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#acc64e1753972a11f986bfc7ac9bd9103">dx</a></div><div class="ttdeci">GpuArray&lt; Real, AMREX_SPACEDIM &gt; dx</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:131</div></div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a6b7c73c34b8e65d792a04602474f08b5"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a></div><div class="ttdeci">constexpr amrex::Real zero</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:36</div></div>
-<div class="ttc" id="aclassWindFarm_html_a18280646bd55077f0a59ea45506a630b"><div class="ttname"><a href="classWindFarm.html#a18280646bd55077f0a59ea45506a630b">WindFarm::yloc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; yloc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:300</div></div>
-<div class="ttc" id="aclassWindFarm_html_a70d65d49e7ee4191c7f009416ab6ba27"><div class="ttname"><a href="classWindFarm.html#a70d65d49e7ee4191c7f009416ab6ba27">WindFarm::zloc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; zloc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:300</div></div>
+<div class="ttc" id="aclassWindFarm_html_a18280646bd55077f0a59ea45506a630b"><div class="ttname"><a href="classWindFarm.html#a18280646bd55077f0a59ea45506a630b">WindFarm::yloc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; yloc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:309</div></div>
+<div class="ttc" id="aclassWindFarm_html_a70d65d49e7ee4191c7f009416ab6ba27"><div class="ttname"><a href="classWindFarm.html#a70d65d49e7ee4191c7f009416ab6ba27">WindFarm::zloc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; zloc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:309</div></div>
 <div class="ttc" id="aclassWindFarm_html_a96dece68a0162ab67e1217e252076c09"><div class="ttname"><a href="classWindFarm.html#a96dece68a0162ab67e1217e252076c09">WindFarm::set_turb_zloc</a></div><div class="ttdeci">void set_turb_zloc(const amrex::Vector&lt; amrex::Real &gt; &amp;a_zloc) override</div><div class="ttdoc">Set the ground elevation under each turbine.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:241</div></div>
-<div class="ttc" id="aclassWindFarm_html_ac1bd117bca25527ede4ea107ad22b07c"><div class="ttname"><a href="classWindFarm.html#ac1bd117bca25527ede4ea107ad22b07c">WindFarm::xloc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; xloc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:300</div></div>
+<div class="ttc" id="aclassWindFarm_html_ac1bd117bca25527ede4ea107ad22b07c"><div class="ttname"><a href="classWindFarm.html#ac1bd117bca25527ede4ea107ad22b07c">WindFarm::xloc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; xloc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:309</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1016,10 +1022,10 @@ Here is the call graph for this function:</div>
 <div class="ttc" id="aERF__InitCustomPertVels__ScalarAdvDiff_8H_html_a3686b9abefe6dda622283bf7109e68fe"><div class="ttname"><a href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a></div><div class="ttdeci">Real z0</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPertVels_ScalarAdvDiff.H:12</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a2d515b2cda500f9935528386cf6c707a"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a2d515b2cda500f9935528386cf6c707a">two</a></div><div class="ttdeci">constexpr amrex::Real two</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:38</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a85c9f06fb84cd004c8d9e084b72855dd"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a></div><div class="ttdeci">constexpr amrex::Real myhalf</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:41</div></div>
-<div class="ttc" id="aclassNullWindFarm_html_a4d117768ddbdf31c864c4bc7eac57c46"><div class="ttname"><a href="classNullWindFarm.html#a4d117768ddbdf31c864c4bc7eac57c46">NullWindFarm::find_if_marked</a></div><div class="ttdeci">static AMREX_GPU_DEVICE bool find_if_marked(amrex::Real x1, amrex::Real x2, amrex::Real y1, amrex::Real y2, amrex::Real x0, amrex::Real y0, amrex::Real nx, amrex::Real ny, amrex::Real d_hub_height, amrex::Real d_rotor_rad, amrex::Real z)</div><div class="ttdef"><b>Definition:</b> ERF_NullWindFarm.H:167</div></div>
-<div class="ttc" id="aclassWindFarm_html_a0d274380a6e7a61593459bb0b0f642d2"><div class="ttname"><a href="classWindFarm.html#a0d274380a6e7a61593459bb0b0f642d2">WindFarm::my_turb_disk_angle</a></div><div class="ttdeci">amrex::Real my_turb_disk_angle</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:301</div></div>
-<div class="ttc" id="aclassWindFarm_html_a6dfd6451498f50c17cb67c386d13ddfb"><div class="ttname"><a href="classWindFarm.html#a6dfd6451498f50c17cb67c386d13ddfb">WindFarm::hub_height</a></div><div class="ttdeci">amrex::Real hub_height</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:302</div></div>
-<div class="ttc" id="aclassWindFarm_html_ad0925f54be32d71ae431a2078afee91b"><div class="ttname"><a href="classWindFarm.html#ad0925f54be32d71ae431a2078afee91b">WindFarm::rotor_rad</a></div><div class="ttdeci">amrex::Real rotor_rad</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:302</div></div>
+<div class="ttc" id="aclassNullWindFarm_html_a4d117768ddbdf31c864c4bc7eac57c46"><div class="ttname"><a href="classNullWindFarm.html#a4d117768ddbdf31c864c4bc7eac57c46">NullWindFarm::find_if_marked</a></div><div class="ttdeci">static AMREX_GPU_DEVICE bool find_if_marked(amrex::Real x1, amrex::Real x2, amrex::Real y1, amrex::Real y2, amrex::Real x0, amrex::Real y0, amrex::Real nx, amrex::Real ny, amrex::Real d_hub_height, amrex::Real d_rotor_rad, amrex::Real z)</div><div class="ttdef"><b>Definition:</b> ERF_NullWindFarm.H:175</div></div>
+<div class="ttc" id="aclassWindFarm_html_a0d274380a6e7a61593459bb0b0f642d2"><div class="ttname"><a href="classWindFarm.html#a0d274380a6e7a61593459bb0b0f642d2">WindFarm::my_turb_disk_angle</a></div><div class="ttdeci">amrex::Real my_turb_disk_angle</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:310</div></div>
+<div class="ttc" id="aclassWindFarm_html_a6dfd6451498f50c17cb67c386d13ddfb"><div class="ttname"><a href="classWindFarm.html#a6dfd6451498f50c17cb67c386d13ddfb">WindFarm::hub_height</a></div><div class="ttdeci">amrex::Real hub_height</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:311</div></div>
+<div class="ttc" id="aclassWindFarm_html_ad0925f54be32d71ae431a2078afee91b"><div class="ttname"><a href="classWindFarm.html#ad0925f54be32d71ae431a2078afee91b">WindFarm::rotor_rad</a></div><div class="ttdeci">amrex::Real rotor_rad</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:311</div></div>
 <div class="ttc" id="aclassWindFarm_html_aed4eeef484f5e77b3c3038a1606f1875"><div class="ttname"><a href="classWindFarm.html#aed4eeef484f5e77b3c3038a1606f1875">WindFarm::set_turb_disk_angle</a></div><div class="ttdeci">void set_turb_disk_angle(const amrex::Real &amp;a_turb_disk_angle) override</div><div class="ttdoc">Set the turbine disk angle.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:250</div></div>
 <div class="ttc" id="anamespaceMicVar__Kess_html_a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36"><div class="ttname"><a href="namespaceMicVar__Kess.html#a775b7210f1d9d2796702c5c307e8f8d1a8e4ed7630edede7500eef0da31218c36">MicVar_Kess::theta</a></div><div class="ttdeci">@ theta</div><div class="ttdef"><b>Definition:</b> ERF_Kessler.H:26</div></div>
 </div><!-- fragment --><div class="dynheader">
@@ -1593,11 +1599,11 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00450"></a><span class="lineno">  450</span>&#160;    <a class="code" href="classWindFarm.html#aa96d62f2d3d93c79e318ed0e321973fa">set_blade_airfoil_spec</a>(<a class="code" href="classWindFarm.html#a5746b9a61d306dc1b8a8ca121e2906bb">bld_airfoil_aoa</a>, <a class="code" href="classWindFarm.html#a2a7411926b7f581556ab806dc2d9f3db">bld_airfoil_Cl</a>, <a class="code" href="classWindFarm.html#a80014fbca537f74f24f5c54d69467866">bld_airfoil_Cd</a>);</div>
 <div class="line"><a name="l00451"></a><span class="lineno">  451</span>&#160;}</div>
 <div class="ttc" id="aERF__ActuatorSpreading_8cpp_html_ad43c3812e6d13e0518d9f8b8f463ffcf"><div class="ttname"><a href="ERF__ActuatorSpreading_8cpp.html#ad43c3812e6d13e0518d9f8b8f463ffcf">count</a></div><div class="ttdeci">int count</div><div class="ttdef"><b>Definition:</b> ERF_ActuatorSpreading.cpp:264</div></div>
-<div class="ttc" id="aclassWindFarm_html_a2a7411926b7f581556ab806dc2d9f3db"><div class="ttname"><a href="classWindFarm.html#a2a7411926b7f581556ab806dc2d9f3db">WindFarm::bld_airfoil_Cl</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; bld_airfoil_Cl</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:305</div></div>
-<div class="ttc" id="aclassWindFarm_html_a5746b9a61d306dc1b8a8ca121e2906bb"><div class="ttname"><a href="classWindFarm.html#a5746b9a61d306dc1b8a8ca121e2906bb">WindFarm::bld_airfoil_aoa</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; bld_airfoil_aoa</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:305</div></div>
-<div class="ttc" id="aclassWindFarm_html_a80014fbca537f74f24f5c54d69467866"><div class="ttname"><a href="classWindFarm.html#a80014fbca537f74f24f5c54d69467866">WindFarm::bld_airfoil_Cd</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; bld_airfoil_Cd</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:305</div></div>
-<div class="ttc" id="aclassWindFarm_html_a9e263152650471997aa43658904bc563"><div class="ttname"><a href="classWindFarm.html#a9e263152650471997aa43658904bc563">WindFarm::n_bld_sections</a></div><div class="ttdeci">int n_bld_sections</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:306</div></div>
-<div class="ttc" id="aclassWindFarm_html_aa96d62f2d3d93c79e318ed0e321973fa"><div class="ttname"><a href="classWindFarm.html#aa96d62f2d3d93c79e318ed0e321973fa">WindFarm::set_blade_airfoil_spec</a></div><div class="ttdeci">void set_blade_airfoil_spec(const amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt;&gt; &amp;a_bld_airfoil_aoa, const amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt;&gt; &amp;a_bld_airfoil_Cl, const amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt;&gt; &amp;a_bld_airfoil_Cd) override</div><div class="ttdoc">Set blade airfoil specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:274</div></div>
+<div class="ttc" id="aclassWindFarm_html_a2a7411926b7f581556ab806dc2d9f3db"><div class="ttname"><a href="classWindFarm.html#a2a7411926b7f581556ab806dc2d9f3db">WindFarm::bld_airfoil_Cl</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; bld_airfoil_Cl</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:314</div></div>
+<div class="ttc" id="aclassWindFarm_html_a5746b9a61d306dc1b8a8ca121e2906bb"><div class="ttname"><a href="classWindFarm.html#a5746b9a61d306dc1b8a8ca121e2906bb">WindFarm::bld_airfoil_aoa</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; bld_airfoil_aoa</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:314</div></div>
+<div class="ttc" id="aclassWindFarm_html_a80014fbca537f74f24f5c54d69467866"><div class="ttname"><a href="classWindFarm.html#a80014fbca537f74f24f5c54d69467866">WindFarm::bld_airfoil_Cd</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt; &gt; bld_airfoil_Cd</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:314</div></div>
+<div class="ttc" id="aclassWindFarm_html_a9e263152650471997aa43658904bc563"><div class="ttname"><a href="classWindFarm.html#a9e263152650471997aa43658904bc563">WindFarm::n_bld_sections</a></div><div class="ttdeci">int n_bld_sections</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:315</div></div>
+<div class="ttc" id="aclassWindFarm_html_aa96d62f2d3d93c79e318ed0e321973fa"><div class="ttname"><a href="classWindFarm.html#aa96d62f2d3d93c79e318ed0e321973fa">WindFarm::set_blade_airfoil_spec</a></div><div class="ttdeci">void set_blade_airfoil_spec(const amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt;&gt; &amp;a_bld_airfoil_aoa, const amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt;&gt; &amp;a_bld_airfoil_Cl, const amrex::Vector&lt; amrex::Vector&lt; amrex::Real &gt;&gt; &amp;a_bld_airfoil_Cd) override</div><div class="ttdoc">Set blade airfoil specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:283</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1664,10 +1670,10 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;        <a class="code" href="classWindFarm.html#a9e263152650471997aa43658904bc563">n_bld_sections</a> = <a class="code" href="classWindFarm.html#aecf311136c814318eccea16a2a3c5efd">bld_rad_loc</a>.size();</div>
 <div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    }</div>
 <div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;}</div>
-<div class="ttc" id="aclassWindFarm_html_a6206e875bd0ab78e9b997d115a6c7b33"><div class="ttname"><a href="classWindFarm.html#a6206e875bd0ab78e9b997d115a6c7b33">WindFarm::set_blade_spec</a></div><div class="ttdeci">void set_blade_spec(const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_rad_loc, const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_twist, const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_chord) override</div><div class="ttdoc">Set blade specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:261</div></div>
-<div class="ttc" id="aclassWindFarm_html_a735f2980748b427839b5a5f492f3add8"><div class="ttname"><a href="classWindFarm.html#a735f2980748b427839b5a5f492f3add8">WindFarm::bld_twist</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; bld_twist</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:304</div></div>
-<div class="ttc" id="aclassWindFarm_html_aaab919aaa049f74aaa240318df77a890"><div class="ttname"><a href="classWindFarm.html#aaab919aaa049f74aaa240318df77a890">WindFarm::bld_chord</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; bld_chord</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:304</div></div>
-<div class="ttc" id="aclassWindFarm_html_aecf311136c814318eccea16a2a3c5efd"><div class="ttname"><a href="classWindFarm.html#aecf311136c814318eccea16a2a3c5efd">WindFarm::bld_rad_loc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; bld_rad_loc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:304</div></div>
+<div class="ttc" id="aclassWindFarm_html_a6206e875bd0ab78e9b997d115a6c7b33"><div class="ttname"><a href="classWindFarm.html#a6206e875bd0ab78e9b997d115a6c7b33">WindFarm::set_blade_spec</a></div><div class="ttdeci">void set_blade_spec(const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_rad_loc, const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_twist, const amrex::Vector&lt; amrex::Real &gt; &amp;a_bld_chord) override</div><div class="ttdoc">Set blade specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:270</div></div>
+<div class="ttc" id="aclassWindFarm_html_a735f2980748b427839b5a5f492f3add8"><div class="ttname"><a href="classWindFarm.html#a735f2980748b427839b5a5f492f3add8">WindFarm::bld_twist</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; bld_twist</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:313</div></div>
+<div class="ttc" id="aclassWindFarm_html_aaab919aaa049f74aaa240318df77a890"><div class="ttname"><a href="classWindFarm.html#aaab919aaa049f74aaa240318df77a890">WindFarm::bld_chord</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; bld_chord</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:313</div></div>
+<div class="ttc" id="aclassWindFarm_html_aecf311136c814318eccea16a2a3c5efd"><div class="ttname"><a href="classWindFarm.html#aecf311136c814318eccea16a2a3c5efd">WindFarm::bld_rad_loc</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; bld_rad_loc</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:313</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1842,12 +1848,12 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;                  <a class="code" href="classWindFarm.html#a5d1dbc2f5df3a2ee2b239f04b82a2c6b">wind_speed</a>, <a class="code" href="classWindFarm.html#a8d5e6333f2f9f8e36dfd4766ad171b84">thrust_coeff</a>, <a class="code" href="classWindFarm.html#aea801fd8c22bf9d4bdcec847f4e7f50a">power</a>);</div>
 <div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160; </div>
 <div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;}</div>
-<div class="ttc" id="aclassWindFarm_html_a5d1dbc2f5df3a2ee2b239f04b82a2c6b"><div class="ttname"><a href="classWindFarm.html#a5d1dbc2f5df3a2ee2b239f04b82a2c6b">WindFarm::wind_speed</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; wind_speed</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:303</div></div>
-<div class="ttc" id="aclassWindFarm_html_a8d5e6333f2f9f8e36dfd4766ad171b84"><div class="ttname"><a href="classWindFarm.html#a8d5e6333f2f9f8e36dfd4766ad171b84">WindFarm::thrust_coeff</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; thrust_coeff</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:303</div></div>
-<div class="ttc" id="aclassWindFarm_html_aa542d50137f25dcb568fafc483a83178"><div class="ttname"><a href="classWindFarm.html#aa542d50137f25dcb568fafc483a83178">WindFarm::nominal_power</a></div><div class="ttdeci">amrex::Real nominal_power</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:302</div></div>
+<div class="ttc" id="aclassWindFarm_html_a5d1dbc2f5df3a2ee2b239f04b82a2c6b"><div class="ttname"><a href="classWindFarm.html#a5d1dbc2f5df3a2ee2b239f04b82a2c6b">WindFarm::wind_speed</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; wind_speed</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:312</div></div>
+<div class="ttc" id="aclassWindFarm_html_a8d5e6333f2f9f8e36dfd4766ad171b84"><div class="ttname"><a href="classWindFarm.html#a8d5e6333f2f9f8e36dfd4766ad171b84">WindFarm::thrust_coeff</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; thrust_coeff</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:312</div></div>
+<div class="ttc" id="aclassWindFarm_html_aa542d50137f25dcb568fafc483a83178"><div class="ttname"><a href="classWindFarm.html#aa542d50137f25dcb568fafc483a83178">WindFarm::nominal_power</a></div><div class="ttdeci">amrex::Real nominal_power</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:311</div></div>
 <div class="ttc" id="aclassWindFarm_html_aabf18956cad4a8546eb60ff8300c94c8"><div class="ttname"><a href="classWindFarm.html#aabf18956cad4a8546eb60ff8300c94c8">WindFarm::set_turb_spec</a></div><div class="ttdeci">void set_turb_spec(const amrex::Real &amp;a_rotor_rad, const amrex::Real &amp;a_hub_height, const amrex::Real &amp;a_thrust_coeff_standing, const amrex::Vector&lt; amrex::Real &gt; &amp;a_wind_speed, const amrex::Vector&lt; amrex::Real &gt; &amp;a_thrust_coeff, const amrex::Vector&lt; amrex::Real &gt; &amp;a_power) override</div><div class="ttdoc">Set general turbine specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:217</div></div>
-<div class="ttc" id="aclassWindFarm_html_ab8d68a72cf4346074daf47f825eff105"><div class="ttname"><a href="classWindFarm.html#ab8d68a72cf4346074daf47f825eff105">WindFarm::thrust_coeff_standing</a></div><div class="ttdeci">amrex::Real thrust_coeff_standing</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:302</div></div>
-<div class="ttc" id="aclassWindFarm_html_aea801fd8c22bf9d4bdcec847f4e7f50a"><div class="ttname"><a href="classWindFarm.html#aea801fd8c22bf9d4bdcec847f4e7f50a">WindFarm::power</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; power</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:303</div></div>
+<div class="ttc" id="aclassWindFarm_html_ab8d68a72cf4346074daf47f825eff105"><div class="ttname"><a href="classWindFarm.html#ab8d68a72cf4346074daf47f825eff105">WindFarm::thrust_coeff_standing</a></div><div class="ttdeci">amrex::Real thrust_coeff_standing</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:311</div></div>
+<div class="ttc" id="aclassWindFarm_html_aea801fd8c22bf9d4bdcec847f4e7f50a"><div class="ttname"><a href="classWindFarm.html#aea801fd8c22bf9d4bdcec847f4e7f50a">WindFarm::power</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; power</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:312</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1919,12 +1925,12 @@ Here is the call graph for this function:</div>
 <div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160; </div>
 <div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;    <a class="code" href="classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e">set_turb_spec_extra</a>(<a class="code" href="classWindFarm.html#a57a72ded446162e2e365dc0ff7c6e06a">velocity</a>, <a class="code" href="classWindFarm.html#a63c20a3eac21bceea0ae4bfbe4c9acac">C_P</a>, <a class="code" href="classWindFarm.html#a87e2fe5c89e49801a70f6acf9836e1e1">C_T</a>, <a class="code" href="classWindFarm.html#ae10dbee3f3d8b126e52df83ea97d57b1">rotor_RPM</a>, <a class="code" href="classWindFarm.html#a2fc81cd15b5bbaec6e10bab30997fa7c">blade_pitch</a>);</div>
 <div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;}</div>
-<div class="ttc" id="aclassWindFarm_html_a2fc81cd15b5bbaec6e10bab30997fa7c"><div class="ttname"><a href="classWindFarm.html#a2fc81cd15b5bbaec6e10bab30997fa7c">WindFarm::blade_pitch</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; blade_pitch</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:307</div></div>
-<div class="ttc" id="aclassWindFarm_html_a4afb42d44ea84a770d4dbfe8beb33f7e"><div class="ttname"><a href="classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e">WindFarm::set_turb_spec_extra</a></div><div class="ttdeci">void set_turb_spec_extra(const amrex::Vector&lt; amrex::Real &gt; &amp;a_velocity, const amrex::Vector&lt; amrex::Real &gt; &amp;a_C_P, const amrex::Vector&lt; amrex::Real &gt; &amp;a_C_T, const amrex::Vector&lt; amrex::Real &gt; &amp;a_rotor_RPM, const amrex::Vector&lt; amrex::Real &gt; &amp;a_blade_pitch) override</div><div class="ttdoc">Set extra turbine specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:289</div></div>
-<div class="ttc" id="aclassWindFarm_html_a57a72ded446162e2e365dc0ff7c6e06a"><div class="ttname"><a href="classWindFarm.html#a57a72ded446162e2e365dc0ff7c6e06a">WindFarm::velocity</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; velocity</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:307</div></div>
-<div class="ttc" id="aclassWindFarm_html_a63c20a3eac21bceea0ae4bfbe4c9acac"><div class="ttname"><a href="classWindFarm.html#a63c20a3eac21bceea0ae4bfbe4c9acac">WindFarm::C_P</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; C_P</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:307</div></div>
-<div class="ttc" id="aclassWindFarm_html_a87e2fe5c89e49801a70f6acf9836e1e1"><div class="ttname"><a href="classWindFarm.html#a87e2fe5c89e49801a70f6acf9836e1e1">WindFarm::C_T</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; C_T</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:307</div></div>
-<div class="ttc" id="aclassWindFarm_html_ae10dbee3f3d8b126e52df83ea97d57b1"><div class="ttname"><a href="classWindFarm.html#ae10dbee3f3d8b126e52df83ea97d57b1">WindFarm::rotor_RPM</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; rotor_RPM</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:307</div></div>
+<div class="ttc" id="aclassWindFarm_html_a2fc81cd15b5bbaec6e10bab30997fa7c"><div class="ttname"><a href="classWindFarm.html#a2fc81cd15b5bbaec6e10bab30997fa7c">WindFarm::blade_pitch</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; blade_pitch</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:316</div></div>
+<div class="ttc" id="aclassWindFarm_html_a4afb42d44ea84a770d4dbfe8beb33f7e"><div class="ttname"><a href="classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e">WindFarm::set_turb_spec_extra</a></div><div class="ttdeci">void set_turb_spec_extra(const amrex::Vector&lt; amrex::Real &gt; &amp;a_velocity, const amrex::Vector&lt; amrex::Real &gt; &amp;a_C_P, const amrex::Vector&lt; amrex::Real &gt; &amp;a_C_T, const amrex::Vector&lt; amrex::Real &gt; &amp;a_rotor_RPM, const amrex::Vector&lt; amrex::Real &gt; &amp;a_blade_pitch) override</div><div class="ttdoc">Set extra turbine specifications.</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:298</div></div>
+<div class="ttc" id="aclassWindFarm_html_a57a72ded446162e2e365dc0ff7c6e06a"><div class="ttname"><a href="classWindFarm.html#a57a72ded446162e2e365dc0ff7c6e06a">WindFarm::velocity</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; velocity</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:316</div></div>
+<div class="ttc" id="aclassWindFarm_html_a63c20a3eac21bceea0ae4bfbe4c9acac"><div class="ttname"><a href="classWindFarm.html#a63c20a3eac21bceea0ae4bfbe4c9acac">WindFarm::C_P</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; C_P</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:316</div></div>
+<div class="ttc" id="aclassWindFarm_html_a87e2fe5c89e49801a70f6acf9836e1e1"><div class="ttname"><a href="classWindFarm.html#a87e2fe5c89e49801a70f6acf9836e1e1">WindFarm::C_T</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; C_T</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:316</div></div>
+<div class="ttc" id="aclassWindFarm_html_ae10dbee3f3d8b126e52df83ea97d57b1"><div class="ttname"><a href="classWindFarm.html#ae10dbee3f3d8b126e52df83ea97d57b1">WindFarm::rotor_RPM</a></div><div class="ttdeci">amrex::Vector&lt; amrex::Real &gt; rotor_RPM</div><div class="ttdef"><b>Definition:</b> ERF_WindFarm.H:316</div></div>
 <div class="ttc" id="anamespaceRealBdyVars_html_a625c7f71a96aef964b16933c4569cabfaeb7c7786202be202372af9778caaa59a"><div class="ttname"><a href="namespaceRealBdyVars.html#a625c7f71a96aef964b16933c4569cabfaeb7c7786202be202372af9778caaa59a">RealBdyVars::V</a></div><div class="ttdeci">@ V</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:179</div></div>
 </div><!-- fragment -->
 </div>
@@ -1980,9 +1986,9 @@ Here is the call graph for this function:</div>
 </dl>
 
 <p>Reimplemented from <a class="el" href="classNullWindFarm.html#af31330323768a6cc38c99205d987b558">NullWindFarm</a>.</p>
-<div class="fragment"><div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;    {</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_blade_airfoil_spec(a_bld_airfoil_aoa, a_bld_airfoil_Cl, a_bld_airfoil_Cd);</div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;    {</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_blade_airfoil_spec(a_bld_airfoil_aoa, a_bld_airfoil_Cl, a_bld_airfoil_Cd);</div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2037,9 +2043,9 @@ Here is the call graph for this function:</div>
 </dl>
 
 <p>Reimplemented from <a class="el" href="classNullWindFarm.html#aafc6a8e226961e71a95bda3b3f040225">NullWindFarm</a>.</p>
-<div class="fragment"><div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;    {</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_blade_spec(a_bld_rad_loc, a_bld_twist, a_bld_chord);</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;    {</div>
+<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_blade_spec(a_bld_rad_loc, a_bld_twist, a_bld_chord);</div>
+<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2276,9 +2282,9 @@ Here is the call graph for this function:</div>
 </dl>
 
 <p>Reimplemented from <a class="el" href="classNullWindFarm.html#ade1a0b0eacbb79784db4c49cd8b1bae2">NullWindFarm</a>.</p>
-<div class="fragment"><div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    {</div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_turb_spec_extra(a_velocity, a_C_P, a_C_T, a_rotor_RPM, a_blade_pitch);</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;    {</div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_turb_spec_extra(a_velocity, a_C_P, a_C_T, a_rotor_RPM, a_blade_pitch);</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2321,6 +2327,45 @@ Here is the call graph for this function:</div>
 </div><!-- fragment -->
 </div>
 </div>
+<a id="adeb9c7c7a0341e0f76151f8123a642e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adeb9c7c7a0341e0f76151f8123a642e6">&#9670;&nbsp;</a></span>set_write_power_output()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void WindFarm::set_write_power_output </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>a_write_power_output</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set whether the next call to advance writes the power output. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">a_write_power_output</td><td>True to write the power output. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="classNullWindFarm.html#af6d084d1417331c283b0a7d667238c71">NullWindFarm</a>.</p>
+<div class="fragment"><div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    {</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;        <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[0]-&gt;set_write_power_output(a_write_power_output);</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;    }</div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="a638bdc717e37526689d507a5cd36735e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a638bdc717e37526689d507a5cd36735e">&#9670;&nbsp;</a></span>SetModel()</h2>
 
@@ -2347,11 +2392,11 @@ template&lt;class NewWindFarmModel &gt; </div>
 </div><div class="memdoc">
 
 <p>Create and set the specified windfarm model. </p>
-<div class="fragment"><div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;    {</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> lev(0); lev&lt;<a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>.size(); ++lev) {</div>
-<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;            <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[lev] = std::make_unique&lt;NewWindFarmModel&gt;();</div>
-<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;        }</div>
-<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    {</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> lev(0); lev&lt;<a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>.size(); ++lev) {</div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;            <a class="code" href="classWindFarm.html#af3953694e6a246585c20f50436a65123">m_windfarm_model</a>[lev] = std::make_unique&lt;NewWindFarmModel&gt;();</div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;        }</div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -2780,7 +2825,7 @@ template&lt;class NewWindFarmModel &gt; </div>
 </div><div class="memdoc">
 <p>windfarm model </p>
 
-<p class="reference">Referenced by <a class="el" href="classWindFarm.html#a1e7104ac1db07cd63cc6bf4acf9c8bd8">advance()</a>, <a class="el" href="classWindFarm.html#aa96d62f2d3d93c79e318ed0e321973fa">set_blade_airfoil_spec()</a>, <a class="el" href="classWindFarm.html#a6206e875bd0ab78e9b997d115a6c7b33">set_blade_spec()</a>, <a class="el" href="classWindFarm.html#aed4eeef484f5e77b3c3038a1606f1875">set_turb_disk_angle()</a>, <a class="el" href="classWindFarm.html#a5defcbb732ba325db7b6e8a819ab381e">set_turb_loc()</a>, <a class="el" href="classWindFarm.html#aabf18956cad4a8546eb60ff8300c94c8">set_turb_spec()</a>, <a class="el" href="classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e">set_turb_spec_extra()</a>, <a class="el" href="classWindFarm.html#a96dece68a0162ab67e1217e252076c09">set_turb_zloc()</a>, <a class="el" href="classWindFarm.html#a638bdc717e37526689d507a5cd36735e">SetModel()</a>, and <a class="el" href="classWindFarm.html#aa029a9a7efa768d39849b4fb27ab5eeb">WindFarm()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classWindFarm.html#a1e7104ac1db07cd63cc6bf4acf9c8bd8">advance()</a>, <a class="el" href="classWindFarm.html#aa96d62f2d3d93c79e318ed0e321973fa">set_blade_airfoil_spec()</a>, <a class="el" href="classWindFarm.html#a6206e875bd0ab78e9b997d115a6c7b33">set_blade_spec()</a>, <a class="el" href="classWindFarm.html#aed4eeef484f5e77b3c3038a1606f1875">set_turb_disk_angle()</a>, <a class="el" href="classWindFarm.html#a5defcbb732ba325db7b6e8a819ab381e">set_turb_loc()</a>, <a class="el" href="classWindFarm.html#aabf18956cad4a8546eb60ff8300c94c8">set_turb_spec()</a>, <a class="el" href="classWindFarm.html#a4afb42d44ea84a770d4dbfe8beb33f7e">set_turb_spec_extra()</a>, <a class="el" href="classWindFarm.html#a96dece68a0162ab67e1217e252076c09">set_turb_zloc()</a>, <a class="el" href="classWindFarm.html#adeb9c7c7a0341e0f76151f8123a642e6">set_write_power_output()</a>, <a class="el" href="classWindFarm.html#a638bdc717e37526689d507a5cd36735e">SetModel()</a>, and <a class="el" href="classWindFarm.html#aa029a9a7efa768d39849b4fb27ab5eeb">WindFarm()</a>.</p>
 
 </div>
 </div>

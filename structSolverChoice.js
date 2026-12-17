@@ -33,6 +33,7 @@ var structSolverChoice =
     [ "rayleigh_slow_implicit_w", "structSolverChoice.html#ad9829ef69a6fd745be928bd6426c16ff", null ],
     [ "read_int_string", "structSolverChoice.html#ac9d25f2a27052f7a359f7948ec7c52cc", null ],
     [ "set_mesh_type", "structSolverChoice.html#afb997b932bbc5dfb58145ea90580d518", null ],
+    [ "topo_shades_seb_ground", "structSolverChoice.html#a77a29a85fe96bd0e64c2cbc9206fb252", null ],
     [ "use_building_immersed_forcing", "structSolverChoice.html#aa9b486772c0293804202a3a040cd1bd9", null ],
     [ "use_direct_perturbation", "structSolverChoice.html#a77ac2f26fce7a85fe9a0241e34378cf8", null ],
     [ "use_perturbation", "structSolverChoice.html#a682dd4d6e4728888ae29d40c58293797", null ],

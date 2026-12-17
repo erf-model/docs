@@ -17,6 +17,7 @@ var classNullWindFarm =
     [ "set_turb_spec", "classNullWindFarm.html#a745c730028714c13ff11fefb5440b2e5", null ],
     [ "set_turb_spec_extra", "classNullWindFarm.html#ade1a0b0eacbb79784db4c49cd8b1bae2", null ],
     [ "set_turb_zloc", "classNullWindFarm.html#acadd8530589c5cbb63b9c698a0346a4d", null ],
+    [ "set_write_power_output", "classNullWindFarm.html#af6d084d1417331c283b0a7d667238c71", null ],
     [ "m_blade_pitch", "classNullWindFarm.html#aabb34a6b16b5001624bf06c98aa226a9", null ],
     [ "m_bld_airfoil_aoa", "classNullWindFarm.html#a6f6bd907d33ec99543896b82fac6b4e4", null ],
     [ "m_bld_airfoil_Cd", "classNullWindFarm.html#a85b5fcee1d9a35f884255e9dec414bfd", null ],
@@ -36,6 +37,7 @@ var classNullWindFarm =
     [ "m_turb_disk_angle", "classNullWindFarm.html#a3b3156bf79da131a833a2a6a96b27421", null ],
     [ "m_velocity", "classNullWindFarm.html#af83e2833c70c7374fa00ec94755e8038", null ],
     [ "m_wind_speed", "classNullWindFarm.html#a9beae3f8f39bb7bde432530da926d6ef", null ],
+    [ "m_write_power_output", "classNullWindFarm.html#a06680445080599c0ba40499f0eb6cde8", null ],
     [ "m_xloc", "classNullWindFarm.html#ac8ff132b0d2d52032ec19344ec6a74c6", null ],
     [ "m_yloc", "classNullWindFarm.html#a86792dc0d8fb3dfc9b9646c38a2926da", null ],
     [ "m_zloc", "classNullWindFarm.html#a71c1800c4886d596ba56534b1e6f709a", null ]
