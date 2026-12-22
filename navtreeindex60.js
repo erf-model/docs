@@ -1,5 +1,16 @@
 var NAVTREEINDEX60 =
 {
+"structERF_1_1CFFluxHistory.html#a65a01bd3a72ef337b017288d0a18ef33":[2,0,71,1,9],
+"structERF_1_1CFFluxHistory.html#a6c99f0a0272728236eff45b601d94e82":[2,0,71,1,3],
+"structERF_1_1CFFluxHistory.html#a7278d4a67322851585ea3bbae389886f":[2,0,71,1,11],
+"structERF_1_1CFFluxHistory.html#a72b639ddeb8ff5792984773a8e86f57e":[2,0,71,1,12],
+"structERF_1_1CFFluxHistory.html#a7f60da8d305a257f0702feb0e6bdcfef":[2,0,71,1,17],
+"structERF_1_1CFFluxHistory.html#a822538baef174c4ef2790aad49c0da28":[2,0,71,1,0],
+"structERF_1_1CFFluxHistory.html#a89722b7f71bc2909bbbd34312248d511":[2,0,71,1,16],
+"structERF_1_1CFFluxHistory.html#a8f37d2c5f1d52341c5636ed6d2f7ee76":[2,0,71,1,1],
+"structERF_1_1CFFluxHistory.html#a90ce81ac671f3866804e849c8f7cf2e1":[2,0,71,1,8],
+"structERF_1_1CFFluxHistory.html#a9bc063da1c1da363ca1f5a6ac954f52f":[2,0,71,1,15],
+"structERF_1_1CFFluxHistory.html#aa234027ead1d879d0fa137660a439740":[2,0,71,1,18],
 "structERF_1_1CFFluxHistory.html#aa58094c89ce625cb1c73c6a22d3db483":[2,0,71,1,13],
 "structERF_1_1CFFluxHistory.html#acff1b083911f3db2b6a6c748fef96753":[2,0,71,1,4],
 "structERF_1_1CFFluxHistory.html#ae1c4a4bb5a465436de58124395d8645c":[2,0,71,1,2],
@@ -238,16 +249,5 @@ var NAVTREEINDEX60 =
 "structIBFaceSet_1_1TwoStreamSun.html#a58c9da8eb5af67cc8eba3f502aeb9ee4":[2,0,115,2,4],
 "structIBFaceSet_1_1TwoStreamSun.html#a809f0c3c42ec60a3a0f6367bfabdf3c7":[2,0,115,2,1],
 "structIBFaceSet_1_1TwoStreamSun.html#a9ead2720aa52438f88d75d955bdd7171":[2,0,115,2,2],
-"structIBFaceSet_1_1TwoStreamSun.html#af83cf976ebbd5fc3d1c69d8bac503138":[2,0,115,2,5],
-"structIBSEBMaterial.html":[2,0,116],
-"structIBSEBMaterial.html#a034ba9a7cc163e11a7b042904d3693c5":[2,0,116,0],
-"structIBSEBMaterial.html#a2c94bb8c13a668cb1dd98a83e4c1b7e5":[2,0,116,2],
-"structIBSEBMaterial.html#a5f076e148b91243a9dd84d876b8b9e72":[2,0,116,4],
-"structIBSEBMaterial.html#a6e1b71c4c7cf7c43214ecd639b8bc1e2":[2,0,116,6],
-"structIBSEBMaterial.html#a7dc9886c19708ec457c8df6f7994620f":[2,0,116,3],
-"structIBSEBMaterial.html#ae85d4d2b2d7977e2dbfab2e284d5f58a":[2,0,116,5],
-"structIBSEBMaterial.html#af9bed5b681b31acb844f43572fb65c09":[2,0,116,1],
-"structIBSEBParams.html":[2,0,117],
-"structIBSEBParams.html#a0095753a746890ddd46d750e30176b98":[2,0,117,27],
-"structIBSEBParams.html#a113b5cae99afb50703f02cd9565a2b95":[2,0,117,6]
+"structIBFaceSet_1_1TwoStreamSun.html#af83cf976ebbd5fc3d1c69d8bac503138":[2,0,115,2,5]
 };

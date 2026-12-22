@@ -1,5 +1,16 @@
 var NAVTREEINDEX45 =
 {
+"classWSM6.html#a9f12de0b533b4418a5a4cc0b2edba4ee":[2,0,321,41],
+"classWSM6.html#aa1ade1b9b9e4effa8525e530e7bd4a5b":[2,0,321,5],
+"classWSM6.html#aa29f9a923deab47172ed0adbca6edc99":[2,0,321,45],
+"classWSM6.html#aa4b89cee1e1ff1529dd116f837ca0a7b":[2,0,321,118],
+"classWSM6.html#aa4fc7f8b4fc3062ab201460f4d5247a2":[2,0,321,99],
+"classWSM6.html#aa51bf32d3f7d4f85b814c68bdf552765":[2,0,321,48],
+"classWSM6.html#aa56637a060219f24c55183eedd04f448":[2,0,321,92],
+"classWSM6.html#aa80ab3a5a847f308fd89038b55d93313":[2,0,321,100],
+"classWSM6.html#aa87b27db4ee1be9e4f05f53ee0f5634d":[2,0,321,125],
+"classWSM6.html#aa9583aa8455d9691101a076c5e239338":[2,0,321,40],
+"classWSM6.html#aa9a2af6e87e51135873f4562ce5eb084":[2,0,321,70],
 "classWSM6.html#aa9ce42d32b190ce3a9eca078f3e30367":[2,0,321,83],
 "classWSM6.html#aaa17fc499a271b3e8fc3ae041feef3b9":[2,0,321,88],
 "classWSM6.html#aaa9bc31d9054e371d845fe7122bfc04f":[2,0,321,30],
@@ -238,16 +249,5 @@ var NAVTREEINDEX45 =
 "classerf__actuator_1_1RunningStats.html#a801583288c4c0aafe1bbcc4519c61e3f":[2,0,0,7,19],
 "classerf__actuator_1_1RunningStats.html#a95593450a0081fad2777c71819f6aeca":[2,0,0,7,16],
 "classerf__actuator_1_1RunningStats.html#a9624386db54008c5b57dc944332d1481":[2,0,0,7,14],
-"classerf__actuator_1_1RunningStats.html#a9e97f2cafc4a4b5fd70159d575518460":[2,0,0,7,21],
-"classerf__actuator_1_1RunningStats.html#aa9a9b780cca2713334eff7dd5501de29":[2,0,0,7,12],
-"classerf__actuator_1_1RunningStats.html#aabce5bfb301c1d7327e0a1a649bcec5f":[2,0,0,7,4],
-"classerf__actuator_1_1RunningStats.html#ab624564102f69ed45347a7285321ad43":[2,0,0,7,3],
-"classerf__actuator_1_1RunningStats.html#ac84c11112ce238651a6645d8058be1b6":[2,0,0,7,13],
-"classerf__actuator_1_1RunningStats.html#acb31c0ee978abb15c6439d53b83c8016":[2,0,0,7,8],
-"classerf__actuator_1_1RunningStats.html#ad9b763258fc62a508ce272d2c51642ce":[2,0,0,7,24],
-"classerf__actuator_1_1RunningStats.html#ae18af70898eb16e8ae941e0e68460a3a":[2,0,0,7,10],
-"classerf__actuator_1_1RunningStats.html#ae3eb3939a5eda5559b14783f6ce33546":[2,0,0,7,18],
-"classerf__actuator_1_1RunningStats.html#ae4c492c3eaa4acd8019da3b07e39f3d6":[2,0,0,7,11],
-"classerf__actuator_1_1RunningStats.html#ae654eb31da17230fc6c5c8011916711d":[2,0,0,7,20],
-"classerf__actuator_1_1RunningStats.html#af704ca925da6493328a9339f634bc516":[2,0,0,7,2]
+"classerf__actuator_1_1RunningStats.html#a9e97f2cafc4a4b5fd70159d575518460":[2,0,0,7,21]
 };

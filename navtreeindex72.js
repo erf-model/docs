@@ -1,5 +1,16 @@
 var NAVTREEINDEX72 =
 {
+"structerf__sbm_1_1ParticleMixingConfig.html#aa3a093177337bbbcc6df9f7c1823fed9":[2,0,15,26,3],
+"structerf__sbm_1_1ParticleMixingConfig.html#ac36aa0098a0f8299b54ad31741c359a8":[2,0,15,26,1],
+"structerf__sbm_1_1ParticleMixingConfig.html#ad65e9c46723a4f09c112c0cbbbb223bd":[2,0,15,26,0],
+"structerf__sbm_1_1ParticleMixingConfig.html#ae42362d828cc4db263b88b9ee9b85bfa":[2,0,15,26,2],
+"structerf__sbm_1_1PopulationLayout.html":[2,0,15,22],
+"structerf__sbm_1_1PopulationLayout.html#a589023ad3599eb71834ea2c02d48a064":[2,0,15,22,0],
+"structerf__sbm_1_1PopulationLayout.html#a85c4e7cdc23b85b38b25af883bd0bcc9":[2,0,15,22,10],
+"structerf__sbm_1_1PopulationLayout.html#a97753fa247607e48521e62632b429006":[2,0,15,22,5],
+"structerf__sbm_1_1PopulationLayout.html#aa6e06a532339ac22400f611da04e2f6c":[2,0,15,22,4],
+"structerf__sbm_1_1PopulationLayout.html#aa77369b046f6028ebf668d71ec7892c8":[2,0,15,22,7],
+"structerf__sbm_1_1PopulationLayout.html#aae6f1bd573247d244d7aa847d4010fb9":[2,0,15,22,1],
 "structerf__sbm_1_1PopulationLayout.html#ab8c39d2b1e16cb0c55cf59a794d1a9ac":[2,0,15,22,9],
 "structerf__sbm_1_1PopulationLayout.html#ac84751fdc510638740e360fbea8b7f82":[2,0,15,22,2],
 "structerf__sbm_1_1PopulationLayout.html#adddb730ea370c55b0c719fb2049e1b70":[2,0,15,22,6],
@@ -238,16 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__sbm_1_1SpectralPopulationSpec.html#a904f6ddb6e810c0606444073b73548f3":[2,0,15,19,4],
 "structerf__sbm_1_1SpectralPopulationSpec.html#a960c533427981ea9ad5c43691e6dab48":[2,0,15,19,3],
 "structerf__sbm_1_1SpectralPopulationSpec.html#acb6ee21f6e65045a0ab826cd6718f03d":[2,0,15,19,0],
-"structerf__sbm_1_1SpectralPopulationSpec.html#ad2580e6dedd217537e0b4e6b74d939c3":[2,0,15,19,5],
-"structerf__sbm_1_1SpectralPopulationSpec.html#ae6cf017657afffcf46945c051d001fdd":[2,0,15,19,6],
-"structerf__sbm_1_1TerrainMixingQualification.html":[2,0,15,44],
-"structerf__sbm_1_1TerrainMixingQualification.html#a4116f857d5c06b46721e84a2af54aa97":[2,0,15,44,1],
-"structerf__sbm_1_1TerrainMixingQualification.html#a595849b3c219eb16e70404bfc7d64e33":[2,0,15,44,0],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html":[2,0,15,0,0],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a078ca2767d76e11d5d5e81b117e4b002":[2,0,15,0,0,6],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a19bdbce0217b83702bee8da0e6303b75":[2,0,15,0,0,1],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a29de748af56c7a88d5187fee4a41ca66":[2,0,15,0,0,3],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a4e22a65423e6e5401794ed3d3c2f0e05":[2,0,15,0,0,10],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a53da5bf2cef9adf0b1213ce83999441a":[2,0,15,0,0,9],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a56d26e4b33e6c2d29ebfbbfe9765acbe":[2,0,15,0,0,7]
+"structerf__sbm_1_1SpectralPopulationSpec.html#ad2580e6dedd217537e0b4e6b74d939c3":[2,0,15,19,5]
 };

@@ -1,5 +1,16 @@
 var NAVTREEINDEX57 =
 {
+"namespacenear__surface__diagnostics.html":[1,0,108],
+"namespacenear__surface__diagnostics.html#a13c7ac8ff27d6d680b43ccb2fda362dd":[1,0,108,7],
+"namespacenear__surface__diagnostics.html#a2f4be658d9cf5b201eb9e294ce1483a2":[1,0,108,10],
+"namespacenear__surface__diagnostics.html#a42d8844714860694889ba2cff4caec2a":[1,0,108,20],
+"namespacenear__surface__diagnostics.html#a43ac08cd89b8550f39f2bbebe741e0e1":[1,0,108,9],
+"namespacenear__surface__diagnostics.html#a4c1ec787428244113797fb8511d673c9":[1,0,108,19],
+"namespacenear__surface__diagnostics.html#a519c3ee962c0831dd4eec9148f3c9d6d":[1,0,108,18],
+"namespacenear__surface__diagnostics.html#a56452f933116539b5fbc5b1d5239514c":[1,0,108,6],
+"namespacenear__surface__diagnostics.html#a5c05058a09e325682ff277f7e3829551":[1,0,108,16],
+"namespacenear__surface__diagnostics.html#a71784827ba775a73b2e1910a05bd3f9b":[1,0,108,23],
+"namespacenear__surface__diagnostics.html#a72eca65532dd8dac7f7d66c6d84baaf0":[1,0,108,15],
 "namespacenear__surface__diagnostics.html#a7b4a758c5c48f33cc20a468251519984":[1,0,108,14],
 "namespacenear__surface__diagnostics.html#a7cee41b11fa30d00d43bb88458aad002":[1,0,108,11],
 "namespacenear__surface__diagnostics.html#a886bb51a376650e92dac19a26a3bfbd8":[1,0,108,13],
@@ -238,16 +249,5 @@ var NAVTREEINDEX57 =
 "namespaceplotfile2d.html#a7e3d76ba60f00c9fd91fcae0bba181e1":[1,0,115,105],
 "namespaceplotfile2d.html#a81399e854523fc42cd44a68d439260b6":[1,0,115,36],
 "namespaceplotfile2d.html#a823b938763e5c51afcf7b7b95f0e138b":[1,0,115,80],
-"namespaceplotfile2d.html#a84481bdd7c59867e8c0232353a2afd36":[1,0,115,63],
-"namespaceplotfile2d.html#a868e50c432e8fd1f36bff8724b918a41":[1,0,115,97],
-"namespaceplotfile2d.html#a89b9ba43b54eb6f495a5ebba74a0e301":[1,0,115,34],
-"namespaceplotfile2d.html#a8a0ee681074cb41de6a5757e3d334f27":[1,0,115,101],
-"namespaceplotfile2d.html#a8d1641ac0b69e3d489193fc23c52f5b4":[1,0,115,29],
-"namespaceplotfile2d.html#a8ea2e07c8bab98b6d20818cba15cada0":[1,0,115,62],
-"namespaceplotfile2d.html#a8eb98af283a6e2bdb6e052ee46454727":[1,0,115,50],
-"namespaceplotfile2d.html#a97844a229993c2b5f224f87b7624d875":[1,0,115,26],
-"namespaceplotfile2d.html#a9c30ab2b82e9a275c74b5e81348e6e05":[1,0,115,25],
-"namespaceplotfile2d.html#a9e8d12df05ff7c9d3c6ba9e565f6711b":[1,0,115,58],
-"namespaceplotfile2d.html#a9f8ef38d188a0bd37d607c7b92510a36":[1,0,115,84],
-"namespaceplotfile2d.html#aa2c10fc17716a89573a1b7c8d82a1845":[1,0,115,19]
+"namespaceplotfile2d.html#a84481bdd7c59867e8c0232353a2afd36":[1,0,115,63]
 };

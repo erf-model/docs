@@ -1,5 +1,16 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85ab2ee912b91d69b435159c7c3f6df7f5f":[1,0,11,29,2],
+"namespaceerf__auxiliary.html#a76076e5f9a33fb047052c40da7fb9e7a":[1,0,11,35],
+"namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6":[1,0,11,28],
+"namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6a7ba201eb5e95abb7b2934e1538de5c88":[1,0,11,28,2],
+"namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6abb7185eb8fbddce3055170e6e4cedddf":[1,0,11,28,1],
+"namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6ac3258725f41c3168bd68aea44789d5ce":[1,0,11,28,0],
+"namespaceerf__auxiliary.html#a78ec59cd7624a9b502af94b7727a9712":[1,0,11,21],
+"namespaceerf__auxiliary.html#a79382f0a251cc4ecd8f868358abc9f8d":[1,0,11,42],
+"namespaceerf__auxiliary.html#a81bb145cd4e4e69e37f2aabd6c95e559":[1,0,11,49],
+"namespaceerf__auxiliary.html#a820173a227d7dc2388b90116f378401c":[1,0,11,52],
+"namespaceerf__auxiliary.html#a925047fb0c73e084afb9f0660faaf1ad":[1,0,11,45],
 "namespaceerf__auxiliary.html#a930629866bdc0239b7c2328a9246eb62":[1,0,11,53],
 "namespaceerf__auxiliary.html#a954ffa9748da0260a8739bb9264bb80f":[1,0,11,41],
 "namespaceerf__auxiliary.html#a9a8f6f6e469c0049efbc4eec062ad367":[1,0,11,63],
@@ -238,16 +249,5 @@ var NAVTREEINDEX50 =
 "namespaceerf__detail__MakeNewLevel.html#a7fc1c907ce7e1aa03e69d9a86e679bb8":[1,0,29,3],
 "namespaceerf__detail__MakeNewLevel.html#af2a65ec1667009c761599eb764a25a82":[1,0,29,0],
 "namespaceerf__detail__PoissonWallDist.html":[1,0,30],
-"namespaceerf__detail__PoissonWallDist.html#a847c863fe70740478b1919a5329ed34f":[1,0,30,0],
-"namespaceerf__detail__SEBTurbulentFlux.html":[1,0,31],
-"namespaceerf__detail__SEBTurbulentFlux.html#a80cf79147648673db55a5c83f4cc9293":[1,0,31,0],
-"namespaceerf__detail__ShocDriver.html":[1,0,32],
-"namespaceerf__detail__ShocDriver.html#a001832192065f824a25551645c70d44b":[1,0,32,5],
-"namespaceerf__detail__ShocDriver.html#a319599affa53c8e3ee6e132805c131d2":[1,0,32,2],
-"namespaceerf__detail__ShocDriver.html#a53285ab04f487981907940d4bd6f7c3b":[1,0,32,12],
-"namespaceerf__detail__ShocDriver.html#a591710b0a7135a94468d8b60de77a353":[1,0,32,1],
-"namespaceerf__detail__ShocDriver.html#a63c8b34575b4a8242da45fcedb79bd20":[1,0,32,4],
-"namespaceerf__detail__ShocDriver.html#a7e6f00d07a2b5a83860a3e8567d4da8f":[1,0,32,15],
-"namespaceerf__detail__ShocDriver.html#a7f2b422fe69aafb872b8e9e47cfbe0ff":[1,0,32,3],
-"namespaceerf__detail__ShocDriver.html#a8505f5e46e51cf7d12c26ff4668617b1":[1,0,32,10]
+"namespaceerf__detail__PoissonWallDist.html#a847c863fe70740478b1919a5329ed34f":[1,0,30,0]
 };

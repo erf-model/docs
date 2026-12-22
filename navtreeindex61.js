@@ -1,5 +1,16 @@
 var NAVTREEINDEX61 =
 {
+"structIBSEBMaterial.html":[2,0,116],
+"structIBSEBMaterial.html#a034ba9a7cc163e11a7b042904d3693c5":[2,0,116,0],
+"structIBSEBMaterial.html#a2c94bb8c13a668cb1dd98a83e4c1b7e5":[2,0,116,2],
+"structIBSEBMaterial.html#a5f076e148b91243a9dd84d876b8b9e72":[2,0,116,4],
+"structIBSEBMaterial.html#a6e1b71c4c7cf7c43214ecd639b8bc1e2":[2,0,116,6],
+"structIBSEBMaterial.html#a7dc9886c19708ec457c8df6f7994620f":[2,0,116,3],
+"structIBSEBMaterial.html#ae85d4d2b2d7977e2dbfab2e284d5f58a":[2,0,116,5],
+"structIBSEBMaterial.html#af9bed5b681b31acb844f43572fb65c09":[2,0,116,1],
+"structIBSEBParams.html":[2,0,117],
+"structIBSEBParams.html#a0095753a746890ddd46d750e30176b98":[2,0,117,27],
+"structIBSEBParams.html#a113b5cae99afb50703f02cd9565a2b95":[2,0,117,6],
 "structIBSEBParams.html#a1ccfc59453d6d60d8328312a712e29cb":[2,0,117,49],
 "structIBSEBParams.html#a2440b722e8d4ab799daf7bf01c9091dc":[2,0,117,42],
 "structIBSEBParams.html#a2bcaf6d1f63da158da32c50fa4239412":[2,0,117,4],
@@ -238,16 +249,5 @@ var NAVTREEINDEX61 =
 "structLineSampler.html#acc9521455cd730540c0ac984da36622a":[2,0,131,18],
 "structLineSampler.html#acd9bec39a6caf2c83e56479ddade9a6f":[2,0,131,38],
 "structLineSampler.html#acf84e5ae60cbfd1faaf2e8ac6c9ff5eb":[2,0,131,33],
-"structLineSampler.html#ad3d023853873a8e42cee4f0c642e95ae":[2,0,131,53],
-"structLineSampler.html#ad722ac3d3a85ee9a20b745e286efa107":[2,0,131,24],
-"structLineSampler.html#adcef4c97b534be5ef445ab62b1b12170":[2,0,131,12],
-"structLineSampler.html#ae9493badb099e6d93eeb164ce02782f2":[2,0,131,35],
-"structLineSampler.html#ae9a6d776b596cd26b9b11c0a1298f7da":[2,0,131,56],
-"structLineSampler.html#af4f33350ef214d0ff3ff89639434a662":[2,0,131,34],
-"structLineSampler.html#af614a59976e85627d9b5d41222265cde":[2,0,131,46],
-"structLineSampler.html#af63bcbe611b93dbbab68ed3e71d7e0f0":[2,0,131,19],
-"structLineSampler_1_1InterpPlan.html":[2,0,131,0],
-"structLineSampler_1_1InterpPlan.html#a0c423f66611d98131e452e56c10b910a":[2,0,131,0,3],
-"structLineSampler_1_1InterpPlan.html#a38fb483ca976f8507c1063fdbb04b764":[2,0,131,0,9],
-"structLineSampler_1_1InterpPlan.html#a4253f1c8d57a73efed87b6ce94c6426f":[2,0,131,0,6]
+"structLineSampler.html#ad3d023853873a8e42cee4f0c642e95ae":[2,0,131,53]
 };

@@ -13,7 +13,7 @@ var namespaceibseb =
     [ "earth_sun_distance_factor", "namespaceibseb.html#a849b3e7a3e19b288368057fb7843510d", null ],
     [ "equation_of_time", "namespaceibseb.html#a79a87dfcb56f3bd0dda0763680a92c0c", null ],
     [ "ground_view_beam_up", "namespaceibseb.html#a855a1d65f7b1822d71ee2b4d2accf25f", null ],
-    [ "ground_view_lit", "namespaceibseb.html#a9c3fc68a235bf43725cadd5e6c30a3be", null ],
+    [ "ground_view_lit", "namespaceibseb.html#a61b187664e409fdf94b916ab2dfc46ca", null ],
     [ "hemisphere_direction", "namespaceibseb.html#a3c15b2dec1c8e90b75f40708e421fce4", null ],
     [ "hemisphere_direction", "namespaceibseb.html#a2bf43b74765b9d05ae01ba6c27c4cc35", null ],
     [ "hemisphere_min_sz", "namespaceibseb.html#a71f3d5118721dd712b05f248d3bdf901", null ],

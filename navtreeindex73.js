@@ -1,5 +1,16 @@
 var NAVTREEINDEX73 =
 {
+"structerf__sbm_1_1SpectralPopulationSpec.html#ae6cf017657afffcf46945c051d001fdd":[2,0,15,19,6],
+"structerf__sbm_1_1TerrainMixingQualification.html":[2,0,15,44],
+"structerf__sbm_1_1TerrainMixingQualification.html#a4116f857d5c06b46721e84a2af54aa97":[2,0,15,44,1],
+"structerf__sbm_1_1TerrainMixingQualification.html#a595849b3c219eb16e70404bfc7d64e33":[2,0,15,44,0],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html":[2,0,15,0,0],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a078ca2767d76e11d5d5e81b117e4b002":[2,0,15,0,0,6],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a19bdbce0217b83702bee8da0e6303b75":[2,0,15,0,0,1],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a29de748af56c7a88d5187fee4a41ca66":[2,0,15,0,0,3],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a4e22a65423e6e5401794ed3d3c2f0e05":[2,0,15,0,0,10],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a53da5bf2cef9adf0b1213ce83999441a":[2,0,15,0,0,9],
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a56d26e4b33e6c2d29ebfbbfe9765acbe":[2,0,15,0,0,7],
 "structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a75035bbe3df75f3cdef0a7fc486af0ab":[2,0,15,0,0,2],
 "structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a8321788d0e8e0ae65c2ea524e1a2b4c0":[2,0,15,0,0,4],
 "structerf__sbm_1_1erf__detail__SBMTransport_1_1DeviceGroupInfo.html#a9b4d2fb632ea558b527df1fbc72e5c7f":[2,0,15,0,0,11],
@@ -238,16 +249,5 @@ var NAVTREEINDEX73 =
 "structif__bld_1_1HorizMasks.html#a0a9a2594b80770a99f6bbd5cbff03c2f":[2,0,24,2,2],
 "structif__bld_1_1HorizMasks.html#a57a388605c398429faf07bd1e77c451f":[2,0,24,2,0],
 "structif__bld_1_1HorizMasks.html#a8fcf04d065914e1e2f12db06a2421cac":[2,0,24,2,1],
-"structif__bld_1_1HorizMasks.html#a98f22576d5843b2050ec7bfe17650c5a":[2,0,24,2,5],
-"structif__bld_1_1HorizMasks.html#aaf2e69fc71417c331620f23261af4b68":[2,0,24,2,7],
-"structif__bld_1_1HorizMasks.html#ac81679d7254201759bbf1904b31fe114":[2,0,24,2,6],
-"structif__bld_1_1HorizMasks.html#af2c765a7881e1e64f4b3e1554e8cc56d":[2,0,24,2,3],
-"structif__bld_1_1VertFace.html":[2,0,24,1],
-"structif__bld_1_1VertFace.html#a077304cbdcc75f15a2705be9453aff40":[2,0,24,1,3],
-"structif__bld_1_1VertFace.html#a46375ab5cb65e4d0536a8d4c800db1c4":[2,0,24,1,5],
-"structif__bld_1_1VertFace.html#aa4cb35233d7a4d9e07114c58e30dc5eb":[2,0,24,1,6],
-"structif__bld_1_1VertFace.html#ab60ae060a79099740ee791c6e1edec46":[2,0,24,1,0],
-"structif__bld_1_1VertFace.html#ad2dbee38230017abdb25aa96d529abce":[2,0,24,1,4],
-"structif__bld_1_1VertFace.html#ade9b676c1fb20dc3ec9c011ac4bf31fc":[2,0,24,1,2],
-"structif__bld_1_1VertFace.html#ae3c87de1cc865deb4066fa383cb9b773":[2,0,24,1,7]
+"structif__bld_1_1HorizMasks.html#a98f22576d5843b2050ec7bfe17650c5a":[2,0,24,2,5]
 };
