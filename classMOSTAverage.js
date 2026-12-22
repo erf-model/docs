@@ -26,7 +26,7 @@ var classMOSTAverage =
     [ "get_zref", "classMOSTAverage.html#a815d3e6377a2356c9859807874066d37", null ],
     [ "in_cell_z", "classMOSTAverage.html#aaf8ba26a674ef204580c6565d8eec1df", null ],
     [ "interp_stencil_bounds", "classMOSTAverage.html#a6ab74eadc97ae18e0803f9857c8d10c1", null ],
-    [ "k_index_below", "classMOSTAverage.html#a215719d573d21b73a4cdbd3a306a35ec", null ],
+    [ "k_index_holding", "classMOSTAverage.html#ace0febb5f2c5f21c80fa5f912e1259bc", null ],
     [ "make_MOSTAverage_at_level", "classMOSTAverage.html#a544ecfa76f4ce6a720917df1e62d3688", null ],
     [ "max_k_read", "classMOSTAverage.html#ac344f26a0cd5a8b073b70545d808782e", null ],
     [ "max_k_read_can_change", "classMOSTAverage.html#a6561564e4ccd9d6a1813af5bdfce80be", null ],

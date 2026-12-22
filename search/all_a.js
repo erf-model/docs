@@ -7,7 +7,7 @@ var searchData=
   ['k_5fdist_5flw_5fk_4946',['k_dist_lw_k',['../namespacerrtmgp.html#a8f137c1917fdc1c4dfd576fcb672e01a',1,'rrtmgp']]],
   ['k_5fdist_5fsw_5fk_4947',['k_dist_sw_k',['../namespacerrtmgp.html#a623070abd11c95464bfdbf6eb8dad630',1,'rrtmgp']]],
   ['k_5fhi_4948',['k_hi',['../classTerrainIF.html#a5a2b6c58e209754e0c53b237af85b6a2',1,'TerrainIF']]],
-  ['k_5findex_5fbelow_4949',['k_index_below',['../classMOSTAverage.html#a215719d573d21b73a4cdbd3a306a35ec',1,'MOSTAverage']]],
+  ['k_5findex_5fholding_4949',['k_index_holding',['../classMOSTAverage.html#ace0febb5f2c5f21c80fa5f912e1259bc',1,'MOSTAverage']]],
   ['k_5flo_4950',['k_lo',['../structerf__wall__thermodynamics_1_1TemperatureBandView.html#afdf50626696a0b163f04924507d245f4',1,'erf_wall_thermodynamics::TemperatureBandView']]],
   ['k_5flower_4951',['k_lower',['../structTwoStreamRoof.html#ada901df5117658fe18a93da83d4f98f7',1,'TwoStreamRoof']]],
   ['k_5frange_4952',['k_range',['../structerf__actuator_1_1ZBounds.html#a9fbdd9d6c5d7042f47f8d69b205343c1',1,'erf_actuator::ZBounds']]],
