@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"namespaceerf__structure.html#aa1aa235580e91cbd97bf4ffb7e0c5534":[1,0,59,4],
 "namespaceerf__structure.html#adcdf9b83014d6f28c43bad123bb9551b":[1,0,59,2],
 "namespaceerf__structure.html#afd46f85d274d27f9e0467bc9e8d3603d":[1,0,59,7],
 "namespaceerf__surface__layer.html":[1,0,60],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "namespacemembers_c.html":[1,1,0,2],
 "namespacemembers_d.html":[1,1,0,3],
 "namespacemembers_e.html":[1,1,0,4],
-"namespacemembers_enum.html":[1,1,4],
-"namespacemembers_eval.html":[1,1,5]
+"namespacemembers_enum.html":[1,1,4]
 };

@@ -3,6 +3,7 @@ var classTerrainIF =
     [ "TerrainIF", "classTerrainIF.html#a67ffc29cc19eb5f86cf526af52e4ccaf", null ],
     [ "operator()", "classTerrainIF.html#ad7eb62071230ad12fbaa91ec2a13f110", null ],
     [ "operator()", "classTerrainIF.html#abaaf17ea73c5db0f4c592b6114fa8f0e", null ],
+    [ "roundoff_size", "classTerrainIF.html#a5b48068f294fb0dbd6ff03de4a3f3c14", null ],
     [ "data_x_hi", "classTerrainIF.html#a8bf82da1c01a47cbf75c43c677a20d81", null ],
     [ "data_x_lo", "classTerrainIF.html#a6f0ed1c4f55b1c7fe857b607dd4c54a7", null ],
     [ "data_y_hi", "classTerrainIF.html#aa731f8279c4f1989523f973831a67a1b", null ],

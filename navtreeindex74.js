@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structif__bld_1_1HorizMasks.html#a57a388605c398429faf07bd1e77c451f":[2,0,24,2,0],
 "structif__bld_1_1HorizMasks.html#a8fcf04d065914e1e2f12db06a2421cac":[2,0,24,2,1],
 "structif__bld_1_1HorizMasks.html#a98f22576d5843b2050ec7bfe17650c5a":[2,0,24,2,5],
 "structif__bld_1_1HorizMasks.html#aaf2e69fc71417c331620f23261af4b68":[2,0,24,2,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structmynnedmf_1_1MYNNOptions.html#ad470716abb4eeeb13dea3ae5a5dd2343":[2,0,27,5,9],
 "structmynnedmf_1_1MYNNTendColumns.html":[2,0,27,14],
 "structmynnedmf_1_1MYNNTendColumns.html#a02dd873014c55b29550f4552badd08f0":[2,0,27,14,0],
-"structmynnedmf_1_1MYNNTendColumns.html#a0ef385defb2f134967dda82cdd905b49":[2,0,27,14,17],
-"structmynnedmf_1_1MYNNTendColumns.html#a15b1384a41b85a75ab5309ff87389c21":[2,0,27,14,6]
+"structmynnedmf_1_1MYNNTendColumns.html#a0ef385defb2f134967dda82cdd905b49":[2,0,27,14,17]
 };
