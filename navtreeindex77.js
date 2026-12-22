@@ -1,5 +1,7 @@
 var NAVTREEINDEX77 =
 {
+"structshoc_1_1ShocEnergyFixerView.html#aa4c9a66e5a2d9389d832735cfd008f6d":[2,0,34,0,6],
+"structshoc_1_1ShocEnergyFixerView.html#aa719954a9a7906abc216924e397a938f":[2,0,34,0,19],
 "structshoc_1_1ShocEnergyFixerView.html#aa98809aa9d5c98364f8ad713373693e8":[2,0,34,0,18],
 "structshoc_1_1ShocEnergyFixerView.html#abc96284cdc111163d61d7d415ff1b5b5":[2,0,34,0,9],
 "structshoc_1_1ShocEnergyFixerView.html#ac92453ab6f2ba8e446e9de0540e7d859":[2,0,34,0,5],

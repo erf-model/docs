@@ -210,13 +210,14 @@ var NAVTREEINDEX4 =
 "ERF__GetRhoAlpha_8H.html#a2d9fab1270c79ed220ce469f396c04f3":[3,0,1,6,19,0],
 "ERF__GetRhoAlpha_8H_source.html":[3,0,1,6,19],
 "ERF__GridUtils_8H.html":[3,0,1,31,14],
-"ERF__GridUtils_8H.html#a15d44a2ad63e07b54193b49915c30869":[3,0,1,31,14,9],
+"ERF__GridUtils_8H.html#a15d44a2ad63e07b54193b49915c30869":[3,0,1,31,14,10],
 "ERF__GridUtils_8H.html#a245894cf539808a648e116324ed737a9":[3,0,1,31,14,3],
 "ERF__GridUtils_8H.html#a25c52e8f56e1b5be7aaa18394250eb7a":[3,0,1,31,14,5],
-"ERF__GridUtils_8H.html#a734f8b078f58de298ec7a25b4b59d935":[3,0,1,31,14,7],
-"ERF__GridUtils_8H.html#adcbb1713b385bb1a921aec32f47bae61":[3,0,1,31,14,6],
+"ERF__GridUtils_8H.html#a734f8b078f58de298ec7a25b4b59d935":[3,0,1,31,14,8],
+"ERF__GridUtils_8H.html#a9c3db8e6a71cf3688b9e5218fa85bd29":[3,0,1,31,14,6],
+"ERF__GridUtils_8H.html#adcbb1713b385bb1a921aec32f47bae61":[3,0,1,31,14,7],
 "ERF__GridUtils_8H.html#ae7384a4c73e97b7a05717834c3b102f7":[3,0,1,31,14,4],
-"ERF__GridUtils_8H.html#aff966df71b057d306bfcafcfbac29716":[3,0,1,31,14,8],
+"ERF__GridUtils_8H.html#aff966df71b057d306bfcafcfbac29716":[3,0,1,31,14,9],
 "ERF__GridUtils_8H_source.html":[3,0,1,31,14],
 "ERF__GroundAverageDown_8H.html":[3,0,1,31,15],
 "ERF__GroundAverageDown_8H.html#aee62fd6bb3fcfaf1c2072b86f2ef46d8":[3,0,1,31,15,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__HSEUtils_8H.html#a14756c29ab11dd34ee1313bc996b8c14":[3,0,1,31,18,13],
 "ERF__HSEUtils_8H.html#a1c0f2981d88f3539ca31e12b0129089c":[3,0,1,31,18,19],
 "ERF__HSEUtils_8H.html#a32fb7974cb66bb004f51cf0642c27a2f":[3,0,1,31,18,11],
-"ERF__HSEUtils_8H.html#a33e0bee8c5487a8ab06bd8fe2695aca1":[3,0,1,31,18,17],
-"ERF__HSEUtils_8H.html#a3ce07d07eb174f58129347043b855161":[3,0,1,31,18,3]
+"ERF__HSEUtils_8H.html#a33e0bee8c5487a8ab06bd8fe2695aca1":[3,0,1,31,18,17]
 };

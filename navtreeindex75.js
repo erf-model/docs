@@ -1,5 +1,7 @@
 var NAVTREEINDEX75 =
 {
+"structmynnedmf_1_1MYNNTendColumns.html#a2d27a986925565ca7c0ed3b1f54553cb":[2,0,27,14,11],
+"structmynnedmf_1_1MYNNTendColumns.html#a3a8e658c34ec5cecc15ca6219953e21f":[2,0,27,14,4],
 "structmynnedmf_1_1MYNNTendColumns.html#a3b98c1cd54c53b187a1c7b01c946fb1f":[2,0,27,14,16],
 "structmynnedmf_1_1MYNNTendColumns.html#a491c0d5ee3e215ec7bb0688e35149b56":[2,0,27,14,1],
 "structmynnedmf_1_1MYNNTendColumns.html#a4f6201c65b89d0b9d051ea9ec616630a":[2,0,27,14,21],
@@ -247,7 +249,5 @@ var NAVTREEINDEX75 =
 "structplotfile2d_1_1SampledFieldSelection.html":[2,0,32,9],
 "structplotfile2d_1_1SampledFieldSelection.html#a15a2c21311d6e40c709b42b6a77ecbf4":[2,0,32,9,1],
 "structplotfile2d_1_1SampledFieldSelection.html#ab879194600c55839e2eb311bd0b203cc":[2,0,32,9,0],
-"structplotfile2d_1_1SampledImmersedSources.html":[2,0,32,6],
-"structplotfile2d_1_1SampledImmersedSources.html#a23f02794ba9d96fbfc16a5b84ac16b7a":[2,0,32,6,0],
-"structplotfile2d_1_1SampledImmersedSources.html#a44059c9e7ab9d814052c8a4731153489":[2,0,32,6,2]
+"structplotfile2d_1_1SampledImmersedSources.html":[2,0,32,6]
 };

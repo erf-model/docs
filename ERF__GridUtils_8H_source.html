@@ -262,181 +262,210 @@ $(document).ready(function(){initNavTree('ERF__GridUtils_8H_source.html',''); in
 <div class="line"><a name="l00174"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">  174</a></span>&#160;    amrex::Real <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>{amrex::Real(1.0)};    <span class="comment">//!&lt; layer-to-layer stretch factor</span></div>
 <div class="line"><a name="l00175"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">  175</a></span>&#160;    amrex::Real <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">residual</a>{amrex::Real(0.0)}; <span class="comment">//!&lt; sum of the layers minus z_top, at exit</span></div>
 <div class="line"><a name="l00176"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">  176</a></span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">uniform</a>{<span class="keyword">false</span>};                    <span class="comment">//!&lt; true when the requested dz0 could not be honored</span></div>
-<div class="line"><a name="l00177"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">  177</a></span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">converged</a>{<span class="keyword">false</span>};                  <span class="comment">//!&lt; true when |residual| &lt;= tol</span></div>
-<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;};</div>
-<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;<span class="comment"></span> </div>
-<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;<span class="comment">/**</span></div>
-<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;<span class="comment"> * \brief Solve for the geometric stretch factor that fills a domain of depth z_top with</span></div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;<span class="comment"> *        nz layers whose first is dz0 thick.</span></div>
+<div class="line"><a name="l00177"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">  177</a></span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">converged</a>{<span class="keyword">false</span>};                  <span class="comment">//!&lt; true when |residual| &lt;= tol, or the factor is as</span><span class="comment"></span></div>
+<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;<span class="comment">                                            //!&lt; close as amrex::Real gets (see geometric_stretch)</span></div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;<span class="comment"></span>};</div>
+<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;<span class="comment"></span> </div>
+<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;<span class="comment">/**</span></div>
+<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;<span class="comment"> * \brief The rounding error of the geometric sum S(ratio) of nz layers that fill z_top.</span></div>
 <div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;<span class="comment"> * The layer thicknesses are dz0 * ratio^k, so the column depth is the geometric sum</span></div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;<span class="comment"> *     S(ratio) = dz0 * (ratio^nz - 1) / (ratio - 1),</span></div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;<span class="comment"> * and the factor wanted is the root of S(ratio) = z_top, found by Newton iteration from</span></div>
-<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;<span class="comment"> * ratio = 1.03.  The derivative is analytic, so the iteration converges in a handful of</span></div>
-<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;<span class="comment"> * passes for any physically sensible (dz0, z_top, nz).</span></div>
-<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;<span class="comment"> * This is the natural construction for an **idealized** case, where dz0 and z_top are what</span></div>
-<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;<span class="comment"> * the user knows a priori and the vertical distribution between them is free.  It is not</span></div>
-<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;<span class="comment"> * the right construction when a file already carries a vertical distribution worth keeping</span></div>
-<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;<span class="comment"> * -- see wrf_mean_layer_thickness in ERF_InitFromWRFInput.cpp -- because one constant factor</span></div>
-<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;<span class="comment"> * cannot represent a stretch ratio that varies with height.</span></div>
-<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;<span class="comment"> * A dz0 at or above the uniform spacing z_top/nz cannot be stretched to fit, since the</span></div>
-<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;<span class="comment"> * thicknesses only grow: that case returns the uniform grid with uniform = true, rather</span></div>
-<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;<span class="comment"> * than a factor below one that would thin the layers aloft.  A single layer is the same</span></div>
-<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;<span class="comment"> * situation for a different reason -- the sum of one layer is dz0 whatever the factor is,</span></div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;<span class="comment"> * so S has no root and its derivative is identically zero -- and is answered the same way.</span></div>
-<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;<span class="comment"> * @param[in] dz0   requested thickness of the first layer</span></div>
-<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;<span class="comment"> * @param[in] z_top depth of the column to be filled</span></div>
-<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;<span class="comment"> * @param[in] nz    number of layers</span></div>
-<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;<span class="comment"> * @param[in] tol   convergence tolerance on the column depth, in the same units as z_top</span></div>
-<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;<span class="comment"> * @return the stretch factor, the first-layer thickness used, and whether it converged</span></div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;<span class="comment"> */</span></div>
-<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;GeometricStretch</div>
-<div class="line"><a name="l00212"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">  212</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">geometric_stretch</a> (amrex::Real dz0,</div>
-<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;                   amrex::Real z_top,</div>
-<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;                   <span class="keywordtype">int</span> nz,</div>
-<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;                   amrex::Real tol) noexcept</div>
-<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;{</div>
-<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;    <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html">GeometricStretch</a> gs;</div>
-<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160; </div>
-<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;    <span class="keyword">const</span> amrex::Real Nz = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(nz);</div>
-<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;    <span class="keywordflow">if</span> (nz &lt; 1 || !(z_top &gt; amrex::Real(0.0)) || !(dz0 &gt; amrex::Real(0.0))) {</div>
-<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;        <span class="keywordflow">return</span> gs;</div>
-<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;    }</div>
-<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160; </div>
-<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;    <span class="comment">// Default to the uniform grid, which is also the answer whenever the requested first</span></div>
-<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;    <span class="comment">// layer is already at least as thick as the uniform spacing, and the only grid there</span></div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    <span class="comment">// is when the column holds a single layer.</span></div>
-<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;    <span class="keywordflow">if</span> (nz == 1 || dz0 &gt;= z_top/Nz) {</div>
-<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">dz0</a>       = z_top/Nz;</div>
-<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>     = amrex::Real(1.0);</div>
-<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">residual</a>  = amrex::Real(0.0);</div>
-<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">uniform</a>   = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">converged</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;        <span class="keywordflow">return</span> gs;</div>
-<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;    }</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160; </div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    amrex::Real SFact = amrex::Real(1.03);</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    amrex::Real F     = dz0 * ( (std::pow(SFact,Nz) - amrex::Real(1.0)) / (SFact - amrex::Real(1.0)) ) - z_top;</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160; </div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> max_iter = 50;</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    <span class="keywordtype">int</span> iter = 0;</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    <span class="keywordflow">while</span> (amrex::Math::abs(F) &gt; tol &amp;&amp; iter &lt; max_iter) {</div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;        <span class="keyword">const</span> amrex::Real dFdSF = dz0 * ( Nz * std::pow(SFact,Nz-amrex::Real(1.0)) * (SFact - amrex::Real(1.0))</div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;                                        - std::pow(SFact,Nz) + amrex::Real(1.0) ) /</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;                                        std::pow(SFact-amrex::Real(1.0),amrex::Real(2.0));</div>
-<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;        SFact -= F/dFdSF;</div>
-<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;        <span class="keyword">const</span> amrex::Real SFact_min = amrex::Real(1.0) + tol;</div>
-<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;        SFact  = (SFact &gt; SFact_min) ? SFact : SFact_min;</div>
-<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;        F      = dz0 * ( (std::pow(SFact,Nz) - amrex::Real(1.0)) / (SFact - amrex::Real(1.0)) ) - z_top;</div>
-<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;        ++iter;</div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;    }</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160; </div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">dz0</a>       = dz0;</div>
-<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>     = SFact;</div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">residual</a>  = F;</div>
-<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">uniform</a>   = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">converged</a> = (amrex::Math::abs(F) &lt;= tol);</div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;    <span class="keywordflow">return</span> gs;</div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;}</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;<span class="comment"></span> </div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;<span class="comment">/**</span></div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;<span class="comment"> * \brief Fill a staggered z-level array with a geometrically stretched grid.</span></div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;<span class="comment"> * zlevels must already be sized to nz+1; its length is what sets nz.  The top level is</span></div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;<span class="comment"> * assigned z_top exactly rather than by accumulation, so the array closes on the domain</span></div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;<span class="comment"> * top to the last bit even though the sum that got there is only accurate to tol.</span></div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;<span class="comment"> *</span></div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;<span class="comment"> * @param[in,out] zlevels staggered z-levels, sized nz+1 on entry and filled on exit</span></div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;<span class="comment"> * @param[in]     dz0     requested thickness of the first layer</span></div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;<span class="comment"> * @param[in]     z_top   depth of the column to be filled</span></div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;<span class="comment"> * @param[in]     tol     convergence tolerance passed to geometric_stretch</span></div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;<span class="comment"> * @return the stretch that was used, so the caller can report or check it</span></div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;<span class="comment"> */</span></div>
-<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;<span class="keyword">inline</span> GeometricStretch</div>
-<div class="line"><a name="l00274"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a245894cf539808a648e116324ed737a9">  274</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a245894cf539808a648e116324ed737a9">build_geometric_zlevels</a> (amrex::Vector&lt;amrex::Real&gt;&amp; zlevels,</div>
-<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;                         amrex::Real dz0,</div>
-<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;                         amrex::Real z_top,</div>
-<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;                         amrex::Real tol)</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;{</div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nz = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(zlevels.size()) - 1;</div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(nz &gt;= 1,</div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;        <span class="stringliteral">&quot;build_geometric_zlevels needs a zlevels array of at least two entries&quot;</span>);</div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160; </div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;    <span class="keyword">const</span> <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html">GeometricStretch</a> gs = <a class="code" href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">geometric_stretch</a>(dz0, z_top, nz, tol);</div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160; </div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;    amrex::Real <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> = gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">dz0</a>;</div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;    zlevels[0] = amrex::Real(0.0);</div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k(1); k&lt;=nz; ++k) {</div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;        zlevels[k] = zlevels[k-1] + <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>;</div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;        <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> *= gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>;</div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;    }</div>
-<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    zlevels[nz] = z_top;</div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160; </div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    <span class="keywordflow">return</span> gs;</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;}</div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160; </div>
-<div class="line"><a name="l00296"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html">  296</a></span>&#160;<span class="keyword">struct </span><a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html">InterpolationStencil</a></div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;{</div>
-<div class="line"><a name="l00298"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">  298</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">lower</a>{0};</div>
-<div class="line"><a name="l00299"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">  299</a></span>&#160;    amrex::Real <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">weight</a>{amrex::Real(0.0)};</div>
-<div class="line"><a name="l00300"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">  300</a></span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">inside</a>{<span class="keyword">false</span>};</div>
-<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;};</div>
-<div class="line"><a name="l00302"></a><span class="lineno">  302</span>&#160; </div>
-<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;InterpolationStencil</div>
-<div class="line"><a name="l00305"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a734f8b078f58de298ec7a25b4b59d935">  305</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a734f8b078f58de298ec7a25b4b59d935">uniform_interpolation_stencil</a> (amrex::Real coordinate,</div>
-<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;                               amrex::Real origin,</div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;                               amrex::Real spacing,</div>
-<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;                               <span class="keywordtype">int</span> point_count) noexcept</div>
-<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;{</div>
-<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html">InterpolationStencil</a> stencil;</div>
-<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    <span class="keywordflow">if</span> (point_count &lt; 2 || spacing &lt;= amrex::Real(0.0)) {</div>
-<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;        <span class="keywordflow">return</span> stencil;</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    }</div>
-<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160; </div>
-<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;    <span class="keyword">const</span> amrex::Real upper = origin + <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(point_count - 1) * spacing;</div>
-<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    <span class="keyword">const</span> amrex::Real lower_tolerance = <a class="code" href="namespaceerf__grid__utils.html#ae7384a4c73e97b7a05717834c3b102f7">comparison_tolerance</a>(coordinate, origin);</div>
-<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;    <span class="keyword">const</span> amrex::Real upper_tolerance = <a class="code" href="namespaceerf__grid__utils.html#ae7384a4c73e97b7a05717834c3b102f7">comparison_tolerance</a>(coordinate, upper);</div>
-<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160; </div>
-<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    <span class="keywordflow">if</span> (coordinate &lt; origin - lower_tolerance || coordinate &gt; upper + upper_tolerance) {</div>
-<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;        <span class="keywordflow">return</span> stencil;</div>
-<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    }</div>
-<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160; </div>
-<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;    <span class="keyword">const</span> amrex::Real bounded_coordinate =</div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;        (coordinate &lt;= origin + lower_tolerance) ? origin :</div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;        ((coordinate &gt;= upper - upper_tolerance) ? upper : coordinate);</div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;    <span class="keyword">const</span> amrex::Real fractional_index = (bounded_coordinate - origin) / spacing;</div>
-<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;    <span class="keywordtype">int</span> lower = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(amrex::Math::floor(fractional_index));</div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;    lower = (lower &lt; point_count - 1) ? lower : point_count - 2;</div>
-<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160; </div>
-<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;    amrex::Real weight = fractional_index - <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(lower);</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;    weight = (weight &lt; amrex::Real(0.0)) ? amrex::Real(0.0) :</div>
-<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;             ((weight &gt; amrex::Real(1.0)) ? amrex::Real(1.0) : weight);</div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160; </div>
-<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;    stencil.<a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">lower</a> = lower;</div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    stencil.<a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">weight</a> = weight;</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    stencil.<a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">inside</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    <span class="keywordflow">return</span> stencil;</div>
-<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;}</div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160; </div>
-<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;} <span class="comment">// namespace erf_grid_utils</span></div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160; </div>
-<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;<span class="comment"> * S sums nz terms whose total is z_top, so in amrex::Real it carries an error of a few</span></div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;<span class="comment"> * nz * epsilon * z_top.  In single precision that exceeds any useful tolerance in meters</span></div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;<span class="comment"> * (0.35 m for 176 layers in 16.5 km, more than one float step of z_top for 32 layers in</span></div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;<span class="comment"> * 1 km), so no factor can bring the residual within tol.</span></div>
+<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;<span class="comment"> */</span></div>
+<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;amrex::Real</div>
+<div class="line"><a name="l00191"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a9c3db8e6a71cf3688b9e5218fa85bd29">  191</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a9c3db8e6a71cf3688b9e5218fa85bd29">geometric_stretch_residual_floor</a> (amrex::Real z_top, <span class="keywordtype">int</span> nz) noexcept</div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;{</div>
+<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;    <span class="keywordflow">return</span> amrex::Real(4.0) * <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(nz) *</div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;           <a class="code" href="namespacemodule__model__constants.html#a8aff14ee510fe368c6991bc969cb5721">std::numeric_limits&lt;amrex::Real&gt;::epsilon</a>() * amrex::Math::abs(z_top);</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;}</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;<span class="comment"></span> </div>
+<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;<span class="comment">/**</span></div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;<span class="comment"> * \brief Solve for the geometric stretch factor that fills a domain of depth z_top with</span></div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;<span class="comment"> *        nz layers whose first is dz0 thick.</span></div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;<span class="comment"> * The layer thicknesses are dz0 * ratio^k, so the column depth is the geometric sum</span></div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;<span class="comment"> *     S(ratio) = dz0 * (ratio^nz - 1) / (ratio - 1),</span></div>
+<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;<span class="comment"> * and the factor wanted is the root of S(ratio) = z_top, found by Newton iteration from</span></div>
+<div class="line"><a name="l00206"></a><span class="lineno">  206</span>&#160;<span class="comment"> * ratio = 1.03.  The derivative is analytic, so the iteration converges in a handful of</span></div>
+<div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;<span class="comment"> * passes for any physically sensible (dz0, z_top, nz).</span></div>
+<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;<span class="comment"> * The iteration also stops when a Newton step no longer changes the factor: it is then the</span></div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;<span class="comment"> * closest amrex::Real to the root.  That counts as converged if the residual is within the</span></div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;<span class="comment"> * rounding of S (geometric_stretch_residual_floor), which is what happens in single</span></div>
+<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;<span class="comment"> * precision, where tol is below that rounding.  A factor stuck at its lower clamp also</span></div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;<span class="comment"> * stops changing, with a large residual, and is not converged.</span></div>
+<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;<span class="comment"> * This is the natural construction for an **idealized** case, where dz0 and z_top are what</span></div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;<span class="comment"> * the user knows a priori and the vertical distribution between them is free.  It is not</span></div>
+<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;<span class="comment"> * the right construction when a file already carries a vertical distribution worth keeping</span></div>
+<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;<span class="comment"> * -- see wrf_mean_layer_thickness in ERF_InitFromWRFInput.cpp -- because one constant factor</span></div>
+<div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;<span class="comment"> * cannot represent a stretch ratio that varies with height.</span></div>
+<div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00221"></a><span class="lineno">  221</span>&#160;<span class="comment"> * A dz0 at or above the uniform spacing z_top/nz cannot be stretched to fit, since the</span></div>
+<div class="line"><a name="l00222"></a><span class="lineno">  222</span>&#160;<span class="comment"> * thicknesses only grow: that case returns the uniform grid with uniform = true, rather</span></div>
+<div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;<span class="comment"> * than a factor below one that would thin the layers aloft.  A single layer is the same</span></div>
+<div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;<span class="comment"> * situation for a different reason -- the sum of one layer is dz0 whatever the factor is,</span></div>
+<div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;<span class="comment"> * so S has no root and its derivative is identically zero -- and is answered the same way.</span></div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;<span class="comment"> * @param[in] dz0   requested thickness of the first layer</span></div>
+<div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;<span class="comment"> * @param[in] z_top depth of the column to be filled</span></div>
+<div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;<span class="comment"> * @param[in] nz    number of layers</span></div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;<span class="comment"> * @param[in] tol   convergence tolerance on the column depth, in the same units as z_top</span></div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;<span class="comment"> *                  (also the lower clamp of the factor, 1 + tol)</span></div>
+<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;<span class="comment"> * @return the stretch factor, the first-layer thickness used, and whether it converged</span></div>
+<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;<span class="comment"> */</span></div>
+<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;GeometricStretch</div>
+<div class="line"><a name="l00236"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">  236</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">geometric_stretch</a> (amrex::Real dz0,</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;                   amrex::Real z_top,</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;                   <span class="keywordtype">int</span> nz,</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;                   amrex::Real tol) noexcept</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;{</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html">GeometricStretch</a> gs;</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160; </div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <span class="keyword">const</span> amrex::Real Nz = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(nz);</div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    <span class="keywordflow">if</span> (nz &lt; 1 || !(z_top &gt; amrex::Real(0.0)) || !(dz0 &gt; amrex::Real(0.0))) {</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;        <span class="keywordflow">return</span> gs;</div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;    }</div>
+<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160; </div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;    <span class="comment">// Default to the uniform grid, which is also the answer whenever the requested first</span></div>
+<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;    <span class="comment">// layer is already at least as thick as the uniform spacing, and the only grid there</span></div>
+<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;    <span class="comment">// is when the column holds a single layer.</span></div>
+<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;    <span class="keywordflow">if</span> (nz == 1 || dz0 &gt;= z_top/Nz) {</div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">dz0</a>       = z_top/Nz;</div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>     = amrex::Real(1.0);</div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">residual</a>  = amrex::Real(0.0);</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">uniform</a>   = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;        gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">converged</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        <span class="keywordflow">return</span> gs;</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;    }</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160; </div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    amrex::Real SFact = amrex::Real(1.03);</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    amrex::Real F     = dz0 * ( (std::pow(SFact,Nz) - amrex::Real(1.0)) / (SFact - amrex::Real(1.0)) ) - z_top;</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160; </div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> max_iter = 50;</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;    <span class="keywordtype">int</span> iter = 0;</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <span class="keywordtype">bool</span> stalled = <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    <span class="keywordflow">while</span> (amrex::Math::abs(F) &gt; tol &amp;&amp; iter &lt; max_iter &amp;&amp; !stalled) {</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;        <span class="keyword">const</span> amrex::Real dFdSF = dz0 * ( Nz * std::pow(SFact,Nz-amrex::Real(1.0)) * (SFact - amrex::Real(1.0))</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;                                        - std::pow(SFact,Nz) + amrex::Real(1.0) ) /</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;                                        std::pow(SFact-amrex::Real(1.0),amrex::Real(2.0));</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;        <span class="keyword">const</span> amrex::Real SFact_old = SFact;</div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;        SFact -= F/dFdSF;</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;        <span class="keyword">const</span> amrex::Real SFact_min = amrex::Real(1.0) + tol;</div>
+<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;        SFact  = (SFact &gt; SFact_min) ? SFact : SFact_min;</div>
+<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;        F      = dz0 * ( (std::pow(SFact,Nz) - amrex::Real(1.0)) / (SFact - amrex::Real(1.0)) ) - z_top;</div>
+<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;        stalled = (SFact == SFact_old);</div>
+<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;        ++iter;</div>
+<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;    }</div>
+<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160; </div>
+<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">dz0</a>       = dz0;</div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>     = SFact;</div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">residual</a>  = F;</div>
+<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">uniform</a>   = <span class="keyword">false</span>;</div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;    gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">converged</a> = (amrex::Math::abs(F) &lt;= tol) ||</div>
+<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;                   (stalled &amp;&amp; amrex::Math::abs(F) &lt;= <a class="code" href="namespaceerf__grid__utils.html#a9c3db8e6a71cf3688b9e5218fa85bd29">geometric_stretch_residual_floor</a>(z_top, nz));</div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;    <span class="keywordflow">return</span> gs;</div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;}</div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;<span class="comment"></span> </div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;<span class="comment">/**</span></div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;<span class="comment"> * \brief Fill a staggered z-level array with a geometrically stretched grid.</span></div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;<span class="comment"> * zlevels must already be sized to nz+1; its length is what sets nz.  The top level is</span></div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;<span class="comment"> * assigned z_top exactly rather than by accumulation, so the array closes on the domain</span></div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;<span class="comment"> * top to the last bit even though the sum that got there is only accurate to tol.</span></div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;<span class="comment"> *</span></div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;<span class="comment"> * @param[in,out] zlevels staggered z-levels, sized nz+1 on entry and filled on exit</span></div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;<span class="comment"> * @param[in]     dz0     requested thickness of the first layer</span></div>
+<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;<span class="comment"> * @param[in]     z_top   depth of the column to be filled</span></div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;<span class="comment"> * @param[in]     tol     convergence tolerance passed to geometric_stretch</span></div>
+<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;<span class="comment"> * @return the stretch that was used, so the caller can report or check it</span></div>
+<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;<span class="comment"> */</span></div>
+<div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;<span class="keyword">inline</span> GeometricStretch</div>
+<div class="line"><a name="l00302"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a245894cf539808a648e116324ed737a9">  302</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a245894cf539808a648e116324ed737a9">build_geometric_zlevels</a> (amrex::Vector&lt;amrex::Real&gt;&amp; zlevels,</div>
+<div class="line"><a name="l00303"></a><span class="lineno">  303</span>&#160;                         amrex::Real dz0,</div>
+<div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;                         amrex::Real z_top,</div>
+<div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;                         amrex::Real tol)</div>
+<div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;{</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nz = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(zlevels.size()) - 1;</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(nz &gt;= 1,</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;        <span class="stringliteral">&quot;build_geometric_zlevels needs a zlevels array of at least two entries&quot;</span>);</div>
+<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160; </div>
+<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    <span class="keyword">const</span> <a class="code" href="structerf__grid__utils_1_1GeometricStretch.html">GeometricStretch</a> gs = <a class="code" href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">geometric_stretch</a>(dz0, z_top, nz, tol);</div>
+<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160; </div>
+<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    amrex::Real <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> = gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">dz0</a>;</div>
+<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;    zlevels[0] = amrex::Real(0.0);</div>
+<div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> k(1); k&lt;=nz; ++k) {</div>
+<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;        zlevels[k] = zlevels[k-1] + <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>;</div>
+<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;        <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> *= gs.<a class="code" href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">ratio</a>;</div>
+<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;    }</div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    zlevels[nz] = z_top;</div>
+<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160; </div>
+<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    <span class="keywordflow">return</span> gs;</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;}</div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160; </div>
+<div class="line"><a name="l00324"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html">  324</a></span>&#160;<span class="keyword">struct </span><a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html">InterpolationStencil</a></div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;{</div>
+<div class="line"><a name="l00326"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">  326</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">lower</a>{0};</div>
+<div class="line"><a name="l00327"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">  327</a></span>&#160;    amrex::Real <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">weight</a>{amrex::Real(0.0)};</div>
+<div class="line"><a name="l00328"></a><span class="lineno"><a class="line" href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">  328</a></span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">inside</a>{<span class="keyword">false</span>};</div>
+<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;};</div>
+<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160; </div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;InterpolationStencil</div>
+<div class="line"><a name="l00333"></a><span class="lineno"><a class="line" href="namespaceerf__grid__utils.html#a734f8b078f58de298ec7a25b4b59d935">  333</a></span>&#160;<a class="code" href="namespaceerf__grid__utils.html#a734f8b078f58de298ec7a25b4b59d935">uniform_interpolation_stencil</a> (amrex::Real coordinate,</div>
+<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;                               amrex::Real origin,</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;                               amrex::Real spacing,</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;                               <span class="keywordtype">int</span> point_count) noexcept</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;{</div>
+<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;    <a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html">InterpolationStencil</a> stencil;</div>
+<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;    <span class="keywordflow">if</span> (point_count &lt; 2 || spacing &lt;= amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;        <span class="keywordflow">return</span> stencil;</div>
+<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;    }</div>
+<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160; </div>
+<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;    <span class="keyword">const</span> amrex::Real upper = origin + <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(point_count - 1) * spacing;</div>
+<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;    <span class="keyword">const</span> amrex::Real lower_tolerance = <a class="code" href="namespaceerf__grid__utils.html#ae7384a4c73e97b7a05717834c3b102f7">comparison_tolerance</a>(coordinate, origin);</div>
+<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;    <span class="keyword">const</span> amrex::Real upper_tolerance = <a class="code" href="namespaceerf__grid__utils.html#ae7384a4c73e97b7a05717834c3b102f7">comparison_tolerance</a>(coordinate, upper);</div>
+<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160; </div>
+<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;    <span class="keywordflow">if</span> (coordinate &lt; origin - lower_tolerance || coordinate &gt; upper + upper_tolerance) {</div>
+<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;        <span class="keywordflow">return</span> stencil;</div>
+<div class="line"><a name="l00349"></a><span class="lineno">  349</span>&#160;    }</div>
+<div class="line"><a name="l00350"></a><span class="lineno">  350</span>&#160; </div>
+<div class="line"><a name="l00351"></a><span class="lineno">  351</span>&#160;    <span class="keyword">const</span> amrex::Real bounded_coordinate =</div>
+<div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;        (coordinate &lt;= origin + lower_tolerance) ? origin :</div>
+<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;        ((coordinate &gt;= upper - upper_tolerance) ? upper : coordinate);</div>
+<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;    <span class="keyword">const</span> amrex::Real fractional_index = (bounded_coordinate - origin) / spacing;</div>
+<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;    <span class="keywordtype">int</span> lower = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(amrex::Math::floor(fractional_index));</div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    lower = (lower &lt; point_count - 1) ? lower : point_count - 2;</div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160; </div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;    amrex::Real weight = fractional_index - <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(lower);</div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;    weight = (weight &lt; amrex::Real(0.0)) ? amrex::Real(0.0) :</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;             ((weight &gt; amrex::Real(1.0)) ? amrex::Real(1.0) : weight);</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160; </div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;    stencil.<a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">lower</a> = lower;</div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;    stencil.<a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">weight</a> = weight;</div>
+<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;    stencil.<a class="code" href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">inside</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;    <span class="keywordflow">return</span> stencil;</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;}</div>
+<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160; </div>
+<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;} <span class="comment">// namespace erf_grid_utils</span></div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160; </div>
+<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aERF__InitCustomPert__AnelasticWallDiffusion_8H_html_a0ff1c019188789cc0c35749d6f523b86"><div class="ttname"><a href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT_WITH_MESSAGE(axis &gt;=0 &amp;&amp;axis&lt; AMREX_SPACEDIM, &quot;prob.axis must be 0, 1 or 2&quot;)</div></div>
 <div class="ttc" id="aERF__InputPreflight_8cpp_html_a36bd74109f547f7f8198faf5a12d2879"><div class="ttname"><a href="ERF__InputPreflight_8cpp.html#a36bd74109f547f7f8198faf5a12d2879">message</a></div><div class="ttdeci">std::string message</div><div class="ttdef"><b>Definition:</b> ERF_InputPreflight.cpp:25</div></div>
 <div class="ttc" id="aERF__Plotfile2DCatalog_8cpp_html_a9b45b3e13bd9167aab02e17e08916231"><div class="ttname"><a href="ERF__Plotfile2DCatalog_8cpp.html#a9b45b3e13bd9167aab02e17e08916231">name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition:</b> ERF_Plotfile2DCatalog.cpp:172</div></div>
 <div class="ttc" id="anamespaceWDM6SedCellScratch_html_a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">WDM6SedCellScratch::dz</a></div><div class="ttdeci">@ dz</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:267</div></div>
 <div class="ttc" id="anamespaceerf__grid__utils_html"><div class="ttname"><a href="namespaceerf__grid__utils.html">erf_grid_utils</a></div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:16</div></div>
 <div class="ttc" id="anamespaceerf__grid__utils_html_a15d44a2ad63e07b54193b49915c30869"><div class="ttname"><a href="namespaceerf__grid__utils.html#a15d44a2ad63e07b54193b49915c30869">erf_grid_utils::validate_uniform_axis</a></div><div class="ttdeci">std::string validate_uniform_axis(const amrex::Vector&lt; amrex::Real &gt; &amp;coordinates, int expected_size, const std::string &amp;axis_name, const std::string &amp;field_description, amrex::Real &amp;origin, amrex::Real &amp;spacing)</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:57</div></div>
-<div class="ttc" id="anamespaceerf__grid__utils_html_a245894cf539808a648e116324ed737a9"><div class="ttname"><a href="namespaceerf__grid__utils.html#a245894cf539808a648e116324ed737a9">erf_grid_utils::build_geometric_zlevels</a></div><div class="ttdeci">GeometricStretch build_geometric_zlevels(amrex::Vector&lt; amrex::Real &gt; &amp;zlevels, amrex::Real dz0, amrex::Real z_top, amrex::Real tol)</div><div class="ttdoc">Fill a staggered z-level array with a geometrically stretched grid.</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:274</div></div>
-<div class="ttc" id="anamespaceerf__grid__utils_html_a25c52e8f56e1b5be7aaa18394250eb7a"><div class="ttname"><a href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">erf_grid_utils::geometric_stretch</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE GeometricStretch geometric_stretch(amrex::Real dz0, amrex::Real z_top, int nz, amrex::Real tol) noexcept</div><div class="ttdoc">Solve for the geometric stretch factor that fills a domain of depth z_top with nz layers whose first ...</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:212</div></div>
-<div class="ttc" id="anamespaceerf__grid__utils_html_a734f8b078f58de298ec7a25b4b59d935"><div class="ttname"><a href="namespaceerf__grid__utils.html#a734f8b078f58de298ec7a25b4b59d935">erf_grid_utils::uniform_interpolation_stencil</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE InterpolationStencil uniform_interpolation_stencil(amrex::Real coordinate, amrex::Real origin, amrex::Real spacing, int point_count) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:305</div></div>
+<div class="ttc" id="anamespaceerf__grid__utils_html_a245894cf539808a648e116324ed737a9"><div class="ttname"><a href="namespaceerf__grid__utils.html#a245894cf539808a648e116324ed737a9">erf_grid_utils::build_geometric_zlevels</a></div><div class="ttdeci">GeometricStretch build_geometric_zlevels(amrex::Vector&lt; amrex::Real &gt; &amp;zlevels, amrex::Real dz0, amrex::Real z_top, amrex::Real tol)</div><div class="ttdoc">Fill a staggered z-level array with a geometrically stretched grid.</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:302</div></div>
+<div class="ttc" id="anamespaceerf__grid__utils_html_a25c52e8f56e1b5be7aaa18394250eb7a"><div class="ttname"><a href="namespaceerf__grid__utils.html#a25c52e8f56e1b5be7aaa18394250eb7a">erf_grid_utils::geometric_stretch</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE GeometricStretch geometric_stretch(amrex::Real dz0, amrex::Real z_top, int nz, amrex::Real tol) noexcept</div><div class="ttdoc">Solve for the geometric stretch factor that fills a domain of depth z_top with nz layers whose first ...</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:236</div></div>
+<div class="ttc" id="anamespaceerf__grid__utils_html_a734f8b078f58de298ec7a25b4b59d935"><div class="ttname"><a href="namespaceerf__grid__utils.html#a734f8b078f58de298ec7a25b4b59d935">erf_grid_utils::uniform_interpolation_stencil</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE InterpolationStencil uniform_interpolation_stencil(amrex::Real coordinate, amrex::Real origin, amrex::Real spacing, int point_count) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:333</div></div>
+<div class="ttc" id="anamespaceerf__grid__utils_html_a9c3db8e6a71cf3688b9e5218fa85bd29"><div class="ttname"><a href="namespaceerf__grid__utils.html#a9c3db8e6a71cf3688b9e5218fa85bd29">erf_grid_utils::geometric_stretch_residual_floor</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real geometric_stretch_residual_floor(amrex::Real z_top, int nz) noexcept</div><div class="ttdoc">The rounding error of the geometric sum S(ratio) of nz layers that fill z_top.</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:191</div></div>
 <div class="ttc" id="anamespaceerf__grid__utils_html_adcbb1713b385bb1a921aec32f47bae61"><div class="ttname"><a href="namespaceerf__grid__utils.html#adcbb1713b385bb1a921aec32f47bae61">erf_grid_utils::nearly_equal</a></div><div class="ttdeci">bool nearly_equal(amrex::Real lhs, amrex::Real rhs)</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:51</div></div>
 <div class="ttc" id="anamespaceerf__grid__utils_html_ae7384a4c73e97b7a05717834c3b102f7"><div class="ttname"><a href="namespaceerf__grid__utils.html#ae7384a4c73e97b7a05717834c3b102f7">erf_grid_utils::comparison_tolerance</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real comparison_tolerance(amrex::Real lhs, amrex::Real rhs) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:30</div></div>
 <div class="ttc" id="anamespaceerf__grid__utils_html_aff966df71b057d306bfcafcfbac29716"><div class="ttname"><a href="namespaceerf__grid__utils.html#aff966df71b057d306bfcafcfbac29716">erf_grid_utils::validate_matching_grid</a></div><div class="ttdeci">std::string validate_matching_grid(const UniformGridMetadata &amp;reference, const UniformGridMetadata &amp;candidate, const std::string &amp;reference_description, const std::string &amp;candidate_description)</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:129</div></div>
@@ -444,13 +473,13 @@ $(document).ready(function(){initNavTree('ERF__GridUtils_8H_source.html',''); in
 <div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html">erf_grid_utils::GeometricStretch</a></div><div class="ttdoc">A geometrically stretched vertical grid: dz_k = dz0 * ratio^k.</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:172</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html_a9304a34f70d06e1b56d6b0ba1cfbdaa8"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8">erf_grid_utils::GeometricStretch::ratio</a></div><div class="ttdeci">amrex::Real ratio</div><div class="ttdoc">layer-to-layer stretch factor</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:174</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html_a98d32017596bf5bbbfdace6d38806724"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724">erf_grid_utils::GeometricStretch::residual</a></div><div class="ttdeci">amrex::Real residual</div><div class="ttdoc">sum of the layers minus z_top, at exit</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:175</div></div>
-<div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html_ac0ebada72b910f1aa320143978432258"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">erf_grid_utils::GeometricStretch::converged</a></div><div class="ttdeci">bool converged</div><div class="ttdoc">true when |residual| &lt;= tol</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:177</div></div>
+<div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html_ac0ebada72b910f1aa320143978432258"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258">erf_grid_utils::GeometricStretch::converged</a></div><div class="ttdeci">bool converged</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:177</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html_ac5b7bbd8abc09bbb17c7e1f69a425fc6"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html#ac5b7bbd8abc09bbb17c7e1f69a425fc6">erf_grid_utils::GeometricStretch::uniform</a></div><div class="ttdeci">bool uniform</div><div class="ttdoc">true when the requested dz0 could not be honored</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:176</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1GeometricStretch_html_ac779eebce9162cab5d42ba647cfab037"><div class="ttname"><a href="structerf__grid__utils_1_1GeometricStretch.html#ac779eebce9162cab5d42ba647cfab037">erf_grid_utils::GeometricStretch::dz0</a></div><div class="ttdeci">amrex::Real dz0</div><div class="ttdoc">thickness of the first layer, as actually used</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:173</div></div>
-<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html">erf_grid_utils::InterpolationStencil</a></div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:297</div></div>
-<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html_a1c570a601861e2fa950fa6122a946254"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">erf_grid_utils::InterpolationStencil::lower</a></div><div class="ttdeci">int lower</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:298</div></div>
-<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html_a4fe7561ed4c9e210e57a8f0a216ab064"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">erf_grid_utils::InterpolationStencil::inside</a></div><div class="ttdeci">bool inside</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:300</div></div>
-<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html_a79489fd33cac6ff31e30ad6640a1bceb"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">erf_grid_utils::InterpolationStencil::weight</a></div><div class="ttdeci">amrex::Real weight</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:299</div></div>
+<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html">erf_grid_utils::InterpolationStencil</a></div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:325</div></div>
+<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html_a1c570a601861e2fa950fa6122a946254"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html#a1c570a601861e2fa950fa6122a946254">erf_grid_utils::InterpolationStencil::lower</a></div><div class="ttdeci">int lower</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:326</div></div>
+<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html_a4fe7561ed4c9e210e57a8f0a216ab064"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html#a4fe7561ed4c9e210e57a8f0a216ab064">erf_grid_utils::InterpolationStencil::inside</a></div><div class="ttdeci">bool inside</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:328</div></div>
+<div class="ttc" id="astructerf__grid__utils_1_1InterpolationStencil_html_a79489fd33cac6ff31e30ad6640a1bceb"><div class="ttname"><a href="structerf__grid__utils_1_1InterpolationStencil.html#a79489fd33cac6ff31e30ad6640a1bceb">erf_grid_utils::InterpolationStencil::weight</a></div><div class="ttdeci">amrex::Real weight</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:327</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1UniformGridMetadata_html"><div class="ttname"><a href="structerf__grid__utils_1_1UniformGridMetadata.html">erf_grid_utils::UniformGridMetadata</a></div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:19</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1UniformGridMetadata_html_a04df184d9d65f82de28bdca057765e4e"><div class="ttname"><a href="structerf__grid__utils_1_1UniformGridMetadata.html#a04df184d9d65f82de28bdca057765e4e">erf_grid_utils::UniformGridMetadata::dy</a></div><div class="ttdeci">amrex::Real dy</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:23</div></div>
 <div class="ttc" id="astructerf__grid__utils_1_1UniformGridMetadata_html_a1c1d20869c2404c15d81a6f3dfebc557"><div class="ttname"><a href="structerf__grid__utils_1_1UniformGridMetadata.html#a1c1d20869c2404c15d81a6f3dfebc557">erf_grid_utils::UniformGridMetadata::nx</a></div><div class="ttdeci">int nx</div><div class="ttdef"><b>Definition:</b> ERF_GridUtils.H:20</div></div>

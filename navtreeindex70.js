@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"structerf__auxiliary_1_1AuxiliaryInertTracer_1_1LevelStorage.html#a3f9b4c20dd25b1a2b0e8392c7b281357":[2,0,1,4,0,4],
+"structerf__auxiliary_1_1AuxiliaryInertTracer_1_1LevelStorage.html#a400ebe150aa478ed45bd590371e56e62":[2,0,1,4,0,7],
 "structerf__auxiliary_1_1AuxiliaryInertTracer_1_1LevelStorage.html#a6eeb28225d533fa0840297a5cc110a9c":[2,0,1,4,0,10],
 "structerf__auxiliary_1_1AuxiliaryInertTracer_1_1LevelStorage.html#a7fb729ba583756502b9f476779e6c5ff":[2,0,1,4,0,8],
 "structerf__auxiliary_1_1AuxiliaryInertTracer_1_1LevelStorage.html#a85522a3d6b3a8cf36b52e808efdacf9f":[2,0,1,4,0,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__detail__SurfaceLayer_1_1NearestColumn.html#abaf3a1d6cc82b5db914fcadb2ae669a0":[2,0,7,0,1],
 "structerf__detail__SurfaceLayer_1_1NearestColumn.html#ad19c2f651fa5717ff3d6f98f7c47bf63":[2,0,7,0,6],
 "structerf__grid__utils_1_1GeometricStretch.html":[2,0,8,1],
-"structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8":[2,0,8,1,2],
-"structerf__grid__utils_1_1GeometricStretch.html#a98d32017596bf5bbbfdace6d38806724":[2,0,8,1,3],
-"structerf__grid__utils_1_1GeometricStretch.html#ac0ebada72b910f1aa320143978432258":[2,0,8,1,0]
+"structerf__grid__utils_1_1GeometricStretch.html#a9304a34f70d06e1b56d6b0ba1cfbdaa8":[2,0,8,1,2]
 };

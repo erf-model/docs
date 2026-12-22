@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structerf__sbm_1_1PacketRoutingPlan.html#aacadb8305fc2864dee3b9a0601644180":[2,0,15,31,5],
+"structerf__sbm_1_1ParticleMixingConfig.html":[2,0,15,26],
 "structerf__sbm_1_1ParticleMixingConfig.html#aa3a093177337bbbcc6df9f7c1823fed9":[2,0,15,26,3],
 "structerf__sbm_1_1ParticleMixingConfig.html#ac36aa0098a0f8299b54ad31741c359a8":[2,0,15,26,1],
 "structerf__sbm_1_1ParticleMixingConfig.html#ad65e9c46723a4f09c112c0cbbbb223bd":[2,0,15,26,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__sbm_1_1SpectralPopulationSpec.html#a300d061d6b6aac2fcf9cd8d11ae57635":[2,0,15,19,1],
 "structerf__sbm_1_1SpectralPopulationSpec.html#a5b2ddaae548d9765ce836ddc185bec06":[2,0,15,19,2],
 "structerf__sbm_1_1SpectralPopulationSpec.html#a904f6ddb6e810c0606444073b73548f3":[2,0,15,19,4],
-"structerf__sbm_1_1SpectralPopulationSpec.html#a960c533427981ea9ad5c43691e6dab48":[2,0,15,19,3],
-"structerf__sbm_1_1SpectralPopulationSpec.html#acb6ee21f6e65045a0ab826cd6718f03d":[2,0,15,19,0],
-"structerf__sbm_1_1SpectralPopulationSpec.html#ad2580e6dedd217537e0b4e6b74d939c3":[2,0,15,19,5]
+"structerf__sbm_1_1SpectralPopulationSpec.html#a960c533427981ea9ad5c43691e6dab48":[2,0,15,19,3]
 };

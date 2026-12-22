@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"structif__bld_1_1HorizMasks.html#a8fcf04d065914e1e2f12db06a2421cac":[2,0,24,2,1],
+"structif__bld_1_1HorizMasks.html#a98f22576d5843b2050ec7bfe17650c5a":[2,0,24,2,5],
 "structif__bld_1_1HorizMasks.html#aaf2e69fc71417c331620f23261af4b68":[2,0,24,2,7],
 "structif__bld_1_1HorizMasks.html#ac81679d7254201759bbf1904b31fe114":[2,0,24,2,6],
 "structif__bld_1_1HorizMasks.html#af2c765a7881e1e64f4b3e1554e8cc56d":[2,0,24,2,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "structmynnedmf_1_1MYNNTendColumns.html":[2,0,27,14],
 "structmynnedmf_1_1MYNNTendColumns.html#a02dd873014c55b29550f4552badd08f0":[2,0,27,14,0],
 "structmynnedmf_1_1MYNNTendColumns.html#a0ef385defb2f134967dda82cdd905b49":[2,0,27,14,17],
-"structmynnedmf_1_1MYNNTendColumns.html#a15b1384a41b85a75ab5309ff87389c21":[2,0,27,14,6],
-"structmynnedmf_1_1MYNNTendColumns.html#a2d27a986925565ca7c0ed3b1f54553cb":[2,0,27,14,11],
-"structmynnedmf_1_1MYNNTendColumns.html#a3a8e658c34ec5cecc15ca6219953e21f":[2,0,27,14,4]
+"structmynnedmf_1_1MYNNTendColumns.html#a15b1384a41b85a75ab5309ff87389c21":[2,0,27,14,6]
 };
