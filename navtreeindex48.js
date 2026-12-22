@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"functions_func_b.html":[2,3,1,1],
 "functions_func_c.html":[2,3,1,2],
 "functions_func_d.html":[2,3,1,3],
 "functions_func_e.html":[2,3,1,4],
@@ -75,8 +76,8 @@ var NAVTREEINDEX48 =
 "functions_y.html":[2,3,0,24],
 "functions_z.html":[2,3,0,25],
 "functions_~.html":[2,3,0,26],
-"globals.html":[3,1,0],
 "globals.html":[3,1,0,0],
+"globals.html":[3,1,0],
 "globals_b.html":[3,1,0,1],
 "globals_c.html":[3,1,0,2],
 "globals_d.html":[3,1,0,3],
@@ -126,8 +127,8 @@ var NAVTREEINDEX48 =
 "globals_type.html":[3,1,3],
 "globals_u.html":[3,1,0,20],
 "globals_v.html":[3,1,0,21],
-"globals_vars.html":[3,1,2,0],
 "globals_vars.html":[3,1,2],
+"globals_vars.html":[3,1,2,0],
 "globals_vars_b.html":[3,1,2,1],
 "globals_vars_c.html":[3,1,2,2],
 "globals_vars_d.html":[3,1,2,3],
@@ -166,8 +167,8 @@ var NAVTREEINDEX48 =
 "index.html#dev_model":[0,3],
 "index.html#getting_started":[0,2],
 "interfacemodule__libmassv_1_1vrec.html":[2,0,26,0],
-"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,26,0,3],
 "interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,26,0,2],
+"interfacemodule__libmassv_1_1vrec.html#ac9fcccea11d63bae2477f958ec452564":[2,0,26,0,3],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,26,0,1],
 "interfacemodule__libmassv_1_1vrec.html#afc2e005ed351ebcfb9066dcb2edb3437":[2,0,26,0,0],
 "interfacemodule__libmassv_1_1vsqrt.html":[2,0,26,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "namespaceLSM__Type.html":[1,0,80],
 "namespaceLsmData__NOAHMP.html":[1,0,81],
 "namespaceLsmFlux__NOAHMP.html":[1,0,82],
-"namespaceLsmFlux__SLM.html":[1,0,83],
-"namespaceLsmVar__SLM.html":[1,0,84]
+"namespaceLsmFlux__SLM.html":[1,0,83]
 };

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['kokkosdefaultdevice_23169',['KokkosDefaultDevice',['../ERF__Kokkos_8H.html#a1a1468fd1bcfcd7b8b2a701dc290783b',1,'ERF_Kokkos.H']]],
-  ['kokkosdefaultmem_23170',['KokkosDefaultMem',['../ERF__Kokkos_8H.html#ac835594e63b2eb3240f8ed950b88892c',1,'ERF_Kokkos.H']]],
-  ['kokkoshostdevice_23171',['KokkosHostDevice',['../ERF__Kokkos_8H.html#a878d2d11bb29ca141a1af1674712aa2b',1,'ERF_Kokkos.H']]]
+  ['kokkosdefaultdevice_23176',['KokkosDefaultDevice',['../ERF__Kokkos_8H.html#a1a1468fd1bcfcd7b8b2a701dc290783b',1,'ERF_Kokkos.H']]],
+  ['kokkosdefaultmem_23177',['KokkosDefaultMem',['../ERF__Kokkos_8H.html#ac835594e63b2eb3240f8ed950b88892c',1,'ERF_Kokkos.H']]],
+  ['kokkoshostdevice_23178',['KokkosHostDevice',['../ERF__Kokkos_8H.html#a878d2d11bb29ca141a1af1674712aa2b',1,'ERF_Kokkos.H']]]
 ];

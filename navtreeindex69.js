@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structUPWIND3SL.html#ab1a0c7d35158b86ba5ced284ea55a1aa":[2,0,305,5],
 "structUPWIND3SL.html#ad47b3e268eb1f5e757a6480e3c3dd992":[2,0,305,4],
 "structUPWIND3SL.html#aec7e189f79eea42321c68fd561e4e1f2":[2,0,305,9],
 "structUPWIND3SL.html#aff353a0219c0078876ea5983f363d841":[2,0,305,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html#a9e9f36c74ff9f6088aea28525d163c37":[2,0,0,0,0,1],
 "structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html#acf9738a78320c82c82b003ebf448b85d":[2,0,0,0,0,5],
 "structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html#ae73b28c6a3e429b65d499dcddfaf995d":[2,0,0,0,0,0],
-"structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html#af1d62940015f00e4f2eb3a8bc79b76a5":[2,0,0,0,0,4],
-"structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html#af2a27242a4db6814e4ee3073d3206a58":[2,0,0,0,0,2]
+"structerf__actuator_1_1erf__detail__ActuatorSampling_1_1ColumnWork.html#af1d62940015f00e4f2eb3a8bc79b76a5":[2,0,0,0,0,4]
 };

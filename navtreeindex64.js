@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"structSAMPrecipCellDiagnostics.html#a2d4535851eb17996b6b60c12c711d1a1":[2,0,194,6],
 "structSAMPrecipCellDiagnostics.html#a4dad2815abc056e86d8c9d069a4c2ac0":[2,0,194,7],
 "structSAMPrecipCellDiagnostics.html#a4e9f06b890acc7e469e5e2495005cc06":[2,0,194,8],
 "structSAMPrecipCellDiagnostics.html#aab344ea820f4efd28d109041d14ee04d":[2,0,194,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "structScalarDiffusionPrescribedFluxes.html#a852b8a26003c7a7acb04dcc066296107":[2,0,209,1],
 "structScalarDiffusionPrescribedFluxes.html#abf614b86abe46f5c42b3d9f566d6e65a":[2,0,209,8],
 "structScalarDiffusionPrescribedFluxes.html#ac75814031482e9f320f046f6400215fc":[2,0,209,0],
-"structScalarDiffusionPrescribedFluxes.html#ad941cae0dda5c3ecba4b870b6b92b547":[2,0,209,7],
-"structScalarDiffusionPrescribedFluxes.html#ae9e7eea057c2b73eac596574a938e747":[2,0,209,3]
+"structScalarDiffusionPrescribedFluxes.html#ad941cae0dda5c3ecba4b870b6b92b547":[2,0,209,7]
 };

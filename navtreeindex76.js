@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"structplotfile2d_1_1SampledFieldSelection.html#ab879194600c55839e2eb311bd0b203cc":[2,0,32,9,0],
 "structplotfile2d_1_1SampledImmersedSources.html":[2,0,32,6],
 "structplotfile2d_1_1SampledImmersedSources.html#a23f02794ba9d96fbfc16a5b84ac16b7a":[2,0,32,6,0],
 "structplotfile2d_1_1SampledImmersedSources.html#a44059c9e7ab9d814052c8a4731153489":[2,0,32,6,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "structshoc_1_1ShocEnergyFixerView.html#a57b971f6b47d92edd909fc1e8e8fa344":[2,0,34,0,14],
 "structshoc_1_1ShocEnergyFixerView.html#a6f1d7710901723c17ae7f3e36e689970":[2,0,34,0,15],
 "structshoc_1_1ShocEnergyFixerView.html#a81ead744a4065307389af1986d7a9877":[2,0,34,0,2],
-"structshoc_1_1ShocEnergyFixerView.html#a94e283d2b0a291e1048c973abbead293":[2,0,34,0,17],
-"structshoc_1_1ShocEnergyFixerView.html#a998e1d989ab5ac05ef644610689c478a":[2,0,34,0,1]
+"structshoc_1_1ShocEnergyFixerView.html#a94e283d2b0a291e1048c973abbead293":[2,0,34,0,17]
 };

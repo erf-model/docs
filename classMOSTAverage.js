@@ -49,6 +49,7 @@ var classMOSTAverage =
     [ "trilinear_interp_T", "classMOSTAverage.html#aefb42b9f2a5c3347e7ab87abdfcab3d7", null ],
     [ "update_field_ptrs", "classMOSTAverage.html#ac5470caa62893417ee6eadc28da3816f", null ],
     [ "validate_lateral_reference_stencil", "classMOSTAverage.html#a49cb4a29276c80a13be2a7be2a2ca2a0", null ],
+    [ "validate_vertical_reference_extent", "classMOSTAverage.html#abc71a039c8c815f0200afe203ce8eea4", null ],
     [ "write_averages", "classMOSTAverage.html#a2e0caf3f5752fc5edbe6e0fd877a4821", null ],
     [ "write_k_indices", "classMOSTAverage.html#a8afcba5a6463fa300161c33080dafd36", null ],
     [ "write_norm_indices", "classMOSTAverage.html#ad100930fbf216f0482922cb62df43432", null ],
