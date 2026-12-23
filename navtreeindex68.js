@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structTurbChoice.html#a78a73d88bb0a9b052c6cf9bb5f8edbfa":[2,0,294,87],
+"structTurbChoice.html#a79b7d165230099622f9c0f7b0579c765":[2,0,294,76],
 "structTurbChoice.html#a7c3614a59283922601fca9beba5f1491":[2,0,294,3],
 "structTurbChoice.html#a7d60e70dbdac0b4c829c6fc043fdb8ba":[2,0,294,20],
 "structTurbChoice.html#a804d843847a09e91b53f58aa7a5e719a":[2,0,294,64],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structTwoStreamSunDate.html#afdff9e8ae1d0142cd0d4a7bed0da9d61":[2,0,302,0],
 "structTwoStreamSurfaceAlbedos.html":[2,0,303],
 "structTwoStreamSurfaceAlbedos.html#a559a6d88e2b7be970d9af0d88debfd08":[2,0,303,1],
-"structTwoStreamSurfaceAlbedos.html#ab7c21978fd025abf0c1c9593fa30bf17":[2,0,303,0],
-"structUPWIND3.html":[2,0,305],
-"structUPWIND3.html#a247a547b52d1bf118e8a9cb44d46b744":[2,0,305,1]
+"structTwoStreamSurfaceAlbedos.html#ab7c21978fd025abf0c1c9593fa30bf17":[2,0,303,0]
 };

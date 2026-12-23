@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"structSAMCoefficientRow.html#a4946200de956e60c2abb75d9c30618e3":[2,0,192,3],
+"structSAMCoefficientRow.html#a58405de0ab15745fb30a5b18f0ba3092":[2,0,192,6],
 "structSAMCoefficientRow.html#a7c6d5745af9c246c5ad08c8656f2507d":[2,0,192,8],
 "structSAMCoefficientRow.html#a8f695221a20aa34ca074460234ab7ff1":[2,0,192,7],
 "structSAMCoefficientRow.html#a9dbbc4288ed884182a1df7989e622437":[2,0,192,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26":[2,0,208,6],
 "structScalarDiffusionFieldViews.html#aad6488bf69e0557e0b2906ac96bf0ee2":[2,0,208,9],
 "structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75":[2,0,208,1],
-"structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4":[2,0,208,0],
-"structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a":[2,0,208,7],
-"structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd":[2,0,208,10]
+"structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4":[2,0,208,0]
 };

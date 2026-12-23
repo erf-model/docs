@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477":[3,0,1,6,30,42],
+"ERF__ScalarDiffusion_8H.html#a72e66f3d624128e9562f6e1ecfd34029":[3,0,1,6,30,16],
 "ERF__ScalarDiffusion_8H.html#a7c511184248bce5cd334b96ffbd88e57":[3,0,1,6,30,32],
 "ERF__ScalarDiffusion_8H.html#a85a2b0642fbb685cec2237043951da47":[3,0,1,6,30,50],
 "ERF__ScalarDiffusion_8H.html#a8a0c267dab32ba8bd5ae6c9f2a93d8ec":[3,0,1,6,30,30],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__SimplifiedSEB_8H.html#aaf69965b0f37c75c0f74eea4a398e6d2":[3,0,1,14,0,32,4],
 "ERF__SimplifiedSEB_8H.html#ac4c8ea51674481e753b5eba962427a12":[3,0,1,14,0,32,3],
 "ERF__SimplifiedSEB_8H.html#ac810996cd7ae8cc41718884011c1b61b":[3,0,1,14,0,32,7],
-"ERF__SimplifiedSEB_8H.html#aca6222d6e021d8b8637ca7fe76619edf":[3,0,1,14,0,32,8],
-"ERF__SimplifiedSEB_8H.html#aedb17d072e48a8c3455d172e54c37464":[3,0,1,14,0,32,13],
-"ERF__SimplifiedSEB_8H.html#aeddef5a6005f168eaa067e279b889eb4":[3,0,1,14,0,32,12]
+"ERF__SimplifiedSEB_8H.html#aca6222d6e021d8b8637ca7fe76619edf":[3,0,1,14,0,32,8]
 };

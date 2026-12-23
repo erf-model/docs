@@ -114,7 +114,7 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a2a9309f987a7f57becefc03c040e01e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Where a fine cell-centered index sits inside the level-0 plane cell that contains it, for a reconstruction whose mean over the fine cells of a plane cell is the plane value: the plane cell (mid), its two neighbors for a centered slope (lo, hi) and the offset eta of the fine cell center from the plane cell center, in plane cells. A value is then b(mid) + eta * (b(hi) - b(lo)) / 2 per tangential direction. The offsets of the fine cells of one plane cell sum to zero, so that mean is the plane value for any slope and any ratio, which the linear interpolation of plane_index does not give (with ratio 2 its mean over a plane cell differs from the plane by an eighth of the second difference). The normal velocity on an inflow face uses it, so the volume flux of a refined level through the face is the flux of the plane. At level 0 (ratio 1) eta is zero and the value is the plane cell itself. The three indices are brought into the plane's extent as in plane_index (bndry_plane_index): along a periodic direction they take the periodic image; otherwise they are clamped, which gives a one-sided slope in the end cells and none beyond them, where fine ghost cells take the end cell of the plane.</p>
+<div class="textblock"><p>Where a fine cell-centered index sits inside the level-0 plane cell that contains it, for a reconstruction whose mean over the fine cells of a plane cell is the plane value: the plane cell (mid), its two neighbors for a slope (lo, hi) and the offset eta of the fine cell center from the plane cell center, in plane cells. A value is then b(mid) plus eta times a slope per tangential direction (plane_cell_value). The offsets of the fine cells of one plane cell sum to zero, so that mean is the plane value for any slope and any ratio, which the linear interpolation of plane_index does not give (with ratio 2 its mean over a plane cell differs from the plane by an eighth of the second difference). The normal velocity on an inflow face uses it, so the volume flux of a refined level through the face is the flux of the plane. At level 0 (ratio 1) eta is zero and the value is the plane cell itself. The three indices are brought into the plane's extent as in plane_index (bndry_plane_index): along a periodic direction they take the periodic image; otherwise they are clamped, which makes the end cells flat (plane_cell_mc_slope) and fine ghost cells beyond them take the end cell of the plane.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">i</td><td>fine cell-centered index along the direction </td></tr>
@@ -137,8 +137,6 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p class="reference">Referenced by <a class="el" href="classERF.html#ab807a4c65555d99084fddede1ef77c23">ERF::fill_from_bndryregs()</a>.</p>
 
 </div>
 </div>

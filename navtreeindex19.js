@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"ERF__SBMStateManager_8cpp.html":[3,0,1,17,6,31],
+"ERF__SBMTransport_8H.html":[3,0,1,17,6,34],
 "ERF__SBMTransport_8H.html#a3102c2a8d282806ab296e74c4d0a9799":[3,0,1,17,6,34,5],
 "ERF__SBMTransport_8H_source.html":[3,0,1,17,6,34],
 "ERF__SBMTransport_8cpp.html":[3,0,1,17,6,33],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__ScalarDiffusion_8H.html#a609484b863d5d6aa8826cdbd67d06ebc":[3,0,1,6,30,25],
 "ERF__ScalarDiffusion_8H.html#a667bbc85d2d12d46686e4c139131222c":[3,0,1,6,30,11],
 "ERF__ScalarDiffusion_8H.html#a66a33436ba2e16acef28ad82c4ad176e":[3,0,1,6,30,8],
-"ERF__ScalarDiffusion_8H.html#a6b562496d25c18c2f1cfd0e6746933d8":[3,0,1,6,30,15],
-"ERF__ScalarDiffusion_8H.html#a70a98a5430cfd0944e868b1d7f818477":[3,0,1,6,30,42],
-"ERF__ScalarDiffusion_8H.html#a72e66f3d624128e9562f6e1ecfd34029":[3,0,1,6,30,16]
+"ERF__ScalarDiffusion_8H.html#a6b562496d25c18c2f1cfd0e6746933d8":[3,0,1,6,30,15]
 };

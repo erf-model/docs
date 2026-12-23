@@ -101,8 +101,10 @@ var NAVTREEINDEX1 =
 "ERF__BetaSStabilityLimit_8H_source.html":[3,0,1,28,6],
 "ERF__BndryPlaneIndex_8H.html":[3,0,1,2,0],
 "ERF__BndryPlaneIndex_8H.html#a5f77dc9fd1ca00dcd958b0dde1b29aa5":[3,0,1,2,0,2],
-"ERF__BndryPlaneIndex_8H.html#a7625c05d640e3d4a0d19e33c7d7183b2":[3,0,1,2,0,4],
-"ERF__BndryPlaneIndex_8H.html#a9ec4a69b5b01107e6edd3276640f4d22":[3,0,1,2,0,3],
+"ERF__BndryPlaneIndex_8H.html#a7625c05d640e3d4a0d19e33c7d7183b2":[3,0,1,2,0,6],
+"ERF__BndryPlaneIndex_8H.html#a88b36d88f82d6c9de683d1fdcd9dfb6f":[3,0,1,2,0,3],
+"ERF__BndryPlaneIndex_8H.html#a916000a144376cc07f5ea2e1076dcf11":[3,0,1,2,0,5],
+"ERF__BndryPlaneIndex_8H.html#a9ec4a69b5b01107e6edd3276640f4d22":[3,0,1,2,0,4],
 "ERF__BndryPlaneIndex_8H_source.html":[3,0,1,2,0],
 "ERF__BoundaryConditionsBaseState_8cpp.html":[3,0,1,2,1],
 "ERF__BoundaryConditionsBndryReg_8cpp.html":[3,0,1,2,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47dd":[3,0,1,6,0,9],
 "ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47dda2d23c7875a4f0a5672f24ff0b43308fe":[3,0,1,6,0,9,3],
 "ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47dda5e6cfa38cd821e4f3f4870c01c797f34":[3,0,1,6,0,9,0],
-"ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47dda844ae0c4d337f7581db0b3336a0ffdfb":[3,0,1,6,0,9,2],
-"ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47dda89e81e2b8f0e3b7a0b8ef23521d701ca":[3,0,1,6,0,9,4],
-"ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47ddae8217b0aa956f35057c5762a0f338020":[3,0,1,6,0,9,1]
+"ERF__CloudChamberWallFlux_8H.html#ac8d912a5ee54a8523347a9fb550a47dda844ae0c4d337f7581db0b3336a0ffdfb":[3,0,1,6,0,9,2]
 };

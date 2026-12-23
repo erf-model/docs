@@ -1,5 +1,7 @@
 var NAVTREEINDEX38 =
 {
+"classRadiation.html#a3d59133479609143910fdd77d533c188":[2,0,180,185],
+"classRadiation.html#a3e935b770358a2332be565ce43768140":[2,0,180,179],
 "classRadiation.html#a3eab5714d47ed767884a66a8dc1058df":[2,0,180,25],
 "classRadiation.html#a3eba5fb16069420479abac8ac4cbd8fc":[2,0,180,42],
 "classRadiation.html#a42356bd40223375cbdebb2feaffc3632":[2,0,180,123],
@@ -247,7 +249,5 @@ var NAVTREEINDEX38 =
 "classSAM.html#a2e58f9a66f1d7fef179a40cc366ab974":[2,0,190,11],
 "classSAM.html#a2e6ff95cf827306bbcf3661c954a692e":[2,0,190,24],
 "classSAM.html#a2ec33470030fdfd34b9b9436f0b56cfd":[2,0,190,28],
-"classSAM.html#a2ffb00984d39bfc39057c68f708774a9":[2,0,190,0],
-"classSAM.html#a301ce0c7f6cff77d6388c2d706e73a42":[2,0,190,2],
-"classSAM.html#a3117e23160d027ccb4dacf744a477a40":[2,0,190,36]
+"classSAM.html#a2ffb00984d39bfc39057c68f708774a9":[2,0,190,0]
 };

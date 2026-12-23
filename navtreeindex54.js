@@ -1,5 +1,7 @@
 var NAVTREEINDEX54 =
 {
+"namespacelog__shear.html#a1e35dba8391c51f647411d81aa5d93e3":[1,0,78,1],
+"namespacelog__shear.html#a27dc75f0cd8a39f078c359ccac8fe189":[1,0,78,0],
 "namespacelog__shear.html#a86a24e95e0931e86356684f4a9553a19":[1,0,78,3],
 "namespacelog__shear.html#ad3b8e0861c61f613aa6b9a1a2c7d53f5":[1,0,78,2],
 "namespacelong__tail.html":[1,0,79],
@@ -247,7 +249,5 @@ var NAVTREEINDEX54 =
 "namespacemodule__mp__morr__two__moment.html#a2491b52d4b8b5a833bf9b89f39097956":[1,0,97,42],
 "namespacemodule__mp__morr__two__moment.html#a275232c1e4bc534e9dba731b62c1eb13":[1,0,97,104],
 "namespacemodule__mp__morr__two__moment.html#a2a889b6266f208e6ac8cc9826cb8dd38":[1,0,97,1],
-"namespacemodule__mp__morr__two__moment.html#a2ce7ed118bc82ac84abbe3e19ab1f6c0":[1,0,97,9],
-"namespacemodule__mp__morr__two__moment.html#a30c8eb946614c02bc0df630ba9d5de12":[1,0,97,111],
-"namespacemodule__mp__morr__two__moment.html#a33c179bab60ed85b517956a44ed052c0":[1,0,97,15]
+"namespacemodule__mp__morr__two__moment.html#a2ce7ed118bc82ac84abbe3e19ab1f6c0":[1,0,97,9]
 };

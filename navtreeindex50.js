@@ -1,5 +1,7 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__auxiliary.html#a3a3b17819c1a4ccd720f0289b68c5083":[1,0,11,40],
+"namespaceerf__auxiliary.html#a3b828db99bd66fb5cc21a0e01a892c50":[1,0,11,30],
 "namespaceerf__auxiliary.html#a411a1f70c9683e58c0249a9d612f30d0":[1,0,11,46],
 "namespaceerf__auxiliary.html#a4566c3cfec768d75c51f61bcf063fe93":[1,0,11,32],
 "namespaceerf__auxiliary.html#a48c64f2a0bc1e093bb8ec6d64d177889":[1,0,11,58],
@@ -247,7 +249,5 @@ var NAVTREEINDEX50 =
 "namespaceerf__detail__DiffusionSrcForMom__EB.html#ad26486cccc34736dd4b890dd9d9fe162":[1,0,24,1],
 "namespaceerf__detail__DiffusionSrcForMom__EB.html#ae252580f050ac3d04774c605b1029849":[1,0,24,0],
 "namespaceerf__detail__EB.html":[1,0,25],
-"namespaceerf__detail__EnforceConstraintOnBdy.html":[1,0,26],
-"namespaceerf__detail__EnforceConstraintOnBdy.html#a5a74a4624046f34027518839dba10848":[1,0,26,0],
-"namespaceerf__detail__EnforceConstraintOnBdy.html#a87e6cfa73270df81d3ae3465a53ffbff":[1,0,26,1]
+"namespaceerf__detail__EnforceConstraintOnBdy.html":[1,0,26]
 };

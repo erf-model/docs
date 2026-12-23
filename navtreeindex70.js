@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"structerf__actuator_1_1ZBounds.html":[2,0,0,3],
+"structerf__actuator_1_1ZBounds.html#a09752e173db6653759248df2cf647d5f":[2,0,0,3,9],
 "structerf__actuator_1_1ZBounds.html#a27c4f91bbdc6c6706904d0db05df8eb0":[2,0,0,3,0],
 "structerf__actuator_1_1ZBounds.html#a28b7465a55e0eae86866b4b61eb5c4ff":[2,0,0,3,5],
 "structerf__actuator_1_1ZBounds.html#a7b9c26f953ba1ef82b714eb14c9014c8":[2,0,0,3,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__detail__ShocDriver_1_1ShocBadColumnReport.html#a63dd2a0b4f7a21fa1d5ec6f854215360":[2,0,6,0,6],
 "structerf__detail__ShocDriver_1_1ShocBadColumnReport.html#a75bd9d51cb67f837c794a84a4dacc9f3":[2,0,6,0,3],
 "structerf__detail__ShocDriver_1_1ShocBadColumnReport.html#ab822168ed04021b415a8ac52a4ae5743":[2,0,6,0,7],
-"structerf__detail__ShocDriver_1_1ShocBadColumnReport.html#ae17bddb03130a6c088de582daee5e258":[2,0,6,0,4],
-"structerf__detail__SurfaceLayer_1_1CoupledCurrentCells.html":[2,0,7,2],
-"structerf__detail__SurfaceLayer_1_1CoupledCurrentCells.html#a062f96f4e76535a66ebf05d95953de45":[2,0,7,2,0]
+"structerf__detail__ShocDriver_1_1ShocBadColumnReport.html#ae17bddb03130a6c088de582daee5e258":[2,0,6,0,4]
 };

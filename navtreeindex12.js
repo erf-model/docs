@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"ERF__MOSTAverage_8H.html":[3,0,1,2,18],
+"ERF__MOSTAverage_8H_source.html":[3,0,1,2,18],
 "ERF__MOSTAverage_8cpp.html":[3,0,1,2,17],
 "ERF__MOSTStress_8H.html":[3,0,1,2,19],
 "ERF__MOSTStress_8H.html#a316d891d5bd4e2547fca83757b95b8e4":[3,0,1,2,19,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "ERF__MicrophysicsConstants_8H.html#a3ab435b88eae71bef826cb01254ff33d":[3,0,1,17,15,25],
 "ERF__MicrophysicsConstants_8H.html#a3c70f890015491421d536954a374324d":[3,0,1,17,15,6],
 "ERF__MicrophysicsConstants_8H.html#a404d50fe6660930b74e3b191e2088754":[3,0,1,17,15,34],
-"ERF__MicrophysicsConstants_8H.html#a414035f12e97c86f4e40cb6763c29ddb":[3,0,1,17,15,19],
-"ERF__MicrophysicsConstants_8H.html#a4e1c44dade7fcd7648d3e87ba5bba4c1":[3,0,1,17,15,14],
-"ERF__MicrophysicsConstants_8H.html#a583248545708b1481d513f2c9621f0ba":[3,0,1,17,15,42]
+"ERF__MicrophysicsConstants_8H.html#a414035f12e97c86f4e40cb6763c29ddb":[3,0,1,17,15,19]
 };
