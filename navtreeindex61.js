@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structIBFaceSet_1_1TwoStreamSun.html#a52cfb0ff4bbf4fe5845fca741c6be9f4":[2,0,115,2,3],
 "structIBFaceSet_1_1TwoStreamSun.html#a58c9da8eb5af67cc8eba3f502aeb9ee4":[2,0,115,2,4],
 "structIBFaceSet_1_1TwoStreamSun.html#a809f0c3c42ec60a3a0f6367bfabdf3c7":[2,0,115,2,1],
 "structIBFaceSet_1_1TwoStreamSun.html#a9ead2720aa52438f88d75d955bdd7171":[2,0,115,2,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structLineSampler.html#ab57c029ead25e3dd759d8a17da3028ca":[2,0,131,6],
 "structLineSampler.html#ab6c16e75ce71250fbb3cc456b9f92fed":[2,0,131,20],
 "structLineSampler.html#ac521faef0c3edaa68edf3534175cd7d1":[2,0,131,44],
-"structLineSampler.html#ac889ff22f183b545b4360af78068b503":[2,0,131,1],
-"structLineSampler.html#acc01f7e8a8aa26be407e0acc5693bd91":[2,0,131,57]
+"structLineSampler.html#ac889ff22f183b545b4360af78068b503":[2,0,131,1]
 };

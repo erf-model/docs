@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"ERF__InitCustomPert__TurbulentInflow_8H.html#a4e0f40a6b207b523b2e1d9349300fd18":[3,0,1,23,30,10],
 "ERF__InitCustomPert__TurbulentInflow_8H.html#a560a8df64f1b30c30d0d100ee051a1fb":[3,0,1,23,30,3],
 "ERF__InitCustomPert__TurbulentInflow_8H.html#a5bf801819283c236eabaa9d973db9f28":[3,0,1,23,30,41],
 "ERF__InitCustomPert__TurbulentInflow_8H.html#a5dfa7762d2fa171ebc488bb4925c0c12":[3,0,1,23,30,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX11 =
 "ERF__LongTailMixing_8H.html#ad0a02b4e86830f1f65e110d7ad0e9581":[3,0,1,6,25,2],
 "ERF__LongTailMixing_8H_source.html":[3,0,1,6,25],
 "ERF__MOSTAverage_8H.html":[3,0,1,2,18],
-"ERF__MOSTAverage_8H_source.html":[3,0,1,2,18],
-"ERF__MOSTAverage_8cpp.html":[3,0,1,2,17]
+"ERF__MOSTAverage_8H_source.html":[3,0,1,2,18]
 };

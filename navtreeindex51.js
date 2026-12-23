@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__detail__MakeNewLevel.html#a7fc1c907ce7e1aa03e69d9a86e679bb8":[1,0,29,3],
 "namespaceerf__detail__MakeNewLevel.html#af2a65ec1667009c761599eb764a25a82":[1,0,29,0],
 "namespaceerf__detail__PoissonWallDist.html":[1,0,30],
 "namespaceerf__detail__PoissonWallDist.html#a847c863fe70740478b1919a5329ed34f":[1,0,30,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__provenance.html#a50ddd644451a1661544a6dd65055d006acaaecc7e822b5a1e0252dd4cd9a65bf5":[1,0,56,6,6],
 "namespaceerf__provenance.html#a50ddd644451a1661544a6dd65055d006ae255a2cbc212a3d28b7d45a7bde32af2":[1,0,56,6,5],
 "namespaceerf__provenance.html#a6eaef19106332d2be08dc1c70b00ce81":[1,0,56,10],
-"namespaceerf__provenance.html#a7d8452d20b8aa356748c2e3bf66c4b1a":[1,0,56,23],
-"namespaceerf__provenance.html#a875281edef75f88e74793045c8608b4f":[1,0,56,16]
+"namespaceerf__provenance.html#a7d8452d20b8aa356748c2e3bf66c4b1a":[1,0,56,23]
 };

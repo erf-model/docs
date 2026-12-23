@@ -337,6 +337,7 @@ var hierarchy =
     [ "PerturbationWindSample", "structPerturbationWindSample.html", null ],
     [ "PlanarBoundary", "classPlanarBoundary.html", null ],
     [ "PlaneAverage", "classPlaneAverage.html", null ],
+    [ "PlaneCellSlope", "structPlaneCellSlope.html", null ],
     [ "PlaneIndex", "structPlaneIndex.html", null ],
     [ "PlaneSampler", "structPlaneSampler.html", null ],
     [ "ERF::Plot3DScratch", "structERF_1_1Plot3DScratch.html", null ],

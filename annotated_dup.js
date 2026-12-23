@@ -437,6 +437,7 @@ var annotated_dup =
     [ "PerturbationWindSample", "structPerturbationWindSample.html", "structPerturbationWindSample" ],
     [ "PlanarBoundary", "classPlanarBoundary.html", "classPlanarBoundary" ],
     [ "PlaneAverage", "classPlaneAverage.html", "classPlaneAverage" ],
+    [ "PlaneCellSlope", "structPlaneCellSlope.html", "structPlaneCellSlope" ],
     [ "PlaneIndex", "structPlaneIndex.html", "structPlaneIndex" ],
     [ "PlaneSampler", "structPlaneSampler.html", "structPlaneSampler" ],
     [ "polygon_", "classpolygon__.html", "classpolygon__" ],

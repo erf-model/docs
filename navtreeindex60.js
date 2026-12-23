@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structERF_1_1CFFluxHistory.html#a24582e733935385eaeab6d223e35fc01":[2,0,71,1,19],
 "structERF_1_1CFFluxHistory.html#a3569cf7fe581e13812ea184ef9c6a23e":[2,0,71,1,10],
 "structERF_1_1CFFluxHistory.html#a39689ba1666ecd6c019e66c7bcbfb944":[2,0,71,1,5],
 "structERF_1_1CFFluxHistory.html#a3ce6189e1a2afc059bcfbfa314bd2036":[2,0,71,1,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structIBFaceSet_1_1SunState.html#aac43d32e7bca826daae1bf846e0ff7be":[2,0,115,1,0],
 "structIBFaceSet_1_1SunState.html#adb78183fdccdd445da964efc19a2c5cb":[2,0,115,1,5],
 "structIBFaceSet_1_1TwoStreamSun.html":[2,0,115,2],
-"structIBFaceSet_1_1TwoStreamSun.html#a3c4a28aee7d8be81f28bfa14345f4238":[2,0,115,2,0],
-"structIBFaceSet_1_1TwoStreamSun.html#a52cfb0ff4bbf4fe5845fca741c6be9f4":[2,0,115,2,3]
+"structIBFaceSet_1_1TwoStreamSun.html#a3c4a28aee7d8be81f28bfa14345f4238":[2,0,115,2,0]
 };
