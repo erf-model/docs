@@ -1,5 +1,16 @@
 var NAVTREEINDEX54 =
 {
+"namespacelog__shear.html#a86a24e95e0931e86356684f4a9553a19":[1,0,78,3],
+"namespacelog__shear.html#ad3b8e0861c61f613aa6b9a1a2c7d53f5":[1,0,78,2],
+"namespacelong__tail.html":[1,0,79],
+"namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426":[1,0,79,3],
+"namespacelong__tail.html#a5e9289824be8094c48004707a4b43ac4":[1,0,79,1],
+"namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581":[1,0,79,2],
+"namespacemembers.html":[1,1,0],
+"namespacemembers.html":[1,1,0,0],
+"namespacemembers_b.html":[1,1,0,1],
+"namespacemembers_c.html":[1,1,0,2],
+"namespacemembers_d.html":[1,1,0,3],
 "namespacemembers_e.html":[1,1,0,4],
 "namespacemembers_enum.html":[1,1,4],
 "namespacemembers_eval.html":[1,1,5],
@@ -238,16 +249,5 @@ var NAVTREEINDEX54 =
 "namespacemodule__mp__morr__two__moment.html#a2a889b6266f208e6ac8cc9826cb8dd38":[1,0,97,1],
 "namespacemodule__mp__morr__two__moment.html#a2ce7ed118bc82ac84abbe3e19ab1f6c0":[1,0,97,9],
 "namespacemodule__mp__morr__two__moment.html#a30c8eb946614c02bc0df630ba9d5de12":[1,0,97,111],
-"namespacemodule__mp__morr__two__moment.html#a33c179bab60ed85b517956a44ed052c0":[1,0,97,15],
-"namespacemodule__mp__morr__two__moment.html#a34c7af89f9a77e7d259694a06e588d84":[1,0,97,82],
-"namespacemodule__mp__morr__two__moment.html#a34d9f305a18d5e46bef489eebc4bee86":[1,0,97,72],
-"namespacemodule__mp__morr__two__moment.html#a3637812061af8835cc4446df09a2c2d8":[1,0,97,106],
-"namespacemodule__mp__morr__two__moment.html#a3774f28b7b011ba598c632e542671c5d":[1,0,97,37],
-"namespacemodule__mp__morr__two__moment.html#a39ea35349e8e0504e72c626a2b64ffe1":[1,0,97,93],
-"namespacemodule__mp__morr__two__moment.html#a41d2987970206b4d2d442913d056b5a3":[1,0,97,43],
-"namespacemodule__mp__morr__two__moment.html#a42d4f49e16f20ecf5712c4dd918ac495":[1,0,97,0],
-"namespacemodule__mp__morr__two__moment.html#a4331b7d7136784a7c4bafba6bd732ee6":[1,0,97,107],
-"namespacemodule__mp__morr__two__moment.html#a45336e702a12aa1a9fdceafcbede6754":[1,0,97,52],
-"namespacemodule__mp__morr__two__moment.html#a45a2afdd43141a747f40697f48bc9259":[1,0,97,97],
-"namespacemodule__mp__morr__two__moment.html#a4a01b90bb8ce5bdd06374ecc17773f13":[1,0,97,33]
+"namespacemodule__mp__morr__two__moment.html#a33c179bab60ed85b517956a44ed052c0":[1,0,97,15]
 };

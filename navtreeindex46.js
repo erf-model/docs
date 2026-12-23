@@ -1,5 +1,16 @@
 var NAVTREEINDEX46 =
 {
+"classerf__actuator_1_1RunningStats.html#a2158ee9cdab2b410ed3590a0a8782e92":[2,0,0,7,9],
+"classerf__actuator_1_1RunningStats.html#a278069410047f0c217199664fc11737e":[2,0,0,7,6],
+"classerf__actuator_1_1RunningStats.html#a28fcc12dfe22f707590817bb51166e58":[2,0,0,7,23],
+"classerf__actuator_1_1RunningStats.html#a2dc412b878611e4f43648cce17bf02e7":[2,0,0,7,25],
+"classerf__actuator_1_1RunningStats.html#a2e538d6277f6b22aea8b6e19f52d1c10":[2,0,0,7,15],
+"classerf__actuator_1_1RunningStats.html#a42f3205c0c80f21df316ca3c7ee8fff6":[2,0,0,7,7],
+"classerf__actuator_1_1RunningStats.html#a47574aae6c6766f13ce0221d8287fd3a":[2,0,0,7,5],
+"classerf__actuator_1_1RunningStats.html#a54e1bd6968233a58794842a1076c31b5":[2,0,0,7,1],
+"classerf__actuator_1_1RunningStats.html#a5cf04fdd246570261f700ba5d3e5c929":[2,0,0,7,22],
+"classerf__actuator_1_1RunningStats.html#a63e65b631d2f1f3500fe15f0a7a737ba":[2,0,0,7,0],
+"classerf__actuator_1_1RunningStats.html#a78ecb464af01d5be009b3a7fc308c79c":[2,0,0,7,17],
 "classerf__actuator_1_1RunningStats.html#a801583288c4c0aafe1bbcc4519c61e3f":[2,0,0,7,19],
 "classerf__actuator_1_1RunningStats.html#a95593450a0081fad2777c71819f6aeca":[2,0,0,7,16],
 "classerf__actuator_1_1RunningStats.html#a9624386db54008c5b57dc944332d1481":[2,0,0,7,14],
@@ -238,16 +249,5 @@ var NAVTREEINDEX46 =
 "classerf__sbm_1_1SBMStateManager.html#a096a8f55563cba4e74f34ca2af335886":[2,0,15,40,9],
 "classerf__sbm_1_1SBMStateManager.html#a0a4278b2b2bd1760352bbc0f720b6549":[2,0,15,40,16],
 "classerf__sbm_1_1SBMStateManager.html#a189ee6ac81426363068deab86f70ee91":[2,0,15,40,27],
-"classerf__sbm_1_1SBMStateManager.html#a18b7376888d4b6a8ae9aaff69f370297":[2,0,15,40,28],
-"classerf__sbm_1_1SBMStateManager.html#a1b8a9e41870e751e5526587f2480237e":[2,0,15,40,12],
-"classerf__sbm_1_1SBMStateManager.html#a289937f8af5be013446d3893a4a88271":[2,0,15,40,23],
-"classerf__sbm_1_1SBMStateManager.html#a485f1d7d6d0c1ffbbcf612d3d355f2c7":[2,0,15,40,22],
-"classerf__sbm_1_1SBMStateManager.html#a55c2016173d1b52fe999d001b17164c8":[2,0,15,40,8],
-"classerf__sbm_1_1SBMStateManager.html#a5879563105834b666ae02ed4edbe5836":[2,0,15,40,1],
-"classerf__sbm_1_1SBMStateManager.html#a5bf0383572deac269b5dc0aed8723279":[2,0,15,40,17],
-"classerf__sbm_1_1SBMStateManager.html#a5c6ccec111e70bdbf765326f29c02d2b":[2,0,15,40,26],
-"classerf__sbm_1_1SBMStateManager.html#a63def19faebd7f81e2479618b5b91bc0":[2,0,15,40,3],
-"classerf__sbm_1_1SBMStateManager.html#a6e3dea611bdb7d8fba941f4509e749f7":[2,0,15,40,10],
-"classerf__sbm_1_1SBMStateManager.html#a7b2f4a499133c12fd739e360cd47d24f":[2,0,15,40,18],
-"classerf__sbm_1_1SBMStateManager.html#a7cb0b7deaf715b6c9d43737330326f04":[2,0,15,40,25]
+"classerf__sbm_1_1SBMStateManager.html#a18b7376888d4b6a8ae9aaff69f370297":[2,0,15,40,28]
 };

@@ -1,5 +1,16 @@
 var NAVTREEINDEX68 =
 {
+"structTurbChoice.html#a7c3614a59283922601fca9beba5f1491":[2,0,294,3],
+"structTurbChoice.html#a7d60e70dbdac0b4c829c6fc043fdb8ba":[2,0,294,20],
+"structTurbChoice.html#a804d843847a09e91b53f58aa7a5e719a":[2,0,294,64],
+"structTurbChoice.html#a873127194cdbde39ea20a15679b04486":[2,0,294,38],
+"structTurbChoice.html#a87b440824dda270c98ad703778471ce7":[2,0,294,77],
+"structTurbChoice.html#a89c67d846d361c898cf2ebda8620e422":[2,0,294,2],
+"structTurbChoice.html#a8ae79c79758de13ec2e886a5d107693d":[2,0,294,48],
+"structTurbChoice.html#a8d506875a9192d030405690e104c8369":[2,0,294,34],
+"structTurbChoice.html#a905acfea1b32bf7cd63c8a4e484a4d43":[2,0,294,74],
+"structTurbChoice.html#a90f90bf784e4b39893307095bb1b4c29":[2,0,294,47],
+"structTurbChoice.html#a91d5c9e172b2ad36943e5710ec356d71":[2,0,294,102],
 "structTurbChoice.html#a94fa31b781faf5c46240999bf1becb45":[2,0,294,75],
 "structTurbChoice.html#a9a8d7a1fa07ff97f5d3bba71d904fdcc":[2,0,294,51],
 "structTurbChoice.html#a9a9d4ff0a77552b94e0c36127ed437d7":[2,0,294,41],
@@ -238,16 +249,5 @@ var NAVTREEINDEX68 =
 "structTwoStreamSurfaceAlbedos.html#a559a6d88e2b7be970d9af0d88debfd08":[2,0,303,1],
 "structTwoStreamSurfaceAlbedos.html#ab7c21978fd025abf0c1c9593fa30bf17":[2,0,303,0],
 "structUPWIND3.html":[2,0,305],
-"structUPWIND3.html#a247a547b52d1bf118e8a9cb44d46b744":[2,0,305,1],
-"structUPWIND3.html#a2a9ea3ce4eb7b5ba778a5a0a7a9a1922":[2,0,305,8],
-"structUPWIND3.html#a3c9e706dc540f921c8cc2c1a9fd9df5a":[2,0,305,6],
-"structUPWIND3.html#a420b9e841d549ce4f116205928f1743c":[2,0,305,5],
-"structUPWIND3.html#a4f184417f94f60775a46357fbafe1cca":[2,0,305,9],
-"structUPWIND3.html#a552999e68e80fcc77c602ba6818df36c":[2,0,305,7],
-"structUPWIND3.html#a5a5c794d5b13993f3ba3ac2b793be546":[2,0,305,0],
-"structUPWIND3.html#a6719e6c075ae163173c16f37b9e9c4b2":[2,0,305,4],
-"structUPWIND3.html#a7cb2d64c0c418db9a5c6f792b82b6cc7":[2,0,305,2],
-"structUPWIND3.html#a8f20e1d1f5eb6d44fbaf7fbf3090d6f6":[2,0,305,10],
-"structUPWIND3.html#afd23b4297df2e3daf4a1b1e40cf40fe2":[2,0,305,3],
-"structUPWIND3SL.html":[2,0,306]
+"structUPWIND3.html#a247a547b52d1bf118e8a9cb44d46b744":[2,0,305,1]
 };

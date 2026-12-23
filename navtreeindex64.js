@@ -1,5 +1,16 @@
 var NAVTREEINDEX64 =
 {
+"structSAMCoefficientRow.html#a7c6d5745af9c246c5ad08c8656f2507d":[2,0,192,8],
+"structSAMCoefficientRow.html#a8f695221a20aa34ca074460234ab7ff1":[2,0,192,7],
+"structSAMCoefficientRow.html#a9dbbc4288ed884182a1df7989e622437":[2,0,192,2],
+"structSAMCoefficientRow.html#add81a882ca19836cecc5bee4b3309ca4":[2,0,192,9],
+"structSAMCoefficientRow.html#aea617a09401352c4a109f313485bea36":[2,0,192,10],
+"structSAMFaceState.html":[2,0,193],
+"structSAMFaceState.html#a3e997dd570cb321b330fb445c3838e7d":[2,0,193,1],
+"structSAMFaceState.html#a5fce43d045ea97733c971188ebd1d866":[2,0,193,0],
+"structSAMFaceState.html#a8ec6b3bcb00afc9d8e864761f846f2a3":[2,0,193,3],
+"structSAMFaceState.html#ad1eecd24465385e3f0681a0ec7493b80":[2,0,193,2],
+"structSAMPhaseFractions.html":[2,0,194],
 "structSAMPhaseFractions.html#a20c9d09227a84d37d871914970c7e65c":[2,0,194,0],
 "structSAMPhaseFractions.html#a6369f0c62d9b61c96720a53547ceac72":[2,0,194,2],
 "structSAMPhaseFractions.html#a73f8e00f9b519a6e38b288bb05ddc93f":[2,0,194,1],
@@ -238,16 +249,5 @@ var NAVTREEINDEX64 =
 "structScalarDiffusionFieldViews.html#ab12e61d9c2f7cc40012e3eeb862ced75":[2,0,208,1],
 "structScalarDiffusionFieldViews.html#ad1b3baaa146d71be234cf7ab8d6365b4":[2,0,208,0],
 "structScalarDiffusionFieldViews.html#ad1ef291518d87396465914ce03ae097a":[2,0,208,7],
-"structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd":[2,0,208,10],
-"structScalarDiffusionFieldViews.html#afef24d71114779f62df1c6d454965176":[2,0,208,2],
-"structScalarDiffusionFluxPolicy.html":[2,0,209],
-"structScalarDiffusionFluxPolicy.html#a07116a20dd0a510711de8936c44b6dab":[2,0,209,2],
-"structScalarDiffusionFluxPolicy.html#aa54afe4678e3cf864789f68a51c7a709":[2,0,209,3],
-"structScalarDiffusionFluxPolicy.html#aa77bdb5e377f21bf69c0dbcd59eaf33b":[2,0,209,0],
-"structScalarDiffusionFluxPolicy.html#ac9250124c0b53f86cc23bb0d874f6986":[2,0,209,4],
-"structScalarDiffusionFluxPolicy.html#af305b4dcec253dbb8c7029b2ef8b31df":[2,0,209,1],
-"structScalarDiffusionPrescribedFluxes.html":[2,0,210],
-"structScalarDiffusionPrescribedFluxes.html#a03e66097197d5fe8ba8dbe7cdbca5135":[2,0,210,4],
-"structScalarDiffusionPrescribedFluxes.html#a2196e2d28547651ac4160d0b7bd6dcdd":[2,0,210,10],
-"structScalarDiffusionPrescribedFluxes.html#a324b152f5df6ffd6312c140204e9b85d":[2,0,210,2]
+"structScalarDiffusionFieldViews.html#addc37c995ee5ec380d591667413437bd":[2,0,208,10]
 };
