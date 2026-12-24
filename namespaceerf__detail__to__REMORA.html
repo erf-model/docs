@@ -214,78 +214,78 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160;{</div>
-<div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
-<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160; </div>
-<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;    <span class="comment">// 1. Data Routing: Get the ERF source data onto the REMORA destination layout,</span></div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    <span class="comment">// staging exactly the source region the stencils reference so every indexed</span></div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    <span class="comment">// read below lands in valid data.</span></div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    MultiFab src_on_dst(<a class="code" href="namespaceerf__detail__to__REMORA.html#a1900e11f835df7597f298770d59fcec8">StagedSourceBoxArray</a>(src, dst, index_mf, max_stencil_size),</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;                        dst.DistributionMap(), src.nComp(), 0);</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;    src_on_dst.setVal(0.0);</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    src_on_dst.ParallelCopy(src);</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160; </div>
-<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;    <span class="comment">// Ensure the destination is zeroed out before accumulating the weighted sum</span></div>
-<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    dst.setVal(0.0);</div>
-<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160; </div>
-<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160;    <span class="comment">// 2. Stencil Application: Execute the local sparse dot product</span></div>
-<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(dst, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;        Box bx = mfi.tilebox();</div>
-<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160; </div>
-<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; w_arr   = weight_mf.const_array(mfi);</div>
-<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; idx_arr = index_mf.const_array(mfi);</div>
-<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; src_arr = src_on_dst.const_array(mfi);</div>
-<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;        <span class="keyword">auto</span>        dst_arr = dst.array(mfi);</div>
-<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_mask = (dst_mask != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; mask_arr = has_mask ? dst_mask-&gt;const_array(mfi) : Array4&lt;const Real&gt;{};</div>
-<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
-<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;            <span class="comment">// No stencil entry at all means no source cell overlapped this</span></div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            <span class="comment">// destination cell. Hand back the fallback rather than an accumulated</span></div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;            <span class="comment">// zero, and do not apply the mask to it: a masked-out cell still gets</span></div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;            <span class="comment">// evaluated by the receiving model&#39;s flux formulas before the mask is</span></div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;            <span class="comment">// applied, so it too must hold an admissible value.</span></div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;            <span class="keywordflow">if</span> (idx_arr(i, j, k, 0) &lt; 0) {</div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;                dst_arr(i, j, k) = fallback_val;</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;                <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;            }</div>
-<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160; </div>
-<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;            Real sum = 0.0;</div>
-<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; max_stencil_size; ++m) {</div>
-<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;                Real w = w_arr(i, j, k, m);</div>
-<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;                <span class="keywordflow">if</span> (w &gt; 0.0) {</div>
-<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;                    <span class="keywordtype">int</span> src_i = idx_arr(i, j, k, m * 3);</div>
-<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;                    <span class="keywordtype">int</span> src_j = idx_arr(i, j, k, m * 3 + 1);</div>
-<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;                    <span class="keywordtype">int</span> src_k = idx_arr(i, j, k, m * 3 + 2);</div>
-<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160; </div>
-<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160;                    sum += w * src_arr(src_i, src_j, src_k);</div>
-<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;                }</div>
-<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;            }</div>
-<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;            <span class="comment">// Blend toward the fallback rather than multiplying by the mask.</span></div>
-<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;            <span class="comment">//</span></div>
-<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;            <span class="comment">// Multiplying drives masked cells to exactly zero, which is right for</span></div>
-<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;            <span class="comment">// a flux lane (fallback_val = 0, so this reduces to sum *= mask and is</span></div>
-<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;            <span class="comment">// bit-identical) but destructive for an intensive state lane: a land</span></div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;            <span class="comment">// cell would hold 0 Pa and 0 K, and the receiving model evaluates its</span></div>
-<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;            <span class="comment">// bulk formulas over land before applying its own mask, so those</span></div>
-<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;            <span class="comment">// zeros become NaN and the NaN outlives the masking. Land cells still</span></div>
-<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;            <span class="comment">// receive no coupled information either way; they just stay</span></div>
-<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;            <span class="comment">// physically admissible.</span></div>
-<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;            <span class="keywordflow">if</span> (has_mask) {</div>
-<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;                <span class="keyword">const</span> Real mask = mask_arr(i, j, k);</div>
-<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;                <span class="keywordflow">if</span> (fallback_is_marker) {</div>
-<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;                    <span class="keywordflow">if</span> (mask &lt;= Real(0.0)) { sum = fallback_val; }</div>
-<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;                } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;                    sum = mask * sum + (Real(1.0) - mask) * fallback_val;</div>
-<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;                }</div>
-<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;            }</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;            dst_arr(i, j, k) = sum;</div>
-<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;        });</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;    }</div>
-<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00232"></a><span class="lineno">  232</span>&#160;{</div>
+<div class="line"><a name="l00233"></a><span class="lineno">  233</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160; </div>
+<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    <span class="comment">// 1. Data Routing: Get the ERF source data onto the REMORA destination layout,</span></div>
+<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    <span class="comment">// staging exactly the source region the stencils reference so every indexed</span></div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    <span class="comment">// read below lands in valid data.</span></div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;    MultiFab src_on_dst(<a class="code" href="namespaceerf__detail__to__REMORA.html#a1900e11f835df7597f298770d59fcec8">StagedSourceBoxArray</a>(src, dst, index_mf, max_stencil_size),</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;                        dst.DistributionMap(), src.nComp(), 0);</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    src_on_dst.setVal(0.0);</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    src_on_dst.ParallelCopy(src);</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160; </div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <span class="comment">// Ensure the destination is zeroed out before accumulating the weighted sum</span></div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    dst.setVal(0.0);</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160; </div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;    <span class="comment">// 2. Stencil Application: Execute the local sparse dot product</span></div>
+<div class="line"><a name="l00247"></a><span class="lineno">  247</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(dst, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;        Box bx = mfi.tilebox();</div>
+<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160; </div>
+<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; w_arr   = weight_mf.const_array(mfi);</div>
+<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; idx_arr = index_mf.const_array(mfi);</div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; src_arr = src_on_dst.const_array(mfi);</div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;        <span class="keyword">auto</span>        dst_arr = dst.array(mfi);</div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">bool</span> has_mask = (dst_mask != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; mask_arr = has_mask ? dst_mask-&gt;const_array(mfi) : Array4&lt;const Real&gt;{};</div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160; </div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) {</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;            <span class="comment">// No stencil entry at all means no source cell overlapped this</span></div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;            <span class="comment">// destination cell. Hand back the fallback rather than an accumulated</span></div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;            <span class="comment">// zero, and do not apply the mask to it: a masked-out cell still gets</span></div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;            <span class="comment">// evaluated by the receiving model&#39;s flux formulas before the mask is</span></div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;            <span class="comment">// applied, so it too must hold an admissible value.</span></div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;            <span class="keywordflow">if</span> (idx_arr(i, j, k, 0) &lt; 0) {</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;                dst_arr(i, j, k) = fallback_val;</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;                <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;            }</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160; </div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;            Real sum = 0.0;</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; max_stencil_size; ++m) {</div>
+<div class="line"><a name="l00270"></a><span class="lineno">  270</span>&#160;                Real w = w_arr(i, j, k, m);</div>
+<div class="line"><a name="l00271"></a><span class="lineno">  271</span>&#160;                <span class="keywordflow">if</span> (w &gt; 0.0) {</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;                    <span class="keywordtype">int</span> src_i = idx_arr(i, j, k, m * 3);</div>
+<div class="line"><a name="l00273"></a><span class="lineno">  273</span>&#160;                    <span class="keywordtype">int</span> src_j = idx_arr(i, j, k, m * 3 + 1);</div>
+<div class="line"><a name="l00274"></a><span class="lineno">  274</span>&#160;                    <span class="keywordtype">int</span> src_k = idx_arr(i, j, k, m * 3 + 2);</div>
+<div class="line"><a name="l00275"></a><span class="lineno">  275</span>&#160; </div>
+<div class="line"><a name="l00276"></a><span class="lineno">  276</span>&#160;                    sum += w * src_arr(src_i, src_j, src_k);</div>
+<div class="line"><a name="l00277"></a><span class="lineno">  277</span>&#160;                }</div>
+<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;            }</div>
+<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;            <span class="comment">// Blend toward the fallback rather than multiplying by the mask.</span></div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;            <span class="comment">//</span></div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;            <span class="comment">// Multiplying drives masked cells to exactly zero, which is right for</span></div>
+<div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;            <span class="comment">// a flux lane (fallback_val = 0, so this reduces to sum *= mask and is</span></div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;            <span class="comment">// bit-identical) but destructive for an intensive state lane: a land</span></div>
+<div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;            <span class="comment">// cell would hold 0 Pa and 0 K, and the receiving model evaluates its</span></div>
+<div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;            <span class="comment">// bulk formulas over land before applying its own mask, so those</span></div>
+<div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;            <span class="comment">// zeros become NaN and the NaN outlives the masking. Land cells still</span></div>
+<div class="line"><a name="l00287"></a><span class="lineno">  287</span>&#160;            <span class="comment">// receive no coupled information either way; they just stay</span></div>
+<div class="line"><a name="l00288"></a><span class="lineno">  288</span>&#160;            <span class="comment">// physically admissible.</span></div>
+<div class="line"><a name="l00289"></a><span class="lineno">  289</span>&#160;            <span class="keywordflow">if</span> (has_mask) {</div>
+<div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;                <span class="keyword">const</span> Real mask = mask_arr(i, j, k);</div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;                <span class="keywordflow">if</span> (fallback_is_marker) {</div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;                    <span class="keywordflow">if</span> (mask &lt;= Real(0.0)) { sum = fallback_val; }</div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;                } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;                    sum = mask * sum + (Real(1.0) - mask) * fallback_val;</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;                }</div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;            }</div>
+<div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;            dst_arr(i, j, k) = sum;</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;        });</div>
+<div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;    }</div>
+<div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;}</div>
 <div class="ttc" id="aERF__Morrison__Advance__F_8H_html_a96f0cb4e119c1e0f8b04a98c27031bae"><div class="ttname"><a href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a></div><div class="ttdeci">ParallelFor(fab_box, [=] AMREX_GPU_DEVICE(int i, int j, int k) { qrcuten_arr(i, j, k)=Real(0);qscuten_arr(i, j, k)=Real(0);qicuten_arr(i, j, k)=Real(0);})</div></div>
 <div class="ttc" id="anamespaceamrex_html"><div class="ttname"><a href="namespaceamrex.html">amrex</a></div><div class="ttdef"><b>Definition:</b> ERF_ConsoleIO.cpp:17</div></div>
-<div class="ttc" id="anamespaceerf__detail__to__REMORA_html_a1900e11f835df7597f298770d59fcec8"><div class="ttname"><a href="namespaceerf__detail__to__REMORA.html#a1900e11f835df7597f298770d59fcec8">erf_detail_to_REMORA::StagedSourceBoxArray</a></div><div class="ttdeci">amrex::BoxArray StagedSourceBoxArray(const amrex::MultiFab &amp;src, const amrex::MultiFab &amp;dst, const amrex::iMultiFab &amp;index_mf, int max_stencil_size)</div><div class="ttdef"><b>Definition:</b> ERF_to_REMORA.cpp:129</div></div>
+<div class="ttc" id="anamespaceerf__detail__to__REMORA_html_a1900e11f835df7597f298770d59fcec8"><div class="ttname"><a href="namespaceerf__detail__to__REMORA.html#a1900e11f835df7597f298770d59fcec8">erf_detail_to_REMORA::StagedSourceBoxArray</a></div><div class="ttdeci">amrex::BoxArray StagedSourceBoxArray(const amrex::MultiFab &amp;src, const amrex::MultiFab &amp;dst, const amrex::iMultiFab &amp;index_mf, int max_stencil_size)</div><div class="ttdef"><b>Definition:</b> ERF_to_REMORA.cpp:130</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a46dd3eaab8ca80a5195b7ce376e8f78e">ERF::PackAtmosphericStates()</a>.</p>
 <div class="dynheader">
@@ -355,51 +355,51 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00352"></a><span class="lineno">  352</span>&#160;{</div>
-<div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
-<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;    <span class="keyword">const</span> BoxArray&amp; ba = valid.boxArray();</div>
-<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;    <span class="keyword">const</span> DistributionMapping&amp; dm = valid.DistributionMap();</div>
-<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(fields.size());</div>
-<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;    <span class="comment">// A cell the inputs do not reach has no remapped value</span></div>
-<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;    MultiFab in_here(ba, dm, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, 0);</div>
-<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;    in_here.setVal(Real(0.0));</div>
-<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) { in_here.ParallelCopy(*in[m], 0, m, 1); }</div>
-<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    iMultiFab in_valid_here(ba, dm, 1, 0);</div>
-<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;    in_valid_here.setVal(0);</div>
-<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;    in_valid_here.ParallelCopy(in_valid, 0, 0, 1);</div>
-<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;    MultiFab cover_here(ba, dm, 1, 0);</div>
-<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;    cover_here.setVal(Real(0.0));</div>
-<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;    cover_here.ParallelCopy(cover, 0, 0, 1);</div>
-<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) {</div>
-<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(fields[m]-&gt;boxArray() == ba &amp;&amp; fields[m]-&gt;DistributionMap() == dm);</div>
-<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;    }</div>
-<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(valid, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
-<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>  = valid.array(mfi);</div>
-<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; r  = in_here.const_array(mfi);</div>
-<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; rv = in_valid_here.const_array(mfi);</div>
-<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; c  = cover_here.const_array(mfi);</div>
-<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;        Array4&lt;Real&gt; f[3];</div>
-<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt;= 3);</div>
-<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) { f[m] = fields[m]-&gt;array(mfi); }</div>
-<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;        <span class="keyword">const</span> Array4&lt;Real&gt; f0 = f[0], f1 = (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 1) ? f[1] : f[0], f2 = (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 2) ? f[2] : f[0];</div>
-<div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
-<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;        {</div>
-<div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;            <span class="keywordflow">if</span> (rv(i,j,k) == 0) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;            <span class="keyword">const</span> Real frac = amrex::min(Real(1.0), amrex::max(Real(0.0), c(i,j,k)));</div>
-<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i,j,k) != 0) {</div>
-<div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;                f0(i,j,k) = frac * r(i,j,k,0) + (Real(1.0) - frac) * f0(i,j,k);</div>
-<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 1) { f1(i,j,k) = frac * r(i,j,k,1) + (Real(1.0) - frac) * f1(i,j,k); }</div>
-<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 2) { f2(i,j,k) = frac * r(i,j,k,2) + (Real(1.0) - frac) * f2(i,j,k); }</div>
-<div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;            } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;                f0(i,j,k) = r(i,j,k,0);</div>
-<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 1) { f1(i,j,k) = r(i,j,k,1); }</div>
-<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 2) { f2(i,j,k) = r(i,j,k,2); }</div>
-<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;                <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i,j,k) = 1;</div>
-<div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;            }</div>
-<div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;        });</div>
-<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;    }</div>
-<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00353"></a><span class="lineno">  353</span>&#160;{</div>
+<div class="line"><a name="l00354"></a><span class="lineno">  354</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l00355"></a><span class="lineno">  355</span>&#160;    <span class="keyword">const</span> BoxArray&amp; ba = valid.boxArray();</div>
+<div class="line"><a name="l00356"></a><span class="lineno">  356</span>&#160;    <span class="keyword">const</span> DistributionMapping&amp; dm = valid.DistributionMap();</div>
+<div class="line"><a name="l00357"></a><span class="lineno">  357</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(fields.size());</div>
+<div class="line"><a name="l00358"></a><span class="lineno">  358</span>&#160;    <span class="comment">// A cell the inputs do not reach has no remapped value</span></div>
+<div class="line"><a name="l00359"></a><span class="lineno">  359</span>&#160;    MultiFab in_here(ba, dm, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, 0);</div>
+<div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;    in_here.setVal(Real(0.0));</div>
+<div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) { in_here.ParallelCopy(*in[m], 0, m, 1); }</div>
+<div class="line"><a name="l00362"></a><span class="lineno">  362</span>&#160;    iMultiFab in_valid_here(ba, dm, 1, 0);</div>
+<div class="line"><a name="l00363"></a><span class="lineno">  363</span>&#160;    in_valid_here.setVal(0);</div>
+<div class="line"><a name="l00364"></a><span class="lineno">  364</span>&#160;    in_valid_here.ParallelCopy(in_valid, 0, 0, 1);</div>
+<div class="line"><a name="l00365"></a><span class="lineno">  365</span>&#160;    MultiFab cover_here(ba, dm, 1, 0);</div>
+<div class="line"><a name="l00366"></a><span class="lineno">  366</span>&#160;    cover_here.setVal(Real(0.0));</div>
+<div class="line"><a name="l00367"></a><span class="lineno">  367</span>&#160;    cover_here.ParallelCopy(cover, 0, 0, 1);</div>
+<div class="line"><a name="l00368"></a><span class="lineno">  368</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) {</div>
+<div class="line"><a name="l00369"></a><span class="lineno">  369</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(fields[m]-&gt;boxArray() == ba &amp;&amp; fields[m]-&gt;DistributionMap() == dm);</div>
+<div class="line"><a name="l00370"></a><span class="lineno">  370</span>&#160;    }</div>
+<div class="line"><a name="l00371"></a><span class="lineno">  371</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(valid, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00372"></a><span class="lineno">  372</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
+<div class="line"><a name="l00373"></a><span class="lineno">  373</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>  = valid.array(mfi);</div>
+<div class="line"><a name="l00374"></a><span class="lineno">  374</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; r  = in_here.const_array(mfi);</div>
+<div class="line"><a name="l00375"></a><span class="lineno">  375</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; rv = in_valid_here.const_array(mfi);</div>
+<div class="line"><a name="l00376"></a><span class="lineno">  376</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; c  = cover_here.const_array(mfi);</div>
+<div class="line"><a name="l00377"></a><span class="lineno">  377</span>&#160;        Array4&lt;Real&gt; f[3];</div>
+<div class="line"><a name="l00378"></a><span class="lineno">  378</span>&#160;        <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a>(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt;= 3);</div>
+<div class="line"><a name="l00379"></a><span class="lineno">  379</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) { f[m] = fields[m]-&gt;array(mfi); }</div>
+<div class="line"><a name="l00380"></a><span class="lineno">  380</span>&#160;        <span class="keyword">const</span> Array4&lt;Real&gt; f0 = f[0], f1 = (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 1) ? f[1] : f[0], f2 = (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 2) ? f[2] : f[0];</div>
+<div class="line"><a name="l00381"></a><span class="lineno">  381</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
+<div class="line"><a name="l00382"></a><span class="lineno">  382</span>&#160;        {</div>
+<div class="line"><a name="l00383"></a><span class="lineno">  383</span>&#160;            <span class="keywordflow">if</span> (rv(i,j,k) == 0) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l00384"></a><span class="lineno">  384</span>&#160;            <span class="keyword">const</span> Real frac = amrex::min(Real(1.0), amrex::max(Real(0.0), c(i,j,k)));</div>
+<div class="line"><a name="l00385"></a><span class="lineno">  385</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i,j,k) != 0) {</div>
+<div class="line"><a name="l00386"></a><span class="lineno">  386</span>&#160;                f0(i,j,k) = frac * r(i,j,k,0) + (Real(1.0) - frac) * f0(i,j,k);</div>
+<div class="line"><a name="l00387"></a><span class="lineno">  387</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 1) { f1(i,j,k) = frac * r(i,j,k,1) + (Real(1.0) - frac) * f1(i,j,k); }</div>
+<div class="line"><a name="l00388"></a><span class="lineno">  388</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 2) { f2(i,j,k) = frac * r(i,j,k,2) + (Real(1.0) - frac) * f2(i,j,k); }</div>
+<div class="line"><a name="l00389"></a><span class="lineno">  389</span>&#160;            } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00390"></a><span class="lineno">  390</span>&#160;                f0(i,j,k) = r(i,j,k,0);</div>
+<div class="line"><a name="l00391"></a><span class="lineno">  391</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 1) { f1(i,j,k) = r(i,j,k,1); }</div>
+<div class="line"><a name="l00392"></a><span class="lineno">  392</span>&#160;                <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &gt; 2) { f2(i,j,k) = r(i,j,k,2); }</div>
+<div class="line"><a name="l00393"></a><span class="lineno">  393</span>&#160;                <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>(i,j,k) = 1;</div>
+<div class="line"><a name="l00394"></a><span class="lineno">  394</span>&#160;            }</div>
+<div class="line"><a name="l00395"></a><span class="lineno">  395</span>&#160;        });</div>
+<div class="line"><a name="l00396"></a><span class="lineno">  396</span>&#160;    }</div>
+<div class="line"><a name="l00397"></a><span class="lineno">  397</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_a3630346674017f796099edb42aaa3da7"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7">AMREX_ALWAYS_ASSERT</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT(bx.smallEnd(2) &gt;=0 &amp;&amp;bx.bigEnd(2)&lt;=khi)</div></div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_ae6e3b1d3fc5690e515f0001a1891fa5d"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a></div><div class="ttdeci">std::vector&lt; T &gt; v</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:24</div></div>
@@ -461,12 +461,12 @@ template&lt;class MF &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;{</div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    <span class="keywordflow">if</span> (mf == <span class="keyword">nullptr</span> || mf-&gt;boxArray() != ba || mf-&gt;DistributionMap() != dm) {</div>
-<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;        mf = std::make_unique&lt;MF&gt;(ba, dm, 1, 0);</div>
-<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;    }</div>
-<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    <span class="keywordflow">return</span> *mf;</div>
-<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;{</div>
+<div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;    <span class="keywordflow">if</span> (mf == <span class="keyword">nullptr</span> || mf-&gt;boxArray() != ba || mf-&gt;DistributionMap() != dm) {</div>
+<div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;        mf = std::make_unique&lt;MF&gt;(ba, dm, 1, 0);</div>
+<div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    }</div>
+<div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    <span class="keywordflow">return</span> *mf;</div>
+<div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#acbcf4c54302bb232fbb560904339fa88">ERF::FillCoupledCurrentOnFinerLevels()</a>, and <a class="el" href="classERF.html#ac7b653026436a7f85a3c4f5521a97963">ERF::FillCoupledSSTOnFinerLevels()</a>.</p>
 <div class="dynheader">
@@ -531,42 +531,42 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;{</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
-<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> rotate = cos_alpha != <span class="keyword">nullptr</span> &amp;&amp; sin_alpha != <span class="keyword">nullptr</span>;</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <span class="keywordflow">if</span> (rotate) {</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;        <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;            cos_alpha-&gt;boxArray() == en.boxArray() &amp;&amp;</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;            cos_alpha-&gt;DistributionMap() == en.DistributionMap(),</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;            <span class="stringliteral">&quot;The coupler&#39;s grid orientation is not on the level-0 2D layout&quot;</span>);</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    }</div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(en, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;        <span class="comment">// The 2D boxes index the 3D ones: each 3D box is the 2D one over the whole height,</span></div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;        <span class="comment">// so it holds plane k. ERF doesn&#39;t split in z by default (amr.no_box_split_dir = 2);</span></div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;        <span class="comment">// this says so when it is told to.</span></div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;        <span class="keyword">const</span> Box&amp; b3 = fx.box(mfi.index());</div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;        <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(b3.smallEnd(2) &lt;= k &amp;&amp; b3.bigEnd(2) &gt;= k,</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;            <span class="stringliteral">&quot;FillEastNorth needs each level-0 box to span the surface plane.&quot;</span>);</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; ux = fx.const_array(mfi);</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; vy = fy.const_array(mfi);</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; e  = en.array(mfi);</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        <span class="keywordflow">if</span> (rotate) {</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span>&amp; ca = cos_alpha-&gt;const_array(mfi);</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span>&amp; sa = sin_alpha-&gt;const_array(mfi);</div>
-<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;                <span class="keyword">const</span> Real u = Real(0.5) * (ux(i,j,k) + ux(i+1,j,k));</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;                <span class="keyword">const</span> Real <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = Real(0.5) * (vy(i,j,k) + vy(i,j+1,k));</div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;                <a class="code" href="namespaceerf__earth__wind.html#a59637fce3b9d13cb48e6c210652a3590">erf_earth_wind::grid_to_earth</a>(u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, ca(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), sa(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1));</div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;            });</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;                e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0) = Real(0.5) * (ux(i,j,k) + ux(i+1,j,k));</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;                e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1) = Real(0.5) * (vy(i,j,k) + vy(i,j+1,k));</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;            });</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        }</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    }</div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;{</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> rotate = cos_alpha != <span class="keyword">nullptr</span> &amp;&amp; sin_alpha != <span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <span class="keywordflow">if</span> (rotate) {</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;        <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;            cos_alpha-&gt;boxArray() == en.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;            cos_alpha-&gt;DistributionMap() == en.DistributionMap(),</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;            <span class="stringliteral">&quot;The coupler&#39;s grid orientation is not on the level-0 2D layout&quot;</span>);</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    }</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(en, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;        <span class="comment">// The 2D boxes index the 3D ones: each 3D box is the 2D one over the whole height,</span></div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;        <span class="comment">// so it holds plane k. ERF doesn&#39;t split in z by default (amr.no_box_split_dir = 2);</span></div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;        <span class="comment">// this says so when it is told to.</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;        <span class="keyword">const</span> Box&amp; b3 = fx.box(mfi.index());</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(b3.smallEnd(2) &lt;= k &amp;&amp; b3.bigEnd(2) &gt;= k,</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;            <span class="stringliteral">&quot;FillEastNorth needs each level-0 box to span the surface plane.&quot;</span>);</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; ux = fx.const_array(mfi);</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; vy = fy.const_array(mfi);</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; e  = en.array(mfi);</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        <span class="keywordflow">if</span> (rotate) {</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span>&amp; ca = cos_alpha-&gt;const_array(mfi);</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;            <span class="keyword">auto</span> <span class="keyword">const</span>&amp; sa = sin_alpha-&gt;const_array(mfi);</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;                <span class="keyword">const</span> Real u = Real(0.5) * (ux(i,j,k) + ux(i+1,j,k));</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;                <span class="keyword">const</span> Real <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = Real(0.5) * (vy(i,j,k) + vy(i,j+1,k));</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;                <a class="code" href="namespaceerf__earth__wind.html#a59637fce3b9d13cb48e6c210652a3590">erf_earth_wind::grid_to_earth</a>(u, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, ca(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), sa(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1));</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;            });</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;                e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0) = Real(0.5) * (ux(i,j,k) + ux(i+1,j,k));</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;                e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1) = Real(0.5) * (vy(i,j,k) + vy(i,j+1,k));</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;            });</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;        }</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;    }</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__AnelasticWallDiffusion_8H_html_a0ff1c019188789cc0c35749d6f523b86"><div class="ttname"><a href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT_WITH_MESSAGE(axis &gt;=0 &amp;&amp;axis&lt; AMREX_SPACEDIM, &quot;prob.axis must be 0, 1 or 2&quot;)</div></div>
 <div class="ttc" id="anamespaceerf__earth__wind_html_a59637fce3b9d13cb48e6c210652a3590"><div class="ttname"><a href="namespaceerf__earth__wind.html#a59637fce3b9d13cb48e6c210652a3590">erf_earth_wind::grid_to_earth</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void grid_to_earth(amrex::Real u, amrex::Real v, amrex::Real cos_alpha, amrex::Real sin_alpha, amrex::Real &amp;u_east, amrex::Real &amp;v_north) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_EarthRelativeWind.H:29</div></div>
 </div><!-- fragment -->
@@ -627,25 +627,25 @@ template&lt;class MF &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;{</div>
-<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
-<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>(AMREX_D_DECL(ratio[0], ratio[1], 1));</div>
-<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ncomp = fine.nComp();</div>
-<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;    MF crse_on_fine(amrex::coarsen(fine.boxArray(), <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>), fine.DistributionMap(), ncomp, 0);</div>
-<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;    crse_on_fine.ParallelCopy(crse, 0, 0, ncomp);</div>
-<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(fine, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
-<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; f = fine.array(mfi);</div>
-<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; c = crse_on_fine.const_array(mfi);</div>
-<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> rx = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>[0];</div>
-<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> ry = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>[1];</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, ncomp, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = (i &gt;= 0) ? i / rx : -((-i - 1) / rx) - 1;</div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> jc = (j &gt;= 0) ? j / ry : -((-j - 1) / ry) - 1;</div>
-<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;            f(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = c(ic,jc,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;        });</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    }</div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;{</div>
+<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;    <span class="keyword">const</span> IntVect <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>(AMREX_D_DECL(ratio[0], ratio[1], 1));</div>
+<div class="line"><a name="l00323"></a><span class="lineno">  323</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> ncomp = fine.nComp();</div>
+<div class="line"><a name="l00324"></a><span class="lineno">  324</span>&#160;    MF crse_on_fine(amrex::coarsen(fine.boxArray(), <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>), fine.DistributionMap(), ncomp, 0);</div>
+<div class="line"><a name="l00325"></a><span class="lineno">  325</span>&#160;    crse_on_fine.ParallelCopy(crse, 0, 0, ncomp);</div>
+<div class="line"><a name="l00326"></a><span class="lineno">  326</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(fine, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00327"></a><span class="lineno">  327</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
+<div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; f = fine.array(mfi);</div>
+<div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; c = crse_on_fine.const_array(mfi);</div>
+<div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> rx = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>[0];</div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> ry = <a class="code" href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">rr</a>[1];</div>
+<div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, ncomp, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> ic = (i &gt;= 0) ? i / rx : -((-i - 1) / rx) - 1;</div>
+<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">int</span> jc = (j &gt;= 0) ? j / ry : -((-j - 1) / ry) - 1;</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;            f(i,j,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) = c(ic,jc,k,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>);</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;        });</div>
+<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    }</div>
+<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;}</div>
 <div class="ttc" id="anamespacemodule__mp__morr__two__moment_html_a649e184a5c5c6d2eef72a390c18eb4e4"><div class="ttname"><a href="namespacemodule__mp__morr__two__moment.html#a649e184a5c5c6d2eef72a390c18eb4e4">module_mp_morr_two_moment::rr</a></div><div class="ttdeci">real(c_double), private rr</div><div class="ttdef"><b>Definition:</b> ERF_module_mp_morr_two_moment.F90:224</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#acbcf4c54302bb232fbb560904339fa88">ERF::FillCoupledCurrentOnFinerLevels()</a>, and <a class="el" href="classERF.html#ac7b653026436a7f85a3c4f5521a97963">ERF::FillCoupledSSTOnFinerLevels()</a>.</p>
@@ -702,11 +702,11 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;{</div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    amrex::Print() &lt;&lt; <span class="stringliteral">&quot;ERF flux-pack &quot;</span> &lt;&lt; label</div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;                   &lt;&lt; <span class="stringliteral">&quot;: min=&quot;</span> &lt;&lt; mf.min(comp)</div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;                   &lt;&lt; <span class="stringliteral">&quot; max=&quot;</span> &lt;&lt; mf.max(comp) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;{</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;    amrex::Print() &lt;&lt; <span class="stringliteral">&quot;ERF flux-pack &quot;</span> &lt;&lt; label</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;                   &lt;&lt; <span class="stringliteral">&quot;: min=&quot;</span> &lt;&lt; mf.min(comp)</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;                   &lt;&lt; <span class="stringliteral">&quot; max=&quot;</span> &lt;&lt; mf.max(comp) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a46dd3eaab8ca80a5195b7ce376e8f78e">ERF::PackAtmosphericStates()</a>.</p>
 <div class="dynheader">
@@ -752,25 +752,25 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;{</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
-<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    <span class="keywordflow">if</span> (cos_alpha == <span class="keyword">nullptr</span> || sin_alpha == <span class="keyword">nullptr</span>) { <span class="keywordflow">return</span>; }</div>
-<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;        cos_alpha-&gt;boxArray() == <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.boxArray() &amp;&amp;</div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;        cos_alpha-&gt;DistributionMap() == <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.DistributionMap(),</div>
-<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;        <span class="stringliteral">&quot;The coupler&#39;s grid orientation is not on the level-0 2D layout&quot;</span>);</div>
-<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; e  = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.array(mfi);</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; ca = cos_alpha-&gt;const_array(mfi);</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; sa = sin_alpha-&gt;const_array(mfi);</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
-<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;            <span class="keyword">const</span> Real u = e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0);</div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;            <span class="keyword">const</span> Real w = e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1);</div>
-<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;            <a class="code" href="namespaceerf__earth__wind.html#a59637fce3b9d13cb48e6c210652a3590">erf_earth_wind::grid_to_earth</a>(u, w, ca(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), sa(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1));</div>
-<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;        });</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    }</div>
-<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;{</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    <span class="keywordflow">if</span> (cos_alpha == <span class="keyword">nullptr</span> || sin_alpha == <span class="keyword">nullptr</span>) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;        cos_alpha-&gt;boxArray() == <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.boxArray() &amp;&amp;</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;        cos_alpha-&gt;DistributionMap() == <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.DistributionMap(),</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;        <span class="stringliteral">&quot;The coupler&#39;s grid orientation is not on the level-0 2D layout&quot;</span>);</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>, TilingIfNotGPU()); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;        <span class="keyword">const</span> Box bx = mfi.tilebox();</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; e  = <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>.array(mfi);</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; ca = cos_alpha-&gt;const_array(mfi);</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; sa = sin_alpha-&gt;const_array(mfi);</div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;        <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;            <span class="keyword">const</span> Real u = e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0);</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;            <span class="keyword">const</span> Real w = e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1);</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;            <a class="code" href="namespaceerf__earth__wind.html#a59637fce3b9d13cb48e6c210652a3590">erf_earth_wind::grid_to_earth</a>(u, w, ca(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), sa(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,0), e(i,j,<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>,1));</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;        });</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    }</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a46dd3eaab8ca80a5195b7ce376e8f78e">ERF::PackAtmosphericStates()</a>.</p>
 <div class="dynheader">
@@ -833,76 +833,76 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;{</div>
-<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
-<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160; </div>
-<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    <span class="keyword">const</span> Box src_domain = src.boxArray().minimalBox();</div>
-<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nboxes = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(dst.boxArray().size());</div>
-<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    constexpr <span class="keywordtype">int</span> int_big = std::numeric_limits&lt;int&gt;::max();</div>
-<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160; </div>
-<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;    Vector&lt;int&gt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>(2 * nboxes,  int_big);</div>
-<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    Vector&lt;int&gt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>(2 * nboxes, -int_big);</div>
-<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160; </div>
-<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(dst); mfi.isValid(); ++mfi) {</div>
-<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = mfi.index();</div>
-<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;        <span class="keyword">const</span> Box bx = mfi.validbox();</div>
-<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a> = index_mf.const_array(mfi);</div>
-<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160; </div>
-<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;        ReduceOps&lt;ReduceOpMin, ReduceOpMin, ReduceOpMax, ReduceOpMax&gt; reduce_op;</div>
-<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;        ReduceData&lt;int, int, int, int&gt; reduce_data(reduce_op);</div>
-<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;        <span class="keyword">using</span> ReduceTuple = <span class="keyword">typename</span> decltype(reduce_data)::Type;</div>
-<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160; </div>
-<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;        reduce_op.eval(bx, reduce_data,</div>
-<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;        [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) -&gt; ReduceTuple</div>
-<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;        {</div>
-<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;            <span class="keywordtype">int</span> i_min = int_big, j_min = int_big, i_max = -int_big, j_max = -int_big;</div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; max_stencil_size; ++m) {</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> si = <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a>(i, j, k, m * 3);</div>
-<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> sj = <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a>(i, j, k, m * 3 + 1);</div>
-<div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;                <span class="keywordflow">if</span> (si &lt; 0 || sj &lt; 0) { <span class="keywordflow">continue</span>; }   <span class="comment">// -1 marks an unused slot</span></div>
-<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;                i_min = amrex::min(i_min, si); i_max = amrex::max(i_max, si);</div>
-<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;                j_min = amrex::min(j_min, sj); j_max = amrex::max(j_max, sj);</div>
-<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;            }</div>
-<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;            <span class="keywordflow">return</span> {i_min, j_min, i_max, j_max};</div>
-<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;        });</div>
-<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160; </div>
-<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; hv = reduce_data.value(reduce_op);</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;        <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>  ] = amrex::get&lt;0&gt;(hv); <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1] = amrex::get&lt;1&gt;(hv);</div>
-<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>  ] = amrex::get&lt;2&gt;(hv); <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1] = amrex::get&lt;3&gt;(hv);</div>
-<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;    }</div>
-<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160; </div>
-<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;    ParallelDescriptor::ReduceIntMin(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>.dataPtr(), <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>.size()));</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    ParallelDescriptor::ReduceIntMax(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>.dataPtr(), <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>.size()));</div>
-<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160; </div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;    <span class="comment">// The staged boxes carry the source&#39;s index type, so that intersecting them with</span></div>
-<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    <span class="comment">// the source&#39;s boxes cannot trip Box::operator&amp;=&#39;s sameType assertion. Every</span></div>
-<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    <span class="comment">// source is cell-centered today.</span></div>
-<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;    <span class="keyword">const</span> IndexType src_ixtype = src.boxArray().ixType();</div>
-<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160; </div>
-<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;    BoxList bl(src_ixtype);</div>
-<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = 0; <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> &lt; nboxes; ++<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) {</div>
-<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;        Box need;</div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;        <span class="keywordflow">if</span> (lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>] &gt; hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>] || lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1] &gt; hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1]) {</div>
-<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;            <span class="comment">// No stencil anywhere in this destination box. A BoxArray cannot hold</span></div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            <span class="comment">// an empty box, so stage a single cell; nothing reads it.</span></div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            need = Box(src_domain.smallEnd(), src_domain.smallEnd(), src_ixtype);</div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;            need = Box(IntVect(lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>], lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1], src_domain.smallEnd(2)),</div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;                       IntVect(hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>], hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1], src_domain.bigEnd(2)),</div>
-<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;                       src_ixtype);</div>
-<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;            <span class="comment">// The intersection below silently drops any index outside the source</span></div>
-<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;            <span class="comment">// domain, but the stencil kernel dereferences it regardless - so a</span></div>
-<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;            <span class="comment">// weight generator that emitted an out-of-domain index would turn into</span></div>
-<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;            <span class="comment">// an out-of-bounds read instead of a diagnosable failure. Assert first.</span></div>
-<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;            <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
-<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;                src_domain.contains(need),</div>
-<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;                <span class="stringliteral">&quot;StagedSourceBoxArray: a remap stencil references a source index outside the source domain.&quot;</span>);</div>
-<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;            need &amp;= src_domain;</div>
-<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;        }</div>
-<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;        bl.push_back(need);</div>
-<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;    }</div>
-<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;    <span class="keywordflow">return</span> BoxArray(std::move(bl));</div>
-<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;{</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;    <span class="keyword">using namespace </span><a class="code" href="namespaceamrex.html">amrex</a>;</div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160; </div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    <span class="keyword">const</span> Box src_domain = src.boxArray().minimalBox();</div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> nboxes = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(dst.boxArray().size());</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;    constexpr <span class="keywordtype">int</span> int_big = std::numeric_limits&lt;int&gt;::max();</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160; </div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    Vector&lt;int&gt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>(2 * nboxes,  int_big);</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;    Vector&lt;int&gt; <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>(2 * nboxes, -int_big);</div>
+<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160; </div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;    <span class="keywordflow">for</span> (MFIter mfi(dst); mfi.isValid(); ++mfi) {</div>
+<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = mfi.index();</div>
+<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;        <span class="keyword">const</span> Box bx = mfi.validbox();</div>
+<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a> = index_mf.const_array(mfi);</div>
+<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160; </div>
+<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;        ReduceOps&lt;ReduceOpMin, ReduceOpMin, ReduceOpMax, ReduceOpMax&gt; reduce_op;</div>
+<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;        ReduceData&lt;int, int, int, int&gt; reduce_data(reduce_op);</div>
+<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;        <span class="keyword">using</span> ReduceTuple = <span class="keyword">typename</span> decltype(reduce_data)::Type;</div>
+<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160; </div>
+<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;        reduce_op.eval(bx, reduce_data,</div>
+<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;        [=] AMREX_GPU_DEVICE (<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) -&gt; ReduceTuple</div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;        {</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;            <span class="keywordtype">int</span> i_min = int_big, j_min = int_big, i_max = -int_big, j_max = -int_big;</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; max_stencil_size; ++m) {</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> si = <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a>(i, j, k, m * 3);</div>
+<div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> sj = <a class="code" href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a>(i, j, k, m * 3 + 1);</div>
+<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;                <span class="keywordflow">if</span> (si &lt; 0 || sj &lt; 0) { <span class="keywordflow">continue</span>; }   <span class="comment">// -1 marks an unused slot</span></div>
+<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;                i_min = amrex::min(i_min, si); i_max = amrex::max(i_max, si);</div>
+<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;                j_min = amrex::min(j_min, sj); j_max = amrex::max(j_max, sj);</div>
+<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;            }</div>
+<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;            <span class="keywordflow">return</span> {i_min, j_min, i_max, j_max};</div>
+<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;        });</div>
+<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160; </div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;        <span class="keyword">auto</span> <span class="keyword">const</span>&amp; hv = reduce_data.value(reduce_op);</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>  ] = amrex::get&lt;0&gt;(hv); <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1] = amrex::get&lt;1&gt;(hv);</div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;        <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>  ] = amrex::get&lt;2&gt;(hv); <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1] = amrex::get&lt;3&gt;(hv);</div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    }</div>
+<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160; </div>
+<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    ParallelDescriptor::ReduceIntMin(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>.dataPtr(), <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a>.size()));</div>
+<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;    ParallelDescriptor::ReduceIntMax(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>.dataPtr(), <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>.size()));</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160; </div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    <span class="comment">// The staged boxes carry the source&#39;s index type, so that intersecting them with</span></div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    <span class="comment">// the source&#39;s boxes cannot trip Box::operator&amp;=&#39;s sameType assertion. Every</span></div>
+<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;    <span class="comment">// source is cell-centered today.</span></div>
+<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;    <span class="keyword">const</span> IndexType src_ixtype = src.boxArray().ixType();</div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160; </div>
+<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;    BoxList bl(src_ixtype);</div>
+<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = 0; <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> &lt; nboxes; ++<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) {</div>
+<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;        Box need;</div>
+<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;        <span class="keywordflow">if</span> (lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>] &gt; hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>] || lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1] &gt; hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1]) {</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;            <span class="comment">// No stencil anywhere in this destination box. A BoxArray cannot hold</span></div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;            <span class="comment">// an empty box, so stage a single cell; nothing reads it.</span></div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;            need = Box(src_domain.smallEnd(), src_domain.smallEnd(), src_ixtype);</div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;            need = Box(IntVect(lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>], lo[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1], src_domain.smallEnd(2)),</div>
+<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;                       IntVect(hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>], hi[2*<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>+1], src_domain.bigEnd(2)),</div>
+<div class="line"><a name="l00190"></a><span class="lineno">  190</span>&#160;                       src_ixtype);</div>
+<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;            <span class="comment">// The intersection below silently drops any index outside the source</span></div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;            <span class="comment">// domain, but the stencil kernel dereferences it regardless - so a</span></div>
+<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;            <span class="comment">// weight generator that emitted an out-of-domain index would turn into</span></div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;            <span class="comment">// an out-of-bounds read instead of a diagnosable failure. Assert first.</span></div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;            <a class="code" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a>(</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;                src_domain.contains(need),</div>
+<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;                <span class="stringliteral">&quot;StagedSourceBoxArray: a remap stencil references a source index outside the source domain.&quot;</span>);</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;            need &amp;= src_domain;</div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;        }</div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;        bl.push_back(need);</div>
+<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;    }</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;    <span class="keywordflow">return</span> BoxArray(std::move(bl));</div>
+<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;}</div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
 <div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
 <div class="ttc" id="aERF__InitForEnsemble_8cpp_html_a221b1f8dc1b747f1e88990c65e3681de"><div class="ttname"><a href="ERF__InitForEnsemble_8cpp.html#a221b1f8dc1b747f1e88990c65e3681de">idx</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE int idx(int i, int j, int k, int nx, int ny)</div><div class="ttdef"><b>Definition:</b> ERF_InitForEnsemble.cpp:404</div></div>

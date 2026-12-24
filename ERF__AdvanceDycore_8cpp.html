@@ -89,6 +89,7 @@ $(document).ready(function(){initNavTree('ERF__AdvanceDycore_8cpp.html',''); ini
 <div class="textblock"><code>#include &lt;AMReX_BC_TYPES.H&gt;</code><br />
 <code>#include &lt;AMReX_TimeIntegrator.H&gt;</code><br />
 <code>#include &lt;<a class="el" href="ERF_8H_source.html">ERF.H</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="ERF__SurfaceLayer_8H_source.html">ERF_SurfaceLayer.H</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="ERF__MRI_8H_source.html">ERF_MRI.H</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="ERF__EddyViscosity_8H_source.html">ERF_EddyViscosity.H</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="ERF__EOS_8H_source.html">ERF_EOS.H</a>&gt;</code><br />
@@ -114,56 +115,56 @@ Include dependency graph for ERF_AdvanceDycore.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__AdvanceDycore_8cpp__incl.png" border="0" usemap="#aSource_2TimeIntegration_2ERF__AdvanceDycore_8cpp" alt=""/></div>
 <map name="aSource_2TimeIntegration_2ERF__AdvanceDycore_8cpp" id="aSource_2TimeIntegration_2ERF__AdvanceDycore_8cpp">
-<area shape="rect" title=" " alt="" coords="1687,5,1873,47"/>
+<area shape="rect" title=" " alt="" coords="4169,5,4356,47"/>
 <area shape="rect" title=" " alt="" coords="5,102,160,129"/>
 <area shape="rect" title=" " alt="" coords="184,102,371,129"/>
-<area shape="rect" href="ERF_8H.html" title=" " alt="" coords="2903,102,2961,129"/>
-<area shape="rect" title=" " alt="" coords="2053,259,2112,285"/>
-<area shape="rect" href="ERF__EOS_8H.html" title=" " alt="" coords="2457,259,2551,285"/>
-<area shape="rect" href="ERF__TileNoZ_8H.html" title=" " alt="" coords="2174,259,2293,285"/>
-<area shape="rect" href="ERF__MRI_8H.html" title=" " alt="" coords="2721,184,2815,211"/>
-<area shape="rect" href="ERF__EddyViscosity_8H.html" title=" " alt="" coords="1404,102,1561,129"/>
-<area shape="rect" href="ERF__TerrainMetrics_8H.html" title=" " alt="" coords="820,184,980,211"/>
-<area shape="rect" href="ERF__Diffusion_8H.html" title=" " alt="" coords="1065,102,1191,129"/>
-<area shape="rect" href="ERF__NativeScalarDiffusion_8H.html" title=" " alt="" coords="395,102,605,129"/>
-<area shape="rect" title=" " alt="" coords="2985,102,3047,129"/>
-<area shape="rect" href="ERF__Utils_8H.html" title=" " alt="" coords="941,102,1040,129"/>
-<area shape="rect" href="ERF__EBRedistribute_8H.html" title="Declares embedded&#45;boundary conservative redistribution helpers." alt="" coords="1215,102,1379,129"/>
-<area shape="rect" href="ERF__PlaneAverage_8H.html" title=" " alt="" coords="1585,102,1743,129"/>
-<area shape="rect" href="ERF__CanopyBiophysics_8H.html" title=" " alt="" coords="629,102,816,129"/>
-<area shape="rect" href="ERF__SBMOwnership_8H.html" title=" " alt="" coords="1005,184,1171,211"/>
-<area shape="rect" href="ERF__SBMTransport_8H.html" title=" " alt="" coords="1919,95,2089,136"/>
-<area shape="rect" href="ERF__TI__utils_8H.html" title=" " alt="" coords="3071,102,3185,129"/>
-<area shape="rect" href="ERF__TI__no__substep__fun_8H.html" title=" " alt="" coords="3209,102,3399,129"/>
-<area shape="rect" href="ERF__TI__substep__fun_8H.html" title=" " alt="" coords="3423,102,3590,129"/>
-<area shape="rect" href="ERF__TI__slow__rhs__pre_8H.html" title=" " alt="" coords="3614,102,3786,129"/>
-<area shape="rect" href="ERF__TI__slow__rhs__post_8H.html" title=" " alt="" coords="3811,102,3989,129"/>
-<area shape="rect" title=" " alt="" coords="2588,259,2673,285"/>
-<area shape="rect" title=" " alt="" coords="4031,184,4097,211"/>
-<area shape="rect" title=" " alt="" coords="3000,333,3059,360"/>
-<area shape="rect" title=" " alt="" coords="1919,184,1996,211"/>
-<area shape="rect" title=" " alt="" coords="4121,184,4164,211"/>
-<area shape="rect" title=" " alt="" coords="3742,259,3805,285"/>
-<area shape="rect" title=" " alt="" coords="4188,184,4335,211"/>
-<area shape="rect" title=" " alt="" coords="1247,184,1379,211"/>
-<area shape="rect" title=" " alt="" coords="4359,184,4479,211"/>
-<area shape="rect" title=" " alt="" coords="3049,259,3253,285"/>
-<area shape="rect" title=" " alt="" coords="3829,259,3987,285"/>
-<area shape="rect" title=" " alt="" coords="4503,184,4671,211"/>
-<area shape="rect" title=" " alt="" coords="4695,184,4862,211"/>
-<area shape="rect" title=" " alt="" coords="4887,184,5015,211"/>
-<area shape="rect" title=" " alt="" coords="5039,184,5214,211"/>
-<area shape="rect" title=" " alt="" coords="2839,184,3025,211"/>
-<area shape="rect" title=" " alt="" coords="3049,184,3193,211"/>
-<area shape="rect" title=" " alt="" coords="1778,259,1953,285"/>
-<area shape="rect" title=" " alt="" coords="3218,184,3403,211"/>
-<area shape="rect" title=" " alt="" coords="3428,184,3583,211"/>
-<area shape="rect" href="ERF__EB_8H.html" title="Declares the embedded&#45;boundary factory manager used by ERF levels." alt="" coords="1505,184,1591,211"/>
-<area shape="rect" href="ERF__CloudChamberBudget_8H.html" title=" " alt="" coords="2223,184,2465,211"/>
-<area shape="rect" href="ERF__IndexDefines_8H.html" title=" " alt="" coords="823,259,977,285"/>
-<area shape="rect" href="ERF__CloudChamber_8H.html" title=" " alt="" coords="3810,184,4006,211"/>
-<area shape="rect" href="ERF__ProbCommon_8H.html" title=" " alt="" coords="2490,184,2646,211"/>
-<area shape="rect" href="ERF__NumericalConstants_8H.html" title="Dimensionless numeric literals and pure mathematical constants." alt="" coords="1528,259,1728,285"/>
+<area shape="rect" href="ERF_8H.html" title=" " alt="" coords="2324,102,2383,129"/>
+<area shape="rect" title=" " alt="" coords="3679,259,3737,285"/>
+<area shape="rect" href="ERF__EOS_8H.html" title=" " alt="" coords="4629,259,4723,285"/>
+<area shape="rect" href="ERF__TileNoZ_8H.html" title=" " alt="" coords="622,259,741,285"/>
+<area shape="rect" href="ERF__MRI_8H.html" title=" " alt="" coords="445,184,539,211"/>
+<area shape="rect" href="ERF__SurfaceLayer_8H.html" title=" " alt="" coords="3700,102,3852,129"/>
+<area shape="rect" href="ERF__TerrainMetrics_8H.html" title=" " alt="" coords="3965,184,4125,211"/>
+<area shape="rect" href="ERF__EddyViscosity_8H.html" title=" " alt="" coords="4587,102,4744,129"/>
+<area shape="rect" href="ERF__Diffusion_8H.html" title=" " alt="" coords="3927,102,4054,129"/>
+<area shape="rect" href="ERF__NativeScalarDiffusion_8H.html" title=" " alt="" coords="4078,102,4287,129"/>
+<area shape="rect" title=" " alt="" coords="4312,102,4373,129"/>
+<area shape="rect" href="ERF__Utils_8H.html" title=" " alt="" coords="5160,102,5259,129"/>
+<area shape="rect" href="ERF__EBRedistribute_8H.html" title="Declares embedded&#45;boundary conservative redistribution helpers." alt="" coords="4398,102,4562,129"/>
+<area shape="rect" href="ERF__PlaneAverage_8H.html" title=" " alt="" coords="4768,102,4925,129"/>
+<area shape="rect" href="ERF__CanopyBiophysics_8H.html" title=" " alt="" coords="4949,102,5136,129"/>
+<area shape="rect" href="ERF__SBMOwnership_8H.html" title=" " alt="" coords="3509,102,3675,129"/>
+<area shape="rect" href="ERF__SBMTransport_8H.html" title=" " alt="" coords="3263,95,3433,136"/>
+<area shape="rect" href="ERF__TI__utils_8H.html" title=" " alt="" coords="5333,102,5448,129"/>
+<area shape="rect" href="ERF__TI__no__substep__fun_8H.html" title=" " alt="" coords="5472,102,5661,129"/>
+<area shape="rect" href="ERF__TI__substep__fun_8H.html" title=" " alt="" coords="5686,102,5853,129"/>
+<area shape="rect" href="ERF__TI__slow__rhs__pre_8H.html" title=" " alt="" coords="5877,102,6049,129"/>
+<area shape="rect" href="ERF__TI__slow__rhs__post_8H.html" title=" " alt="" coords="6073,102,6252,129"/>
+<area shape="rect" title=" " alt="" coords="908,259,993,285"/>
+<area shape="rect" title=" " alt="" coords="2552,184,2619,211"/>
+<area shape="rect" title=" " alt="" coords="1384,333,1443,360"/>
+<area shape="rect" title=" " alt="" coords="3560,184,3637,211"/>
+<area shape="rect" title=" " alt="" coords="2643,184,2685,211"/>
+<area shape="rect" title=" " alt="" coords="2010,259,2073,285"/>
+<area shape="rect" title=" " alt="" coords="2709,184,2856,211"/>
+<area shape="rect" title=" " alt="" coords="4405,184,4537,211"/>
+<area shape="rect" title=" " alt="" coords="2880,184,3000,211"/>
+<area shape="rect" title=" " alt="" coords="271,259,475,285"/>
+<area shape="rect" title=" " alt="" coords="1491,259,1650,285"/>
+<area shape="rect" title=" " alt="" coords="3024,184,3192,211"/>
+<area shape="rect" title=" " alt="" coords="3217,184,3383,211"/>
+<area shape="rect" title=" " alt="" coords="829,184,957,211"/>
+<area shape="rect" title=" " alt="" coords="1083,184,1258,211"/>
+<area shape="rect" title=" " alt="" coords="1513,184,1700,211"/>
+<area shape="rect" title=" " alt="" coords="1724,184,1868,211"/>
+<area shape="rect" title=" " alt="" coords="3762,259,3937,285"/>
+<area shape="rect" title=" " alt="" coords="2163,184,2349,211"/>
+<area shape="rect" title=" " alt="" coords="2373,184,2528,211"/>
+<area shape="rect" href="ERF__EB_8H.html" title="Declares the embedded&#45;boundary factory manager used by ERF levels." alt="" coords="4149,184,4235,211"/>
+<area shape="rect" href="ERF__CloudChamberBudget_8H.html" title=" " alt="" coords="563,184,805,211"/>
+<area shape="rect" href="ERF__CloudChamber_8H.html" title=" " alt="" coords="1943,184,2139,211"/>
+<area shape="rect" href="ERF__ProbCommon_8H.html" title=" " alt="" coords="1282,184,1438,211"/>
+<area shape="rect" href="ERF__NumericalConstants_8H.html" title="Dimensionless numeric literals and pure mathematical constants." alt="" coords="3961,259,4161,285"/>
 </map>
 </div>
 </div></div><!-- contents -->
