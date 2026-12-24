@@ -1,5 +1,7 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__auxiliary.html#a38f7bc2b27f146e2cefe97ec9581eb08a4cc6684df7b4a92b1dec6fce3264fac8":[1,0,11,23,0],
+"namespaceerf__auxiliary.html#a38f7bc2b27f146e2cefe97ec9581eb08ae0b4b5d13bf9e622d51f68e6646fe656":[1,0,11,23,1],
 "namespaceerf__auxiliary.html#a3a3b17819c1a4ccd720f0289b68c5083":[1,0,11,40],
 "namespaceerf__auxiliary.html#a3b828db99bd66fb5cc21a0e01a892c50":[1,0,11,30],
 "namespaceerf__auxiliary.html#a411a1f70c9683e58c0249a9d612f30d0":[1,0,11,46],
@@ -247,7 +249,5 @@ var NAVTREEINDEX50 =
 "namespaceerf__detail__CoarseFineFaces.html#aae17db7b9748627618f32a8c77bf5243":[1,0,23,3],
 "namespaceerf__detail__DiffusionSrcForMom__EB.html":[1,0,24],
 "namespaceerf__detail__DiffusionSrcForMom__EB.html#ad26486cccc34736dd4b890dd9d9fe162":[1,0,24,1],
-"namespaceerf__detail__DiffusionSrcForMom__EB.html#ae252580f050ac3d04774c605b1029849":[1,0,24,0],
-"namespaceerf__detail__EB.html":[1,0,25],
-"namespaceerf__detail__EnforceConstraintOnBdy.html":[1,0,26]
+"namespaceerf__detail__DiffusionSrcForMom__EB.html#ae252580f050ac3d04774c605b1029849":[1,0,24,0]
 };

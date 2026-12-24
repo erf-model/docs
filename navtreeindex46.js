@@ -1,5 +1,7 @@
 var NAVTREEINDEX46 =
 {
+"classerf__actuator_1_1LevelHeights.html#abdbf412247c51f52ea764fc24cb56a91":[2,0,0,4,1],
+"classerf__actuator_1_1LevelHeights.html#ac8bbf8d9858e7a977b5b3ceb18bab02b":[2,0,0,4,3],
 "classerf__actuator_1_1LevelHeights.html#afa7768393fa257f87a1be1334dde8558":[2,0,0,4,5],
 "classerf__actuator_1_1RunningStats.html":[2,0,0,7],
 "classerf__actuator_1_1RunningStats.html#a2158ee9cdab2b410ed3590a0a8782e92":[2,0,0,7,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX46 =
 "classerf__sbm_1_1SBMStateAdmission.html#ac64f5b5bc357a7fd6ea8258325d24277":[2,0,15,39,4],
 "classerf__sbm_1_1SBMStateAdmission.html#af6edb29f8eb46fad72f4bae7420a90b4":[2,0,15,39,9],
 "classerf__sbm_1_1SBMStateManager.html":[2,0,15,40],
-"classerf__sbm_1_1SBMStateManager.html#a01324083127c6b3abd11b19353bfe1ae":[2,0,15,40,21],
-"classerf__sbm_1_1SBMStateManager.html#a096a8f55563cba4e74f34ca2af335886":[2,0,15,40,9],
-"classerf__sbm_1_1SBMStateManager.html#a0a4278b2b2bd1760352bbc0f720b6549":[2,0,15,40,16]
+"classerf__sbm_1_1SBMStateManager.html#a01324083127c6b3abd11b19353bfe1ae":[2,0,15,40,21]
 };

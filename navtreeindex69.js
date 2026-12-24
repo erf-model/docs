@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"structTwoStreamSurfaceAlbedos.html#a559a6d88e2b7be970d9af0d88debfd08":[2,0,303,1],
+"structTwoStreamSurfaceAlbedos.html#ab7c21978fd025abf0c1c9593fa30bf17":[2,0,303,0],
 "structUPWIND3.html":[2,0,305],
 "structUPWIND3.html#a247a547b52d1bf118e8a9cb44d46b744":[2,0,305,1],
 "structUPWIND3.html#a2a9ea3ce4eb7b5ba778a5a0a7a9a1922":[2,0,305,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "structerf__actuator_1_1StagedBuffer.html#a0c52385c3217509f048c8091296c06fc":[2,0,0,1,2],
 "structerf__actuator_1_1StagedBuffer.html#aa096c553c5bd097492de31a4e1921a02":[2,0,0,1,4],
 "structerf__actuator_1_1StagedBuffer.html#ab6e9724c5907723a30a359bfd14ae232":[2,0,0,1,0],
-"structerf__actuator_1_1StagedBuffer.html#adb51d9939f13ad2c20f2c672834019e2":[2,0,0,1,1],
-"structerf__actuator_1_1StagedBuffer.html#af0a68efeb58a0a25c1fd973338121d34":[2,0,0,1,3],
-"structerf__actuator_1_1StagedBuffer.html#afa9a29cb81e14760e3af49626208a8f3":[2,0,0,1,5]
+"structerf__actuator_1_1StagedBuffer.html#adb51d9939f13ad2c20f2c672834019e2":[2,0,0,1,1]
 };

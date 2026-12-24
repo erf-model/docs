@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"structEBChoice.html#ad8630487546ba19d7c2e38fd228305e4":[2,0,70,2],
+"structERFHostFabView.html":[2,0,73],
 "structERFHostFabView.html#a54d69ce1fa68d5cee820bd03985ad616":[2,0,73,0],
 "structERFHostFabView.html#a7102aff300f65a83b7d76585c5251478":[2,0,73,2],
 "structERFHostFabView.html#ac3be9ecaa051c234f0e5160ba4ef16bd":[2,0,73,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "structGroundWallTerms.html#a5defb4f3f061be47c1b853d7a05a6441":[2,0,114,1],
 "structIBFaceSet_1_1RegridState.html":[2,0,115,0],
 "structIBFaceSet_1_1RegridState.html#a18766b1c784e7e6514290f91bb8fca3c":[2,0,115,0,3],
-"structIBFaceSet_1_1RegridState.html#a1b9fcfd77d06a54d0d5fc17865b8b265":[2,0,115,0,5],
-"structIBFaceSet_1_1RegridState.html#a213cd0a34fe6d3c9d80ce745da0cfd06":[2,0,115,0,1],
-"structIBFaceSet_1_1RegridState.html#a5c41ecacf17d973fe4b958247ae371fe":[2,0,115,0,2]
+"structIBFaceSet_1_1RegridState.html#a1b9fcfd77d06a54d0d5fc17865b8b265":[2,0,115,0,5]
 };
