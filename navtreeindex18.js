@@ -1,5 +1,7 @@
 var NAVTREEINDEX18 =
 {
+"ERF__SBMAMRTransfer_8H.html#a9548ceed70e57e8f8dca440740edb7b1":[3,0,1,17,6,8,4],
+"ERF__SBMAMRTransfer_8H.html#a9bd022239ed6b7f77df1f600281fb245":[3,0,1,17,6,8,9],
 "ERF__SBMAMRTransfer_8H.html#aa0ae91263260a0b47dba1b1e1f087669":[3,0,1,17,6,8,6],
 "ERF__SBMAMRTransfer_8H.html#af117c17bed3f9647fd9df4c41a94f848":[3,0,1,17,6,8,7],
 "ERF__SBMAMRTransfer_8H.html#aff357092090cedbf5ccadf1ad8cb434c":[3,0,1,17,6,8,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX18 =
 "ERF__SBMRestart_8cpp.html#af81849687213b3467610b65f5168ba8e":[3,0,1,17,6,28,1],
 "ERF__SBMStageOwnership_8H.html":[3,0,1,17,6,30],
 "ERF__SBMStageOwnership_8H.html#a21c52ec77245b080663ff2262e128096":[3,0,1,17,6,30,0],
-"ERF__SBMStageOwnership_8H_source.html":[3,0,1,17,6,30],
-"ERF__SBMStateManager_8H.html":[3,0,1,17,6,32],
-"ERF__SBMStateManager_8H_source.html":[3,0,1,17,6,32]
+"ERF__SBMStageOwnership_8H_source.html":[3,0,1,17,6,30]
 };

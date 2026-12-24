@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"ERF__RRTMGP__Backend_8H.html#ae835296f7418cdd5228a8d2ca1eea777":[3,0,1,24,0,14,20],
 "ERF__RRTMGP__Backend_8H.html#affcf204ebd8f1e5ce330e3b034854f51":[3,0,1,24,0,14,12],
 "ERF__RRTMGP__Backend_8H_source.html":[3,0,1,24,0,14],
 "ERF__RRTMGP__Backend_8cpp.html":[3,0,1,24,0,13],
@@ -91,13 +92,14 @@ var NAVTREEINDEX17 =
 "ERF__RRTMGP__Utils_8H.html#aa7956500d2e4612dfd097a3d3556c051":[3,0,1,24,0,18,0],
 "ERF__RRTMGP__Utils_8H.html#af4b69bff8dd184127a31693738155898":[3,0,1,24,0,18,1],
 "ERF__RRTMGP__Utils_8H_source.html":[3,0,1,24,0,18],
-"ERF__RadStruct_8H.html":[3,0,1,4,10],
-"ERF__RadStruct_8H.html#a1645fb5d36c1dc243271358943797223":[3,0,1,4,10,4],
-"ERF__RadStruct_8H.html#a5ac3c926c601f22b75bcefe9df414800":[3,0,1,4,10,6],
-"ERF__RadStruct_8H.html#a5e8cab83c627850a8743a6b29beb2d21":[3,0,1,4,10,7],
-"ERF__RadStruct_8H.html#a7774bcb49f4896fcdcd7c23bc55a68cc":[3,0,1,4,10,5],
-"ERF__RadStruct_8H.html#a9a6d6e754b1df55cb2827921ecebd3c5":[3,0,1,4,10,3],
-"ERF__RadStruct_8H_source.html":[3,0,1,4,10],
+"ERF__RadStruct_8H.html":[3,0,1,4,12],
+"ERF__RadStruct_8H.html#a1645fb5d36c1dc243271358943797223":[3,0,1,4,12,4],
+"ERF__RadStruct_8H.html#a5ac3c926c601f22b75bcefe9df414800":[3,0,1,4,12,6],
+"ERF__RadStruct_8H.html#a5e8cab83c627850a8743a6b29beb2d21":[3,0,1,4,12,7],
+"ERF__RadStruct_8H.html#a7774bcb49f4896fcdcd7c23bc55a68cc":[3,0,1,4,12,5],
+"ERF__RadStruct_8H.html#a9a6d6e754b1df55cb2827921ecebd3c5":[3,0,1,4,12,3],
+"ERF__RadStruct_8H_source.html":[3,0,1,4,12],
+"ERF__RadStruct_8cpp.html":[3,0,1,4,11],
 "ERF__RadiationDiagnostics_8H.html":[3,0,1,24,2,3],
 "ERF__RadiationDiagnostics_8H_source.html":[3,0,1,24,2,3],
 "ERF__RadiationDiagnostics_8cpp.html":[3,0,1,24,2,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX17 =
 "ERF__SBMAMRTransfer_8H.html":[3,0,1,17,6,8],
 "ERF__SBMAMRTransfer_8H.html#a2a9dc236d013a86b503eb68eb23e4cb7":[3,0,1,17,6,8,10],
 "ERF__SBMAMRTransfer_8H.html#a4c16fa584d703d527176d9854bcff4b2":[3,0,1,17,6,8,8],
-"ERF__SBMAMRTransfer_8H.html#a8f5937effd8420d0d12f27dc31f3839f":[3,0,1,17,6,8,5],
-"ERF__SBMAMRTransfer_8H.html#a9548ceed70e57e8f8dca440740edb7b1":[3,0,1,17,6,8,4],
-"ERF__SBMAMRTransfer_8H.html#a9bd022239ed6b7f77df1f600281fb245":[3,0,1,17,6,8,9]
+"ERF__SBMAMRTransfer_8H.html#a8f5937effd8420d0d12f27dc31f3839f":[3,0,1,17,6,8,5]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX21 =
 {
+"ERF__SimplifiedSEB_8H.html#ac810996cd7ae8cc41718884011c1b61b":[3,0,1,14,0,32,7],
+"ERF__SimplifiedSEB_8H.html#aca6222d6e021d8b8637ca7fe76619edf":[3,0,1,14,0,32,8],
 "ERF__SimplifiedSEB_8H.html#aedb17d072e48a8c3455d172e54c37464":[3,0,1,14,0,32,13],
 "ERF__SimplifiedSEB_8H.html#aeddef5a6005f168eaa067e279b889eb4":[3,0,1,14,0,32,12],
 "ERF__SimplifiedSEB_8H.html#af429dd2fd00d3c78dc603dc755536881":[3,0,1,14,0,32,6],
@@ -46,9 +48,9 @@ var NAVTREEINDEX21 =
 "ERF__SpectralGrid_8H.html#ac748334cf2d172c571ea20ef82111313aff2864d6f652ee0ac254814f1ae4f4a8":[3,0,1,17,6,36,4,0],
 "ERF__SpectralGrid_8H_source.html":[3,0,1,17,6,36],
 "ERF__SpectralGrid_8cpp.html":[3,0,1,17,6,35],
-"ERF__SpongeStruct_8H.html":[3,0,1,4,12],
-"ERF__SpongeStruct_8H.html#a48f9d020b55b25ea2d8e4802334b8c95":[3,0,1,4,12,1],
-"ERF__SpongeStruct_8H_source.html":[3,0,1,4,12],
+"ERF__SpongeStruct_8H.html":[3,0,1,4,14],
+"ERF__SpongeStruct_8H.html#a48f9d020b55b25ea2d8e4802334b8c95":[3,0,1,4,14,1],
+"ERF__SpongeStruct_8H_source.html":[3,0,1,4,14],
 "ERF__SrcHeaders_8H.html":[3,0,1,26,21],
 "ERF__SrcHeaders_8H.html#a09552a73866af19d02852df412f4cb97":[3,0,1,26,21,11],
 "ERF__SrcHeaders_8H.html#a0c99ec196cdfa33235d10d2f2465a368":[3,0,1,26,21,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX21 =
 "ERF__SurfacePrecipitation_8H.html#ad410285369e90722fad8ebc91aa10f9e":[3,0,1,17,17,7],
 "ERF__SurfacePrecipitation_8H_source.html":[3,0,1,17,17],
 "ERF__SurfacePrerequisites_8H.html":[3,0,1,27,7],
-"ERF__SurfacePrerequisites_8H.html#a116ae9fee8098d1529855943ad122115":[3,0,1,27,7,0],
-"ERF__SurfacePrerequisites_8H.html#a6488e007339509d9ad0fa236715a6e1f":[3,0,1,27,7,2],
-"ERF__SurfacePrerequisites_8H.html#ab7fdcce317233360606de3f3e4af8efe":[3,0,1,27,7,1]
+"ERF__SurfacePrerequisites_8H.html#a116ae9fee8098d1529855943ad122115":[3,0,1,27,7,0]
 };

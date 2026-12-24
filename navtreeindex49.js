@@ -1,5 +1,7 @@
 var NAVTREEINDEX49 =
 {
+"namespaceHSEutils.html#a4bfde419ba2eedd8395751fa37ed614a":[1,0,72,5],
+"namespaceHSEutils.html#a55153787402d793be9dfc06e24f26754":[1,0,72,4],
 "namespaceHSEutils.html#a5d26e9af602715b10f6e49edf53a4bc2":[1,0,72,14],
 "namespaceHSEutils.html#a72832d9bbaa8973974447b8c687c3921":[1,0,72,9],
 "namespaceHSEutils.html#a8627fbb6be04bfadbf4c8b853f7d4298":[1,0,72,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX49 =
 "namespaceerf__auxiliary.html#a0c9f140deff66b4c8fdf8fd9483b6ca6":[1,0,11,37],
 "namespaceerf__auxiliary.html#a25368e9217271e6d57bdb152f71e5138":[1,0,11,33],
 "namespaceerf__auxiliary.html#a25f090ba55ee2afbd3c76c92e4101bfb":[1,0,11,31],
-"namespaceerf__auxiliary.html#a374dd3e61464eefcce9e31314cf5f1b5":[1,0,11,54],
-"namespaceerf__auxiliary.html#a37dbe0d87dabd843ae42c98690a81d04":[1,0,11,44],
-"namespaceerf__auxiliary.html#a38f7bc2b27f146e2cefe97ec9581eb08":[1,0,11,23]
+"namespaceerf__auxiliary.html#a374dd3e61464eefcce9e31314cf5f1b5":[1,0,11,54]
 };

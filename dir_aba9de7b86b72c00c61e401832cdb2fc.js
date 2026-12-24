@@ -10,6 +10,7 @@ var dir_aba9de7b86b72c00c61e401832cdb2fc =
       [ "CanopyTurbulence", "structCanopyTurbulence.html", "structCanopyTurbulence" ]
     ] ],
     [ "ERF_DampingStruct.H", "ERF__DampingStruct_8H.html", "ERF__DampingStruct_8H" ],
+    [ "ERF_DataStruct.cpp", "ERF__DataStruct_8cpp.html", null ],
     [ "ERF_DataStruct.H", "ERF__DataStruct_8H.html", "ERF__DataStruct_8H" ],
     [ "ERF_DiffStruct.H", "ERF__DiffStruct_8H.html", "ERF__DiffStruct_8H" ],
     [ "ERF_EBStruct.H", "ERF__EBStruct_8H.html", "ERF__EBStruct_8H" ],
@@ -22,6 +23,7 @@ var dir_aba9de7b86b72c00c61e401832cdb2fc =
     [ "ERF_LargeScaleForcingData.H", "ERF__LargeScaleForcingData_8H.html", [
       [ "LargeScaleForcingData", "structLargeScaleForcingData.html", "structLargeScaleForcingData" ]
     ] ],
+    [ "ERF_RadStruct.cpp", "ERF__RadStruct_8cpp.html", null ],
     [ "ERF_RadStruct.H", "ERF__RadStruct_8H.html", "ERF__RadStruct_8H" ],
     [ "ERF_ShocTransportStruct.H", "ERF__ShocTransportStruct_8H.html", "ERF__ShocTransportStruct_8H" ],
     [ "ERF_SpongeStruct.H", "ERF__SpongeStruct_8H.html", "ERF__SpongeStruct_8H" ],

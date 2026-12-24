@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"ERF__LongTailMixing_8H_source.html":[3,0,1,6,25],
 "ERF__MOSTAverage_8H.html":[3,0,1,2,18],
 "ERF__MOSTAverage_8H_source.html":[3,0,1,2,18],
 "ERF__MOSTAverage_8cpp.html":[3,0,1,2,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "ERF__MicrophysicsConstants_8H.html#a2fe4f2c6313692ac5073cb9ca72552e2":[3,0,1,17,15,2],
 "ERF__MicrophysicsConstants_8H.html#a3ab435b88eae71bef826cb01254ff33d":[3,0,1,17,15,25],
 "ERF__MicrophysicsConstants_8H.html#a3c70f890015491421d536954a374324d":[3,0,1,17,15,6],
-"ERF__MicrophysicsConstants_8H.html#a404d50fe6660930b74e3b191e2088754":[3,0,1,17,15,34],
-"ERF__MicrophysicsConstants_8H.html#a414035f12e97c86f4e40cb6763c29ddb":[3,0,1,17,15,19]
+"ERF__MicrophysicsConstants_8H.html#a404d50fe6660930b74e3b191e2088754":[3,0,1,17,15,34]
 };

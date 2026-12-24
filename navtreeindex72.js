@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structerf__sbm_1_1LinearConstraint.html#a58bf613cf5ed429fb4aa646c9e0db4de":[2,0,15,11,0],
+"structerf__sbm_1_1LiquidProjectionSpec.html":[2,0,15,20],
 "structerf__sbm_1_1LiquidProjectionSpec.html#a2a329858f99c6535d0a930f2a50ec6cb":[2,0,15,20,1],
 "structerf__sbm_1_1LiquidProjectionSpec.html#a2f9c478e5b4aaf963383520a95316171":[2,0,15,20,0],
 "structerf__sbm_1_1PacketApplicationCoreResult.html":[2,0,15,32],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a85200b5b9ff1962b12538f84b427797d":[2,0,15,45,1,3],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a99cf92d2de75a6dccc7d2f3fd56808f8":[2,0,15,45,1,30],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aa41b331215ca64d72f0d4c834d76971d":[2,0,15,45,1,26],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aab821255dcbcefae42bafce200b5a008":[2,0,15,45,1,9],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aab8ef850d78b6841eadb51c8f82b0763":[2,0,15,45,1,7],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aacfa08e04f9b31651a95f3472012b6fe":[2,0,15,45,1,22]
+"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aab821255dcbcefae42bafce200b5a008":[2,0,15,45,1,9]
 };

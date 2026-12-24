@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"structOpenBCPatch.html#a720d18ffae6382f79f2ca54a4e9b82df":[2,0,164,2],
+"structOpenBCPatch.html#a72c0285958ea237abb2b411b9ae89c6a":[2,0,164,1],
 "structPBLDerivativeDzInv.html":[2,0,165],
 "structPBLDerivativeDzInv.html#a2b004e670d67dcbd40fb17c9bd7e0911":[2,0,165,0],
 "structPBLDerivativeDzInv.html#a3ee4a48bdcfd812c802736f6f811cae8":[2,0,165,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "structSAMCloudPhaseChange.html#a897a5ea4342b0a4908221e858b2ecb4b":[2,0,191,3],
 "structSAMCloudPhaseChange.html#ac9dd29ba6b8c24c925a0fe7f156868d2":[2,0,191,4],
 "structSAMCoefficientRow.html":[2,0,192],
-"structSAMCoefficientRow.html#a009965343155295da5d9a8ddac755a2b":[2,0,192,5],
-"structSAMCoefficientRow.html#a0be100c0d3f5c0079e9664ac7d9e1e1c":[2,0,192,11],
-"structSAMCoefficientRow.html#a105aa71aa5a07c2368f7f17ea1d1f047":[2,0,192,4]
+"structSAMCoefficientRow.html#a009965343155295da5d9a8ddac755a2b":[2,0,192,5]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"ERF__InitCustomPertVels__UserDefined_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb":[3,0,1,23,50,3],
 "ERF__InitCustomPertVels__UserDefined_8H.html#a5db62fb521a31b18ce526b18e18e17b8":[3,0,1,23,50,2],
 "ERF__InitCustomPertVels__UserDefined_8H.html#a6b5813abfd29d3281784d304d31a86b3":[3,0,1,23,50,4],
 "ERF__InitCustomPertVels__UserDefined_8H.html#a7f74e9554c1ab66998e1319960f1e82c":[3,0,1,23,50,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "ERF__InitCustomPert__DensityCurrent_8H.html#a560a8df64f1b30c30d0d100ee051a1fb":[3,0,1,23,12,1],
 "ERF__InitCustomPert__DensityCurrent_8H.html#a839469c41cb23df7da5ebf123f0f87e4":[3,0,1,23,12,13],
 "ERF__InitCustomPert__DensityCurrent_8H.html#a8e65bc97cbe965426c70db19f6c626b8":[3,0,1,23,12,0],
-"ERF__InitCustomPert__DensityCurrent_8H.html#aa395cc3ca43aaf99f6ae148afe3d5ea4":[3,0,1,23,12,9],
-"ERF__InitCustomPert__DensityCurrent_8H.html#aaca11ea63a2f4fae4d4d996a1785cefb":[3,0,1,23,12,4]
+"ERF__InitCustomPert__DensityCurrent_8H.html#aa395cc3ca43aaf99f6ae148afe3d5ea4":[3,0,1,23,12,9]
 };

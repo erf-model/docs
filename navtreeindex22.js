@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"ERF__SurfacePrerequisites_8H.html#a6488e007339509d9ad0fa236715a6e1f":[3,0,1,27,7,2],
+"ERF__SurfacePrerequisites_8H.html#ab7fdcce317233360606de3f3e4af8efe":[3,0,1,27,7,1],
 "ERF__SurfacePrerequisites_8H.html#acdc7c4009b40de5eb23d2102d234db2e":[3,0,1,27,7,3],
 "ERF__SurfacePrerequisites_8H_source.html":[3,0,1,27,7],
 "ERF__SurfacePrerequisites_8cpp.html":[3,0,1,27,6],
@@ -213,10 +215,10 @@ var NAVTREEINDEX22 =
 "ERF__TerrainPoisson__3D__K_8H.html#ad39a0e676cba65d5de76d62fda05d27d":[3,0,1,15,18,3],
 "ERF__TerrainPoisson__3D__K_8H.html#aeb45d39c044af8e56f813f864498bc2d":[3,0,1,15,18,4],
 "ERF__TerrainPoisson__3D__K_8H_source.html":[3,0,1,15,18],
-"ERF__TerrainReconstruction_8H.html":[3,0,1,4,13],
-"ERF__TerrainReconstruction_8H.html#a02829b25708a7217af3d0090e2db78c0":[3,0,1,4,13,0],
-"ERF__TerrainReconstruction_8H.html#a8826dde4cb19acaf8654a6cc1990f8e0":[3,0,1,4,13,1],
-"ERF__TerrainReconstruction_8H_source.html":[3,0,1,4,13],
+"ERF__TerrainReconstruction_8H.html":[3,0,1,4,15],
+"ERF__TerrainReconstruction_8H.html#a02829b25708a7217af3d0090e2db78c0":[3,0,1,4,15,0],
+"ERF__TerrainReconstruction_8H.html#a8826dde4cb19acaf8654a6cc1990f8e0":[3,0,1,4,15,1],
+"ERF__TerrainReconstruction_8H_source.html":[3,0,1,4,15],
 "ERF__TerrainSurfaceSlab_8H.html":[3,0,1,31,58],
 "ERF__TerrainSurfaceSlab_8H.html#a4efb408fc8b4212986f7277d0ce77d7f":[3,0,1,31,58,1],
 "ERF__TerrainSurfaceSlab_8H.html#adac326d9d39ad2d49eeee6102730d8e9":[3,0,1,31,58,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "ERF__TopographicShadingKernels_8H.html#ab5a0721117eb5e68de6bf1646ec42c8c":[3,0,1,24,9,5],
 "ERF__TopographicShadingKernels_8H.html#afd4359fda1c7957f206b7e8fd25e3745":[3,0,1,24,9,1],
 "ERF__TopographicShadingKernels_8H_source.html":[3,0,1,24,9],
-"ERF__TopographicShading_8H.html":[3,0,1,24,8],
-"ERF__TopographicShading_8H_source.html":[3,0,1,24,8],
-"ERF__TopographicShading_8cpp.html":[3,0,1,24,7]
+"ERF__TopographicShading_8H.html":[3,0,1,24,8]
 };
