@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['ebboundarytype_23313',['EBBoundaryType',['../ERF__EBStruct_8H.html#a388f98f581c81cd2aa1f85c21c764704',1,'ERF_EBStruct.H']]],
-  ['ebgridtype_23314',['EBGridType',['../ERF__EBStruct_8H.html#aa110a77e7ef906690b001fe2dc730edb',1,'ERF_EBStruct.H']]],
-  ['ebtautype_23315',['EBTauType',['../ERF__EBStruct_8H.html#a218dc338efca309f98d851c6ead2b3cb',1,'ERF_EBStruct.H']]],
-  ['effectiveradii_23316',['EffectiveRadii',['../classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bf',1,'Radiation']]],
-  ['erf_5fbc_23317',['ERF_BC',['../ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9',1,'ERF_IndexDefines.H']]]
+  ['ebboundarytype_23308',['EBBoundaryType',['../ERF__EBStruct_8H.html#a388f98f581c81cd2aa1f85c21c764704',1,'ERF_EBStruct.H']]],
+  ['ebgridtype_23309',['EBGridType',['../ERF__EBStruct_8H.html#aa110a77e7ef906690b001fe2dc730edb',1,'ERF_EBStruct.H']]],
+  ['ebtautype_23310',['EBTauType',['../ERF__EBStruct_8H.html#a218dc338efca309f98d851c6ead2b3cb',1,'ERF_EBStruct.H']]],
+  ['effectiveradii_23311',['EffectiveRadii',['../classRadiation.html#a43afd0b1690cd8726f94ebe912ffb3bf',1,'Radiation']]],
+  ['erf_5fbc_23312',['ERF_BC',['../ERF__IndexDefines_8H.html#adf340bf1893bad34b2bf452d987d86c9',1,'ERF_IndexDefines.H']]]
 ];

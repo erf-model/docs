@@ -1,5 +1,8 @@
 var NAVTREEINDEX63 =
 {
+"structObsNudgingStation.html#a85972c0dd4578b7efe569a381d4ff09b":[2,0,163,8],
+"structObsNudgingStation.html#a8b6e95ecb952abc456b63a3cc1f6c999":[2,0,163,6],
+"structObsNudgingStation.html#a90e555d57665986ff1320c75d2e76db9":[2,0,163,0],
 "structObsNudgingStation.html#a9c0f60375555a0e645574642e60c31ec":[2,0,163,10],
 "structObsNudgingStation.html#aba795a1c2deff47f2ea1d61eabda6c14":[2,0,163,9],
 "structObsNudgingStation.html#ae9daf55243a3088876c465a79a56cb36":[2,0,163,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX63 =
 "structRibCrossing.html#aeb2ed9796c6881523482899dd1c7b18c":[2,0,186,0],
 "structSAMCloudPhaseChange.html":[2,0,191],
 "structSAMCloudPhaseChange.html#a04f6dae6c200045e594aa8818af929a2":[2,0,191,1],
-"structSAMCloudPhaseChange.html#a130d467cf93462f4ab08b5677ba70b2b":[2,0,191,5],
-"structSAMCloudPhaseChange.html#a4588f0f78eb67a0949c64463cf253845":[2,0,191,6],
-"structSAMCloudPhaseChange.html#a47387b82631d9fc1277673e10acf8c70":[2,0,191,9],
-"structSAMCloudPhaseChange.html#a55dee3ce5e4ea1acff6787f90ded3f75":[2,0,191,7]
+"structSAMCloudPhaseChange.html#a130d467cf93462f4ab08b5677ba70b2b":[2,0,191,5]
 };

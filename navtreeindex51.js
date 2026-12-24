@@ -1,5 +1,8 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__detail__AdvanceMicrophysics.html#a7c4d77497af4ab0f41cceb163feee188":[1,0,22,1],
+"namespaceerf__detail__CoarseFineFaces.html":[1,0,23],
+"namespaceerf__detail__CoarseFineFaces.html#a3971bd55421c7b3cacfbf5e22f5ef345":[1,0,23,4],
 "namespaceerf__detail__CoarseFineFaces.html#a3bf871589387975e50cca8fbce62ba4e":[1,0,23,2],
 "namespaceerf__detail__CoarseFineFaces.html#a888674c8c29121e539dcef147aaafffd":[1,0,23,5],
 "namespaceerf__detail__CoarseFineFaces.html#a9147091141c15d90d52910e259d5cf5f":[1,0,23,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__prob__heights.html#a6c90af657a64f3870e9aed551f93640d":[1,0,54,5],
 "namespaceerf__prob__heights.html#ab1f668cb4ad5f70c3b9211acb41519aa":[1,0,54,4],
 "namespaceerf__prob__heights.html#acd092bdf1a33662ddd2409b4f5f2f033":[1,0,54,3],
-"namespaceerf__prob__heights.html#afb3f86649e1934eb886d8c477df3d3be":[1,0,54,2],
-"namespaceerf__problem__dispatch.html":[1,0,55],
-"namespaceerf__problem__dispatch.html#a084bccc2b3a5b2dacd15f6ac65355034":[1,0,55,1],
-"namespaceerf__problem__dispatch.html#a96a71506ff56c48e90646db1761713f7":[1,0,55,0]
+"namespaceerf__prob__heights.html#afb3f86649e1934eb886d8c477df3d3be":[1,0,54,2]
 };

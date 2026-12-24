@@ -1,5 +1,8 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a5c833396de3971841a1da2dd3bb6ef28":[1,0,10,0,5],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a64936851bf8f630835af9bdfb457ffd7":[1,0,10,0,4],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a9f81542b5b78481fd2894e748b7ded28":[1,0,10,0,3],
 "namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#af173e1e844ab3eec807f02ed479aa9a0":[1,0,10,0,1],
 "namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#af3dd75ca6cf38fe248ecfe6a246da426":[1,0,10,0,2],
 "namespaceerf__auxiliary.html":[1,0,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX50 =
 "namespaceerf__detail__AdvanceLSM.html":[1,0,21],
 "namespaceerf__detail__AdvanceLSM.html#a799645d42c36d68b5003bdad5574e58f":[1,0,21,0],
 "namespaceerf__detail__AdvanceMicrophysics.html":[1,0,22],
-"namespaceerf__detail__AdvanceMicrophysics.html#a69e2de93cc8f19a13d8a94cff65f9a36":[1,0,22,0],
-"namespaceerf__detail__AdvanceMicrophysics.html#a7c4d77497af4ab0f41cceb163feee188":[1,0,22,1],
-"namespaceerf__detail__CoarseFineFaces.html":[1,0,23],
-"namespaceerf__detail__CoarseFineFaces.html#a3971bd55421c7b3cacfbf5e22f5ef345":[1,0,23,4]
+"namespaceerf__detail__AdvanceMicrophysics.html#a69e2de93cc8f19a13d8a94cff65f9a36":[1,0,22,0]
 };

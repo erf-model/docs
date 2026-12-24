@@ -1,5 +1,9 @@
 var NAVTREEINDEX70 =
 {
+"structerf__actuator_1_1ColumnCells.html":[2,0,0,5],
+"structerf__actuator_1_1ColumnCells.html#a5b4d423b95718e6e4cbebd20d8e780b8":[2,0,0,5,2],
+"structerf__actuator_1_1ColumnCells.html#a61bd766d7f058eeaf78b99bbba9c1123":[2,0,0,5,0],
+"structerf__actuator_1_1ColumnCells.html#ac2fd15ea512a5de0ff772be750663e44":[2,0,0,5,1],
 "structerf__actuator_1_1CoverageGrids.html":[2,0,0,6],
 "structerf__actuator_1_1CoverageGrids.html#a3a31d310ddba659aef31de1969c4d3a3":[2,0,0,6,0],
 "structerf__actuator_1_1CoverageGrids.html#a80959b3eab0d36f9c5860fe0bbd5b4d3":[2,0,0,6,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#accade7727a0511001192bc84e6ccd3d5":[2,0,4,3,1],
 "structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#ad1a113a6420c9d62c7090207f7e4b16d":[2,0,4,3,4],
 "structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#ad209d3eee6b8bf4a802681816b763875":[2,0,4,3,0],
-"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#afb40463722617e1bb93eaf9bcc198d7c":[2,0,4,3,10],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html":[2,0,4,0],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a0fbe83cc6cc4f397ef9edf9db3846159":[2,0,4,0,3],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a16fe570d07a53e6bdf623d8817776104":[2,0,4,0,2],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a19429b9ececb17561be0319ccbb21813":[2,0,4,0,0]
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#afb40463722617e1bb93eaf9bcc198d7c":[2,0,4,3,10]
 };

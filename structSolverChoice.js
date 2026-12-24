@@ -236,6 +236,7 @@ var structSolverChoice =
     [ "spatial_moisture_forcing", "structSolverChoice.html#a639cf66f8e1c465c18f87be15fdc79c1", null ],
     [ "spatial_rhotheta_forcing", "structSolverChoice.html#acbde56dd41558f32a0712a573860452b", null ],
     [ "spongeChoice", "structSolverChoice.html#a75dd711900dfe38ef2ddf80193f6f466", null ],
+    [ "substep_verlet", "structSolverChoice.html#a002620e2509d582cdc149ca8a86239ba", null ],
     [ "substepping_diag", "structSolverChoice.html#aa73ce44dfe91fdf2c88274351376feb1", null ],
     [ "terrain_poisson_solver", "structSolverChoice.html#a9e29c23649ff1a83d1924e193d64b378", null ],
     [ "terrain_reconstruction", "structSolverChoice.html#a9c0c9ff9de08a7612f07fe940df2ad3a", null ],

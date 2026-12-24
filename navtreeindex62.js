@@ -1,5 +1,8 @@
 var NAVTREEINDEX62 =
 {
+"structLineSampler.html#a4b14b65aad6840396dfce42e79939c5d":[2,0,131,8],
+"structLineSampler.html#a4bba489d4c50c34b77791584bf3ec4ed":[2,0,131,49],
+"structLineSampler.html#a4cec51d18fe6033bf54b347a9d3900af":[2,0,131,3],
 "structLineSampler.html#a543c7fe76261d0afe48a324209f8458b":[2,0,131,42],
 "structLineSampler.html#a560a4d19eeb96373f37e73bd0b1407ea":[2,0,131,32],
 "structLineSampler.html#a56da044954a236b411c1c52e42338883":[2,0,131,39],
@@ -246,8 +249,5 @@ var NAVTREEINDEX62 =
 "structObsNudgingStation.html#a2870936c8e42f2c1043a6a9e57802173":[2,0,163,1],
 "structObsNudgingStation.html#a6c830a3f7ace5b3cfaef03fdf63110c5":[2,0,163,11],
 "structObsNudgingStation.html#a77a8b904386b1445ffaf72c8b3c4421e":[2,0,163,12],
-"structObsNudgingStation.html#a840aca4cffb2fc64e88f7f88994a1ef9":[2,0,163,2],
-"structObsNudgingStation.html#a85972c0dd4578b7efe569a381d4ff09b":[2,0,163,8],
-"structObsNudgingStation.html#a8b6e95ecb952abc456b63a3cc1f6c999":[2,0,163,6],
-"structObsNudgingStation.html#a90e555d57665986ff1320c75d2e76db9":[2,0,163,0]
+"structObsNudgingStation.html#a840aca4cffb2fc64e88f7f88994a1ef9":[2,0,163,2]
 };

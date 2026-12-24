@@ -1,5 +1,8 @@
 var NAVTREEINDEX46 =
 {
+"classeb__cut__cell__.html#adf13e38183a0c43cc8d64f0ff6026412":[2,0,69,8],
+"classeb__cut__cell__.html#ae9b567a9541896594d94b05326e0cdd3":[2,0,69,37],
+"classeb__cut__cell__.html#aeb0a81fa6d3182f58e043c479fc6c071":[2,0,69,22],
 "classeb__cut__cell__.html#aeda67bab0816dfb63c153b13980c321c":[2,0,69,36],
 "classeb__cut__cell__.html#af892ba03b25c7d5bb7baab5bcb980339":[2,0,69,25],
 "classeb__cut__cell__.html#af9fd96f68a03b17a42abcd2aa33ae9f4":[2,0,69,32],
@@ -246,8 +249,5 @@ var NAVTREEINDEX46 =
 "classerf__sbm_1_1SBMLayout.html#ad59f39c7c7b467700dd0d5ae5c38ddea":[2,0,15,25,15],
 "classerf__sbm_1_1SBMLayout.html#ada70a0701f363229ddd7d4d046805685":[2,0,15,25,5],
 "classerf__sbm_1_1SBMLayout.html#adb1a22842f1ea1ff789401031d9ef91a":[2,0,15,25,7],
-"classerf__sbm_1_1SBMLayout.html#aff027bcdcf73beca4497cbe6a3a0f6df":[2,0,15,25,11],
-"classerf__sbm_1_1SBMStateAdmission.html":[2,0,15,39],
-"classerf__sbm_1_1SBMStateAdmission.html#a1d2f9294f0723395e287f8afed27a1fd":[2,0,15,39,5],
-"classerf__sbm_1_1SBMStateAdmission.html#a3885c52f147a9c3401d00215606cf5ca":[2,0,15,39,8]
+"classerf__sbm_1_1SBMLayout.html#aff027bcdcf73beca4497cbe6a3a0f6df":[2,0,15,25,11]
 };

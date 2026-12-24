@@ -1,5 +1,9 @@
 var NAVTREEINDEX76 =
 {
+"structobs__nudging_1_1StationSeries.html#a43bbdc00351b6837b8d1515e9cb0bfb8":[2,0,31,2,1],
+"structplotfile2d_1_1CloudOpticsParameters.html":[2,0,32,2],
+"structplotfile2d_1_1CloudOpticsParameters.html#acfdb4dd16f53f38a15dea5bfc03b6bc2":[2,0,32,2,0],
+"structplotfile2d_1_1CloudOpticsParameters.html#afba51814233b2965c9a3172499de00c6":[2,0,32,2,1],
 "structplotfile2d_1_1CloudyPBLParameters.html":[2,0,32,3],
 "structplotfile2d_1_1CloudyPBLParameters.html#a11c92f4a350b81769f8a887877ecc532":[2,0,32,3,4],
 "structplotfile2d_1_1CloudyPBLParameters.html#a43412c63d5f43bd737743bc25b7242d0":[2,0,32,3,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX76 =
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#afa81165a403ef80e3f05009665a4f298":[2,0,33,0,5,2],
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#afe8ecbfdab481ebc8ff03f9d2c6b29f4":[2,0,33,0,5,15],
 "structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html":[2,0,33,0,5,0],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a04eae72d147d10fe577d53447dce8f93":[2,0,33,0,5,0,5],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a059da5f540a1453e1f5b53e5f45e7f9d":[2,0,33,0,5,0,4],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a28cd48363aabee9d767982a35beafaf6":[2,0,33,0,5,0,2],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a329dc41fff6e00b3700f862a0834f729":[2,0,33,0,5,0,6],
-"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a686ae779d73ca97715faf027aca22e59":[2,0,33,0,5,0,1]
+"structrrtmgp_1_1amrex__port_1_1RadTables_1_1Minor.html#a04eae72d147d10fe577d53447dce8f93":[2,0,33,0,5,0,5]
 };
