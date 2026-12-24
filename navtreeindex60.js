@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structEBChoice.html#a27a604a24adb3c767c187fed54865d58":[2,0,70,0],
 "structEBChoice.html#a6d6d3723ced4f16e9515f108170b4e8d":[2,0,70,3],
 "structEBChoice.html#aac92c1256485157c821f8dc3625ad640":[2,0,70,1],
 "structEBChoice.html#ad8630487546ba19d7c2e38fd228305e4":[2,0,70,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structForceRestoreSoilIce_1_1StepSums.html#af7364afed0c24932a13b471139c834da":[2,0,108,0,0],
 "structGroundWallTerms.html":[2,0,114],
 "structGroundWallTerms.html#a2cdcddee10d08d2396936eb6759b332e":[2,0,114,0],
-"structGroundWallTerms.html#a5defb4f3f061be47c1b853d7a05a6441":[2,0,114,1],
-"structIBFaceSet_1_1RegridState.html":[2,0,115,0]
+"structGroundWallTerms.html#a5defb4f3f061be47c1b853d7a05a6441":[2,0,114,1]
 };

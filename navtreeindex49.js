@@ -1,5 +1,6 @@
 var NAVTREEINDEX49 =
 {
+"namespaceHSEutils.html#a3d67a210568ee517609e7efc2b07723b":[1,0,72,7],
 "namespaceHSEutils.html#a4bfde419ba2eedd8395751fa37ed614a":[1,0,72,5],
 "namespaceHSEutils.html#a55153787402d793be9dfc06e24f26754":[1,0,72,4],
 "namespaceHSEutils.html#a5d26e9af602715b10f6e49edf53a4bc2":[1,0,72,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX49 =
 "namespaceerf__auxiliary.html":[1,0,11],
 "namespaceerf__auxiliary.html#a0c9f140deff66b4c8fdf8fd9483b6ca6":[1,0,11,37],
 "namespaceerf__auxiliary.html#a25368e9217271e6d57bdb152f71e5138":[1,0,11,33],
-"namespaceerf__auxiliary.html#a25f090ba55ee2afbd3c76c92e4101bfb":[1,0,11,31],
-"namespaceerf__auxiliary.html#a374dd3e61464eefcce9e31314cf5f1b5":[1,0,11,54]
+"namespaceerf__auxiliary.html#a25f090ba55ee2afbd3c76c92e4101bfb":[1,0,11,31]
 };
