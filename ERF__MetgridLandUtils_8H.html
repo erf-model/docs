@@ -83,41 +83,139 @@ $(document).ready(function(){initNavTree('ERF__MetgridLandUtils_8H.html',''); in
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle">
 <div class="title">ERF_MetgridLandUtils.H File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;AMReX_REAL.H&gt;</code><br />
+<div class="textblock"><code>#include &lt;AMReX_Extension.H&gt;</code><br />
+<code>#include &lt;AMReX_FArrayBox.H&gt;</code><br />
+<code>#include &lt;AMReX_GpuQualifiers.H&gt;</code><br />
+<code>#include &lt;AMReX_REAL.H&gt;</code><br />
 <code>#include &lt;AMReX_Vector.H&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for ERF_MetgridLandUtils.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__MetgridLandUtils_8H__incl.png" border="0" usemap="#aSource_2Initialization_2ERF__MetgridLandUtils_8H" alt=""/></div>
 <map name="aSource_2Initialization_2ERF__MetgridLandUtils_8H" id="aSource_2Initialization_2ERF__MetgridLandUtils_8H">
-<area shape="rect" title=" " alt="" coords="126,5,309,47"/>
-<area shape="rect" title=" " alt="" coords="5,95,128,121"/>
-<area shape="rect" title=" " alt="" coords="152,95,283,121"/>
-<area shape="rect" title=" " alt="" coords="307,95,365,121"/>
+<area shape="rect" title=" " alt="" coords="613,5,795,47"/>
+<area shape="rect" title=" " alt="" coords="5,95,160,121"/>
+<area shape="rect" title=" " alt="" coords="185,95,341,121"/>
+<area shape="rect" title=" " alt="" coords="365,95,544,121"/>
+<area shape="rect" title=" " alt="" coords="568,95,691,121"/>
+<area shape="rect" title=" " alt="" coords="715,95,845,121"/>
+<area shape="rect" title=" " alt="" coords="870,95,933,121"/>
+<area shape="rect" title=" " alt="" coords="957,95,1008,121"/>
+<area shape="rect" title=" " alt="" coords="1032,95,1091,121"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+This graph shows which files directly or indirectly include this file:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__MetgridLandUtils_8H__dep__incl.png" border="0" usemap="#aSource_2Initialization_2ERF__MetgridLandUtils_8Hdep" alt=""/></div>
+<map name="aSource_2Initialization_2ERF__MetgridLandUtils_8Hdep" id="aSource_2Initialization_2ERF__MetgridLandUtils_8Hdep">
+<area shape="rect" title=" " alt="" coords="5196,5,5379,47"/>
+<area shape="rect" href="ERF_8H.html" title=" " alt="" coords="5234,95,5341,121"/>
+<area shape="rect" href="ERF__BoundaryConditionsBndryReg_8cpp.html" title=" " alt="" coords="5,169,284,211"/>
+<area shape="rect" href="ERF__BoundaryConditionsRealbdy_8cpp.html" title=" " alt="" coords="309,169,575,211"/>
+<area shape="rect" href="ERF__FillBdyCCVels_8cpp.html" title=" " alt="" coords="600,169,801,211"/>
+<area shape="rect" href="ERF__FillCoarsePatch_8cpp.html" title=" " alt="" coords="825,169,1027,211"/>
+<area shape="rect" href="ERF__FillIntermediatePatch_8cpp.html" title=" " alt="" coords="1051,169,1273,211"/>
+<area shape="rect" href="ERF__FillPatch_8cpp.html" title=" " alt="" coords="1297,169,1499,211"/>
+<area shape="rect" href="ERF__to__REMORA_8cpp.html" title=" " alt="" coords="1523,169,1679,211"/>
+<area shape="rect" href="ERF__WaveCoupling_8cpp.html" title=" " alt="" coords="1703,169,1859,211"/>
+<area shape="rect" href="ERF__DustCoupling_8cpp.html" title=" " alt="" coords="1883,169,2055,211"/>
+<area shape="rect" href="ERF__EB_8cpp.html" title="Implements EB factory construction and EB cell&#45;flag connectivity fixes." alt="" coords="2079,177,2245,203"/>
+<area shape="rect" href="ERF__EBInit_8cpp.html" title=" " alt="" coords="2269,177,2457,203"/>
+<area shape="rect" href="ERF__EBRedistribute_8cpp.html" title="Implements EB redistribution for native and auxiliary EB factories." alt="" coords="2481,177,2728,203"/>
+<area shape="rect" href="ERF_8cpp.html" title=" " alt="" coords="2753,177,2873,203"/>
+<area shape="rect" href="ERF__Constructors_8cpp.html" title=" " alt="" coords="2897,177,3107,203"/>
+<area shape="rect" href="ERF__Diagnostics_8cpp.html" title=" " alt="" coords="3131,177,3337,203"/>
+<area shape="rect" href="ERF__MakeNewArrays_8cpp.html" title=" " alt="" coords="3361,177,3595,203"/>
+<area shape="rect" href="ERF__MakeNewLevel_8cpp.html" title=" " alt="" coords="3620,177,3848,203"/>
+<area shape="rect" href="ERF__FireCoupler_8cpp.html" title=" " alt="" coords="3872,169,4031,211"/>
+<area shape="rect" href="ERF__FirePrerequisites_8cpp.html" title=" " alt="" coords="4055,169,4250,211"/>
+<area shape="rect" href="ERF__FloodCoupler_8cpp.html" title=" " alt="" coords="4274,169,4445,211"/>
+<area shape="rect" href="ERF__IBSEB_8cpp.html" title="ERF&#45;side hooks of the immersed&#45;boundary surface energy balance." alt="" coords="4469,169,4692,211"/>
+<area shape="rect" href="ERF__Init1D_8cpp.html" title=" " alt="" coords="4716,169,4867,211"/>
+<area shape="rect" href="ERF__InitBCs_8cpp.html" title=" " alt="" coords="4891,169,5041,211"/>
+<area shape="rect" href="ERF__InitCustomPertState_8cpp.html" title=" " alt="" coords="5066,169,5282,211"/>
+<area shape="rect" href="ERF__InitForEnsemble_8cpp.html" title=" " alt="" coords="5307,169,5497,211"/>
+<area shape="rect" href="ERF__InitFromCustomBinary_8cpp.html" title=" " alt="" coords="5522,169,5751,211"/>
+<area shape="rect" href="ERF__InitFromHSE_8cpp.html" title=" " alt="" coords="5775,169,5941,211"/>
+<area shape="rect" href="ERF__InitFromInputSounding_8cpp.html" title=" " alt="" coords="5965,169,6197,211"/>
+<area shape="rect" href="ERF__InitFromNCFile_8cpp.html" title=" " alt="" coords="6221,169,6402,211"/>
+<area shape="rect" href="ERF__InitFromWRFInput_8cpp.html" title=" " alt="" coords="8046,259,8249,300"/>
+<area shape="rect" href="ERF__InitGeowind_8cpp.html" title=" " alt="" coords="6477,169,6639,211"/>
+<area shape="rect" href="ERF__InitImmersedForcing_8cpp.html" title=" " alt="" coords="6663,169,6882,211"/>
+<area shape="rect" href="ERF__InitLandFromMetgrid_8cpp.html" title=" " alt="" coords="6907,169,7127,211"/>
+<area shape="rect" href="ERF__InitRayleigh_8cpp.html" title=" " alt="" coords="7151,169,7314,211"/>
+<area shape="rect" href="ERF__InitSponge_8cpp.html" title=" " alt="" coords="7338,169,7493,211"/>
+<area shape="rect" href="ERF__InitTurbPert_8cpp.html" title=" " alt="" coords="7517,169,7676,211"/>
+<area shape="rect" href="ERF__InitWindFarm_8cpp.html" title=" " alt="" coords="7701,169,7871,211"/>
+<area shape="rect" href="ERF__MetgridUtils_8H.html" title=" " alt="" coords="7895,169,8047,211"/>
+<area shape="rect" href="ERF__NestedBaseState_8cpp.html" title=" " alt="" coords="8071,169,8269,211"/>
+<area shape="rect" href="ERF__RebuildBaseState_8cpp.html" title=" " alt="" coords="8293,169,8493,211"/>
+<area shape="rect" href="ERF__BuildDescription_8cpp.html" title=" " alt="" coords="8517,177,8772,203"/>
+<area shape="rect" href="ERF__Checkpoint_8cpp.html" title=" " alt="" coords="8796,177,9016,203"/>
+<area shape="rect" href="ERF__ConsoleIO_8cpp.html" title=" " alt="" coords="9041,177,9254,203"/>
+<area shape="rect" href="ERF__Plotfile_8cpp.html" title=" " alt="" coords="9278,177,9470,203"/>
+<area shape="rect" href="ERF__Plotfile2D_8cpp.html" title=" " alt="" coords="9494,177,9705,203"/>
+<area shape="rect" href="ERF__ReadFromWRFBdy_8H.html" title=" " alt="" coords="9729,177,9982,203"/>
+<area shape="rect" href="ERF__StationSampler_8cpp.html" title=" " alt="" coords="10007,177,10253,203"/>
+<area shape="rect" href="ERF__TrackerOutput_8cpp.html" title=" " alt="" coords="10277,177,10514,203"/>
 </map>
 </div>
 </div>
 <p><a href="ERF__MetgridLandUtils_8H_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmetgrid__land_1_1LandState.html">metgrid_land::LandState</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmetgrid__land_1_1RealLandSettings.html">metgrid_land::RealLandSettings</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmetgrid__land_1_1RealLandInput.html">metgrid_land::RealLandInput</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmetgrid__land_1_1RealLandOutput.html">metgrid_land::RealLandOutput</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespacemetgrid__land"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html">metgrid_land</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a917052154d1c4bfb86d3c1d7c01e1a4f"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4f">metgrid_land::RealLandError</a> { <br />
+&#160;&#160;<a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4fa334c4a4c42fdb79d7ebc3e73b517e6f8">metgrid_land::none</a> = 0
+, <a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4fa123040b019da974e668f7b716429316a">metgrid_land::tsk_unreasonable</a>
+, <a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4fa15fa695e7e8b60c871d217cdc29b1909">metgrid_land::tmn_unreasonable</a>
+, <a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4fac11777062a5e445448f1e3455e36351e">metgrid_land::tslb_unreasonable</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4fab91af7fcdcb2e49518b234acb31f5194">metgrid_land::seaice_tsk</a>
+, <a class="el" href="namespacemetgrid__land.html#a917052154d1c4bfb86d3c1d7c01e1a4fa531ca3415180bf14a4f8d64af7a28b9a">metgrid_land::landmask_mismatch</a>
+<br />
+ }</td></tr>
+<tr class="separator:a917052154d1c4bfb86d3c1d7c01e1a4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aabd17cbc4e126a45aeaa498a4a4054b8"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#aabd17cbc4e126a45aeaa498a4a4054b8">metgrid_land::interp_in_depth</a> (const amrex::Vector&lt; amrex::Real &gt; &amp;z_src, const amrex::Vector&lt; amrex::Real &gt; &amp;v_src, amrex::Real z)</td></tr>
-<tr class="separator:aabd17cbc4e126a45aeaa498a4a4054b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1b29c19c7ecfaf96103b9595454b2250"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#a1b29c19c7ecfaf96103b9595454b2250">metgrid_land::monthly_interp_weights</a> (const std::string &amp;date, int &amp;m0, int &amp;m1, amrex::Real &amp;w1)</td></tr>
-<tr class="separator:a1b29c19c7ecfaf96103b9595454b2250"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04aeaf939fbfdc19510ddab09b709d99"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#a04aeaf939fbfdc19510ddab09b709d99">metgrid_land::monthly_interp_weights</a> (const std::string &amp;date, int &amp;m0, int &amp;m1, int &amp;n0, int &amp;n1)</td></tr>
+<tr class="separator:a04aeaf939fbfdc19510ddab09b709d99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d705db7a3ae10234cbe767684c5d969"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#a5d705db7a3ae10234cbe767684c5d969">metgrid_land::real_land_error_message</a> (RealLandError e)</td></tr>
+<tr class="separator:a5d705db7a3ae10234cbe767684c5d969"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab97c4826d585222c1556952a300afd3b"><td class="memItemLeft" align="right" valign="top">RealLandError&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#ab97c4826d585222c1556952a300afd3b">metgrid_land::real_land_column</a> (const RealLandSettings &amp;s, RealLandInput &amp;in, RealLandOutput &amp;out)</td></tr>
+<tr class="separator:ab97c4826d585222c1556952a300afd3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1064d101a12c6c08ed9507acf421ecae"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#a1064d101a12c6c08ed9507acf421ecae">metgrid_land::water_tsk_after_sst_update</a> (amrex::Real tsk_before, amrex::Real sst)</td></tr>
+<tr class="separator:a1064d101a12c6c08ed9507acf421ecae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
 Variables</h2></td></tr>
@@ -125,9 +223,11 @@ Variables</h2></td></tr>
 <tr class="separator:a0df7a8a63e630243973eebebba8bb4c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5be98d1757639fcf6ccb818e79e0165"><td class="memItemLeft" align="right" valign="top">constexpr amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#af5be98d1757639fcf6ccb818e79e0165">metgrid_land::dzs_noah</a> [nsoil_noah]</td></tr>
 <tr class="separator:af5be98d1757639fcf6ccb818e79e0165"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10abaf36fbe95ca6e873132c07ed9fcf"><td class="memItemLeft" align="right" valign="top">constexpr amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemetgrid__land.html#a10abaf36fbe95ca6e873132c07ed9fcf">metgrid_land::zs_noah</a> [nsoil_noah]</td></tr>
+<tr class="separator:a10abaf36fbe95ca6e873132c07ed9fcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Interpolation in depth and in time used to build <a class="el" href="classSLM.html">SLM</a>'s initial state from a met_em file (ERF::init_lsm_from_metgrid). </p>
+<div class="textblock"><p>The land state built from a met_em file (ERF::build_land_state_from_metgrid), and real.exe's processing of the met_em land fields that builds it, one column at a time. </p>
 </div></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

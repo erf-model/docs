@@ -152,8 +152,8 @@ Include dependency graph for ERF_InitLandFromMetgrid.cpp:</div>
 </map>
 </div>
 </div><a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Fill the <a class="el" href="classSLM.html">SLM</a> land surface model's initial state from a met_em file.</p>
-<p><a class="el" href="classSLM.html">SLM</a>'s real-data initialization was written against the fields real.exe puts in a wrfinput file (TSLB, SMOIS, DZS, ZS, IVGTYP, ISLTYP, TSK, VEGFRA, SHDMIN, SHDMAX, LAI); see <a class="el" href="classSLM.html#a4c4240d2b61a5800e024f0fa29824762">SLM::wrfinput_map</a> and <a class="el" href="classSLM.html#ab6622b75212a2b52b56135912bc014a6">SLM::init_wrfinput_vars</a>. A met_em file holds the raw ingredients real.exe builds those from, so here we do the same derivation and hand <a class="el" href="classSLM.html">SLM</a> the result in the same form, so that it takes exactly the path it takes for a wrfinput run. </p>
+<div class="textblock"><p>Build the land surface model's initial state from a met_em file, and fill <a class="el" href="classSLM.html">SLM</a>'s from it.</p>
+<p>The land surface models' real-data initialization was written against the fields real.exe puts in a wrfinput file (TSLB, SMOIS, DZS, ZS, IVGTYP, ISLTYP, TSK, VEGFRA, SHDMIN, SHDMAX, LAI, ...); see <a class="el" href="classSLM.html#a4c4240d2b61a5800e024f0fa29824762">SLM::wrfinput_map</a> and <a class="el" href="classSLM.html#ab6622b75212a2b52b56135912bc014a6">SLM::init_wrfinput_vars</a>. A met_em file holds the raw ingredients real.exe builds those from, so build_land_state_from_metgrid does exactly what real.exe does with them, and init_lsm_from_metgrid hands <a class="el" href="classSLM.html">SLM</a> the result in the same form, with real.exe's land mask, so that it takes exactly the path it takes for a wrfinput run. </p>
 </div></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
