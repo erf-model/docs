@@ -213,6 +213,13 @@ var NAVTREEINDEX4 =
 "ERF__GetRhoAlpha_8H.html":[3,0,1,6,19],
 "ERF__GetRhoAlpha_8H.html#a2d9fab1270c79ed220ce469f396c04f3":[3,0,1,6,19,0],
 "ERF__GetRhoAlpha_8H_source.html":[3,0,1,6,19],
+"ERF__GradPStencils_8H.html":[3,0,1,26,10],
+"ERF__GradPStencils_8H.html#a0d378225de7f13f334715a390cb9a1ef":[3,0,1,26,10,4],
+"ERF__GradPStencils_8H.html#a2d3104aae0928868e3168046332bea63":[3,0,1,26,10,0],
+"ERF__GradPStencils_8H.html#ac67579d96023f4ba46aa87559f9e6467":[3,0,1,26,10,1],
+"ERF__GradPStencils_8H.html#adeda3d2be565c726f20440e5c2a99fa3":[3,0,1,26,10,2],
+"ERF__GradPStencils_8H.html#af4c487370f606b97780072e6eb5dc677":[3,0,1,26,10,3],
+"ERF__GradPStencils_8H_source.html":[3,0,1,26,10],
 "ERF__GridUtils_8H.html":[3,0,1,31,14],
 "ERF__GridUtils_8H.html#a15d44a2ad63e07b54193b49915c30869":[3,0,1,31,14,10],
 "ERF__GridUtils_8H.html#a245894cf539808a648e116324ed737a9":[3,0,1,31,14,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__HITAnelastic_8H.html#a9de72d8ebc385098e30f14296d4e42df":[3,0,1,23,3,18],
 "ERF__HITAnelastic_8H.html#aabadccf267bc88cfd6073ec84ff4a398":[3,0,1,23,3,6],
 "ERF__HITAnelastic_8H.html#abc3dd788ed72ea2450705ca5e61bf1ac":[3,0,1,23,3,17],
-"ERF__HITAnelastic_8H.html#abdfb146294f62b6d88985e725e6a206b":[3,0,1,23,3,11],
-"ERF__HITAnelastic_8H.html#ac4f17a037c2d73fb916beaa21f3346a1":[3,0,1,23,3,21],
-"ERF__HITAnelastic_8H.html#ad1efb7643a850140c86f363f6404bbae":[3,0,1,23,3,10],
-"ERF__HITAnelastic_8H.html#aee586d9ad6402fe41905e8a82e6c46c2":[3,0,1,23,3,14],
-"ERF__HITAnelastic_8H_source.html":[3,0,1,23,3],
-"ERF__HSEUtils_8H.html":[3,0,1,31,18],
-"ERF__HSEUtils_8H.html#a0a02a1aaddbca76c4357819a08b2248c":[3,0,1,31,18,15],
-"ERF__HSEUtils_8H.html#a110bf2ce123041ca2a045531c2d65f6d":[3,0,1,31,18,0]
+"ERF__HITAnelastic_8H.html#abdfb146294f62b6d88985e725e6a206b":[3,0,1,23,3,11]
 };

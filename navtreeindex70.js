@@ -1,5 +1,9 @@
 var NAVTREEINDEX70 =
 {
+"structerf__actuator_1_1CoverageGrids.html":[2,0,0,6],
+"structerf__actuator_1_1CoverageGrids.html#a3a31d310ddba659aef31de1969c4d3a3":[2,0,0,6,0],
+"structerf__actuator_1_1CoverageGrids.html#a80959b3eab0d36f9c5860fe0bbd5b4d3":[2,0,0,6,2],
+"structerf__actuator_1_1CoverageGrids.html#af60d0fab77b42d366335679f4a9d5153":[2,0,0,6,1],
 "structerf__actuator_1_1StagedBuffer.html":[2,0,0,1],
 "structerf__actuator_1_1StagedBuffer.html#a0c52385c3217509f048c8091296c06fc":[2,0,0,1,2],
 "structerf__actuator_1_1StagedBuffer.html#aa096c553c5bd097492de31a4e1921a02":[2,0,0,1,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__cloud__chamber__wall__flux_1_1WallFlux.html":[2,0,4,0],
 "structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a0fbe83cc6cc4f397ef9edf9db3846159":[2,0,4,0,3],
 "structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a16fe570d07a53e6bdf623d8817776104":[2,0,4,0,2],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a19429b9ececb17561be0319ccbb21813":[2,0,4,0,0],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a3a442c6d32b8acdedf93683a3d2251af":[2,0,4,0,1],
-"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#ae59ac7d0cb1759b40f120a86d189fce3":[2,0,4,0,4],
-"structerf__detail__ShocDriver_1_1ShocBadColumnReport.html":[2,0,6,0],
-"structerf__detail__ShocDriver_1_1ShocBadColumnReport.html#a153621109d9a791ecdf4113ae619c1b3":[2,0,6,0,2]
+"structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a19429b9ececb17561be0319ccbb21813":[2,0,4,0,0]
 };

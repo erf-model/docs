@@ -1,5 +1,12 @@
 var NAVTREEINDEX7 =
 {
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a20679a8ed68bb3fb5651b71ef28b29a4":[3,0,1,23,40,8],
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a264f04140b0299fe19c16b87062aad49":[3,0,1,23,40,9],
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a2eb49bcb918e6f110a8827b8bc95beec":[3,0,1,23,40,6],
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a387fc53e2abd554a195896d1cde264bf":[3,0,1,23,40,19],
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a396dfff886b27f97c04ce4578b8e9184":[3,0,1,23,40,11],
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a40fd6a063f9a0a3b792ee8d7ab053e6c":[3,0,1,23,40,24],
+"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a420d78bf983d6025fd797e5276faa2fb":[3,0,1,23,40,2],
 "ERF__InitCustomPertVels__IsentropicVortex_8H.html#a42ead2536925d1d432b8786250822ff3":[3,0,1,23,40,0],
 "ERF__InitCustomPertVels__IsentropicVortex_8H.html#a44cb0df5234976159e854b6592f1ec96":[3,0,1,23,40,5],
 "ERF__InitCustomPertVels__IsentropicVortex_8H.html#a452cb7fe74e616d1c42256bea70249f0":[3,0,1,23,40,12],
@@ -242,12 +249,5 @@ var NAVTREEINDEX7 =
 "ERF__InitCustomPertVels__TurbulentInflow_8H.html#ab67cd282f73feb6720b6bcecd3119638":[3,0,1,23,49,34],
 "ERF__InitCustomPertVels__TurbulentInflow_8H.html#acd69dd589ed4831828bc6de35ee45844":[3,0,1,23,49,49],
 "ERF__InitCustomPertVels__TurbulentInflow_8H.html#ad260f9d29239eb005c068b984604d3ee":[3,0,1,23,49,23],
-"ERF__InitCustomPertVels__TurbulentInflow_8H.html#ad2836cac7bb2dd93a45a998b431b5b69":[3,0,1,23,49,47],
-"ERF__InitCustomPertVels__TurbulentInflow_8H.html#ad3c7b60475ae2c146b18a5369c460b6d":[3,0,1,23,49,10],
-"ERF__InitCustomPertVels__TurbulentInflow_8H.html#ad4017ef653bb741757e2f0b7c78e9b73":[3,0,1,23,49,6],
-"ERF__InitCustomPertVels__TurbulentInflow_8H.html#ad657c068e6dd792762ab78e1eb94f6c1":[3,0,1,23,49,14],
-"ERF__InitCustomPertVels__TurbulentInflow_8H.html#adf8f0b71a56c6dbc77312a07ce0e0f64":[3,0,1,23,49,17],
-"ERF__InitCustomPertVels__TurbulentInflow_8H_source.html":[3,0,1,23,49],
-"ERF__InitCustomPertVels__UserDefined_8H.html":[3,0,1,23,50],
-"ERF__InitCustomPertVels__UserDefined_8H.html#a43ae77dd0457ed5fefa12e4ff2e72114":[3,0,1,23,50,1]
+"ERF__InitCustomPertVels__TurbulentInflow_8H.html#ad2836cac7bb2dd93a45a998b431b5b69":[3,0,1,23,49,47]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX23 =
 {
+"ERF__TopographicShadingKernels_8H.html#a9dc7ecdebfde00419fd6bbcff1e04e37":[3,0,1,24,9,6],
+"ERF__TopographicShadingKernels_8H.html#ab5a0721117eb5e68de6bf1646ec42c8c":[3,0,1,24,9,5],
+"ERF__TopographicShadingKernels_8H.html#afd4359fda1c7957f206b7e8fd25e3745":[3,0,1,24,9,1],
+"ERF__TopographicShadingKernels_8H_source.html":[3,0,1,24,9],
 "ERF__TopographicShading_8H.html":[3,0,1,24,8],
 "ERF__TopographicShading_8H_source.html":[3,0,1,24,8],
 "ERF__TopographicShading_8cpp.html":[3,0,1,24,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX23 =
 "ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#a45f695eec02e78435d0b4bc9226cb9ca":[3,0,1,23,75,4],
 "ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb":[3,0,1,23,75,1],
 "ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#aa1919e3b581c576a4b81226a9bd41eb7":[3,0,1,23,75,2],
-"ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#acc31ab88850aee686a566398245200c0":[3,0,1,23,75,10],
-"ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#ad53eb451be33aeb4ef17280d99c15da7":[3,0,1,23,75,0],
-"ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#adabdab8cbc4042ba055d63061a693830":[3,0,1,23,75,6],
-"ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#af5129c66ca111d5e3b26c459f5e0e88e":[3,0,1,23,75,8],
-"ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#af86870893f5668cb38278635773abd97":[3,0,1,23,75,5]
+"ERF__UpdateRhoThetaSources__SDMCongestus3DCold_8H.html#acc31ab88850aee686a566398245200c0":[3,0,1,23,75,10]
 };

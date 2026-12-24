@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"structerf__sbm_1_1InventoryRoundoff.html#ab969371a9c25378be7c500291dd351d9":[2,0,15,18,2],
+"structerf__sbm_1_1InventoryRoundoff.html#abb701bda7049f67f2dc689c3b057d664":[2,0,15,18,1],
+"structerf__sbm_1_1LayoutValidation.html":[2,0,15,24],
+"structerf__sbm_1_1LayoutValidation.html#a9e2833350b2bc02a22115a3847dc265b":[2,0,15,24,1],
 "structerf__sbm_1_1LayoutValidation.html#ae8ae64f5d8e43af2048105fe5c10684a":[2,0,15,24,0],
 "structerf__sbm_1_1LinearConstraint.html":[2,0,15,11],
 "structerf__sbm_1_1LinearConstraint.html#a518fe26fab84938294a81b8383da4af0":[2,0,15,11,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a500d213d8bd91de6c4c19aa38a2ec827":[2,0,15,45,1,8],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a51a122bf65e3feb33b7190b4870a5b02":[2,0,15,45,1,19],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a61a3413b506f1dfe9d19bd0aea158912":[2,0,15,45,1,23],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a6d5eea8145dcf93cd9f818147cefffcd":[2,0,15,45,1,35],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a6f352eefa4ed12e50a87bb0125783c76":[2,0,15,45,1,27],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a7b3a0ee2d57d60f91e72062a9cddff31":[2,0,15,45,1,34],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a81396c7021cc60a125bf629c1ff91736":[2,0,15,45,1,33],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a85200b5b9ff1962b12538f84b427797d":[2,0,15,45,1,3]
+"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a6d5eea8145dcf93cd9f818147cefffcd":[2,0,15,45,1,35]
 };

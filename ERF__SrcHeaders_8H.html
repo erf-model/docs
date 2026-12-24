@@ -187,18 +187,18 @@ This graph shows which files directly or indirectly include this file:</div>
 Functions</h2></td></tr>
 <tr class="memitem:a6338f4278c3585195dc868c848a9a90a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a6338f4278c3585195dc868c848a9a90a">make_buoyancy</a> (int level, const amrex::Vector&lt; amrex::MultiFab &gt; &amp;S_data, const amrex::MultiFab &amp;S_prim, const amrex::MultiFab &amp;qt, amrex::MultiFab &amp;buoyancy, const amrex::Geometry geom, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::MultiFab &amp;base_state, const int n_qstate, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, const int anelastic)</td></tr>
 <tr class="separator:a6338f4278c3585195dc868c848a9a90a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6df86c4a92800685e4b76af39323a5f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#ae6df86c4a92800685e4b76af39323a5f">fill_pressure_from_eos</a> (const amrex::MultiFab &amp;cons, amrex::MultiFab &amp;<a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#af83c1918e681461dc4cc7ed4c0828b2c">p</a>, int ngrow, bool <a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a33262a65bbaa6911bb4b2d4a38f2168a">use_moisture</a>, int domain_klo)</td></tr>
-<tr class="separator:ae6df86c4a92800685e4b76af39323a5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0b3ca8fe405f203e84c223bb18ad7033"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a0b3ca8fe405f203e84c223bb18ad7033">fill_pressure_from_eos</a> (const amrex::MultiFab &amp;cons, amrex::MultiFab &amp;p_mf, int ngrow, bool <a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a33262a65bbaa6911bb4b2d4a38f2168a">use_moisture</a>, int domain_klo)</td></tr>
+<tr class="separator:a0b3ca8fe405f203e84c223bb18ad7033"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a09552a73866af19d02852df412f4cb97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a09552a73866af19d02852df412f4cb97">make_gradp_pert</a> (int level, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, const amrex::Geometry &amp;geom, amrex::Vector&lt; amrex::MultiFab &gt; &amp;S_data, const amrex::MultiFab &amp;base_state, const amrex::MultiFab &amp;qt, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp)</td></tr>
 <tr class="separator:a09552a73866af19d02852df412f4cb97"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acff42278ebe9e419401509172968371f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#acff42278ebe9e419401509172968371f">compute_gradp</a> (int lev, const amrex::MultiFab &amp;<a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#af83c1918e681461dc4cc7ed4c0828b2c">p</a>, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice)</td></tr>
-<tr class="separator:acff42278ebe9e419401509172968371f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab99ba4f6e8dc4a8e8850ad2d159cdb6e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#ab99ba4f6e8dc4a8e8850ad2d159cdb6e">compute_gradp_xy</a> (const amrex::MultiFab &amp;<a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#af83c1918e681461dc4cc7ed4c0828b2c">p</a>, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice)</td></tr>
-<tr class="separator:ab99ba4f6e8dc4a8e8850ad2d159cdb6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4cf310686e46560cd0d39fbd58d2ca06"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a4cf310686e46560cd0d39fbd58d2ca06">compute_gradp_z</a> (const amrex::MultiFab &amp;<a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#af83c1918e681461dc4cc7ed4c0828b2c">p</a>, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, bool use_zcc, bool periodic_z=false)</td></tr>
-<tr class="separator:a4cf310686e46560cd0d39fbd58d2ca06"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8d4a546721efe80ba9782254d839afdd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a8d4a546721efe80ba9782254d839afdd">compute_gradp_hse</a> (const amrex::MultiFab &amp;<a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#af83c1918e681461dc4cc7ed4c0828b2c">p</a>, const amrex::MultiFab &amp;rhopert, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice)</td></tr>
-<tr class="separator:a8d4a546721efe80ba9782254d839afdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad5d77642080b7895481652eb07c6b818"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#ad5d77642080b7895481652eb07c6b818">compute_gradp</a> (int lev, const amrex::MultiFab &amp;p_mf, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice)</td></tr>
+<tr class="separator:ad5d77642080b7895481652eb07c6b818"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a440c71e52b2e2dbc93e3ee22ee7fe47b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a440c71e52b2e2dbc93e3ee22ee7fe47b">compute_gradp_xy</a> (const amrex::MultiFab &amp;p_mf, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice)</td></tr>
+<tr class="separator:a440c71e52b2e2dbc93e3ee22ee7fe47b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af47c3e4d276df938488110311a09f3fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#af47c3e4d276df938488110311a09f3fc">compute_gradp_z</a> (const amrex::MultiFab &amp;p_mf, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, bool use_zcc, bool periodic_z=false)</td></tr>
+<tr class="separator:af47c3e4d276df938488110311a09f3fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4afbaf4ebc465dcc2f0fec86e3f917f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a4afbaf4ebc465dcc2f0fec86e3f917f6">compute_gradp_hse</a> (const amrex::MultiFab &amp;p_mf, const amrex::MultiFab &amp;rhopert, const amrex::Geometry &amp;geom, const amrex::MultiFab &amp;z_phys_cc, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, amrex::Vector&lt; amrex::MultiFab &gt; &amp;gradp, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice)</td></tr>
+<tr class="separator:a4afbaf4ebc465dcc2f0fec86e3f917f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abf461a51a69698f07b9f8951709b0a3f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#abf461a51a69698f07b9f8951709b0a3f">make_sources</a> (int level, int nrk, double dt, double time, const amrex::Vector&lt; amrex::MultiFab &gt; &amp;S_data, const amrex::MultiFab &amp;S_prim, amrex::MultiFab &amp;cc_source, const amrex::MultiFab &amp;base_state, const amrex::MultiFab *z_phys_cc, const amrex::MultiFab &amp;xvel, const amrex::MultiFab &amp;yvel, const amrex::MultiFab &amp;zvel, const amrex::MultiFab *qheating_rates, amrex::MultiFab *terrain_blank, const amrex::Geometry geom, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const amrex::MultiFab *rhotheta_src, const amrex::MultiFab *rhoqt_src, const amrex::Real *dptr_wbar_sub, const amrex::Vector&lt; amrex::Real * &gt; d_rayleigh_ptrs_at_lev, const amrex::Real *sinesq_at_lev_d, <a class="el" href="structTurbulentPerturbation.html">TurbulentPerturbation</a> &amp;turbPert, const amrex::Table1D&lt; amrex::Real &gt; r_plane_avg, const amrex::Table1D&lt; amrex::Real &gt; t_plane_avg, const amrex::MultiFab *forest_drag, const amrex::MultiFab *cons_old, bool is_slow_step, amrex::MultiFab *ib_wall_hfx=nullptr, amrex::MultiFab *ib_wall_ktarget=nullptr, amrex::MultiFab *ib_wall_qfx=nullptr)</td></tr>
 <tr class="separator:abf461a51a69698f07b9f8951709b0a3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0c99ec196cdfa33235d10d2f2465a368"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__SrcHeaders_8H.html#a0c99ec196cdfa33235d10d2f2465a368">make_mom_sources</a> (int level, double time, double dt, const amrex::Vector&lt; amrex::MultiFab &gt; &amp;S_data, const amrex::MultiFab *z_phys_nd, const amrex::MultiFab *z_phys_cc, amrex::Vector&lt; amrex::Real &gt; &amp;stretched_dz_h, const amrex::MultiFab &amp;xvel, const amrex::MultiFab &amp;yvel, const amrex::MultiFab &amp;zvel, amrex::MultiFab &amp;xmom_source, amrex::MultiFab &amp;ymom_source, amrex::MultiFab &amp;zmom_source, const amrex::MultiFab &amp;base_state, amrex::MultiFab *forest_drag, amrex::MultiFab *terrain_blank, amrex::MultiFab *terrain_blank_xface, amrex::MultiFab *terrain_blank_yface, amrex::MultiFab *terrain_blank_zface, amrex::MultiFab *cosPhi_mf, amrex::MultiFab *sinPhi_mf, const amrex::Geometry geom, const <a class="el" href="structSolverChoice.html">SolverChoice</a> &amp;solverChoice, amrex::Vector&lt; std::unique_ptr&lt; amrex::MultiFab &gt;&gt; &amp;mapfac, const amrex::Real *dptr_rhotheta_src, const amrex::Real *dptr_rhoqt_src, const amrex::Real *dptr_wbar_sub, const amrex::Vector&lt; amrex::Real * &gt; d_rayleigh_ptrs_at_lev, const amrex::Real *sinesq_at_lev_d, const amrex::Real *sinesq_stag_at_lev_d, const amrex::Vector&lt; amrex::Real * &gt; d_sponge_ptrs_at_lev, const amrex::Vector&lt; amrex::MultiFab &gt; *forecast_state_at_lev, const <a class="el" href="structInputSoundingData.html">InputSoundingData</a> &amp;input_sounding_data, const <a class="el" href="structLargeScaleForcingData.html">LargeScaleForcingData</a> &amp;lsf_data, std::unique_ptr&lt; amrex::MultiFab &gt; &amp;lsf_tendencies, const <a class="el" href="classeb__.html">eb_</a> &amp;ebfact, bool is_slow_step, double if_level_creation_time)</td></tr>
@@ -655,8 +655,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="acff42278ebe9e419401509172968371f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acff42278ebe9e419401509172968371f">&#9670;&nbsp;</a></span>compute_gradp()</h2>
+<a id="ad5d77642080b7895481652eb07c6b818"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5d77642080b7895481652eb07c6b818">&#9670;&nbsp;</a></span>compute_gradp()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -671,7 +671,7 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
-          <td class="paramname"><em>p</em>, </td>
+          <td class="paramname"><em>p_mf</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -719,8 +719,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8d4a546721efe80ba9782254d839afdd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d4a546721efe80ba9782254d839afdd">&#9670;&nbsp;</a></span>compute_gradp_hse()</h2>
+<a id="a4afbaf4ebc465dcc2f0fec86e3f917f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4afbaf4ebc465dcc2f0fec86e3f917f6">&#9670;&nbsp;</a></span>compute_gradp_hse()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -729,7 +729,7 @@ Functions</h2></td></tr>
           <td class="memname">void compute_gradp_hse </td>
           <td>(</td>
           <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
-          <td class="paramname"><em>p</em>, </td>
+          <td class="paramname"><em>p_mf</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -777,8 +777,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ab99ba4f6e8dc4a8e8850ad2d159cdb6e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab99ba4f6e8dc4a8e8850ad2d159cdb6e">&#9670;&nbsp;</a></span>compute_gradp_xy()</h2>
+<a id="a440c71e52b2e2dbc93e3ee22ee7fe47b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a440c71e52b2e2dbc93e3ee22ee7fe47b">&#9670;&nbsp;</a></span>compute_gradp_xy()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -787,7 +787,7 @@ Functions</h2></td></tr>
           <td class="memname">void compute_gradp_xy </td>
           <td>(</td>
           <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
-          <td class="paramname"><em>p</em>, </td>
+          <td class="paramname"><em>p_mf</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -835,8 +835,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a4cf310686e46560cd0d39fbd58d2ca06"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4cf310686e46560cd0d39fbd58d2ca06">&#9670;&nbsp;</a></span>compute_gradp_z()</h2>
+<a id="af47c3e4d276df938488110311a09f3fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af47c3e4d276df938488110311a09f3fc">&#9670;&nbsp;</a></span>compute_gradp_z()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -845,7 +845,7 @@ Functions</h2></td></tr>
           <td class="memname">void compute_gradp_z </td>
           <td>(</td>
           <td class="paramtype">const amrex::MultiFab &amp;&#160;</td>
-          <td class="paramname"><em>p</em>, </td>
+          <td class="paramname"><em>p_mf</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -899,8 +899,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ae6df86c4a92800685e4b76af39323a5f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6df86c4a92800685e4b76af39323a5f">&#9670;&nbsp;</a></span>fill_pressure_from_eos()</h2>
+<a id="a0b3ca8fe405f203e84c223bb18ad7033"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b3ca8fe405f203e84c223bb18ad7033">&#9670;&nbsp;</a></span>fill_pressure_from_eos()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -915,7 +915,7 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">amrex::MultiFab &amp;&#160;</td>
-          <td class="paramname"><em>p</em>, </td>
+          <td class="paramname"><em>p_mf</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
