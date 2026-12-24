@@ -1,5 +1,12 @@
 var NAVTREEINDEX63 =
 {
+"structObsNudgingStation.html":[2,0,163],
+"structObsNudgingStation.html#a02d8a235409fea45f4863aa8b93f8339":[2,0,163,4],
+"structObsNudgingStation.html#a06bb0e7c05b41bc46609b9b734a7a219":[2,0,163,7],
+"structObsNudgingStation.html#a2870936c8e42f2c1043a6a9e57802173":[2,0,163,1],
+"structObsNudgingStation.html#a6c830a3f7ace5b3cfaef03fdf63110c5":[2,0,163,11],
+"structObsNudgingStation.html#a77a8b904386b1445ffaf72c8b3c4421e":[2,0,163,12],
+"structObsNudgingStation.html#a840aca4cffb2fc64e88f7f88994a1ef9":[2,0,163,2],
 "structObsNudgingStation.html#a85972c0dd4578b7efe569a381d4ff09b":[2,0,163,8],
 "structObsNudgingStation.html#a8b6e95ecb952abc456b63a3cc1f6c999":[2,0,163,6],
 "structObsNudgingStation.html#a90e555d57665986ff1320c75d2e76db9":[2,0,163,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX63 =
 "structRefinementCriterion.html#a99236fdadae38d576030b867517db7e0":[2,0,185,7],
 "structRefinementCriterion.html#a9af23219fddb0812b79b71ebc2430256":[2,0,185,5],
 "structRefinementCriterion.html#aacd0803c39f2e38eb645eac7aa89a474":[2,0,185,3],
-"structRefinementCriterion.html#aba62e3d5c866017957890af481c990dd":[2,0,185,2],
-"structRibCrossing.html":[2,0,186],
-"structRibCrossing.html#a2898b413ad1f3a50b76d9d5b724d5037":[2,0,186,2],
-"structRibCrossing.html#a4ac2b3d6916afd7c3a7b2f12987acece":[2,0,186,1],
-"structRibCrossing.html#aeb2ed9796c6881523482899dd1c7b18c":[2,0,186,0],
-"structSAMCloudPhaseChange.html":[2,0,191],
-"structSAMCloudPhaseChange.html#a04f6dae6c200045e594aa8818af929a2":[2,0,191,1],
-"structSAMCloudPhaseChange.html#a130d467cf93462f4ab08b5677ba70b2b":[2,0,191,5]
+"structRefinementCriterion.html#aba62e3d5c866017957890af481c990dd":[2,0,185,2]
 };

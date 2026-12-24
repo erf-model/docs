@@ -1,5 +1,12 @@
 var NAVTREEINDEX71 =
 {
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#a30cc31dd3b99e1ed2efd634b9447381a":[2,0,4,3,2],
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#a4cd9b6ebc209e249883de50d68a89a02":[2,0,4,3,9],
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#a88cd608c1cbcd3efc4f61d628b538a00":[2,0,4,3,11],
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#accade7727a0511001192bc84e6ccd3d5":[2,0,4,3,1],
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#ad1a113a6420c9d62c7090207f7e4b16d":[2,0,4,3,4],
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#ad209d3eee6b8bf4a802681816b763875":[2,0,4,3,0],
+"structerf__cloud__chamber__wall__flux_1_1ScalarWallSample.html#afb40463722617e1bb93eaf9bcc198d7c":[2,0,4,3,10],
 "structerf__cloud__chamber__wall__flux_1_1WallFlux.html":[2,0,4,0],
 "structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a0fbe83cc6cc4f397ef9edf9db3846159":[2,0,4,0,3],
 "structerf__cloud__chamber__wall__flux_1_1WallFlux.html#a16fe570d07a53e6bdf623d8817776104":[2,0,4,0,2],
@@ -242,12 +249,5 @@ var NAVTREEINDEX71 =
 "structerf__sbm_1_1FlattenedConstraintSet.html#a578b6ffeb1b245fba90af429f7cdaf59":[2,0,15,14,1],
 "structerf__sbm_1_1FlattenedConstraintSet.html#ab2774a87399f14871ece84c3da5632b9":[2,0,15,14,0],
 "structerf__sbm_1_1GridValidation.html":[2,0,15,47],
-"structerf__sbm_1_1GridValidation.html#a124ea6d5f660d242d34d4b41f2b0a0e5":[2,0,15,47,1],
-"structerf__sbm_1_1GridValidation.html#a17efe1baabd1294a19f781f5260821d1":[2,0,15,47,0],
-"structerf__sbm_1_1IntegratedMoments.html":[2,0,15,37],
-"structerf__sbm_1_1IntegratedMoments.html#a2afb43c94c899f7b869043652d55ec6e":[2,0,15,37,2],
-"structerf__sbm_1_1IntegratedMoments.html#aa231a2e4149097644dcab5662d75e7ca":[2,0,15,37,1],
-"structerf__sbm_1_1IntegratedMoments.html#ab36c8afab54408fcbbccea4f88ec2016":[2,0,15,37,0],
-"structerf__sbm_1_1IntegratedMomentsCoreResult.html":[2,0,15,34],
-"structerf__sbm_1_1IntegratedMomentsCoreResult.html#a3fd4d7f5853f2d2d8c71cbb8fccde031":[2,0,15,34,1]
+"structerf__sbm_1_1GridValidation.html#a124ea6d5f660d242d34d4b41f2b0a0e5":[2,0,15,47,1]
 };

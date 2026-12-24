@@ -1,5 +1,12 @@
 var NAVTREEINDEX72 =
 {
+"structerf__sbm_1_1GridValidation.html#a17efe1baabd1294a19f781f5260821d1":[2,0,15,47,0],
+"structerf__sbm_1_1IntegratedMoments.html":[2,0,15,37],
+"structerf__sbm_1_1IntegratedMoments.html#a2afb43c94c899f7b869043652d55ec6e":[2,0,15,37,2],
+"structerf__sbm_1_1IntegratedMoments.html#aa231a2e4149097644dcab5662d75e7ca":[2,0,15,37,1],
+"structerf__sbm_1_1IntegratedMoments.html#ab36c8afab54408fcbbccea4f88ec2016":[2,0,15,37,0],
+"structerf__sbm_1_1IntegratedMomentsCoreResult.html":[2,0,15,34],
+"structerf__sbm_1_1IntegratedMomentsCoreResult.html#a3fd4d7f5853f2d2d8c71cbb8fccde031":[2,0,15,34,1],
 "structerf__sbm_1_1IntegratedMomentsCoreResult.html#abc5c54069dd04535603481afa85bd8e5":[2,0,15,34,0],
 "structerf__sbm_1_1InventoryRoundoff.html":[2,0,15,18],
 "structerf__sbm_1_1InventoryRoundoff.html#a3cf750c81d2dff24bc0f7d6df05ab74d":[2,0,15,18,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a08bcfe0f946827d4f98071367fe77b31":[2,0,15,45,1,14],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a0f4a6082bc09cccbd2c3c7a0157bc189":[2,0,15,45,1,12],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a102a34a6c0671b0b32372a89617092d5":[2,0,15,45,1,13],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a1f9d06bc661be7b2a92cff2eec4cfeb7":[2,0,15,45,1,1],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a22f5e2772c46359acac1d74c9b150f13":[2,0,15,45,1,16],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a2c96503371fdf9bd202e38d10f73d24d":[2,0,15,45,1,6],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a2d1af3c78f1fc78294333b772311b8ba":[2,0,15,45,1,18],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a30ad8a4a6bf1fb4c48a3cba0da4b2641":[2,0,15,45,1,32],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a365808dc110635f7076f9264ea2b1575":[2,0,15,45,1,17],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a40ea15d8bfd0be68faf8237d291d4a70":[2,0,15,45,1,11],
-"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a4403fd369bfba7cc34c5670cfb2efa13":[2,0,15,45,1,21]
+"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a1f9d06bc661be7b2a92cff2eec4cfeb7":[2,0,15,45,1,1]
 };

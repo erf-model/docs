@@ -1,5 +1,12 @@
 var NAVTREEINDEX60 =
 {
+"structDustInit.html#ae42030c21e18b245ba2dfc9a238194bb":[2,0,64,4],
+"structDustInit.html#af0f8f5813bad924ffe74f78aa678ae28":[2,0,64,1],
+"structDustStep.html":[2,0,66],
+"structDustStep.html#a251972eced05df5f01624466c2094887":[2,0,66,7],
+"structDustStep.html#a3c00f2d078dca5c74ce19ba76149834c":[2,0,66,4],
+"structDustStep.html#a4f844d4fbcc26d55e874bfe3ce80813e":[2,0,66,5],
+"structDustStep.html#a50f2f5f6eeb9793bd1376caacd7e1b9b":[2,0,66,8],
 "structDustStep.html#a6c91c29c72ccaab720cde22ee8afd2cb":[2,0,66,2],
 "structDustStep.html#a6cef5dfc4119fb27dc7cb43dbfeaf8e3":[2,0,66,11],
 "structDustStep.html#a8d0ef387c78fa2c35d822237eb830248":[2,0,66,6],
@@ -242,12 +249,5 @@ var NAVTREEINDEX60 =
 "structForceRestoreSoilIceParams.html#a22659c38b0b3602dfaabbda3c8a663f7":[2,0,110,4],
 "structForceRestoreSoilIceParams.html#a2b67e04d6eaa3ddaa3c178966b8ad316":[2,0,110,5],
 "structForceRestoreSoilIceParams.html#a34a462d9dfab9a03419c13e75eb8f9b2":[2,0,110,0],
-"structForceRestoreSoilIceParams.html#a46fa12cc7288079995d82954d77319e7":[2,0,110,7],
-"structForceRestoreSoilIceParams.html#aca35b3a9c4a9a8ce0859f892cbc0cbf5":[2,0,110,6],
-"structForceRestoreSoilIceParams.html#affaa65f95fb6867a678a39dd742d933f":[2,0,110,3],
-"structForceRestoreSoilIce_1_1StepSums.html":[2,0,108,0],
-"structForceRestoreSoilIce_1_1StepSums.html#a244a546e0198b27a8b7e74e0f633d0d2":[2,0,108,0,3],
-"structForceRestoreSoilIce_1_1StepSums.html#a2f4bbf0571c913f71a509ae2492fd4ff":[2,0,108,0,6],
-"structForceRestoreSoilIce_1_1StepSums.html#a3d72231e4beb5fe31fafdae1d6fef627":[2,0,108,0,8],
-"structForceRestoreSoilIce_1_1StepSums.html#a902b54e4d5a78e7e61a50f064918cefc":[2,0,108,0,4]
+"structForceRestoreSoilIceParams.html#a46fa12cc7288079995d82954d77319e7":[2,0,110,7]
 };

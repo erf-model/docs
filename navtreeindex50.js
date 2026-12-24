@@ -1,5 +1,12 @@
 var NAVTREEINDEX50 =
 {
+"namespaceerf__actuator.html#aee80c48b1341336783cac607937735bf":[1,0,10,29],
+"namespaceerf__actuator.html#aeefb6d778f38fe1ccd90ae32e66778f8":[1,0,10,14],
+"namespaceerf__actuator.html#af46e4ec88ec35d96ec843657080a88da":[1,0,10,35],
+"namespaceerf__actuator.html#afa39bf0e6b3b08d6225c791d9cbc99d1":[1,0,10,36],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html":[1,0,10,0],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a0ec2bade866903687eacfdea5e0ff767":[1,0,10,0,6],
+"namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a28ae70fc760e9b53db3ecc8a7f1a65cc":[1,0,10,0,7],
 "namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a5c833396de3971841a1da2dd3bb6ef28":[1,0,10,0,5],
 "namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a64936851bf8f630835af9bdfb457ffd7":[1,0,10,0,4],
 "namespaceerf__actuator_1_1erf__detail__ActuatorSampling.html#a9f81542b5b78481fd2894e748b7ded28":[1,0,10,0,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX50 =
 "namespaceerf__cloud__chamber__wall__stress.html#aaa5c883b1e03d45bd71406bdf00497d1":[1,0,19,5],
 "namespaceerf__cloud__chamber__wall__stress.html#ac4307af0458ef2f88c2981c46c747d91":[1,0,19,4],
 "namespaceerf__cloud__chamber__wall__stress.html#ae5436c562fc8c95e0de2c18e90f1b3f1":[1,0,19,3],
-"namespaceerf__description.html":[1,0,20],
-"namespaceerf__description.html#a547535de6f63d9d4bcbe255d731b2dc0":[1,0,20,1],
-"namespaceerf__description.html#a547535de6f63d9d4bcbe255d731b2dc0a0ecd11c1d7a287401d148a23bbd7a2f8":[1,0,20,1,0],
-"namespaceerf__description.html#a547535de6f63d9d4bcbe255d731b2dc0a9463f87bbed1fcdacfb8d40e185ca2bc":[1,0,20,1,1],
-"namespaceerf__detail__AdvanceLSM.html":[1,0,21],
-"namespaceerf__detail__AdvanceLSM.html#a799645d42c36d68b5003bdad5574e58f":[1,0,21,0],
-"namespaceerf__detail__AdvanceMicrophysics.html":[1,0,22],
-"namespaceerf__detail__AdvanceMicrophysics.html#a69e2de93cc8f19a13d8a94cff65f9a36":[1,0,22,0]
+"namespaceerf__description.html":[1,0,20]
 };
