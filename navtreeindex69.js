@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structTwoStreamSunDate.html":[2,0,302],
 "structTwoStreamSunDate.html#a5fd034c26cc64ad9b1c7005355ac82ba":[2,0,302,2],
 "structTwoStreamSunDate.html#ac1229c67dccc836576d27566d54a7a6c":[2,0,302,1],
 "structTwoStreamSunDate.html#afdff9e8ae1d0142cd0d4a7bed0da9d61":[2,0,302,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structerf__actuator_1_1CoverageGrids.html":[2,0,0,6],
 "structerf__actuator_1_1CoverageGrids.html#a3a31d310ddba659aef31de1969c4d3a3":[2,0,0,6,0],
 "structerf__actuator_1_1CoverageGrids.html#a80959b3eab0d36f9c5860fe0bbd5b4d3":[2,0,0,6,2],
-"structerf__actuator_1_1CoverageGrids.html#af60d0fab77b42d366335679f4a9d5153":[2,0,0,6,1],
-"structerf__actuator_1_1StagedBuffer.html":[2,0,0,1]
+"structerf__actuator_1_1CoverageGrids.html#af60d0fab77b42d366335679f4a9d5153":[2,0,0,6,1]
 };

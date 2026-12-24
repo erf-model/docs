@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"namespacesaturation__funcs.html#a9bb07940e7d0b53e0f608dc4a5c9921a":[1,0,118,4],
 "namespacesaturation__funcs.html#a9bd43c8bbe5f9fe965027489b52e6441":[1,0,118,10],
 "namespacesaturation__funcs.html#aa675e7b5c5296bdfa641923e202f3372":[1,0,118,1],
 "namespacesaturation__funcs.html#aab3649a423971059794f41d2a34c234a":[1,0,118,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "structDustStep.html#a92e6ca481578de8d3e669c3a8d72af1c":[2,0,66,3],
 "structDustStep.html#ac779df2150bcee370fcb937b3095745d":[2,0,66,9],
 "structDustStep.html#adf1496d1000f68a297e2fdb745302b0a":[2,0,66,0],
-"structDustStep.html#ae45e736a884d73e68fb23c69ede60ba2":[2,0,66,1],
-"structDustStep.html#aec1171be91efe6fa08e6bd731b2d9024":[2,0,66,10]
+"structDustStep.html#ae45e736a884d73e68fb23c69ede60ba2":[2,0,66,1]
 };

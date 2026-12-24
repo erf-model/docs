@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"structScalarDiffusionFieldViews.html#a4af8a6b333dbbec1c9a7a6d25f350cc6":[2,0,208,8],
 "structScalarDiffusionFieldViews.html#a76d5bbfc532d69d70d5ee0ef92efdddf":[2,0,208,4],
 "structScalarDiffusionFieldViews.html#a8933cfdcf5f55a2032c40b68a127402d":[2,0,208,5],
 "structScalarDiffusionFieldViews.html#a9c57454839f9d94b5fe4e49f31463c26":[2,0,208,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structSolverChoice.html#a4332b70fddf073ead852859b546cabca":[2,0,253,164],
 "structSolverChoice.html#a435d811815d1f753979a57074d696c98":[2,0,253,241],
 "structSolverChoice.html#a437400cb65df4fca18cded67930bbc78":[2,0,253,53],
-"structSolverChoice.html#a43af4b60934600989482424dcc8b400c":[2,0,253,196],
-"structSolverChoice.html#a450dbf6eeac6ffcb72bfc1728c5a6b7e":[2,0,253,29]
+"structSolverChoice.html#a43af4b60934600989482424dcc8b400c":[2,0,253,196]
 };

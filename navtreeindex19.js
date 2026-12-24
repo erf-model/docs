@@ -177,10 +177,11 @@ var NAVTREEINDEX19 =
 "ERF__SLM__DefaultParams_8H.html#af91f09fece183dcda7e5bcce66e4e3c1":[3,0,1,14,3,2,17],
 "ERF__SLM__DefaultParams_8H_source.html":[3,0,1,14,3,2],
 "ERF__SLM__IO_8cpp.html":[3,0,1,14,3,3],
-"ERF__SampleData_8H.html":[3,0,1,13,55],
-"ERF__SampleData_8H.html#a0b10e5c6476ae6ae0af86ea98adb256e":[3,0,1,13,55,3],
-"ERF__SampleData_8H.html#aa41452e75c3b9c8417c506d98e74ae1e":[3,0,1,13,55,4],
-"ERF__SampleData_8H_source.html":[3,0,1,13,55],
+"ERF__SampleData_8H.html":[3,0,1,13,56],
+"ERF__SampleData_8H.html#a0b10e5c6476ae6ae0af86ea98adb256e":[3,0,1,13,56,3],
+"ERF__SampleData_8H.html#aa41452e75c3b9c8417c506d98e74ae1e":[3,0,1,13,56,4],
+"ERF__SampleData_8H_source.html":[3,0,1,13,56],
+"ERF__SampleData_8cpp.html":[3,0,1,13,55],
 "ERF__SatAdj_8H.html":[3,0,1,17,5,2],
 "ERF__SatAdj_8H_source.html":[3,0,1,17,5,2],
 "ERF__SatAdj_8cpp.html":[3,0,1,17,5,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__ScalarDiffusion_8H.html#a5642151d8861071b90fc24ee07ec73b5":[3,0,1,6,30,26],
 "ERF__ScalarDiffusion_8H.html#a595a7b5d07cc6fbb8768dd760d0c3ebe":[3,0,1,6,30,38],
 "ERF__ScalarDiffusion_8H.html#a5fd2975629eaa1ce1376d7bee1433c62":[3,0,1,6,30,34],
-"ERF__ScalarDiffusion_8H.html#a609484b863d5d6aa8826cdbd67d06ebc":[3,0,1,6,30,25],
-"ERF__ScalarDiffusion_8H.html#a667bbc85d2d12d46686e4c139131222c":[3,0,1,6,30,11]
+"ERF__ScalarDiffusion_8H.html#a609484b863d5d6aa8826cdbd67d06ebc":[3,0,1,6,30,25]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#a99cf92d2de75a6dccc7d2f3fd56808f8":[2,0,15,45,1,30],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aa41b331215ca64d72f0d4c834d76971d":[2,0,15,45,1,26],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aab821255dcbcefae42bafce200b5a008":[2,0,15,45,1,9],
 "structerf__sbm_1_1SBMTransport_1_1LevelStorage.html#aab8ef850d78b6841eadb51c8f82b0763":[2,0,15,45,1,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structibseb_1_1RayMap.html#a43b059a09dc425ecd216a6363c34243f":[2,0,23,0,10],
 "structibseb_1_1RayMap.html#a57047fb185e6a68911010add2b5340a4":[2,0,23,0,2],
 "structibseb_1_1RayMap.html#a596cbe679d09404e233ac62d424deeac":[2,0,23,0,21],
-"structibseb_1_1RayMap.html#a5a8ba01cd1f0acb70f52a03202e4a4a4":[2,0,23,0,23],
-"structibseb_1_1RayMap.html#a625264874e5e63f666edd93bfac6db1e":[2,0,23,0,9]
+"structibseb_1_1RayMap.html#a5a8ba01cd1f0acb70f52a03202e4a4a4":[2,0,23,0,23]
 };
