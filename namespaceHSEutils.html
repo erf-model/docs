@@ -136,8 +136,8 @@ Variables</h2></td></tr>
 <tr class="separator:ac320db0e122bec3604dd6fd610d02f53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c0f2981d88f3539ca31e12b0129089c"><td class="memItemLeft" align="right" valign="top">constexpr Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHSEutils.html#a1c0f2981d88f3539ca31e12b0129089c">newton_p_abs_tol</a> = Real(1.e-10)</td></tr>
 <tr class="separator:a1c0f2981d88f3539ca31e12b0129089c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aace33d14958f235a111e6cead400a61e"><td class="memItemLeft" align="right" valign="top">const amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHSEutils.html#aace33d14958f235a111e6cead400a61e">TOL</a> = Real(1.e-8)</td></tr>
-<tr class="separator:aace33d14958f235a111e6cead400a61e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c27c1594ef489b78d346f75463ff967"><td class="memItemLeft" align="right" valign="top">constexpr amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHSEutils.html#a6c27c1594ef489b78d346f75463ff967">TOL</a> = Real(1.e-8)</td></tr>
+<tr class="separator:a6c27c1594ef489b78d346f75463ff967"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Utility functions for calculating a hydrostatic equilibrium (HSE) base state </p>
@@ -1195,13 +1195,13 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00578"></a><span class="lineno">  578</span>&#160;        T_b = T_b + delta_T;</div>
 <div class="line"><a name="l00579"></a><span class="lineno">  579</span>&#160;    }</div>
 <div class="line"><a name="l00580"></a><span class="lineno">  580</span>&#160; </div>
-<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;    <span class="keywordflow">if</span> (std::fabs(delta_T) &gt; <a class="code" href="namespaceHSEutils.html#aace33d14958f235a111e6cead400a61e">TOL</a> * T_b) {</div>
+<div class="line"><a name="l00581"></a><span class="lineno">  581</span>&#160;    <span class="keywordflow">if</span> (std::fabs(delta_T) &gt; <a class="code" href="namespaceHSEutils.html#a6c27c1594ef489b78d346f75463ff967">TOL</a> * T_b) {</div>
 <div class="line"><a name="l00582"></a><span class="lineno">  582</span>&#160;         amrex::Abort(<span class="stringliteral">&quot;Newton Raphson for temperature could not converge&quot;</span>);</div>
 <div class="line"><a name="l00583"></a><span class="lineno">  583</span>&#160;    }</div>
 <div class="line"><a name="l00584"></a><span class="lineno">  584</span>&#160; </div>
 <div class="line"><a name="l00585"></a><span class="lineno">  585</span>&#160;    <span class="keywordflow">return</span> T_b;</div>
 <div class="line"><a name="l00586"></a><span class="lineno">  586</span>&#160;}</div>
-<div class="ttc" id="anamespaceHSEutils_html_aace33d14958f235a111e6cead400a61e"><div class="ttname"><a href="namespaceHSEutils.html#aace33d14958f235a111e6cead400a61e">HSEutils::TOL</a></div><div class="ttdeci">const amrex::Real TOL</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:49</div></div>
+<div class="ttc" id="anamespaceHSEutils_html_a6c27c1594ef489b78d346f75463ff967"><div class="ttname"><a href="namespaceHSEutils.html#a6c27c1594ef489b78d346f75463ff967">HSEutils::TOL</a></div><div class="ttdeci">constexpr amrex::Real TOL</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:49</div></div>
 <div class="ttc" id="anamespaceHSEutils_html_ad868f8cab31d06d9f7c7c2b39a52eb8f"><div class="ttname"><a href="namespaceHSEutils.html#ad868f8cab31d06d9f7c7c2b39a52eb8f">HSEutils::compute_F_for_temp_in_zone</a></div><div class="ttdeci">AMREX_FORCE_INLINE AMREX_GPU_HOST_DEVICE Real compute_F_for_temp_in_zone(const Real T_b, const Real p_b, const Real q_t, const Real eq_pot_temp, const SatMethod sat_method, const int which_zone, const Real scaled_height)</div><div class="ttdef"><b>Definition:</b> ERF_HSEUtils.H:544</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceHSEutils.html#a4bfde419ba2eedd8395751fa37ed614a">compute_rho()</a>.</p>
@@ -2915,16 +2915,24 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="aace33d14958f235a111e6cead400a61e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aace33d14958f235a111e6cead400a61e">&#9670;&nbsp;</a></span>TOL</h2>
+<a id="a6c27c1594ef489b78d346f75463ff967"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c27c1594ef489b78d346f75463ff967">&#9670;&nbsp;</a></span>TOL</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const amrex::Real HSEutils::TOL = Real(1.e-8)</td>
+          <td class="memname">constexpr amrex::Real HSEutils::TOL = Real(1.e-8)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p class="reference">Referenced by <a class="el" href="namespaceHSEutils.html#a3d67a210568ee517609e7efc2b07723b">compute_temperature()</a>.</p>

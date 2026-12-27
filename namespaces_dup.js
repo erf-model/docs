@@ -428,7 +428,7 @@ var namespaces_dup =
       [ "vapor_mixing_ratio", "namespaceHSEutils.html#a33e0bee8c5487a8ab06bd8fe2695aca1", null ],
       [ "newton_max_iter", "namespaceHSEutils.html#ac320db0e122bec3604dd6fd610d02f53", null ],
       [ "newton_p_abs_tol", "namespaceHSEutils.html#a1c0f2981d88f3539ca31e12b0129089c", null ],
-      [ "TOL", "namespaceHSEutils.html#aace33d14958f235a111e6cead400a61e", null ]
+      [ "TOL", "namespaceHSEutils.html#a6c27c1594ef489b78d346f75463ff967", null ]
     ] ],
     [ "ib_stability", "namespaceib__stability.html", [
       [ "bounded_obukhov_length", "namespaceib__stability.html#addc905fab94ebc6cdd420422673074d4", null ],

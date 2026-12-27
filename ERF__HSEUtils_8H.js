@@ -20,5 +20,5 @@ var ERF__HSEUtils_8H =
     [ "vapor_mixing_ratio", "ERF__HSEUtils_8H.html#a33e0bee8c5487a8ab06bd8fe2695aca1", null ],
     [ "newton_max_iter", "ERF__HSEUtils_8H.html#ac320db0e122bec3604dd6fd610d02f53", null ],
     [ "newton_p_abs_tol", "ERF__HSEUtils_8H.html#a1c0f2981d88f3539ca31e12b0129089c", null ],
-    [ "TOL", "ERF__HSEUtils_8H.html#aace33d14958f235a111e6cead400a61e", null ]
+    [ "TOL", "ERF__HSEUtils_8H.html#a6c27c1594ef489b78d346f75463ff967", null ]
 ];
