@@ -20,7 +20,7 @@ var classForceRestoreSnow =
     ] ],
     [ "age", "classForceRestoreSnow.html#addfbab5789e50aa5242db944da35c7a5", null ],
     [ "age", "classForceRestoreSnow.html#aa251a48b14ed070e69f8b4694b6057fa", null ],
-    [ "apply_albedo", "classForceRestoreSnow.html#a939e2ee4e8692db7a0cf60be1229af83", null ],
+    [ "apply_albedo", "classForceRestoreSnow.html#af3ad651f8f17b2e29d684d1e0293cfd0", null ],
     [ "apply_roughness", "classForceRestoreSnow.html#a709c9a58359f92891e5112325e7e072f", null ],
     [ "define_level", "classForceRestoreSnow.html#a3e15d72b3a1a73ed5584ae13991cf4d7", null ],
     [ "defined", "classForceRestoreSnow.html#afd75fe60b497df63072012b422a65480", null ],

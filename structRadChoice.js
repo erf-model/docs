@@ -1,5 +1,6 @@
 var structRadChoice =
 [
+    [ "check_seb_albedo", "structRadChoice.html#a336cfc097fe0c1829c860768329c0b0b", null ],
     [ "check_seb_hydrology", "structRadChoice.html#a045c5bf73435f93c5e2e7a97f296705a", null ],
     [ "check_seb_snow", "structRadChoice.html#ab1ec97d7b209747ada0cc86b045f4e30", null ],
     [ "check_seb_snow_ageing", "structRadChoice.html#a687f2bb45073554a50972815c413366b", null ],
@@ -54,6 +55,8 @@ var structRadChoice =
     [ "rad_t_sfc", "structRadChoice.html#a8162aa39b1b18054a44da8a86fb7eb3b", null ],
     [ "rrtmgp_drives_seb", "structRadChoice.html#a9ee58189fcdde828ff6990c158ad2be8", null ],
     [ "seb_albedo_from_file", "structRadChoice.html#adaca8047bbbfd930da0a9494a8ff3f3a", null ],
+    [ "seb_albedo_saturated", "structRadChoice.html#a12b1d83033484d7a165e29725f056ff9", null ],
+    [ "seb_albedo_sun_angle", "structRadChoice.html#a780e41d45495ead930917c2e1e110912", null ],
     [ "seb_deep_layer_depth_m", "structRadChoice.html#a139386faa27069a4ea8740686d33ce70", null ],
     [ "seb_deep_prognostic_enable", "structRadChoice.html#ae4a3d13b30ef493983b4333825e1a996", null ],
     [ "seb_diagnostic_enable", "structRadChoice.html#aff3a8885f7efd3fbe26653c818c3205d", null ],

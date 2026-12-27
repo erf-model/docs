@@ -61,6 +61,7 @@ var ERF__Plotfile2DCatalog_8H =
       [ "SebTDeep", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2af8e58e4029e85b1572e959d25e38fa3c", null ],
       [ "SebQDeep", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a362aaea9bdbbc163ed38554fa4f4ed4e", null ],
       [ "SebAlbedo", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a2d41240b2ba704811275ddad5b263717", null ],
+      [ "SebAlbedoDir", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a1e594e85fefbdcd5ffd0fb51cce22dad", null ],
       [ "SebEmissivity", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a58ccc950ab380ad4c92787fe8a07b7e7", null ],
       [ "SebRainRate", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a34244116dfe87ebac6e2b88985cd9273", null ],
       [ "SebRainTotal", "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a84ee918facc02d69e2e982ff6672ecc9", null ],

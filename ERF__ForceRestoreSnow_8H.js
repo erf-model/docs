@@ -7,6 +7,7 @@ var ERF__ForceRestoreSnow_8H =
     [ "force_restore_snow_age_density", "ERF__ForceRestoreSnow_8H.html#ac9023f3ac02eb5f85162cfed4320004c", null ],
     [ "force_restore_snow_albedo", "ERF__ForceRestoreSnow_8H.html#a4de99ac182a5c0714595a8d53e94e381", null ],
     [ "force_restore_snow_albedo", "ERF__ForceRestoreSnow_8H.html#aa36952947311903ba9dd551901d17f03", null ],
+    [ "force_restore_snow_albedo_masked", "ERF__ForceRestoreSnow_8H.html#a6fec364ff17816423a9eb458960049b2", null ],
     [ "force_restore_snow_albedo_masked", "ERF__ForceRestoreSnow_8H.html#a55e7490fbff513a3a223d1a7ba695f37", null ],
     [ "force_restore_snow_canopy_fraction", "ERF__ForceRestoreSnow_8H.html#a55b8060231a2d7f6309839516c421f82", null ],
     [ "force_restore_snow_canopy_temperature", "ERF__ForceRestoreSnow_8H.html#aa8b232a41a4486985c11a50e1f2dfa38", null ],
