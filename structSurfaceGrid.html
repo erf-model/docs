@@ -154,7 +154,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Index, on the atmospheric level the grid refines, of the lower corner of the region the grid covers. The grid's own index space starts at zero at that corner, as every AMReX Geometry does, so surface cell (i, j) lies in atmospheric cell (i / C + atm_lo[0], j / C + atm_lo[1]). Zero on level 0. </p>
 
-<p class="reference">Referenced by <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#ad49a862da53967e435484b488bd85a51">surface_coarsen_to_atm()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#a2eb8a4bfe6e7323545cbba630dafea5f">surface_fill_from_atm_k0()</a>, and <a class="el" href="ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d">surface_pairs_with_atm()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__FireGrid_8cpp.html#a7e281b2497c6797ab9efaa7ed9bfb614">create_fire_grid_over_finer_level()</a>, <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>, <a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e">FireCoupler::refined_box()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#ad49a862da53967e435484b488bd85a51">surface_coarsen_to_atm()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#a2eb8a4bfe6e7323545cbba630dafea5f">surface_fill_from_atm_k0()</a>, and <a class="el" href="ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d">surface_pairs_with_atm()</a>.</p>
 
 </div>
 </div>
@@ -172,7 +172,7 @@ Public Attributes</h2></td></tr>
 
 <p>2D BoxArray (C*nx x C*ny x 1), box n refines atmospheric box n </p>
 
-<p class="reference">Referenced by <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>, and <a class="el" href="ERF__FireWindExtract_8cpp.html#a09cf5c94e0dcb7841882341f7d793231">overlay_finer_level_wind()</a>.</p>
 
 </div>
 </div>
@@ -189,7 +189,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Refinement factor (erf.fire.grid_ratio, erf.flood.grid_ratio) </p>
 
-<p class="reference">Referenced by <a class="el" href="classFloodCoupler.html#ac13cf6e9dccf15ae73469b05d0ab29aa">FloodCoupler::checkpoint_mismatch()</a>, <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#ad49a862da53967e435484b488bd85a51">surface_coarsen_to_atm()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#a2eb8a4bfe6e7323545cbba630dafea5f">surface_fill_from_atm_k0()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d">surface_pairs_with_atm()</a>, and <a class="el" href="classFloodCoupler.html#ab0004f1b012d8ebce361efd79853a0db">FloodCoupler::write_checkpoint()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFloodCoupler.html#ac13cf6e9dccf15ae73469b05d0ab29aa">FloodCoupler::checkpoint_mismatch()</a>, <a class="el" href="ERF__FireGrid_8cpp.html#a7e281b2497c6797ab9efaa7ed9bfb614">create_fire_grid_over_finer_level()</a>, <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>, <a class="el" href="ERF__FireWindExtract_8cpp.html#a09cf5c94e0dcb7841882341f7d793231">overlay_finer_level_wind()</a>, <a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e">FireCoupler::refined_box()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#ad49a862da53967e435484b488bd85a51">surface_coarsen_to_atm()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#a2eb8a4bfe6e7323545cbba630dafea5f">surface_fill_from_atm_k0()</a>, <a class="el" href="ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d">surface_pairs_with_atm()</a>, and <a class="el" href="classFloodCoupler.html#ab0004f1b012d8ebce361efd79853a0db">FloodCoupler::write_checkpoint()</a>.</p>
 
 </div>
 </div>
@@ -207,7 +207,7 @@ Public Attributes</h2></td></tr>
 
 <p>The atmospheric level's owners. </p>
 
-<p class="reference">Referenced by <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15">FireCoupler::advance()</a>, <a class="el" href="classFireCoupler.html#a01c61dc194e4661f0a76f14aca41edb2">FireCoupler::average_to_level()</a>, <a class="el" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1">create_surface_grid()</a>, <a class="el" href="classFireCoupler.html#a202a911d5c3e35a499a757269ce55725">FireCoupler::on_fire_columns()</a>, and <a class="el" href="ERF__FireWindExtract_8cpp.html#a09cf5c94e0dcb7841882341f7d793231">overlay_finer_level_wind()</a>.</p>
 
 </div>
 </div>
@@ -242,6 +242,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The atmospheric level (anchor_level, resolved) </p>
+
+<p class="reference">Referenced by <a class="el" href="ERF__FireGrid_8cpp.html#a7e281b2497c6797ab9efaa7ed9bfb614">create_fire_grid_over_finer_level()</a>.</p>
 
 </div>
 </div>

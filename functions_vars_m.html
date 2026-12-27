@@ -173,7 +173,8 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 : <a class="el" href="classSurfaceModel.html#a0f1f69a3cd003790459bb3af4914f5ed">SurfaceModel</a>
 </li>
 <li>m_ba_cols
-: <a class="el" href="classFloodCoupler.html#a44b6de4000649f12d6ee0a07ac24580a">FloodCoupler</a>
+: <a class="el" href="classFireCoupler.html#ab3aaf117170a2e6760478720b789363f">FireCoupler</a>
+, <a class="el" href="classFloodCoupler.html#a44b6de4000649f12d6ee0a07ac24580a">FloodCoupler</a>
 </li>
 <li>m_ba_sfc
 : <a class="el" href="classPlanarBoundary.html#aa1da3a6565979c3158e81b31a8ebbac9">PlanarBoundary</a>
@@ -1130,6 +1131,12 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_fine_level
 : <a class="el" href="classerf__sbm_1_1SBMAMRFluxRegister.html#aa30ef5c3e02f944c91109600b15aa52d">erf_sbm::SBMAMRFluxRegister</a>
 </li>
+<li>m_fine_levels_own_drag
+: <a class="el" href="classSurfaceLayer.html#a56c23550462a0b0e5adfbae3955c1f6e">SurfaceLayer</a>
+</li>
+<li>m_finer
+: <a class="el" href="classFireCoupler.html#a7a61dc7ce2cd4319a6773c1673a3735e">FireCoupler</a>
+</li>
 <li>m_first_active_lev
 : <a class="el" href="classUrban.html#a3859207aed70f408c00c9c573981b8ef">Urban</a>
 </li>
@@ -1675,6 +1682,9 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 </li>
 <li>m_land_dm
 : <a class="el" href="classIBFaceSet.html#a5ede1bd4c9fbbec48fe69dea1e2f4b32">IBFaceSet</a>
+</li>
+<li>m_land_from_level0
+: <a class="el" href="classNOAHMP.html#a0604769ab30dadeb10f968175e854f0e">NOAHMP</a>
 </li>
 <li>m_land_layout_built
 : <a class="el" href="classIBFaceSet.html#a449b79e66af58d106ef0cdd275cb6a89">IBFaceSet</a>
@@ -2228,6 +2238,9 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 </li>
 <li>m_num_species
 : <a class="el" href="classSDInitProperties.html#a56035b834c681d25d2901d68c0d84c80">SDInitProperties</a>
+</li>
+<li>m_num_steps
+: <a class="el" href="classFireCoupler.html#a34cd20b835a62f96b6a1c8fa8b263e26">FireCoupler</a>
 </li>
 <li>m_num_vertices
 : <a class="el" href="classpolygon__.html#ac7c00c6cb5eb0da60e9f88a46a58e6dc">polygon_</a>
@@ -2790,6 +2803,9 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_reach
 : <a class="el" href="classIBFaceSet.html#a10571f90ea3a575cc30e89d79b14d26e">IBFaceSet</a>
 </li>
+<li>m_refine_log_started
+: <a class="el" href="classFireCoupler.html#a62542cc416f4d42aadcf6cc60c055d70">FireCoupler</a>
+</li>
 <li>m_reflux_applied
 : <a class="el" href="classerf__sbm_1_1SBMAMRFluxRegister.html#a5f10225e5afe558b02eadc4877902074">erf_sbm::SBMAMRFluxRegister</a>
 </li>
@@ -2834,6 +2850,9 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 </li>
 <li>m_restart_step
 : <a class="el" href="classERF.html#a9e44ad85ae9df2bf8d70d92b36bbdcc8">ERF</a>
+</li>
+<li>m_restarted
+: <a class="el" href="classFireCoupler.html#ac0c5ba936b0d8454c10f149b4c343438">FireCoupler</a>
 </li>
 <li>m_restore_flux
 : <a class="el" href="classForceRestoreLand.html#aa94f5b793d8d19e63ec336791a38a86e">ForceRestoreLand</a>
@@ -3737,6 +3756,9 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_yloc
 : <a class="el" href="classNullWindFarm.html#a86792dc0d8fb3dfc9b9646c38a2926da">NullWindFarm</a>
 </li>
+<li>m_z0_file
+: <a class="el" href="classSurfaceLayer.html#a12d5d424bc1c700756044fc9672f60bd">SurfaceLayer</a>
+</li>
 <li>m_z0_given
 : <a class="el" href="classSurfaceLayer.html#aa69f88f6955d60844b10a102a597e3a8">SurfaceLayer</a>
 </li>
@@ -3814,7 +3836,8 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 , <a class="el" href="structSurfaceModel_1_1RadiationField.html#ac348ef2c176b6c0686fc6124580851ba">SurfaceModel::RadiationField</a>
 </li>
 <li>mapfac
-: <a class="el" href="classERF.html#a07e1772db360d39195824a6237bca9aa">ERF</a>
+: <a class="el" href="structERF_1_1FileMaps.html#ab30283c21f99f9d8b213b4dc8bb7ef8b">ERF::FileMaps</a>
+, <a class="el" href="classERF.html#a07e1772db360d39195824a6237bca9aa">ERF</a>
 </li>
 <li>mapped_building_roof
 : <a class="el" href="classERF.html#a823ba7be479a5b3b260dc7271a95ca0d">ERF</a>

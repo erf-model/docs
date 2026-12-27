@@ -111,6 +111,8 @@ Include dependency graph for ERF_FireGrid.cpp:</div>
 Functions</h2></td></tr>
 <tr class="memitem:ae0759fce96bd90e0c6b6b4ce35df3749"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structFireGrid.html">FireGrid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__FireGrid_8cpp.html#ae0759fce96bd90e0c6b6b4ce35df3749">create_fire_grid</a> (const BoxArray &amp;ba_atm, const DistributionMapping &amp;dm_atm, const Geometry &amp;geom_atm, int C)</td></tr>
 <tr class="separator:ae0759fce96bd90e0c6b6b4ce35df3749"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e281b2497c6797ab9efaa7ed9bfb614"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structFireGridOverFinerLevel.html">FireGridOverFinerLevel</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__FireGrid_8cpp.html#a7e281b2497c6797ab9efaa7ed9bfb614">create_fire_grid_over_finer_level</a> (const <a class="el" href="structFireGrid.html">FireGrid</a> &amp;anchor, const <a class="el" href="structFireFinerLevel.html">FireFinerLevel</a> &amp;level)</td></tr>
+<tr class="separator:a7e281b2497c6797ab9efaa7ed9bfb614"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ae0759fce96bd90e0c6b6b4ce35df3749"></a>
@@ -161,7 +163,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="astructFireGrid_html"><div class="ttname"><a href="structFireGrid.html">FireGrid</a></div><div class="ttdoc">2D horizontal fire computational grid</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:42</div></div>
 <div class="ttc" id="astructSurfaceGrid_html"><div class="ttname"><a href="structSurfaceGrid.html">SurfaceGrid</a></div><div class="ttdoc">2D horizontal surface grid</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceGrid.H:34</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__FireGrid_8cpp.html#a7e281b2497c6797ab9efaa7ed9bfb614">create_fire_grid_over_finer_level()</a>, and <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -181,8 +183,99 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__FireGrid_8cpp_ae0759fce96bd90e0c6b6b4ce35df3749_icgraph.png" border="0" usemap="#aERF__FireGrid_8cpp_ae0759fce96bd90e0c6b6b4ce35df3749_icgraph" alt=""/></div>
 <map name="aERF__FireGrid_8cpp_ae0759fce96bd90e0c6b6b4ce35df3749_icgraph" id="aERF__FireGrid_8cpp_ae0759fce96bd90e0c6b6b4ce35df3749_icgraph">
-<area shape="rect" title=" " alt="" coords="213,5,336,32"/>
-<area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="5,5,165,32"/>
+<area shape="rect" title=" " alt="" coords="851,64,973,91"/>
+<area shape="rect" href="ERF__FireGrid_8cpp.html#a7e281b2497c6797ab9efaa7ed9bfb614" title=" " alt="" coords="643,27,802,69"/>
+<area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="643,93,803,120"/>
+<area shape="rect" href="ERF__FireWindExtract_8cpp.html#a09cf5c94e0dcb7841882341f7d793231" title=" " alt="" coords="411,5,595,32"/>
+<area shape="rect" href="classFireCoupler.html#a621be67b1b9d4312eef149d4a3f76488" title="Average the engine&#39;s fluxes onto the columns of the finer levels (m_finer)." alt="" coords="428,57,577,98"/>
+<area shape="rect" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d" title="Put the fluxes of the last fire step on the finer levels&#39; present boxes." alt="" coords="212,23,363,65"/>
+<area shape="rect" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="213,89,362,130"/>
+<area shape="rect" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,96,164,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7e281b2497c6797ab9efaa7ed9bfb614"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e281b2497c6797ab9efaa7ed9bfb614">&#9670;&nbsp;</a></span>create_fire_grid_over_finer_level()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structFireGridOverFinerLevel.html">FireGridOverFinerLevel</a> create_fire_grid_over_finer_level </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structFireGrid.html">FireGrid</a> &amp;&#160;</td>
+          <td class="paramname"><em>anchor</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structFireFinerLevel.html">FireFinerLevel</a> &amp;&#160;</td>
+          <td class="paramname"><em>level</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;{</div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;    <span class="keywordflow">if</span> (level.<a class="code" href="structFireFinerLevel.html#ad8ceef053f239a8e158dc4972fe950d8">ratio</a> &lt; 1 || anchor.<a class="code" href="structSurfaceGrid.html#a8b19ee87542c02aa941e2b364bd30b06">C</a> % level.<a class="code" href="structFireFinerLevel.html#ad8ceef053f239a8e158dc4972fe950d8">ratio</a> != 0) {</div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;        Abort(<span class="stringliteral">&quot;[FIRE] erf.fire.finest_level_coupling: erf.fire.grid_ratio = &quot;</span> + std::to_string(anchor.<a class="code" href="structSurfaceGrid.html#a8b19ee87542c02aa941e2b364bd30b06">C</a>)</div>
+<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;              + <span class="stringliteral">&quot; must be a multiple of the refinement ratio &quot;</span> + std::to_string(level.<a class="code" href="structFireFinerLevel.html#ad8ceef053f239a8e158dc4972fe950d8">ratio</a>)</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;              + <span class="stringliteral">&quot; between the fire grid&#39;s level and level &quot;</span> + std::to_string(level.<a class="code" href="structFireFinerLevel.html#a1e89924dfc60f52ec81cfce37c101cbb">lev</a>)</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;              + <span class="stringliteral">&quot;, so that each column of that level holds whole fire cells&quot;</span>);</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    }</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    <a class="code" href="structFireGridOverFinerLevel.html">FireGridOverFinerLevel</a> out;</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">int</span> C = anchor.<a class="code" href="structSurfaceGrid.html#a8b19ee87542c02aa941e2b364bd30b06">C</a> / level.<a class="code" href="structFireFinerLevel.html#ad8ceef053f239a8e158dc4972fe950d8">ratio</a>;</div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    out.<a class="code" href="structFireGridOverFinerLevel.html#a6da4416cb63d778df60daefdfe6b0e8d">fg</a>     = <a class="code" href="ERF__FireGrid_8cpp.html#ae0759fce96bd90e0c6b6b4ce35df3749">create_fire_grid</a>(level.<a class="code" href="structFireFinerLevel.html#a3bb1ce5ce3413a0f52d5a304725a438c">ba</a>, level.<a class="code" href="structFireFinerLevel.html#a672c7075de2cd2b3222ae07a4f5fcd7a">xvel</a>-&gt;DistributionMap(), level.<a class="code" href="structFireFinerLevel.html#ae42d2f29e96432ae7632798aecc7c29c">geom</a>, C);</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    out.<a class="code" href="structFireGridOverFinerLevel.html#a6da4416cb63d778df60daefdfe6b0e8d">fg</a>.<a class="code" href="structSurfaceGrid.html#a2f8445d1d54aebfca8b7e8d7678adfbd">lev</a> = level.<a class="code" href="structFireFinerLevel.html#a1e89924dfc60f52ec81cfce37c101cbb">lev</a>;</div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    out.<a class="code" href="structFireGridOverFinerLevel.html#ae901e2a5fe6bf102b72cdf8b7d47ca9d">offset</a> = IntVect(out.<a class="code" href="structFireGridOverFinerLevel.html#a6da4416cb63d778df60daefdfe6b0e8d">fg</a>.<a class="code" href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">atm_lo</a>[0]*C - anchor.<a class="code" href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">atm_lo</a>[0]*anchor.<a class="code" href="structSurfaceGrid.html#a8b19ee87542c02aa941e2b364bd30b06">C</a>,</div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;                         out.<a class="code" href="structFireGridOverFinerLevel.html#a6da4416cb63d778df60daefdfe6b0e8d">fg</a>.<a class="code" href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">atm_lo</a>[1]*C - anchor.<a class="code" href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">atm_lo</a>[1]*anchor.<a class="code" href="structSurfaceGrid.html#a8b19ee87542c02aa941e2b364bd30b06">C</a>, 0);</div>
+<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;    <span class="keywordflow">return</span> out;</div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;}</div>
+<div class="ttc" id="aERF__FireGrid_8cpp_html_ae0759fce96bd90e0c6b6b4ce35df3749"><div class="ttname"><a href="ERF__FireGrid_8cpp.html#ae0759fce96bd90e0c6b6b4ce35df3749">create_fire_grid</a></div><div class="ttdeci">FireGrid create_fire_grid(const BoxArray &amp;ba_atm, const DistributionMapping &amp;dm_atm, const Geometry &amp;geom_atm, int C)</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.cpp:6</div></div>
+<div class="ttc" id="astructFireFinerLevel_html_a1e89924dfc60f52ec81cfce37c101cbb"><div class="ttname"><a href="structFireFinerLevel.html#a1e89924dfc60f52ec81cfce37c101cbb">FireFinerLevel::lev</a></div><div class="ttdeci">int lev</div><div class="ttdoc">AMR level.</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:70</div></div>
+<div class="ttc" id="astructFireFinerLevel_html_a3bb1ce5ce3413a0f52d5a304725a438c"><div class="ttname"><a href="structFireFinerLevel.html#a3bb1ce5ce3413a0f52d5a304725a438c">FireFinerLevel::ba</a></div><div class="ttdeci">amrex::BoxArray ba</div><div class="ttdoc">the level's boxes</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:76</div></div>
+<div class="ttc" id="astructFireFinerLevel_html_a672c7075de2cd2b3222ae07a4f5fcd7a"><div class="ttname"><a href="structFireFinerLevel.html#a672c7075de2cd2b3222ae07a4f5fcd7a">FireFinerLevel::xvel</a></div><div class="ttdeci">const amrex::MultiFab * xvel</div><div class="ttdoc">x-velocity on x-faces [m/s]</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:72</div></div>
+<div class="ttc" id="astructFireFinerLevel_html_ad8ceef053f239a8e158dc4972fe950d8"><div class="ttname"><a href="structFireFinerLevel.html#ad8ceef053f239a8e158dc4972fe950d8">FireFinerLevel::ratio</a></div><div class="ttdeci">int ratio</div><div class="ttdoc">cells of this level per cell of the fire grid's level, in x and y</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:71</div></div>
+<div class="ttc" id="astructFireFinerLevel_html_ae42d2f29e96432ae7632798aecc7c29c"><div class="ttname"><a href="structFireFinerLevel.html#ae42d2f29e96432ae7632798aecc7c29c">FireFinerLevel::geom</a></div><div class="ttdeci">amrex::Geometry geom</div><div class="ttdoc">the level's geometry</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:77</div></div>
+<div class="ttc" id="astructFireGridOverFinerLevel_html"><div class="ttname"><a href="structFireGridOverFinerLevel.html">FireGridOverFinerLevel</a></div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:97</div></div>
+<div class="ttc" id="astructFireGridOverFinerLevel_html_a6da4416cb63d778df60daefdfe6b0e8d"><div class="ttname"><a href="structFireGridOverFinerLevel.html#a6da4416cb63d778df60daefdfe6b0e8d">FireGridOverFinerLevel::fg</a></div><div class="ttdeci">FireGrid fg</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:98</div></div>
+<div class="ttc" id="astructFireGridOverFinerLevel_html_ae901e2a5fe6bf102b72cdf8b7d47ca9d"><div class="ttname"><a href="structFireGridOverFinerLevel.html#ae901e2a5fe6bf102b72cdf8b7d47ca9d">FireGridOverFinerLevel::offset</a></div><div class="ttdeci">amrex::IntVect offset</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:99</div></div>
+<div class="ttc" id="astructSurfaceGrid_html_a2f8445d1d54aebfca8b7e8d7678adfbd"><div class="ttname"><a href="structSurfaceGrid.html#a2f8445d1d54aebfca8b7e8d7678adfbd">SurfaceGrid::lev</a></div><div class="ttdeci">int lev</div><div class="ttdoc">The atmospheric level (anchor_level, resolved)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceGrid.H:44</div></div>
+<div class="ttc" id="astructSurfaceGrid_html_a410a8fd532acd3e8169c4c8503841c06"><div class="ttname"><a href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">SurfaceGrid::atm_lo</a></div><div class="ttdeci">amrex::IntVect atm_lo</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceGrid.H:43</div></div>
+<div class="ttc" id="astructSurfaceGrid_html_a8b19ee87542c02aa941e2b364bd30b06"><div class="ttname"><a href="structSurfaceGrid.html#a8b19ee87542c02aa941e2b364bd30b06">SurfaceGrid::C</a></div><div class="ttdeci">int C</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceGrid.H:38</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="ERF__FireWindExtract_8cpp.html#a09cf5c94e0dcb7841882341f7d793231">overlay_finer_level_wind()</a>, and <a class="el" href="classFireCoupler.html#a621be67b1b9d4312eef149d4a3f76488">FireCoupler::update_finer_fluxes()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_cgraph.png" border="0" usemap="#aERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_cgraph" alt=""/></div>
+<map name="aERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_cgraph" id="aERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_cgraph">
+<area shape="rect" title=" " alt="" coords="5,125,164,167"/>
+<area shape="rect" href="ERF__FireGrid_8cpp.html#ae0759fce96bd90e0c6b6b4ce35df3749" title=" " alt="" coords="212,133,335,159"/>
+<area shape="rect" href="ERF__SurfaceGrid_8cpp.html#a855ee05bbe6e47ce25adcea0958349f1" title=" " alt="" coords="385,107,536,134"/>
+<area shape="rect" href="ERF__FireGrid_8H.html#ad94134891b101d4e6fba9e7e343d6013" title="The fire coupling&#39;s names: erf.fire.&lt;key&gt;, &quot;[FIRE]&quot;, &quot;fire grid&quot;." alt="" coords="383,158,539,185"/>
+<area shape="rect" href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86" title=" " alt="" coords="598,5,781,47"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#a740704feffd8816138265e4558956a6b" title="&quot;fire grid&quot;" alt="" coords="602,71,777,112"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136" title="&quot;erf.fire.&quot; followed by key" alt="" coords="587,137,792,163"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb" title="&quot;[FIRE]&quot;" alt="" coords="588,187,791,214"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_icgraph.png" border="0" usemap="#aERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_icgraph" alt=""/></div>
+<map name="aERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_icgraph" id="aERF__FireGrid_8cpp_a7e281b2497c6797ab9efaa7ed9bfb614_icgraph">
+<area shape="rect" title=" " alt="" coords="643,27,801,69"/>
+<area shape="rect" href="ERF__FireWindExtract_8cpp.html#a09cf5c94e0dcb7841882341f7d793231" title=" " alt="" coords="411,5,595,32"/>
+<area shape="rect" href="classFireCoupler.html#a621be67b1b9d4312eef149d4a3f76488" title="Average the engine&#39;s fluxes onto the columns of the finer levels (m_finer)." alt="" coords="428,57,577,98"/>
+<area shape="rect" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d" title="Put the fluxes of the last fire step on the finer levels&#39; present boxes." alt="" coords="212,23,363,65"/>
+<area shape="rect" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="213,89,362,130"/>
+<area shape="rect" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,96,164,123"/>
 </map>
 </div>
 

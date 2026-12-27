@@ -3,7 +3,8 @@ var dir_7f89def92b3c90e2fbc7274c63ed9e18 =
     [ "ERF_FireAtmCoupling.H", "ERF__FireAtmCoupling_8H.html", "ERF__FireAtmCoupling_8H" ],
     [ "ERF_FireCoupler.cpp", "ERF__FireCoupler_8cpp.html", null ],
     [ "ERF_FireCoupler.H", "ERF__FireCoupler_8H.html", [
-      [ "FireCoupler", "classFireCoupler.html", "classFireCoupler" ]
+      [ "FireCoupler", "classFireCoupler.html", "classFireCoupler" ],
+      [ "FinerFlux", "structFireCoupler_1_1FinerFlux.html", "structFireCoupler_1_1FinerFlux" ]
     ] ],
     [ "ERF_FireCouplingParams.cpp", "ERF__FireCouplingParams_8cpp.html", null ],
     [ "ERF_FireCouplingParams.H", "ERF__FireCouplingParams_8H.html", [

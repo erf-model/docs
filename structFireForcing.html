@@ -99,11 +99,19 @@ Collaboration diagram for FireForcing:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireForcing__coll__graph.png" border="0" usemap="#aFireForcing_coll__map" alt="Collaboration graph"/></div>
 <map name="aFireForcing_coll__map" id="aFireForcing_coll__map">
-<area shape="rect" title="The atmospheric state a fire engine reads at the start of its step." alt="" coords="143,153,236,180"/>
-<area shape="rect" title=" " alt="" coords="5,5,72,32"/>
-<area shape="rect" title=" " alt="" coords="96,5,187,32"/>
-<area shape="rect" title=" " alt="" coords="211,5,299,32"/>
-<area shape="rect" title=" " alt="" coords="369,5,420,32"/>
+<area shape="rect" title="The atmospheric state a fire engine reads at the start of its step." alt="" coords="181,376,275,403"/>
+<area shape="rect" title=" " alt="" coords="5,228,72,255"/>
+<area shape="rect" title=" " alt="" coords="96,228,187,255"/>
+<area shape="rect" title=" " alt="" coords="267,228,479,255"/>
+<area shape="rect" href="structFireFinerLevel.html" title="One atmospheric level above the fire grid&#39;s, for erf.fire.finest_level_coupling." alt="" coords="317,139,430,165"/>
+<area shape="rect" title=" " alt="" coords="117,5,203,32"/>
+<area shape="rect" title=" " alt="" coords="228,5,316,32"/>
+<area shape="rect" title=" " alt="" coords="349,5,387,32"/>
+<area shape="rect" title=" " alt="" coords="412,5,463,32"/>
+<area shape="rect" title=" " alt="" coords="509,5,592,32"/>
+<area shape="rect" title=" " alt="" coords="513,139,642,165"/>
+<area shape="rect" title=" " alt="" coords="617,5,655,32"/>
+<area shape="rect" title=" " alt="" coords="503,228,553,255"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -131,12 +139,13 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a98f1455cae88ca194d9598791901c30e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Relative humidity at k = 0 [0-1], before the dycore.  <a href="structFireForcing.html#a98f1455cae88ca194d9598791901c30e">More...</a><br /></td></tr>
 <tr class="separator:a98f1455cae88ca194d9598791901c30e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a90fb3643333f7876cb02229c7319eb33"><td class="memItemLeft" align="right" valign="top">const amrex::MultiFab *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireForcing.html#a90fb3643333f7876cb02229c7319eb33">precip_accum_k0</a></td></tr>
-<tr class="memdesc:a90fb3643333f7876cb02229c7319eb33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Surface precipitation accumulated since t = 0 [kg/m2] after this step's microphysics, or nullptr unless the engine asks for it (<a class="el" href="classFireEngine.html#a634271e08b8215bd22111a9c81cb81ce" title="The engine needs the surface precipitation accumulation in FireForcing.">FireEngine::wants_surface_precip</a>)  <a href="structFireForcing.html#a90fb3643333f7876cb02229c7319eb33">More...</a><br /></td></tr>
 <tr class="separator:a90fb3643333f7876cb02229c7319eb33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41736e1dcb457ddec82f7b53a3cdad2c"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structFireFinerLevel.html">FireFinerLevel</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireForcing.html#a41736e1dcb457ddec82f7b53a3cdad2c">finer_levels</a> = nullptr</td></tr>
+<tr class="separator:a41736e1dcb457ddec82f7b53a3cdad2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The atmospheric state a fire engine reads at the start of its step. </p>
-<p>Every field lives on the level the fire grid refines (erf.fire.anchor_level), in that level's index space and with its ghost cells; the engine samples them onto its own grid (<a class="el" href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">FireGrid::atm_lo</a> gives the corner of the fire region). The k = 0 slabs hold one cell in z per box of the level. The slabs and the precipitation are temporaries of <a class="el" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2" title="Advance the fire one step of its level and refill the lagged fluxes.">FireCoupler::advance()</a>: an engine reads them during its advance() and keeps no pointer to them. </p>
+<p>Every field lives on the level the fire grid refines (erf.fire.anchor_level), in that level's index space and with its ghost cells; the engine samples them onto its own grid (<a class="el" href="structSurfaceGrid.html#a410a8fd532acd3e8169c4c8503841c06">FireGrid::atm_lo</a> gives the corner of the fire region). The k = 0 slabs hold one cell in z per box of the level. The slabs and the precipitation are temporaries of <a class="el" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15" title="Advance the fire one step of its level and refill the lagged fluxes.">FireCoupler::advance()</a>: an engine reads them during its advance() and keeps no pointer to them. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a13fd8cd500cf3b41b34482dc172d3d70"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a13fd8cd500cf3b41b34482dc172d3d70">&#9670;&nbsp;</a></span>dt</h2>
@@ -154,6 +163,21 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a41736e1dcb457ddec82f7b53a3cdad2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41736e1dcb457ddec82f7b53a3cdad2c">&#9670;&nbsp;</a></span>finer_levels</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt;<a class="el" href="structFireFinerLevel.html">FireFinerLevel</a>&gt;* FireForcing::finer_levels = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The levels above the fire grid's, coarsest first, with erf.fire.finest_level_coupling; nullptr otherwise. An engine that reads the wind takes it from the finest of them over each fire cell. </p>
+
+</div>
+</div>
 <a id="a90fb3643333f7876cb02229c7319eb33"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a90fb3643333f7876cb02229c7319eb33">&#9670;&nbsp;</a></span>precip_accum_k0</h2>
 
@@ -165,7 +189,6 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
 <p>Surface precipitation accumulated since t = 0 [kg/m2] after this step's microphysics, or nullptr unless the engine asks for it (<a class="el" href="classFireEngine.html#a634271e08b8215bd22111a9c81cb81ce" title="The engine needs the surface precipitation accumulation in FireForcing.">FireEngine::wants_surface_precip</a>) </p>
 
 </div>

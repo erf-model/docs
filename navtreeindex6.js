@@ -1,5 +1,10 @@
 var NAVTREEINDEX6 =
 {
+"ERF__IndexDefines_8H.html#abe87e298e9d558e0659a67ad3b9be71f":[3,0,1,40,2],
+"ERF__IndexDefines_8H.html#ac46d015fd5b1ee0060bbaf22e79113e7":[3,0,1,40,31],
+"ERF__IndexDefines_8H.html#ac6f3d51b14f04acc045d644f32375c6d":[3,0,1,40,14],
+"ERF__IndexDefines_8H.html#acbff8dd87c0e56c501b7f78e789d4d8d":[3,0,1,40,33],
+"ERF__IndexDefines_8H.html#acdc71ab031ec1f8ffd3568c58ab6075c":[3,0,1,40,10],
 "ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70":[3,0,1,40,38],
 "ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70a3095d588151e351b421893f62411d15e":[3,0,1,40,38,11],
 "ERF__IndexDefines_8H.html#ada2d84e0dbbfb8d748defbf018748a70a40adf6565c1a31b2c72d8072412d0b9f":[3,0,1,40,38,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX6 =
 "ERF__InitCustomPertVels__EkmanSpiral_8H.html#a7f5ec7f52c070d5317a24a9996ab0dff":[3,0,1,23,39,0],
 "ERF__InitCustomPertVels__EkmanSpiral_8H.html#a9fe9be9cdb1b2c38fc4b98d336584439":[3,0,1,23,39,1],
 "ERF__InitCustomPertVels__EkmanSpiral_8H.html#abd408b9367d48eae9afec6c630e149cf":[3,0,1,23,39,2],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#adc419a3f80891c95caf27f27f4197c06":[3,0,1,23,39,3],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#afd594beb5e87119f485c9e590e4f8183":[3,0,1,23,39,6],
-"ERF__InitCustomPertVels__EkmanSpiral_8H_source.html":[3,0,1,23,39],
-"ERF__InitCustomPertVels__IsentropicVortex_8H.html":[3,0,1,23,40],
-"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a0b6c95d9cbe21c8a94590c64b1459844":[3,0,1,23,40,15],
-"ERF__InitCustomPertVels__IsentropicVortex_8H.html#a101645d1044b0597de1e5bf6a45b26f9":[3,0,1,23,40,10]
+"ERF__InitCustomPertVels__EkmanSpiral_8H.html#adc419a3f80891c95caf27f27f4197c06":[3,0,1,23,39,3]
 };

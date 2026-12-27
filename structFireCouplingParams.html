@@ -98,12 +98,15 @@ Collaboration diagram for FireCouplingParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireCouplingParams__coll__graph.png" border="0" usemap="#aFireCouplingParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aFireCouplingParams_coll__map" id="aFireCouplingParams_coll__map">
-<area shape="rect" title=" " alt="" coords="131,288,281,315"/>
-<area shape="rect" title=" " alt="" coords="5,96,44,123"/>
-<area shape="rect" title=" " alt="" coords="100,96,187,123"/>
-<area shape="rect" title=" " alt="" coords="74,5,213,47"/>
-<area shape="rect" title=" " alt="" coords="245,96,295,123"/>
-<area shape="rect" title=" " alt="" coords="427,96,478,123"/>
+<area shape="rect" title=" " alt="" coords="297,467,447,493"/>
+<area shape="rect" title=" " alt="" coords="177,200,325,241"/>
+<area shape="rect" title=" " alt="" coords="41,102,92,129"/>
+<area shape="rect" title=" " alt="" coords="186,102,315,129"/>
+<area shape="rect" title=" " alt="" coords="231,5,270,32"/>
+<area shape="rect" title=" " alt="" coords="353,207,391,234"/>
+<area shape="rect" title=" " alt="" coords="462,207,549,234"/>
+<area shape="rect" title=" " alt="" coords="436,95,575,136"/>
+<area shape="rect" title=" " alt="" coords="607,207,657,234"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -139,6 +142,21 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a6eac7ecdb83505f92223aa4628d0e133"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">anchor_level</a> = -1</td></tr>
 <tr class="memdesc:a6eac7ecdb83505f92223aa4628d0e133"><td class="mdescLeft">&#160;</td><td class="mdescRight">erf.fire.anchor_level: the level the fire grid refines, -1 = the finest  <a href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">More...</a><br /></td></tr>
 <tr class="separator:a6eac7ecdb83505f92223aa4628d0e133"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd8b5bf9143d55523d88d6cdacc1c004"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">finest_level_coupling</a> = false</td></tr>
+<tr class="separator:afd8b5bf9143d55523d88d6cdacc1c004"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0eee4cc19369f0dd1a8c364b7cb6477"><td class="memItemLeft" align="right" valign="top">std::vector&lt; amrex::Real &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a></td></tr>
+<tr class="separator:af0eee4cc19369f0dd1a8c364b7cb6477"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc86febb49fabf777cd3fae6edea2793"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#acc86febb49fabf777cd3fae6edea2793">advance_with_finer_level</a> = false</td></tr>
+<tr class="separator:acc86febb49fabf777cd3fae6edea2793"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae76af3d412e3fcd412282fbf75de33fd"><td class="memItemLeft" align="right" valign="top">std::vector&lt; amrex::Real &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">refine_margin</a></td></tr>
+<tr class="separator:ae76af3d412e3fcd412282fbf75de33fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5540e28a9f74ba3f81760ac4edbce405"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#a5540e28a9f74ba3f81760ac4edbce405">refine_snap</a> = 4</td></tr>
+<tr class="separator:a5540e28a9f74ba3f81760ac4edbce405"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e506429b4912dbe9b340a184e23a4b2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#a2e506429b4912dbe9b340a184e23a4b2">refine_top_cells</a> = 0</td></tr>
+<tr class="separator:a2e506429b4912dbe9b340a184e23a4b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2947e2fa36af98beaf304b1e82a013ea"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#a2947e2fa36af98beaf304b1e82a013ea">refine_log_file</a> = &quot;fire_refinement.csv&quot;</td></tr>
+<tr class="memdesc:a2947e2fa36af98beaf304b1e82a013ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">erf.fire.refine_log_file: CSV of the rectangle and of the burned area's extent at every regrid check  <a href="structFireCouplingParams.html#a2947e2fa36af98beaf304b1e82a013ea">More...</a><br /></td></tr>
+<tr class="separator:a2947e2fa36af98beaf304b1e82a013ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a89df58ed3f9bdc3d3ffd5c05d16fc92e"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> = &quot;lagged&quot;</td></tr>
 <tr class="memdesc:a89df58ed3f9bdc3d3ffd5c05d16fc92e"><td class="mdescLeft">&#160;</td><td class="mdescRight">erf.fire.coupling_type: passive, lagged or synchronous  <a href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">More...</a><br /></td></tr>
 <tr class="separator:a89df58ed3f9bdc3d3ffd5c05d16fc92e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -200,17 +218,17 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">heat_profile</a> == <span class="stringliteral">&quot;bottom_cell&quot;</span>; }</div>
-<div class="ttc" id="astructFireCouplingParams_html_a5f20b585608c844f3cee2fe4e1117c19"><div class="ttname"><a href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">FireCouplingParams::heat_profile</a></div><div class="ttdeci">std::string heat_profile</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:49</div></div>
+<div class="fragment"><div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">heat_profile</a> == <span class="stringliteral">&quot;bottom_cell&quot;</span>; }</div>
+<div class="ttc" id="astructFireCouplingParams_html_a5f20b585608c844f3cee2fe4e1117c19"><div class="ttname"><a href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">FireCouplingParams::heat_profile</a></div><div class="ttdeci">std::string heat_profile</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:75</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireCouplingParams_a16c374faa98b5228fee2161749b90e01_icgraph.png" border="0" usemap="#astructFireCouplingParams_a16c374faa98b5228fee2161749b90e01_icgraph" alt=""/></div>
 <map name="astructFireCouplingParams_a16c374faa98b5228fee2161749b90e01_icgraph" id="astructFireCouplingParams_a16c374faa98b5228fee2161749b90e01_icgraph">
 <area shape="rect" title=" " alt="" coords="600,27,763,69"/>
-<area shape="rect" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="367,5,552,32"/>
+<area shape="rect" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="367,5,552,32"/>
 <area shape="rect" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023" title=" " alt="" coords="384,57,535,98"/>
 <area shape="rect" href="classERF.html#aac64d1275a51ed1bf2b9eb7e091ff2dd" title=" " alt="" coords="184,64,319,91"/>
 <area shape="rect" href="classERF.html#aab5871c91a4d8888c110865e9d35e8b2" title=" " alt="" coords="5,64,136,91"/>
@@ -243,11 +261,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Heat (and vapor) reach the atmosphere: lagged and synchronous coupling. </p>
-<div class="fragment"><div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">is_lagged</a>() || <a class="code" href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">is_synchronous</a>(); }</div>
-<div class="ttc" id="astructFireCouplingParams_html_a78cf1a4d054ac57822425c26613cadc5"><div class="ttname"><a href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">FireCouplingParams::is_lagged</a></div><div class="ttdeci">bool is_lagged() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:58</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a98cbec720677c501c76016c882da1505"><div class="ttname"><a href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">FireCouplingParams::is_synchronous</a></div><div class="ttdeci">bool is_synchronous() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:59</div></div>
+<div class="fragment"><div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">is_lagged</a>() || <a class="code" href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">is_synchronous</a>(); }</div>
+<div class="ttc" id="astructFireCouplingParams_html_a78cf1a4d054ac57822425c26613cadc5"><div class="ttname"><a href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">FireCouplingParams::is_lagged</a></div><div class="ttdeci">bool is_lagged() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:84</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a98cbec720677c501c76016c882da1505"><div class="ttname"><a href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">FireCouplingParams::is_synchronous</a></div><div class="ttdeci">bool is_synchronous() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:85</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>, and <a class="el" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039">FireCoupler::update_flux_buffer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>, <a class="el" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d">FireCoupler::refresh_finer_fluxes()</a>, and <a class="el" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad">FireCoupler::update_flux_buffer()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -263,11 +281,12 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireCouplingParams_a853679402d4f457b42f3e2569e36dce5_icgraph.png" border="0" usemap="#astructFireCouplingParams_a853679402d4f457b42f3e2569e36dce5_icgraph" alt=""/></div>
 <map name="astructFireCouplingParams_a853679402d4f457b42f3e2569e36dce5_icgraph" id="astructFireCouplingParams_a853679402d4f457b42f3e2569e36dce5_icgraph">
-<area shape="rect" title="Heat (and vapor) reach the atmosphere: lagged and synchronous coupling." alt="" coords="445,49,596,90"/>
-<area shape="rect" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="212,5,397,32"/>
+<area shape="rect" title="Heat (and vapor) reach the atmosphere: lagged and synchronous coupling." alt="" coords="445,78,596,119"/>
+<area shape="rect" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="212,5,397,32"/>
 <area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="225,56,385,83"/>
-<area shape="rect" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="230,107,379,149"/>
-<area shape="rect" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,115,164,141"/>
+<area shape="rect" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d" title="Put the fluxes of the last fire step on the finer levels&#39; present boxes." alt="" coords="229,107,380,149"/>
+<area shape="rect" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="230,173,379,214"/>
+<area shape="rect" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,180,164,207"/>
 </map>
 </div>
 
@@ -295,21 +314,25 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> == <span class="stringliteral">&quot;lagged&quot;</span>; }</div>
-<div class="ttc" id="astructFireCouplingParams_html_a89df58ed3f9bdc3d3ffd5c05d16fc92e"><div class="ttname"><a href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">FireCouplingParams::coupling_type</a></div><div class="ttdeci">std::string coupling_type</div><div class="ttdoc">erf.fire.coupling_type: passive, lagged or synchronous</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:29</div></div>
+<div class="fragment"><div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> == <span class="stringliteral">&quot;lagged&quot;</span>; }</div>
+<div class="ttc" id="astructFireCouplingParams_html_a89df58ed3f9bdc3d3ffd5c05d16fc92e"><div class="ttname"><a href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">FireCouplingParams::coupling_type</a></div><div class="ttdeci">std::string coupling_type</div><div class="ttdoc">erf.fire.coupling_type: passive, lagged or synchronous</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:55</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2">FireCoupler::advance()</a>, and <a class="el" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5">injects_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15">FireCoupler::advance()</a>, <a class="el" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5">injects_flux()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireCouplingParams_a78cf1a4d054ac57822425c26613cadc5_icgraph.png" border="0" usemap="#astructFireCouplingParams_a78cf1a4d054ac57822425c26613cadc5_icgraph" alt=""/></div>
 <map name="astructFireCouplingParams_a78cf1a4d054ac57822425c26613cadc5_icgraph" id="astructFireCouplingParams_a78cf1a4d054ac57822425c26613cadc5_icgraph">
-<area shape="rect" title=" " alt="" coords="644,26,795,67"/>
-<area shape="rect" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,63,164,89"/>
-<area shape="rect" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5" title="Heat (and vapor) reach the atmosphere: lagged and synchronous coupling." alt="" coords="445,55,596,97"/>
-<area shape="rect" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="212,33,397,60"/>
-<area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="225,84,385,111"/>
-<area shape="rect" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="230,135,379,177"/>
+<area shape="rect" title=" " alt="" coords="644,107,795,148"/>
+<area shape="rect" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,97,164,123"/>
+<area shape="rect" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5" title="Heat (and vapor) reach the atmosphere: lagged and synchronous coupling." alt="" coords="445,107,596,148"/>
+<area shape="rect" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023" title=" " alt="" coords="445,201,596,243"/>
+<area shape="rect" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="212,34,397,61"/>
+<area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="225,85,385,111"/>
+<area shape="rect" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d" title="Put the fluxes of the last fire step on the finer levels&#39; present boxes." alt="" coords="229,136,380,177"/>
+<area shape="rect" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="230,201,379,243"/>
+<area shape="rect" href="classERF.html#aac64d1275a51ed1bf2b9eb7e091ff2dd" title=" " alt="" coords="237,267,372,294"/>
+<area shape="rect" href="classERF.html#aab5871c91a4d8888c110865e9d35e8b2" title=" " alt="" coords="19,267,150,294"/>
 </map>
 </div>
 
@@ -337,7 +360,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> == <span class="stringliteral">&quot;passive&quot;</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> == <span class="stringliteral">&quot;passive&quot;</span>; }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 <div class="dynheader">
@@ -376,20 +399,24 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> == <span class="stringliteral">&quot;synchronous&quot;</span>; }</div>
+<div class="fragment"><div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;{ <span class="keywordflow">return</span> <a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a> == <span class="stringliteral">&quot;synchronous&quot;</span>; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2">FireCoupler::advance()</a>, and <a class="el" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5">injects_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15">FireCoupler::advance()</a>, <a class="el" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5">injects_flux()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireCouplingParams_a98cbec720677c501c76016c882da1505_icgraph.png" border="0" usemap="#astructFireCouplingParams_a98cbec720677c501c76016c882da1505_icgraph" alt=""/></div>
 <map name="astructFireCouplingParams_a98cbec720677c501c76016c882da1505_icgraph" id="astructFireCouplingParams_a98cbec720677c501c76016c882da1505_icgraph">
-<area shape="rect" title=" " alt="" coords="644,26,795,67"/>
-<area shape="rect" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,63,164,89"/>
-<area shape="rect" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5" title="Heat (and vapor) reach the atmosphere: lagged and synchronous coupling." alt="" coords="445,55,596,97"/>
-<area shape="rect" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="212,33,397,60"/>
-<area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="225,84,385,111"/>
-<area shape="rect" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="230,135,379,177"/>
+<area shape="rect" title=" " alt="" coords="644,107,795,148"/>
+<area shape="rect" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15" title="Advance the fire one step of its level and refill the lagged fluxes." alt="" coords="5,97,164,123"/>
+<area shape="rect" href="structFireCouplingParams.html#a853679402d4f457b42f3e2569e36dce5" title="Heat (and vapor) reach the atmosphere: lagged and synchronous coupling." alt="" coords="445,107,596,148"/>
+<area shape="rect" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023" title=" " alt="" coords="445,201,596,243"/>
+<area shape="rect" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22" title="Inject the lagged fire heat, vapor and smoke into the cell sources." alt="" coords="212,34,397,61"/>
+<area shape="rect" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b" title="Check the configuration, build the fire grid and set the engine up." alt="" coords="225,85,385,111"/>
+<area shape="rect" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d" title="Put the fluxes of the last fire step on the finer levels&#39; present boxes." alt="" coords="229,136,380,177"/>
+<area shape="rect" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad" title="Average the engine&#39;s fluxes onto the atmospheric columns for the next step." alt="" coords="230,201,379,243"/>
+<area shape="rect" href="classERF.html#aac64d1275a51ed1bf2b9eb7e091ff2dd" title=" " alt="" coords="237,267,372,294"/>
+<area shape="rect" href="classERF.html#aab5871c91a4d8888c110865e9d35e8b2" title=" " alt="" coords="19,267,150,294"/>
 </map>
 </div>
 
@@ -442,82 +469,142 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    <a class="code" href="ERF__SurfaceCouplingParams_8cpp.html#a2ecea9c9a1ee8b3470ccd8ec8c44143c">read_surface_coupling_common</a>(<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>, <a class="code" href="ERF__FireGrid_8H.html#ad94134891b101d4e6fba9e7e343d6013">fire_coupling_names</a>(), <a class="code" href="ERF__FireEngineRegistry_8cpp.html#ab8f34fba42ca48e92ee2e13fe19d2355">fire_engine_names</a>(),</div>
 <div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;                                 c.<a class="code" href="structFireCouplingParams.html#a945afe91f9ff056f927558c317f64ef4">enable</a>, c.<a class="code" href="structFireCouplingParams.html#a22eda0f38ce638d5eca768de387ff5f4">grid_ratio</a>, c.<a class="code" href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">anchor_level</a>, c.<a class="code" href="structFireCouplingParams.html#a6aff5ab905fa67059697c5ec1f74a08d">engine</a>);</div>
 <div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160; </div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641">heat_flux_alfg</a>);</div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;fire_atm_feedback&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62">fire_atm_feedback</a>);</div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;coupling_type&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a>);</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;    one_of(<span class="stringliteral">&quot;coupling_type&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a>, {<span class="stringliteral">&quot;passive&quot;</span>, <span class="stringliteral">&quot;lagged&quot;</span>, <span class="stringliteral">&quot;synchronous&quot;</span>});</div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    positive(<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641">heat_flux_alfg</a>);</div>
-<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;    nonneg(<span class="stringliteral">&quot;fire_atm_feedback&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62">fire_atm_feedback</a>);   <span class="comment">// 0 = one-way, the documented switch</span></div>
-<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;inject_latent&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4">inject_latent</a>);</div>
-<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    c.<a class="code" href="structFireCouplingParams.html#a7b14d9562be977115f5237c243b3f494">source_mode_given</a> = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;source_mode&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953">source_mode</a>);</div>
-<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    one_of(<span class="stringliteral">&quot;source_mode&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953">source_mode</a>, {<span class="stringliteral">&quot;overwrite&quot;</span>, <span class="stringliteral">&quot;add&quot;</span>});</div>
-<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_open_fraction&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">heat_open_fraction</a>);</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_tendency_density&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a713700bb786f879b6b2a4944615733ec">heat_tendency_density</a>);</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_tendency_exner&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a44eed06760e1e23995958e54aeb9778f">heat_tendency_exner</a>);</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_profile&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">heat_profile</a>);</div>
-<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    one_of(<span class="stringliteral">&quot;heat_profile&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">heat_profile</a>, {<span class="stringliteral">&quot;exponential&quot;</span>, <span class="stringliteral">&quot;bottom_cell&quot;</span>});</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01">heat_in_bottom_cell</a>() &amp;&amp; c.<a class="code" href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">heat_open_fraction</a>) {</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;        fail(<span class="stringliteral">&quot;erf.fire.heat_open_fraction places the heat along the exponential profile;&quot;</span></div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;             <span class="stringliteral">&quot; it cannot be combined with erf.fire.heat_profile = bottom_cell&quot;</span>);</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    }</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01">heat_in_bottom_cell</a>() &amp;&amp; <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>)) {</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.heat_flux_alfg is ignored with&quot;</span></div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot; erf.fire.heat_profile = bottom_cell\n&quot;</span>;</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    }</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="comment">// The keys of the heat injection, given with passive coupling, which</span></div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="comment">// injects no heat: warn once per key</span></div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30">is_passive</a>()) {</div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keywordtype">char</span>* k : {<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>, <span class="stringliteral">&quot;fire_atm_feedback&quot;</span>, <span class="stringliteral">&quot;inject_latent&quot;</span>, <span class="stringliteral">&quot;source_mode&quot;</span>,</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;                              <span class="stringliteral">&quot;heat_open_fraction&quot;</span>, <span class="stringliteral">&quot;heat_tendency_density&quot;</span>, <span class="stringliteral">&quot;heat_tendency_exner&quot;</span>,</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;                              <span class="stringliteral">&quot;heat_profile&quot;</span>}) {</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(k)) {</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.&quot;</span> &lt;&lt; k &lt;&lt; <span class="stringliteral">&quot; is ignored with erf.fire.coupling_type&quot;</span></div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;                               &lt;&lt; <span class="stringliteral">&quot; = passive (no heat is injected)\n&quot;</span>;</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;            }</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        }</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    }</div>
-<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;smoke_enable&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2">smoke_enable</a>);</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;smoke_emission_factor&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e">smoke_emission_factor</a>);</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    nonneg(<span class="stringliteral">&quot;smoke_emission_factor&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e">smoke_emission_factor</a>);</div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    <span class="comment">// A smoke key without the smoke switch: a deck that sets the smoke switch,</span></div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <span class="comment">// or the fire switch, to false explicitly is a variant switching smoke off,</span></div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="comment">// so warn; a deck that set neither forgot the smoke switch, so stop</span></div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2">smoke_enable</a> &amp;&amp; <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;smoke_emission_factor&quot;</span>)) {</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;smoke_enable&quot;</span>)) {</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;            amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.smoke_emission_factor is ignored with&quot;</span></div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;                           &lt;&lt; <span class="stringliteral">&quot; erf.fire.smoke_enable = false\n&quot;</span>;</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;enable&quot;</span>) &amp;&amp; !c.<a class="code" href="structFireCouplingParams.html#a945afe91f9ff056f927558c317f64ef4">enable</a>) {</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;            amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.smoke_emission_factor is ignored with&quot;</span></div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;                           &lt;&lt; <span class="stringliteral">&quot; erf.fire.enable = false\n&quot;</span>;</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;        } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.smoke_emission_factor needs erf.fire.smoke_enable = true&quot;</span>);</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        }</div>
-<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    }</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    <span class="keywordflow">return</span> c;</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;}</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;finest_level_coupling&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">finest_level_coupling</a>);</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;advance_with_finer_level&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#acc86febb49fabf777cd3fae6edea2793">advance_with_finer_level</a>);</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#acc86febb49fabf777cd3fae6edea2793">advance_with_finer_level</a>) {</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;        <span class="keywordtype">int</span> max_level = 0;</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;        amrex::ParmParse(<span class="stringliteral">&quot;amr&quot;</span>).query(<span class="stringliteral">&quot;max_level&quot;</span>, max_level);</div>
+<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;        <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">finest_level_coupling</a> || c.<a class="code" href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">anchor_level</a> &lt; 0 || max_level != c.<a class="code" href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">anchor_level</a> + 1) {</div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.advance_with_finer_level needs erf.fire.finest_level_coupling = true and&quot;</span></div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;                 <span class="stringliteral">&quot; erf.fire.anchor_level = amr.max_level - 1&quot;</span>);</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;        }</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    }</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryarr(<span class="stringliteral">&quot;region&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>);</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>.empty()) {</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;        <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>.size() != 4 || !(c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>[0] &lt; c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>[2]) || !(c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>[1] &lt; c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>[3])) {</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.region needs four values [m]: x low, y low, x high, y high, with low &lt; high&quot;</span>);</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        }</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    }</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.queryarr(<span class="stringliteral">&quot;refine_margin&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">refine_margin</a>);</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;refine_snap&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a5540e28a9f74ba3f81760ac4edbce405">refine_snap</a>);</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;refine_top_cells&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a2e506429b4912dbe9b340a184e23a4b2">refine_top_cells</a>);</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;refine_log_file&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a2947e2fa36af98beaf304b1e82a013ea">refine_log_file</a>);</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#a2e506429b4912dbe9b340a184e23a4b2">refine_top_cells</a> &lt; 0) {</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;        fail(<span class="stringliteral">&quot;erf.fire.refine_top_cells must be &gt;= 0, got &quot;</span> + std::to_string(c.<a class="code" href="structFireCouplingParams.html#a2e506429b4912dbe9b340a184e23a4b2">refine_top_cells</a>));</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    }</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#a5540e28a9f74ba3f81760ac4edbce405">refine_snap</a> &lt; 1) { fail(<span class="stringliteral">&quot;erf.fire.refine_snap must be &gt;= 1, got &quot;</span> + std::to_string(c.<a class="code" href="structFireCouplingParams.html#a5540e28a9f74ba3f81760ac4edbce405">refine_snap</a>)); }</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641">heat_flux_alfg</a>);</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;fire_atm_feedback&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62">fire_atm_feedback</a>);</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;coupling_type&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a>);</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    one_of(<span class="stringliteral">&quot;coupling_type&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a89df58ed3f9bdc3d3ffd5c05d16fc92e">coupling_type</a>, {<span class="stringliteral">&quot;passive&quot;</span>, <span class="stringliteral">&quot;lagged&quot;</span>, <span class="stringliteral">&quot;synchronous&quot;</span>});</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    positive(<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641">heat_flux_alfg</a>);</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;    nonneg(<span class="stringliteral">&quot;fire_atm_feedback&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62">fire_atm_feedback</a>);   <span class="comment">// 0 = one-way, the documented switch</span></div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;inject_latent&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4">inject_latent</a>);</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    c.<a class="code" href="structFireCouplingParams.html#a7b14d9562be977115f5237c243b3f494">source_mode_given</a> = <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;source_mode&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953">source_mode</a>);</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    one_of(<span class="stringliteral">&quot;source_mode&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953">source_mode</a>, {<span class="stringliteral">&quot;overwrite&quot;</span>, <span class="stringliteral">&quot;add&quot;</span>});</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_open_fraction&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">heat_open_fraction</a>);</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">region</a>.empty() &amp;&amp; c.<a class="code" href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">heat_open_fraction</a>) {</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;        fail(<span class="stringliteral">&quot;erf.fire.region cannot be combined with erf.fire.heat_open_fraction&quot;</span>);</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    }</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_tendency_density&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a713700bb786f879b6b2a4944615733ec">heat_tendency_density</a>);</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_tendency_exner&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a44eed06760e1e23995958e54aeb9778f">heat_tendency_exner</a>);</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;heat_profile&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">heat_profile</a>);</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    one_of(<span class="stringliteral">&quot;heat_profile&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19">heat_profile</a>, {<span class="stringliteral">&quot;exponential&quot;</span>, <span class="stringliteral">&quot;bottom_cell&quot;</span>});</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01">heat_in_bottom_cell</a>() &amp;&amp; c.<a class="code" href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">heat_open_fraction</a>) {</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        fail(<span class="stringliteral">&quot;erf.fire.heat_open_fraction places the heat along the exponential profile;&quot;</span></div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;             <span class="stringliteral">&quot; it cannot be combined with erf.fire.heat_profile = bottom_cell&quot;</span>);</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    }</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01">heat_in_bottom_cell</a>() &amp;&amp; <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>)) {</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;        amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.heat_flux_alfg is ignored with&quot;</span></div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;                       &lt;&lt; <span class="stringliteral">&quot; erf.fire.heat_profile = bottom_cell\n&quot;</span>;</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    }</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">finest_level_coupling</a> &amp;&amp; c.<a class="code" href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">is_synchronous</a>()) {</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        fail(<span class="stringliteral">&quot;erf.fire.finest_level_coupling needs erf.fire.coupling_type = lagged or passive: the finer&quot;</span></div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;             <span class="stringliteral">&quot; levels have not taken the step yet when the fire advances, so there is no wind after it&quot;</span>);</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    }</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">finest_level_coupling</a> &amp;&amp; c.<a class="code" href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">heat_open_fraction</a>) {</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;        fail(<span class="stringliteral">&quot;erf.fire.finest_level_coupling cannot be combined with erf.fire.heat_open_fraction&quot;</span></div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;             <span class="stringliteral">&quot; (the engine reports the open fraction on the fire grid&#39;s level only)&quot;</span>);</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    }</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">refine_margin</a>.empty()) {</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;        <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">refine_margin</a>.size() != 4) {</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.refine_margin needs four values [m]: x low, x high, y low, y high; got &quot;</span></div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;                 + std::to_string(c.<a class="code" href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">refine_margin</a>.size()));</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;        }</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">auto</span> m : c.<a class="code" href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">refine_margin</a>) { nonneg(<span class="stringliteral">&quot;refine_margin&quot;</span>, m); }</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;        <span class="comment">// The fire grid is built once from its level&#39;s boxes: only level 0 keeps them in a run that regrids</span></div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;        <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">finest_level_coupling</a> || c.<a class="code" href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">anchor_level</a> != 0 || !c.<a class="code" href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">is_lagged</a>()) {</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.refine_margin needs erf.fire.finest_level_coupling = true, erf.fire.anchor_level = 0&quot;</span></div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;                 <span class="stringliteral">&quot; (level 1 follows the fire) and erf.fire.coupling_type = lagged&quot;</span>);</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;        }</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;        <span class="keywordtype">int</span> max_level = 0;</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;        amrex::ParmParse(<span class="stringliteral">&quot;amr&quot;</span>).query(<span class="stringliteral">&quot;max_level&quot;</span>, max_level);</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;        <span class="keywordflow">if</span> (max_level != 1) {</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.refine_margin moves one level, level 1: amr.max_level must be 1, got &quot;</span></div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;                 + std::to_string(max_level));</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;        }</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    }</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    <span class="comment">// The keys of the heat injection, given with passive coupling, which</span></div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;    <span class="comment">// injects no heat: warn once per key</span></div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;    <span class="keywordflow">if</span> (c.<a class="code" href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30">is_passive</a>()) {</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keywordtype">char</span>* k : {<span class="stringliteral">&quot;heat_flux_alfg&quot;</span>, <span class="stringliteral">&quot;fire_atm_feedback&quot;</span>, <span class="stringliteral">&quot;inject_latent&quot;</span>, <span class="stringliteral">&quot;source_mode&quot;</span>,</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;                              <span class="stringliteral">&quot;heat_open_fraction&quot;</span>, <span class="stringliteral">&quot;heat_tendency_density&quot;</span>, <span class="stringliteral">&quot;heat_tendency_exner&quot;</span>,</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;                              <span class="stringliteral">&quot;heat_profile&quot;</span>}) {</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;            <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(k)) {</div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;                amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.&quot;</span> &lt;&lt; k &lt;&lt; <span class="stringliteral">&quot; is ignored with erf.fire.coupling_type&quot;</span></div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;                               &lt;&lt; <span class="stringliteral">&quot; = passive (no heat is injected)\n&quot;</span>;</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;            }</div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;        }</div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    }</div>
+<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;smoke_enable&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2">smoke_enable</a>);</div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;    <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.query(<span class="stringliteral">&quot;smoke_emission_factor&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e">smoke_emission_factor</a>);</div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    nonneg(<span class="stringliteral">&quot;smoke_emission_factor&quot;</span>, c.<a class="code" href="structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e">smoke_emission_factor</a>);</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    <span class="comment">// A smoke key without the smoke switch: a deck that sets the smoke switch,</span></div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;    <span class="comment">// or the fire switch, to false explicitly is a variant switching smoke off,</span></div>
+<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;    <span class="comment">// so warn; a deck that set neither forgot the smoke switch, so stop</span></div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;    <span class="keywordflow">if</span> (!c.<a class="code" href="structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2">smoke_enable</a> &amp;&amp; <a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;smoke_emission_factor&quot;</span>)) {</div>
+<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;        <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;smoke_enable&quot;</span>)) {</div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;            amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.smoke_emission_factor is ignored with&quot;</span></div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;                           &lt;&lt; <span class="stringliteral">&quot; erf.fire.smoke_enable = false\n&quot;</span>;</div>
+<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a>.contains(<span class="stringliteral">&quot;enable&quot;</span>) &amp;&amp; !c.<a class="code" href="structFireCouplingParams.html#a945afe91f9ff056f927558c317f64ef4">enable</a>) {</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;            amrex::Print() &lt;&lt; <span class="stringliteral">&quot;[FIRE] WARNING: erf.fire.smoke_emission_factor is ignored with&quot;</span></div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;                           &lt;&lt; <span class="stringliteral">&quot; erf.fire.enable = false\n&quot;</span>;</div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;            fail(<span class="stringliteral">&quot;erf.fire.smoke_emission_factor needs erf.fire.smoke_enable = true&quot;</span>);</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;        }</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;    }</div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    <span class="keywordflow">return</span> c;</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;}</div>
 <div class="ttc" id="aERF__FireEngineRegistry_8cpp_html_ab8f34fba42ca48e92ee2e13fe19d2355"><div class="ttname"><a href="ERF__FireEngineRegistry_8cpp.html#ab8f34fba42ca48e92ee2e13fe19d2355">fire_engine_names</a></div><div class="ttdeci">std::vector&lt; std::string &gt; fire_engine_names()</div><div class="ttdoc">Names erf.fire.engine accepts, sorted; empty when no engine is compiled in.</div><div class="ttdef"><b>Definition:</b> ERF_FireEngineRegistry.cpp:15</div></div>
 <div class="ttc" id="aERF__FireGrid_8H_html_ad94134891b101d4e6fba9e7e343d6013"><div class="ttname"><a href="ERF__FireGrid_8H.html#ad94134891b101d4e6fba9e7e343d6013">fire_coupling_names</a></div><div class="ttdeci">const SurfaceCouplingNames &amp; fire_coupling_names()</div><div class="ttdoc">The fire coupling's names: erf.fire.&lt;key&gt;, &quot;[FIRE]&quot;, &quot;fire grid&quot;.</div><div class="ttdef"><b>Definition:</b> ERF_FireGrid.H:25</div></div>
 <div class="ttc" id="aERF__InitCustomPert__AcousticEnergy_8H_html_a560a8df64f1b30c30d0d100ee051a1fb"><div class="ttname"><a href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb">pp</a></div><div class="ttdeci">ParmParse pp(&quot;prob&quot;)</div></div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_ae6e3b1d3fc5690e515f0001a1891fa5d"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a></div><div class="ttdeci">std::vector&lt; T &gt; v</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:24</div></div>
 <div class="ttc" id="aERF__SurfaceCouplingParams_8cpp_html_a2ecea9c9a1ee8b3470ccd8ec8c44143c"><div class="ttname"><a href="ERF__SurfaceCouplingParams_8cpp.html#a2ecea9c9a1ee8b3470ccd8ec8c44143c">read_surface_coupling_common</a></div><div class="ttdeci">void read_surface_coupling_common(amrex::ParmParse &amp;pp, const SurfaceCouplingNames &amp;names, const std::vector&lt; std::string &gt; &amp;engines, bool &amp;enable, int &amp;grid_ratio, int &amp;anchor_level, std::string &amp;engine)</div><div class="ttdoc">Read erf.&lt;coupling&gt;.enable, grid_ratio, anchor_level and engine.</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceCouplingParams.cpp:13</div></div>
-<div class="ttc" id="astructFireCouplingParams_html"><div class="ttname"><a href="structFireCouplingParams.html">FireCouplingParams</a></div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:18</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a16c374faa98b5228fee2161749b90e01"><div class="ttname"><a href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01">FireCouplingParams::heat_in_bottom_cell</a></div><div class="ttdeci">bool heat_in_bottom_cell() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:62</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a22eda0f38ce638d5eca768de387ff5f4"><div class="ttname"><a href="structFireCouplingParams.html#a22eda0f38ce638d5eca768de387ff5f4">FireCouplingParams::grid_ratio</a></div><div class="ttdeci">int grid_ratio</div><div class="ttdoc">erf.fire.grid_ratio: fire cells per atmospheric cell in x and y</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:25</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a23125f6174d35d9bbd5f255b36c36428"><div class="ttname"><a href="structFireCouplingParams.html#a23125f6174d35d9bbd5f255b36c36428">FireCouplingParams::fire_debug</a></div><div class="ttdeci">bool fire_debug</div><div class="ttdoc">erf.fire.fire_debug: debug output of the coupling</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:55</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a44eed06760e1e23995958e54aeb9778f"><div class="ttname"><a href="structFireCouplingParams.html#a44eed06760e1e23995958e54aeb9778f">FireCouplingParams::heat_tendency_exner</a></div><div class="ttdeci">bool heat_tendency_exner</div><div class="ttdoc">erf.fire.heat_tendency_exner: Exner factor of the theta tendency</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:46</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a4bb26abfd957406e40f4770a4db21dc4"><div class="ttname"><a href="structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4">FireCouplingParams::inject_latent</a></div><div class="ttdeci">bool inject_latent</div><div class="ttdoc">erf.fire.inject_latent: inject the engine's latent flux as vapor</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:35</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a6aff5ab905fa67059697c5ec1f74a08d"><div class="ttname"><a href="structFireCouplingParams.html#a6aff5ab905fa67059697c5ec1f74a08d">FireCouplingParams::engine</a></div><div class="ttdeci">std::string engine</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:23</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a6eac7ecdb83505f92223aa4628d0e133"><div class="ttname"><a href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">FireCouplingParams::anchor_level</a></div><div class="ttdeci">int anchor_level</div><div class="ttdoc">erf.fire.anchor_level: the level the fire grid refines, -1 = the finest</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:27</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a713700bb786f879b6b2a4944615733ec"><div class="ttname"><a href="structFireCouplingParams.html#a713700bb786f879b6b2a4944615733ec">FireCouplingParams::heat_tendency_density</a></div><div class="ttdeci">bool heat_tendency_density</div><div class="ttdoc">erf.fire.heat_tendency_density: density factor of the theta tendency</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:44</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a778aaa1212fa241757b21fd5a522f945"><div class="ttname"><a href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">FireCouplingParams::heat_open_fraction</a></div><div class="ttdeci">bool heat_open_fraction</div><div class="ttdoc">erf.fire.heat_open_fraction: place the heat by the engine's open fraction</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:42</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a7b14d9562be977115f5237c243b3f494"><div class="ttname"><a href="structFireCouplingParams.html#a7b14d9562be977115f5237c243b3f494">FireCouplingParams::source_mode_given</a></div><div class="ttdeci">bool source_mode_given</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:40</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a7f88e6c259668cc2c2089f413fdb3fa2"><div class="ttname"><a href="structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2">FireCouplingParams::smoke_enable</a></div><div class="ttdeci">bool smoke_enable</div><div class="ttdoc">erf.fire.smoke_enable: inject the smoke tracer</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:51</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a816af9dabcfbdd5cdce5c8db99f4519e"><div class="ttname"><a href="structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e">FireCouplingParams::smoke_emission_factor</a></div><div class="ttdeci">amrex::Real smoke_emission_factor</div><div class="ttdoc">erf.fire.smoke_emission_factor: kg smoke per kg fuel burned [-]</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:53</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a85efdc248e3d9fa6cb7e240b910f6953"><div class="ttname"><a href="structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953">FireCouplingParams::source_mode</a></div><div class="ttdeci">std::string source_mode</div><div class="ttdoc">erf.fire.source_mode: overwrite or add to the theta and vapor sources</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:37</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_a945afe91f9ff056f927558c317f64ef4"><div class="ttname"><a href="structFireCouplingParams.html#a945afe91f9ff056f927558c317f64ef4">FireCouplingParams::enable</a></div><div class="ttdeci">bool enable</div><div class="ttdoc">erf.fire.enable: run a fire</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:20</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_aaecf079d08f1f970b43166f8a5f49641"><div class="ttname"><a href="structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641">FireCouplingParams::heat_flux_alfg</a></div><div class="ttdeci">amrex::Real heat_flux_alfg</div><div class="ttdoc">erf.fire.heat_flux_alfg: e-folding height of the injected heat [m]</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:31</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_abe6bdb86d679edae88e3ec504a995d62"><div class="ttname"><a href="structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62">FireCouplingParams::fire_atm_feedback</a></div><div class="ttdeci">amrex::Real fire_atm_feedback</div><div class="ttdoc">erf.fire.fire_atm_feedback: multiplier on the injected fluxes</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:33</div></div>
-<div class="ttc" id="astructFireCouplingParams_html_ac22bd19367816622cf59a004de9a1b30"><div class="ttname"><a href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30">FireCouplingParams::is_passive</a></div><div class="ttdeci">bool is_passive() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:57</div></div>
+<div class="ttc" id="astructFireCouplingParams_html"><div class="ttname"><a href="structFireCouplingParams.html">FireCouplingParams</a></div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:19</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a16c374faa98b5228fee2161749b90e01"><div class="ttname"><a href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01">FireCouplingParams::heat_in_bottom_cell</a></div><div class="ttdeci">bool heat_in_bottom_cell() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:88</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a22eda0f38ce638d5eca768de387ff5f4"><div class="ttname"><a href="structFireCouplingParams.html#a22eda0f38ce638d5eca768de387ff5f4">FireCouplingParams::grid_ratio</a></div><div class="ttdeci">int grid_ratio</div><div class="ttdoc">erf.fire.grid_ratio: fire cells per atmospheric cell in x and y</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:26</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a23125f6174d35d9bbd5f255b36c36428"><div class="ttname"><a href="structFireCouplingParams.html#a23125f6174d35d9bbd5f255b36c36428">FireCouplingParams::fire_debug</a></div><div class="ttdeci">bool fire_debug</div><div class="ttdoc">erf.fire.fire_debug: debug output of the coupling</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:81</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a2947e2fa36af98beaf304b1e82a013ea"><div class="ttname"><a href="structFireCouplingParams.html#a2947e2fa36af98beaf304b1e82a013ea">FireCouplingParams::refine_log_file</a></div><div class="ttdeci">std::string refine_log_file</div><div class="ttdoc">erf.fire.refine_log_file: CSV of the rectangle and of the burned area's extent at every regrid check</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:53</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a2e506429b4912dbe9b340a184e23a4b2"><div class="ttname"><a href="structFireCouplingParams.html#a2e506429b4912dbe9b340a184e23a4b2">FireCouplingParams::refine_top_cells</a></div><div class="ttdeci">int refine_top_cells</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:51</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a44eed06760e1e23995958e54aeb9778f"><div class="ttname"><a href="structFireCouplingParams.html#a44eed06760e1e23995958e54aeb9778f">FireCouplingParams::heat_tendency_exner</a></div><div class="ttdeci">bool heat_tendency_exner</div><div class="ttdoc">erf.fire.heat_tendency_exner: Exner factor of the theta tendency</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:72</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a4bb26abfd957406e40f4770a4db21dc4"><div class="ttname"><a href="structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4">FireCouplingParams::inject_latent</a></div><div class="ttdeci">bool inject_latent</div><div class="ttdoc">erf.fire.inject_latent: inject the engine's latent flux as vapor</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:61</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a5540e28a9f74ba3f81760ac4edbce405"><div class="ttname"><a href="structFireCouplingParams.html#a5540e28a9f74ba3f81760ac4edbce405">FireCouplingParams::refine_snap</a></div><div class="ttdeci">int refine_snap</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:48</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a6aff5ab905fa67059697c5ec1f74a08d"><div class="ttname"><a href="structFireCouplingParams.html#a6aff5ab905fa67059697c5ec1f74a08d">FireCouplingParams::engine</a></div><div class="ttdeci">std::string engine</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:24</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a6eac7ecdb83505f92223aa4628d0e133"><div class="ttname"><a href="structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133">FireCouplingParams::anchor_level</a></div><div class="ttdeci">int anchor_level</div><div class="ttdoc">erf.fire.anchor_level: the level the fire grid refines, -1 = the finest</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:28</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a713700bb786f879b6b2a4944615733ec"><div class="ttname"><a href="structFireCouplingParams.html#a713700bb786f879b6b2a4944615733ec">FireCouplingParams::heat_tendency_density</a></div><div class="ttdeci">bool heat_tendency_density</div><div class="ttdoc">erf.fire.heat_tendency_density: density factor of the theta tendency</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:70</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a778aaa1212fa241757b21fd5a522f945"><div class="ttname"><a href="structFireCouplingParams.html#a778aaa1212fa241757b21fd5a522f945">FireCouplingParams::heat_open_fraction</a></div><div class="ttdeci">bool heat_open_fraction</div><div class="ttdoc">erf.fire.heat_open_fraction: place the heat by the engine's open fraction</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:68</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a7b14d9562be977115f5237c243b3f494"><div class="ttname"><a href="structFireCouplingParams.html#a7b14d9562be977115f5237c243b3f494">FireCouplingParams::source_mode_given</a></div><div class="ttdeci">bool source_mode_given</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:66</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a7f88e6c259668cc2c2089f413fdb3fa2"><div class="ttname"><a href="structFireCouplingParams.html#a7f88e6c259668cc2c2089f413fdb3fa2">FireCouplingParams::smoke_enable</a></div><div class="ttdeci">bool smoke_enable</div><div class="ttdoc">erf.fire.smoke_enable: inject the smoke tracer</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:77</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a816af9dabcfbdd5cdce5c8db99f4519e"><div class="ttname"><a href="structFireCouplingParams.html#a816af9dabcfbdd5cdce5c8db99f4519e">FireCouplingParams::smoke_emission_factor</a></div><div class="ttdeci">amrex::Real smoke_emission_factor</div><div class="ttdoc">erf.fire.smoke_emission_factor: kg smoke per kg fuel burned [-]</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:79</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a85efdc248e3d9fa6cb7e240b910f6953"><div class="ttname"><a href="structFireCouplingParams.html#a85efdc248e3d9fa6cb7e240b910f6953">FireCouplingParams::source_mode</a></div><div class="ttdeci">std::string source_mode</div><div class="ttdoc">erf.fire.source_mode: overwrite or add to the theta and vapor sources</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:63</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_a945afe91f9ff056f927558c317f64ef4"><div class="ttname"><a href="structFireCouplingParams.html#a945afe91f9ff056f927558c317f64ef4">FireCouplingParams::enable</a></div><div class="ttdeci">bool enable</div><div class="ttdoc">erf.fire.enable: run a fire</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:21</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_aaecf079d08f1f970b43166f8a5f49641"><div class="ttname"><a href="structFireCouplingParams.html#aaecf079d08f1f970b43166f8a5f49641">FireCouplingParams::heat_flux_alfg</a></div><div class="ttdeci">amrex::Real heat_flux_alfg</div><div class="ttdoc">erf.fire.heat_flux_alfg: e-folding height of the injected heat [m]</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:57</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_abe6bdb86d679edae88e3ec504a995d62"><div class="ttname"><a href="structFireCouplingParams.html#abe6bdb86d679edae88e3ec504a995d62">FireCouplingParams::fire_atm_feedback</a></div><div class="ttdeci">amrex::Real fire_atm_feedback</div><div class="ttdoc">erf.fire.fire_atm_feedback: multiplier on the injected fluxes</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:59</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_ac22bd19367816622cf59a004de9a1b30"><div class="ttname"><a href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30">FireCouplingParams::is_passive</a></div><div class="ttdeci">bool is_passive() const</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:83</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_acc86febb49fabf777cd3fae6edea2793"><div class="ttname"><a href="structFireCouplingParams.html#acc86febb49fabf777cd3fae6edea2793">FireCouplingParams::advance_with_finer_level</a></div><div class="ttdeci">bool advance_with_finer_level</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:40</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_ae76af3d412e3fcd412282fbf75de33fd"><div class="ttname"><a href="structFireCouplingParams.html#ae76af3d412e3fcd412282fbf75de33fd">FireCouplingParams::refine_margin</a></div><div class="ttdeci">std::vector&lt; amrex::Real &gt; refine_margin</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:45</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_af0eee4cc19369f0dd1a8c364b7cb6477"><div class="ttname"><a href="structFireCouplingParams.html#af0eee4cc19369f0dd1a8c364b7cb6477">FireCouplingParams::region</a></div><div class="ttdeci">std::vector&lt; amrex::Real &gt; region</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:35</div></div>
+<div class="ttc" id="astructFireCouplingParams_html_afd8b5bf9143d55523d88d6cdacc1c004"><div class="ttname"><a href="structFireCouplingParams.html#afd8b5bf9143d55523d88d6cdacc1c004">FireCouplingParams::finest_level_coupling</a></div><div class="ttdeci">bool finest_level_coupling</div><div class="ttdef"><b>Definition:</b> ERF_FireCouplingParams.H:31</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#aac64d1275a51ed1bf2b9eb7e091ff2dd">ERF::initializeFire()</a>.</p>
 <div class="dynheader">
@@ -525,18 +612,20 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="structFireCouplingParams_a5d351d4570ef2aacd3693764a36cc023_cgraph.png" border="0" usemap="#astructFireCouplingParams_a5d351d4570ef2aacd3693764a36cc023_cgraph" alt=""/></div>
 <map name="astructFireCouplingParams_a5d351d4570ef2aacd3693764a36cc023_cgraph" id="astructFireCouplingParams_a5d351d4570ef2aacd3693764a36cc023_cgraph">
-<area shape="rect" title=" " alt="" coords="5,141,156,182"/>
+<area shape="rect" title=" " alt="" coords="5,206,156,247"/>
 <area shape="rect" href="ERF__FireGrid_8H.html#ad94134891b101d4e6fba9e7e343d6013" title="The fire coupling&#39;s names: erf.fire.&lt;key&gt;, &quot;[FIRE]&quot;, &quot;fire grid&quot;." alt="" coords="210,5,366,32"/>
 <area shape="rect" href="ERF__FireEngineRegistry_8cpp.html#ab8f34fba42ca48e92ee2e13fe19d2355" title="Names erf.fire.engine accepts, sorted; empty when no engine is compiled in." alt="" coords="215,56,361,83"/>
 <area shape="rect" href="structFireCouplingParams.html#a16c374faa98b5228fee2161749b90e01" title=" " alt="" coords="207,107,369,149"/>
-<area shape="rect" href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30" title=" " alt="" coords="213,173,363,214"/>
-<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="503,239,542,265"/>
-<area shape="rect" href="ERF__SurfaceCouplingParams_8cpp.html#a2ecea9c9a1ee8b3470ccd8ec8c44143c" title="Read erf.&lt;coupling&gt;.enable, grid_ratio, anchor_level and engine." alt="" coords="204,290,372,331"/>
+<area shape="rect" href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5" title=" " alt="" coords="213,173,363,214"/>
+<area shape="rect" href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30" title=" " alt="" coords="213,238,363,279"/>
+<area shape="rect" href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505" title=" " alt="" coords="213,303,363,345"/>
+<area shape="rect" href="ERF__InitCustomPert__AcousticEnergy_8H.html#a560a8df64f1b30c30d0d100ee051a1fb" title=" " alt="" coords="503,369,542,396"/>
+<area shape="rect" href="ERF__SurfaceCouplingParams_8cpp.html#a2ecea9c9a1ee8b3470ccd8ec8c44143c" title="Read erf.&lt;coupling&gt;.enable, grid_ratio, anchor_level and engine." alt="" coords="204,421,372,462"/>
 <area shape="rect" href="classSurfaceEngineRegistry.html#a898f16c94c61a31155334c43094cd3c2" title="The registered names, sorted." alt="" coords="438,49,607,90"/>
 <area shape="rect" href="classSurfaceEngineRegistry.html#a5e1934b3be68a397a38299749a4bcde5" title=" " alt="" coords="673,56,879,83"/>
-<area shape="rect" href="structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136" title="&quot;erf.fire.&quot; followed by key" alt="" coords="420,289,625,316"/>
-<area shape="rect" href="ERF__SurfaceCouplingParams_8cpp.html#a092a0b2d85b1cfc53d244ef97bb8f349" title="&quot;a&quot;, &quot;b&quot;, &quot;c&quot; (each name in double quotes, comma separated)" alt="" coords="448,340,597,367"/>
-<area shape="rect" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb" title="&quot;[FIRE]&quot;" alt="" coords="421,391,624,417"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#ae099dc4c8a95ca126afc47681bf89136" title="&quot;erf.fire.&quot; followed by key" alt="" coords="420,420,625,447"/>
+<area shape="rect" href="ERF__SurfaceCouplingParams_8cpp.html#a092a0b2d85b1cfc53d244ef97bb8f349" title="&quot;a&quot;, &quot;b&quot;, &quot;c&quot; (each name in double quotes, comma separated)" alt="" coords="448,471,597,497"/>
+<area shape="rect" href="structSurfaceCouplingNames.html#a12874502f9fd283de02478e4670505fb" title="&quot;[FIRE]&quot;" alt="" coords="421,521,624,548"/>
 </map>
 </div>
 <div class="dynheader">
@@ -553,6 +642,23 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="acc86febb49fabf777cd3fae6edea2793"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc86febb49fabf777cd3fae6edea2793">&#9670;&nbsp;</a></span>advance_with_finer_level</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FireCouplingParams::advance_with_finer_level = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>erf.fire.advance_with_finer_level: with finest_level_coupling and one level above the fire grid's, advance the fire once per step of that level, not once per step of its own. The finer level gives it the wind and takes its fluxes at every one of those steps; the fire grid's level takes their mean over its step </p>
+
+<p class="reference">Referenced by <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, <a class="el" href="classFireCoupler.html#ae21ea578de4417b9f7155f37a88cf6ce">FireCoupler::read_checkpoint()</a>, <a class="el" href="classFireCoupler.html#a30f1d5d0f21285478844254151f4a151">FireCoupler::step_level()</a>, and <a class="el" href="classFireCoupler.html#a321f5c563a72cb4e8566e031833cf833">FireCoupler::write_checkpoint()</a>.</p>
+
+</div>
+</div>
 <a id="a6eac7ecdb83505f92223aa4628d0e133"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6eac7ecdb83505f92223aa4628d0e133">&#9670;&nbsp;</a></span>anchor_level</h2>
 
@@ -585,7 +691,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.coupling_type: passive, lagged or synchronous </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, <a class="el" href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">is_lagged()</a>, <a class="el" href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30">is_passive()</a>, <a class="el" href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">is_synchronous()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, <a class="el" href="structFireCouplingParams.html#a78cf1a4d054ac57822425c26613cadc5">is_lagged()</a>, <a class="el" href="structFireCouplingParams.html#ac22bd19367816622cf59a004de9a1b30">is_passive()</a>, <a class="el" href="structFireCouplingParams.html#a98cbec720677c501c76016c882da1505">is_synchronous()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -624,6 +730,23 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="afd8b5bf9143d55523d88d6cdacc1c004"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd8b5bf9143d55523d88d6cdacc1c004">&#9670;&nbsp;</a></span>finest_level_coupling</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool FireCouplingParams::finest_level_coupling = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>erf.fire.finest_level_coupling: where levels finer than the fire grid's cover it, take the wind from the finest of them and put the heat, vapor and smoke into each of them too </p>
+
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+
+</div>
+</div>
 <a id="abe6bdb86d679edae88e3ec504a995d62"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abe6bdb86d679edae88e3ec504a995d62">&#9670;&nbsp;</a></span>fire_atm_feedback</h2>
 
@@ -638,7 +761,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.fire_atm_feedback: multiplier on the injected fluxes </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -656,7 +779,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.fire_debug: debug output of the coupling </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, <a class="el" href="classFireCoupler.html#a3ce777d3efb368f88b28e8aeda2a7ab2">FireCoupler::advance()</a>, <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039">FireCoupler::update_flux_buffer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, <a class="el" href="classFireCoupler.html#a874eb210d972d081b0fb9645b480fd15">FireCoupler::advance()</a>, <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad">FireCoupler::update_flux_buffer()</a>.</p>
 
 </div>
 </div>
@@ -692,7 +815,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.heat_flux_alfg: e-folding height of the injected heat [m] </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -710,7 +833,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.heat_open_fraction: place the heat by the engine's open fraction </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -745,7 +868,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.heat_tendency_density: density factor of the theta tendency </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -763,7 +886,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.heat_tendency_exner: Exner factor of the theta tendency </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -781,7 +904,93 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.inject_latent: inject the engine's latent flux as vapor </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039">FireCoupler::update_flux_buffer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, <a class="el" href="classFireCoupler.html#a621be67b1b9d4312eef149d4a3f76488">FireCoupler::update_finer_fluxes()</a>, and <a class="el" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad">FireCoupler::update_flux_buffer()</a>.</p>
+
+</div>
+</div>
+<a id="a2947e2fa36af98beaf304b1e82a013ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2947e2fa36af98beaf304b1e82a013ea">&#9670;&nbsp;</a></span>refine_log_file</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string FireCouplingParams::refine_log_file = &quot;fire_refinement.csv&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>erf.fire.refine_log_file: CSV of the rectangle and of the burned area's extent at every regrid check </p>
+
+<p class="reference">Referenced by <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e">FireCoupler::refined_box()</a>.</p>
+
+</div>
+</div>
+<a id="ae76af3d412e3fcd412282fbf75de33fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae76af3d412e3fcd412282fbf75de33fd">&#9670;&nbsp;</a></span>refine_margin</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;amrex::Real&gt; FireCouplingParams::refine_margin</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>erf.fire.refine_margin: four distances [m] (x low, x high, y low, y high side). When given, and with erf.regrid_int &gt; 0, level 1 (the fire grid on level 0) is one rectangle that covers every burned cell (level set below zero) and keeps at least these distances from them (<a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e" title="The box the level above the fire grid&#39;s should have (erf.fire.refine_margin)">FireCoupler::refined_box</a>). Empty (the default): the fire tags nothing. </p>
+
+<p class="reference">Referenced by <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e">FireCoupler::refined_box()</a>.</p>
+
+</div>
+</div>
+<a id="a5540e28a9f74ba3f81760ac4edbce405"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5540e28a9f74ba3f81760ac4edbce405">&#9670;&nbsp;</a></span>refine_snap</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int FireCouplingParams::refine_snap = 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>erf.fire.refine_snap: the sides of the rectangle sit on multiples of this many cells of the fire grid's level, so that it moves in steps rather than at every regrid </p>
+
+<p class="reference">Referenced by <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e">FireCoupler::refined_box()</a>.</p>
+
+</div>
+</div>
+<a id="a2e506429b4912dbe9b340a184e23a4b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e506429b4912dbe9b340a184e23a4b2">&#9670;&nbsp;</a></span>refine_top_cells</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int FireCouplingParams::refine_top_cells = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>erf.fire.refine_top_cells: height of the rectangle's columns, in cells from the ground; 0 (the default) is the full height of the domain. The level above that height is the coarser one. </p>
+
+<p class="reference">Referenced by <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a2f668ebec0a029f063813b5606f0e48e">FireCoupler::refined_box()</a>.</p>
+
+</div>
+</div>
+<a id="af0eee4cc19369f0dd1a8c364b7cb6477"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0eee4cc19369f0dd1a8c364b7cb6477">&#9670;&nbsp;</a></span>region</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;amrex::Real&gt; FireCouplingParams::region</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>erf.fire.region: x low, y low, x high, y high [m] of the part of its level the fire grid covers, on that level's cell faces. Empty (the default): the whole level. Lets a fire grid on level 0 be fine without covering the domain; the fire cannot leave the region. </p>
+
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a2a83d66ffc441ed1a31c46daefb5120b">FireCoupler::initialize()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -799,7 +1008,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.smoke_emission_factor: kg smoke per kg fuel burned [-] </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>
@@ -817,7 +1026,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.smoke_enable: inject the smoke tracer </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, and <a class="el" href="classFireCoupler.html#a77dc81877f6762cd254649d3fbb06039">FireCoupler::update_flux_buffer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>, <a class="el" href="classFireCoupler.html#ac149c68b08267726d6e9b5f9772ac09d">FireCoupler::refresh_finer_fluxes()</a>, and <a class="el" href="classFireCoupler.html#ad9554036fbc67ea7e7890a1ca51c52ad">FireCoupler::update_flux_buffer()</a>.</p>
 
 </div>
 </div>
@@ -835,7 +1044,7 @@ Here is the caller graph for this function:</div>
 
 <p>erf.fire.source_mode: overwrite or add to the theta and vapor sources </p>
 
-<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a1b519c750af4aba98c2e661c56484511">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classFireCoupler.html#a47107fbcf6094a5eddb1f84f4c0c4b22">FireCoupler::add_sources()</a>, and <a class="el" href="structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023">read()</a>.</p>
 
 </div>
 </div>

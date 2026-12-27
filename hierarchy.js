@@ -120,14 +120,18 @@ var hierarchy =
     [ "surface_layer_stress::FaceStressResult", "structsurface__layer__stress_1_1FaceStressResult.html", null ],
     [ "erf_wall_thermodynamics::FaceWall", "structerf__wall__thermodynamics_1_1FaceWall.html", null ],
     [ "SurfaceModel::Field", "structSurfaceModel_1_1Field.html", null ],
+    [ "ERF::FileMaps", "structERF_1_1FileMaps.html", null ],
+    [ "FireCoupler::FinerFlux", "structFireCoupler_1_1FinerFlux.html", null ],
     [ "ERF::FinerOceanState", "structERF_1_1FinerOceanState.html", null ],
     [ "FireCoupler", "classFireCoupler.html", null ],
     [ "FireCouplingParams", "structFireCouplingParams.html", null ],
     [ "FireEngine", "classFireEngine.html", [
       [ "FireEngineTemplate", "classFireEngineTemplate.html", null ]
     ] ],
+    [ "FireFinerLevel", "structFireFinerLevel.html", null ],
     [ "FireFluxes", "structFireFluxes.html", null ],
     [ "FireForcing", "structFireForcing.html", null ],
+    [ "FireGridOverFinerLevel", "structFireGridOverFinerLevel.html", null ],
     [ "erf_sbm::FixtureInitialStateCanonicality", "structerf__sbm_1_1FixtureInitialStateCanonicality.html", null ],
     [ "erf_sbm::FlattenedConstraintSet", "structerf__sbm_1_1FlattenedConstraintSet.html", null ],
     [ "FloodCoupler", "classFloodCoupler.html", null ],

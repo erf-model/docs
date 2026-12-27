@@ -72,6 +72,7 @@ var classNOAHMP =
     [ "m_interp_nstep", "classNOAHMP.html#a725e8c6eee5815525f03258b36e8147b", null ],
     [ "m_interp_pending", "classNOAHMP.html#a391619c1dde12a89678c33018a990f7f", null ],
     [ "m_itimestep", "classNOAHMP.html#a859bc0849345b3752b2bc94a7f858333", null ],
+    [ "m_land_from_level0", "classNOAHMP.html#a0604769ab30dadeb10f968175e854f0e", null ],
     [ "m_lev", "classNOAHMP.html#a7eccdeecea6bf90b262a609558c03044", null ],
     [ "m_lsm_data_size", "classNOAHMP.html#a68e1388386dc4c7fc16c0c05ea4cce1c", null ],
     [ "m_lsm_flux_size", "classNOAHMP.html#aa8a00c02fa999dc2c3b3797e86908148", null ],

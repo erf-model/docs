@@ -1,6 +1,7 @@
 var structFireForcing =
 [
     [ "dt", "structFireForcing.html#a13fd8cd500cf3b41b34482dc172d3d70", null ],
+    [ "finer_levels", "structFireForcing.html#a41736e1dcb457ddec82f7b53a3cdad2c", null ],
     [ "precip_accum_k0", "structFireForcing.html#a90fb3643333f7876cb02229c7319eb33", null ],
     [ "RH_k0", "structFireForcing.html#a98f1455cae88ca194d9598791901c30e", null ],
     [ "T_k0", "structFireForcing.html#a13e04b9ea9a8f4a5c8d72311c0364213", null ],

@@ -222,6 +222,8 @@ Functions</h2></td></tr>
 <tr class="separator:a14e77f8504faa0fd3976b6b4fd12376e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a56bfc91c8ae13d3c3bc638a061e71e3a"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a> (amrex::Real <a class="el" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>, amrex::Real zref) noexcept</td></tr>
 <tr class="separator:a56bfc91c8ae13d3c3bc638a061e71e3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2acb4a49367234d8e4ee77fa8bede12a"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a">ustar_from_fluxes</a> (const <a class="el" href="structsimilarity__funs.html">similarity_funs</a> &amp;sfuns, amrex::Real zref, amrex::Real <a class="el" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>, amrex::Real umm, amrex::Real thv, amrex::Real bflux)</td></tr>
+<tr class="separator:a2acb4a49367234d8e4ee77fa8bede12a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a607a0f83f082fa826a3dc5031798d5d7"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__MOSTUtils_8H.html#a607a0f83f082fa826a3dc5031798d5d7">Compute_roughness</a> (amrex::Real zref, amrex::Real Olen, amrex::Real umm, amrex::Real ustar)</td></tr>
 <tr class="separator:a607a0f83f082fa826a3dc5031798d5d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -326,14 +328,15 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aERF__InitCustomPertVels__ScalarAdvDiff_8H_html_a3686b9abefe6dda622283bf7109e68fe"><div class="ttname"><a href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a></div><div class="ttdeci">Real z0</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPertVels_ScalarAdvDiff.H:12</div></div>
 <div class="ttc" id="aERF__MOSTUtils_8H_html_a3e75edbb1ca5fc37216da0216fd803c4"><div class="ttname"><a href="ERF__MOSTUtils_8H.html#a3e75edbb1ca5fc37216da0216fd803c4">inverted_roughness_lo</a></div><div class="ttdeci">constexpr amrex::Real inverted_roughness_lo</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:988</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="ERF__MOSTUtils_8H.html#a607a0f83f082fa826a3dc5031798d5d7">Compute_roughness()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__MOSTUtils_8H.html#a607a0f83f082fa826a3dc5031798d5d7">Compute_roughness()</a>, and <a class="el" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a">ustar_from_fluxes()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__MOSTUtils_8H_a56bfc91c8ae13d3c3bc638a061e71e3a_icgraph.png" border="0" usemap="#aERF__MOSTUtils_8H_a56bfc91c8ae13d3c3bc638a061e71e3a_icgraph" alt=""/></div>
 <map name="aERF__MOSTUtils_8H_a56bfc91c8ae13d3c3bc638a061e71e3a_icgraph" id="aERF__MOSTUtils_8H_a56bfc91c8ae13d3c3bc638a061e71e3a_icgraph">
-<area shape="rect" title=" " alt="" coords="429,57,627,84"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html#a607a0f83f082fa826a3dc5031798d5d7" title=" " alt="" coords="227,57,381,84"/>
+<area shape="rect" title=" " alt="" coords="429,45,627,72"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a607a0f83f082fa826a3dc5031798d5d7" title=" " alt="" coords="227,71,381,97"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a" title=" " alt="" coords="235,20,373,47"/>
 <area shape="rect" href="classSurfaceLayer.html#ad35eefe71ee96294dfab06727d316da9" title=" " alt="" coords="5,5,179,61"/>
 <area shape="rect" href="classSurfaceLayer.html#a570cc0844c149d7fda1d67aba6fb02d1" title=" " alt="" coords="6,86,178,127"/>
 </map>
@@ -543,22 +546,22 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l01023"></a><span class="lineno"> 1023</span>&#160;{</div>
-<div class="line"><a name="l01024"></a><span class="lineno"> 1024</span>&#160;    <a class="code" href="structsimilarity__funs.html">similarity_funs</a> sfuns;</div>
-<div class="line"><a name="l01025"></a><span class="lineno"> 1025</span>&#160;    amrex::Real zeta  = zref / <a class="code" href="namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ad6e699523a4bae904aafb6116e60c833">Olen</a>;</div>
-<div class="line"><a name="l01026"></a><span class="lineno"> 1026</span>&#160;    amrex::Real psi_m = sfuns.<a class="code" href="structsimilarity__funs.html#af2d77e837d453feccf9d5de094e1653b">calc_psi_m2</a>(zeta);</div>
-<div class="line"><a name="l01027"></a><span class="lineno"> 1027</span>&#160;    <span class="comment">// z0 = zref / exp(arg) is below the lower bound once arg &gt; log(zref / z0_lo),</span></div>
-<div class="line"><a name="l01028"></a><span class="lineno"> 1028</span>&#160;    <span class="comment">// so the bound is returned without evaluating exp(arg), which overflows when</span></div>
-<div class="line"><a name="l01029"></a><span class="lineno"> 1029</span>&#160;    <span class="comment">// u* sits at its floor of machine epsilon (zero stress: bulk_coeff with</span></div>
-<div class="line"><a name="l01030"></a><span class="lineno"> 1030</span>&#160;    <span class="comment">// Cd = 0, or an LSM that returns none). At or below the threshold exp(arg)</span></div>
-<div class="line"><a name="l01031"></a><span class="lineno"> 1031</span>&#160;    <span class="comment">// is finite and the inversion runs as before, so no other input changes.</span></div>
-<div class="line"><a name="l01032"></a><span class="lineno"> 1032</span>&#160;    <span class="keyword">const</span> amrex::Real arg = <a class="code" href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a>*umm/<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a> + psi_m;</div>
-<div class="line"><a name="l01033"></a><span class="lineno"> 1033</span>&#160;    <span class="keywordflow">if</span> (arg &gt; std::log(zref / <a class="code" href="ERF__MOSTUtils_8H.html#a3e75edbb1ca5fc37216da0216fd803c4">inverted_roughness_lo</a>)) {</div>
-<div class="line"><a name="l01034"></a><span class="lineno"> 1034</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a>(<a class="code" href="ERF__MOSTUtils_8H.html#a3e75edbb1ca5fc37216da0216fd803c4">inverted_roughness_lo</a>, zref);</div>
-<div class="line"><a name="l01035"></a><span class="lineno"> 1035</span>&#160;    }</div>
-<div class="line"><a name="l01036"></a><span class="lineno"> 1036</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>    = zref / std::exp(arg);</div>
-<div class="line"><a name="l01037"></a><span class="lineno"> 1037</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a>(<a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>, zref);</div>
-<div class="line"><a name="l01038"></a><span class="lineno"> 1038</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l01078"></a><span class="lineno"> 1078</span>&#160;{</div>
+<div class="line"><a name="l01079"></a><span class="lineno"> 1079</span>&#160;    <a class="code" href="structsimilarity__funs.html">similarity_funs</a> sfuns;</div>
+<div class="line"><a name="l01080"></a><span class="lineno"> 1080</span>&#160;    amrex::Real zeta  = zref / <a class="code" href="namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ad6e699523a4bae904aafb6116e60c833">Olen</a>;</div>
+<div class="line"><a name="l01081"></a><span class="lineno"> 1081</span>&#160;    amrex::Real psi_m = sfuns.<a class="code" href="structsimilarity__funs.html#af2d77e837d453feccf9d5de094e1653b">calc_psi_m2</a>(zeta);</div>
+<div class="line"><a name="l01082"></a><span class="lineno"> 1082</span>&#160;    <span class="comment">// z0 = zref / exp(arg) is below the lower bound once arg &gt; log(zref / z0_lo),</span></div>
+<div class="line"><a name="l01083"></a><span class="lineno"> 1083</span>&#160;    <span class="comment">// so the bound is returned without evaluating exp(arg), which overflows when</span></div>
+<div class="line"><a name="l01084"></a><span class="lineno"> 1084</span>&#160;    <span class="comment">// u* sits at its floor of machine epsilon (zero stress: bulk_coeff with</span></div>
+<div class="line"><a name="l01085"></a><span class="lineno"> 1085</span>&#160;    <span class="comment">// Cd = 0, or an LSM that returns none). At or below the threshold exp(arg)</span></div>
+<div class="line"><a name="l01086"></a><span class="lineno"> 1086</span>&#160;    <span class="comment">// is finite and the inversion runs as before, so no other input changes.</span></div>
+<div class="line"><a name="l01087"></a><span class="lineno"> 1087</span>&#160;    <span class="keyword">const</span> amrex::Real arg = <a class="code" href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a>*umm/<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a> + psi_m;</div>
+<div class="line"><a name="l01088"></a><span class="lineno"> 1088</span>&#160;    <span class="keywordflow">if</span> (arg &gt; std::log(zref / <a class="code" href="ERF__MOSTUtils_8H.html#a3e75edbb1ca5fc37216da0216fd803c4">inverted_roughness_lo</a>)) {</div>
+<div class="line"><a name="l01089"></a><span class="lineno"> 1089</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a>(<a class="code" href="ERF__MOSTUtils_8H.html#a3e75edbb1ca5fc37216da0216fd803c4">inverted_roughness_lo</a>, zref);</div>
+<div class="line"><a name="l01090"></a><span class="lineno"> 1090</span>&#160;    }</div>
+<div class="line"><a name="l01091"></a><span class="lineno"> 1091</span>&#160;    amrex::Real <a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>    = zref / std::exp(arg);</div>
+<div class="line"><a name="l01092"></a><span class="lineno"> 1092</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a>(<a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>, zref);</div>
+<div class="line"><a name="l01093"></a><span class="lineno"> 1093</span>&#160;}</div>
 <div class="ttc" id="aERF__Constants_8H_html_a0f51e1ef58cb9a3add46666cc98e6093"><div class="ttname"><a href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a></div><div class="ttdeci">constexpr amrex::Real KAPPA</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:66</div></div>
 <div class="ttc" id="aERF__MOSTUtils_8H_html_a56bfc91c8ae13d3c3bc638a061e71e3a"><div class="ttname"><a href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real bound_inverted_roughness(amrex::Real z0, amrex::Real zref) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:1001</div></div>
 <div class="ttc" id="anamespaceplotfile2d_html_a2dd8a06cb41059636688602f49bafad2ad6e699523a4bae904aafb6116e60c833"><div class="ttname"><a href="namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2ad6e699523a4bae904aafb6116e60c833">plotfile2d::DiagnosticID::Olen</a></div><div class="ttdeci">@ Olen</div></div>
@@ -752,7 +755,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00525"></a><span class="lineno">  525</span>&#160;}</div>
 <div class="ttc" id="aERF__MOSTUtils_8H_html_a346ecf6c2f47fea59f7620ded98e3668"><div class="ttname"><a href="ERF__MOSTUtils_8H.html#a346ecf6c2f47fea59f7620ded98e3668">most_bracket_floor</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real most_bracket_floor(amrex::Real C)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:61</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="structadiabatic.html#ad310e2d926e399d89dffcb5ec060988d">adiabatic::iterate_flux()</a>, <a class="el" href="structadiabatic__eb.html#a1c4d4c360bfc98c83596b21ed6e8b751">adiabatic_eb::iterate_flux()</a>, <a class="el" href="structadiabatic__mod__charnock.html#adb448818932dcacccd5b7b81394a6d55">adiabatic_mod_charnock::iterate_flux()</a>, <a class="el" href="structadiabatic__charnock.html#a934885ca943ddef47931168f22f5ce0b">adiabatic_charnock::iterate_flux()</a>, <a class="el" href="structadiabatic__donelan.html#aa0805adec86ded98e27f17877e2a7904">adiabatic_donelan::iterate_flux()</a>, <a class="el" href="structadiabatic__wave__coupled.html#ad4cdbc2ca98e6c762848e3e58c8774bf">adiabatic_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710">surface_flux_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9">surface_flux_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7">surface_flux_donelan::iterate_flux()</a>, <a class="el" href="structsurface__temp__charnock.html#a3501022e71af02c18494621bde2fb8be">surface_temp_charnock::iterate_flux()</a>, <a class="el" href="structsurface__temp__mod__charnock.html#ad46a3125a8d9e6c9cfd1c17d7d0a652f">surface_temp_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__temp__donelan.html#a3a47fedc36a9b7d3554c05fc0b836757">surface_temp_donelan::iterate_flux()</a>, <a class="el" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285">surface_flux_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__temp__wave__coupled.html#a99639bba8ffa55f8d545748906ceb842">surface_temp_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713">surface_flux::iterate_flux()</a>, <a class="el" href="structsurface__temp.html#a6fd833a5fef6c1525bd328766209e3f8">surface_temp::iterate_flux()</a>, <a class="el" href="structsurface__temp__eb.html#a11f2d0a3cac42e5d728ad9eb3abf2ab4">surface_temp_eb::iterate_flux()</a>, <a class="el" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085">surface_flux_eb::iterate_flux()</a>, <a class="el" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f">most_flux_outputs()</a>, and <a class="el" href="ERF__MOSTUtils_8H.html#a6a459d91cb1838b829e09a3157c7e4cc">most_rib_resid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structadiabatic.html#ad310e2d926e399d89dffcb5ec060988d">adiabatic::iterate_flux()</a>, <a class="el" href="structadiabatic__eb.html#a1c4d4c360bfc98c83596b21ed6e8b751">adiabatic_eb::iterate_flux()</a>, <a class="el" href="structadiabatic__mod__charnock.html#adb448818932dcacccd5b7b81394a6d55">adiabatic_mod_charnock::iterate_flux()</a>, <a class="el" href="structadiabatic__charnock.html#a934885ca943ddef47931168f22f5ce0b">adiabatic_charnock::iterate_flux()</a>, <a class="el" href="structadiabatic__donelan.html#aa0805adec86ded98e27f17877e2a7904">adiabatic_donelan::iterate_flux()</a>, <a class="el" href="structadiabatic__wave__coupled.html#ad4cdbc2ca98e6c762848e3e58c8774bf">adiabatic_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710">surface_flux_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9">surface_flux_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7">surface_flux_donelan::iterate_flux()</a>, <a class="el" href="structsurface__temp__charnock.html#a3501022e71af02c18494621bde2fb8be">surface_temp_charnock::iterate_flux()</a>, <a class="el" href="structsurface__temp__mod__charnock.html#ad46a3125a8d9e6c9cfd1c17d7d0a652f">surface_temp_mod_charnock::iterate_flux()</a>, <a class="el" href="structsurface__temp__donelan.html#a3a47fedc36a9b7d3554c05fc0b836757">surface_temp_donelan::iterate_flux()</a>, <a class="el" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285">surface_flux_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__temp__wave__coupled.html#a99639bba8ffa55f8d545748906ceb842">surface_temp_wave_coupled::iterate_flux()</a>, <a class="el" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713">surface_flux::iterate_flux()</a>, <a class="el" href="structsurface__temp.html#a6fd833a5fef6c1525bd328766209e3f8">surface_temp::iterate_flux()</a>, <a class="el" href="structsurface__temp__eb.html#a11f2d0a3cac42e5d728ad9eb3abf2ab4">surface_temp_eb::iterate_flux()</a>, <a class="el" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085">surface_flux_eb::iterate_flux()</a>, <a class="el" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f">most_flux_outputs()</a>, <a class="el" href="ERF__MOSTUtils_8H.html#a6a459d91cb1838b829e09a3157c7e4cc">most_rib_resid()</a>, and <a class="el" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a">ustar_from_fluxes()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -767,7 +770,7 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__MOSTUtils_8H_a4130b132abf1e31530d71d74a8fafa6c_icgraph.png" border="0" usemap="#aERF__MOSTUtils_8H_a4130b132abf1e31530d71d74a8fafa6c_icgraph" alt=""/></div>
 <map name="aERF__MOSTUtils_8H_a4130b132abf1e31530d71d74a8fafa6c_icgraph" id="aERF__MOSTUtils_8H_a4130b132abf1e31530d71d74a8fafa6c_icgraph">
-<area shape="rect" title=" " alt="" coords="785,547,896,573"/>
+<area shape="rect" title=" " alt="" coords="785,572,896,599"/>
 <area shape="rect" href="structadiabatic.html#ad310e2d926e399d89dffcb5ec060988d" title=" " alt="" coords="549,5,713,32"/>
 <area shape="rect" href="structadiabatic__eb.html#a1c4d4c360bfc98c83596b21ed6e8b751" title="Populate neutral MOST flux scales for an adiabatic EB surface." alt="" coords="537,56,724,83"/>
 <area shape="rect" href="structadiabatic__mod__charnock.html#adb448818932dcacccd5b7b81394a6d55" title=" " alt="" coords="539,107,723,149"/>
@@ -788,8 +791,10 @@ Here is the caller graph for this function:</div>
 <area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="269,673,476,700"/>
 <area shape="rect" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f" title=" " alt="" coords="559,521,702,548"/>
 <area shape="rect" href="ERF__MOSTUtils_8H.html#a6a459d91cb1838b829e09a3157c7e4cc" title=" " alt="" coords="571,1037,690,1064"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a" title=" " alt="" coords="561,1196,700,1223"/>
 <area shape="rect" href="ERF__MOSTUtils_8H.html#a2cca6324eaa3b4c1549e0cc5f02fa3ad" title=" " alt="" coords="280,1037,465,1064"/>
 <area shape="rect" href="ERF__MOSTUtils_8H.html#a8cc28924f8de08db9fc3dd5f4089cf5a" title=" " alt="" coords="290,1088,455,1115"/>
+<area shape="rect" href="classSurfaceLayer.html#ad35eefe71ee96294dfab06727d316da9" title=" " alt="" coords="286,1189,459,1245"/>
 </map>
 </div>
 
@@ -829,31 +834,33 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__MOSTUtils_8H_a346ecf6c2f47fea59f7620ded98e3668_icgraph.png" border="0" usemap="#aERF__MOSTUtils_8H_a346ecf6c2f47fea59f7620ded98e3668_icgraph" alt=""/></div>
 <map name="aERF__MOSTUtils_8H_a346ecf6c2f47fea59f7620ded98e3668_icgraph" id="aERF__MOSTUtils_8H_a346ecf6c2f47fea59f7620ded98e3668_icgraph">
-<area shape="rect" title=" " alt="" coords="944,501,1091,528"/>
-<area shape="rect" href="structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893" title=" " alt="" coords="554,98,707,139"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c" title=" " alt="" coords="785,526,896,553"/>
-<area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="289,19,456,60"/>
-<area shape="rect" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9" title=" " alt="" coords="271,84,474,126"/>
-<area shape="rect" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7" title=" " alt="" coords="293,150,453,191"/>
-<area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="272,215,473,256"/>
-<area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="281,281,464,308"/>
-<area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="269,332,476,358"/>
-<area shape="rect" href="structadiabatic.html#ad310e2d926e399d89dffcb5ec060988d" title=" " alt="" coords="549,417,713,444"/>
-<area shape="rect" href="structadiabatic__eb.html#a1c4d4c360bfc98c83596b21ed6e8b751" title="Populate neutral MOST flux scales for an adiabatic EB surface." alt="" coords="537,468,724,494"/>
-<area shape="rect" href="structadiabatic__mod__charnock.html#adb448818932dcacccd5b7b81394a6d55" title=" " alt="" coords="539,519,723,560"/>
-<area shape="rect" href="structadiabatic__charnock.html#a934885ca943ddef47931168f22f5ce0b" title=" " alt="" coords="557,584,705,626"/>
-<area shape="rect" href="structadiabatic__donelan.html#aa0805adec86ded98e27f17877e2a7904" title=" " alt="" coords="556,650,705,691"/>
-<area shape="rect" href="structadiabatic__wave__coupled.html#ad4cdbc2ca98e6c762848e3e58c8774bf" title=" " alt="" coords="539,715,722,756"/>
-<area shape="rect" href="structsurface__temp__charnock.html#a3501022e71af02c18494621bde2fb8be" title=" " alt="" coords="542,780,719,822"/>
-<area shape="rect" href="structsurface__temp__mod__charnock.html#ad46a3125a8d9e6c9cfd1c17d7d0a652f" title=" " alt="" coords="524,846,737,887"/>
-<area shape="rect" href="structsurface__temp__donelan.html#a3a47fedc36a9b7d3554c05fc0b836757" title=" " alt="" coords="545,911,716,952"/>
-<area shape="rect" href="structsurface__temp__wave__coupled.html#a99639bba8ffa55f8d545748906ceb842" title=" " alt="" coords="525,976,736,1018"/>
-<area shape="rect" href="structsurface__temp.html#a6fd833a5fef6c1525bd328766209e3f8" title=" " alt="" coords="17,1093,210,1120"/>
-<area shape="rect" href="structsurface__temp__eb.html#a11f2d0a3cac42e5d728ad9eb3abf2ab4" title="Iterate MOST stability functions and update surface flux scales." alt="" coords="5,1144,221,1170"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f" title=" " alt="" coords="559,214,702,241"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html#a6a459d91cb1838b829e09a3157c7e4cc" title=" " alt="" coords="571,1093,690,1120"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html#a2cca6324eaa3b4c1549e0cc5f02fa3ad" title=" " alt="" coords="280,1093,465,1120"/>
-<area shape="rect" href="ERF__MOSTUtils_8H.html#a8cc28924f8de08db9fc3dd5f4089cf5a" title=" " alt="" coords="290,1144,455,1170"/>
+<area shape="rect" title=" " alt="" coords="944,518,1091,544"/>
+<area shape="rect" href="structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893" title=" " alt="" coords="554,198,707,240"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c" title=" " alt="" coords="785,543,896,570"/>
+<area shape="rect" href="structsurface__flux__charnock.html#a8e6ddb9e2eac678c1e7bbf95aee6e710" title=" " alt="" coords="289,9,456,50"/>
+<area shape="rect" href="structsurface__flux__mod__charnock.html#a23f28b507477e760ce15dae3420e75c9" title=" " alt="" coords="271,74,474,116"/>
+<area shape="rect" href="structsurface__flux__donelan.html#aed90f8d0aee3cdc3ac8b177aaf8b70c7" title=" " alt="" coords="293,140,453,181"/>
+<area shape="rect" href="structsurface__flux__wave__coupled.html#af713fd6bc030236b345f39de9801a285" title=" " alt="" coords="272,257,473,298"/>
+<area shape="rect" href="structsurface__flux.html#a6327a8246ae840acf1e96863ae767713" title=" " alt="" coords="281,206,464,232"/>
+<area shape="rect" href="structsurface__flux__eb.html#ab48baaade873c7dd4b539d33f7fa9085" title="Iterate MOST stability functions and update implied surface values." alt="" coords="269,323,476,350"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a" title=" " alt="" coords="303,395,442,422"/>
+<area shape="rect" href="classSurfaceLayer.html#ad35eefe71ee96294dfab06727d316da9" title=" " alt="" coords="27,380,200,436"/>
+<area shape="rect" href="structadiabatic.html#ad310e2d926e399d89dffcb5ec060988d" title=" " alt="" coords="549,619,713,646"/>
+<area shape="rect" href="structadiabatic__eb.html#a1c4d4c360bfc98c83596b21ed6e8b751" title="Populate neutral MOST flux scales for an adiabatic EB surface." alt="" coords="537,670,724,696"/>
+<area shape="rect" href="structadiabatic__mod__charnock.html#adb448818932dcacccd5b7b81394a6d55" title=" " alt="" coords="539,721,723,762"/>
+<area shape="rect" href="structadiabatic__charnock.html#a934885ca943ddef47931168f22f5ce0b" title=" " alt="" coords="557,786,705,828"/>
+<area shape="rect" href="structadiabatic__donelan.html#aa0805adec86ded98e27f17877e2a7904" title=" " alt="" coords="556,852,705,893"/>
+<area shape="rect" href="structadiabatic__wave__coupled.html#ad4cdbc2ca98e6c762848e3e58c8774bf" title=" " alt="" coords="539,917,722,958"/>
+<area shape="rect" href="structsurface__temp__charnock.html#a3501022e71af02c18494621bde2fb8be" title=" " alt="" coords="542,982,719,1024"/>
+<area shape="rect" href="structsurface__temp__mod__charnock.html#ad46a3125a8d9e6c9cfd1c17d7d0a652f" title=" " alt="" coords="524,1048,737,1089"/>
+<area shape="rect" href="structsurface__temp__donelan.html#a3a47fedc36a9b7d3554c05fc0b836757" title=" " alt="" coords="545,1113,716,1154"/>
+<area shape="rect" href="structsurface__temp__wave__coupled.html#a99639bba8ffa55f8d545748906ceb842" title=" " alt="" coords="525,1178,736,1220"/>
+<area shape="rect" href="structsurface__temp.html#a6fd833a5fef6c1525bd328766209e3f8" title=" " alt="" coords="17,547,210,574"/>
+<area shape="rect" href="structsurface__temp__eb.html#a11f2d0a3cac42e5d728ad9eb3abf2ab4" title="Iterate MOST stability functions and update surface flux scales." alt="" coords="5,496,221,523"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f" title=" " alt="" coords="559,147,702,174"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a6a459d91cb1838b829e09a3157c7e4cc" title=" " alt="" coords="571,518,690,544"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a2cca6324eaa3b4c1549e0cc5f02fa3ad" title=" " alt="" coords="280,547,465,574"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a8cc28924f8de08db9fc3dd5f4089cf5a" title=" " alt="" coords="290,496,455,523"/>
 </map>
 </div>
 
@@ -1671,6 +1678,131 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a2acb4a49367234d8e4ee77fa8bede12a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2acb4a49367234d8e4ee77fa8bede12a">&#9670;&nbsp;</a></span>ustar_from_fluxes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ustar_from_fluxes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structsimilarity__funs.html">similarity_funs</a> &amp;&#160;</td>
+          <td class="paramname"><em>sfuns</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>zref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>z0</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>umm</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>thv</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">amrex::Real&#160;</td>
+          <td class="paramname"><em>bflux</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Friction velocity of the log law for given kinematic surface fluxes.</p>
+<p>Stable side: the similarity functions of the prescribed-flux kernels (ERF_MOSTStress.H), with z/L held at the same point as theirs. The downward flux a wind can carry, u*^3 z/L, has its maximum at the fold (<a class="el" href="structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893">similarity_funs::calc_zeta_fold</a>); u* of a stronger flux is that of the fold, not the vanishing one of the branch beyond it. Unstable side: the functions Compute_roughness inverts.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">sfuns</td><td>similarity functions of the surface layer </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">zref</td><td>reference height for the wind speed </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">z0</td><td>roughness length </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">umm</td><td>horizontal wind speed magnitude at zref </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">thv</td><td>virtual potential temperature </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bflux</td><td>kinematic virtual potential temperature flux, positive upward </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><a name="l01033"></a><span class="lineno"> 1033</span>&#160;{</div>
+<div class="line"><a name="l01034"></a><span class="lineno"> 1034</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceRealBdyVars.html#a625c7f71a96aef964b16933c4569cabfa18f2b09699f8c7ee3796d766f288f411">U</a> = amrex::max(umm, amrex::Real(0.1)); <span class="comment">// the calm-air floor of ERF_MOSTStress.H</span></div>
+<div class="line"><a name="l01035"></a><span class="lineno"> 1035</span>&#160;    <span class="keyword">const</span> amrex::Real C = std::log(zref / <a class="code" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a">bound_inverted_roughness</a>(<a class="code" href="ERF__InitCustomPertVels__ScalarAdvDiff_8H.html#a3686b9abefe6dda622283bf7109e68fe">z0</a>, zref));</div>
+<div class="line"><a name="l01036"></a><span class="lineno"> 1036</span>&#160;    constexpr amrex::Real us_min = <a class="code" href="ERF__MOSTUtils_8H.html#a0ce60c50cb38da027ce6fdcc3621b27c">most_min_ustar</a>; <span class="comment">// a copy: max takes its arguments by reference</span></div>
+<div class="line"><a name="l01037"></a><span class="lineno"> 1037</span>&#160;    <span class="comment">// z/L = b / u*^3</span></div>
+<div class="line"><a name="l01038"></a><span class="lineno"> 1038</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = -zref * <a class="code" href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a> * <a class="code" href="ERF__Constants_8H.html#ac2d0c304ab1117368778efcda612de43">CONST_GRAV</a> * bflux / thv;</div>
+<div class="line"><a name="l01039"></a><span class="lineno"> 1039</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> &gt; <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>) {</div>
+<div class="line"><a name="l01040"></a><span class="lineno"> 1040</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> ustar_of = [&amp;] (amrex::Real zeta) { <span class="keywordflow">return</span> <a class="code" href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a> * <a class="code" href="namespaceRealBdyVars.html#a625c7f71a96aef964b16933c4569cabfa18f2b09699f8c7ee3796d766f288f411">U</a> / <a class="code" href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c">most_bracket</a>(C, sfuns.<a class="code" href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2">calc_psi_m</a>(zeta)); };</div>
+<div class="line"><a name="l01041"></a><span class="lineno"> 1041</span>&#160;        <span class="comment">// u*^3 z/L rises with z/L up to the fold: bisect for the z/L that carries the flux</span></div>
+<div class="line"><a name="l01042"></a><span class="lineno"> 1042</span>&#160;        amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
+<div class="line"><a name="l01043"></a><span class="lineno"> 1043</span>&#160;        amrex::Real <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = sfuns.<a class="code" href="structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893">calc_zeta_fold</a>(C);</div>
+<div class="line"><a name="l01044"></a><span class="lineno"> 1044</span>&#160;        <span class="keyword">const</span> amrex::Real us_fold = ustar_of(hi);</div>
+<div class="line"><a name="l01045"></a><span class="lineno"> 1045</span>&#160;        <span class="keywordflow">if</span> (hi * us_fold*us_fold*us_fold &lt;= <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) { <span class="keywordflow">return</span> amrex::max(us_fold, us_min); }</div>
+<div class="line"><a name="l01046"></a><span class="lineno"> 1046</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; 40; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l01047"></a><span class="lineno"> 1047</span>&#160;            <span class="keyword">const</span> amrex::Real mid = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (<a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> + <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a>);</div>
+<div class="line"><a name="l01048"></a><span class="lineno"> 1048</span>&#160;            <span class="keyword">const</span> amrex::Real us  = ustar_of(mid);</div>
+<div class="line"><a name="l01049"></a><span class="lineno"> 1049</span>&#160;            <span class="keywordflow">if</span> (mid * us*us*us &lt; <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) { <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">lo</a> = mid; } <span class="keywordflow">else</span> { <a class="code" href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">hi</a> = mid; }</div>
+<div class="line"><a name="l01050"></a><span class="lineno"> 1050</span>&#160;        }</div>
+<div class="line"><a name="l01051"></a><span class="lineno"> 1051</span>&#160;        <span class="keywordflow">return</span> amrex::max(ustar_of(<a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (lo + hi)), us_min);</div>
+<div class="line"><a name="l01052"></a><span class="lineno"> 1052</span>&#160;    }</div>
+<div class="line"><a name="l01053"></a><span class="lineno"> 1053</span>&#160;    amrex::Real <a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a> = <a class="code" href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a> * <a class="code" href="namespaceRealBdyVars.html#a625c7f71a96aef964b16933c4569cabfa18f2b09699f8c7ee3796d766f288f411">U</a> / C;</div>
+<div class="line"><a name="l01054"></a><span class="lineno"> 1054</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> = 0; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt; 30; ++<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l01055"></a><span class="lineno"> 1055</span>&#160;        <span class="keyword">const</span> amrex::Real us   = amrex::max(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a>, us_min);</div>
+<div class="line"><a name="l01056"></a><span class="lineno"> 1056</span>&#160;        <span class="keyword">const</span> amrex::Real zeta = amrex::max(<a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> / (us*us*us), amrex::Real(-10.0));</div>
+<div class="line"><a name="l01057"></a><span class="lineno"> 1057</span>&#160;        <span class="keyword">const</span> amrex::Real next = <a class="code" href="ERF__Constants_8H.html#a0f51e1ef58cb9a3add46666cc98e6093">KAPPA</a> * <a class="code" href="namespaceRealBdyVars.html#a625c7f71a96aef964b16933c4569cabfa18f2b09699f8c7ee3796d766f288f411">U</a> / amrex::max(C - sfuns.<a class="code" href="structsimilarity__funs.html#af2d77e837d453feccf9d5de094e1653b">calc_psi_m2</a>(zeta), amrex::Real(0.25)*C);</div>
+<div class="line"><a name="l01058"></a><span class="lineno"> 1058</span>&#160;        <a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a> = amrex::Real(0.5) * (<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a> + next);</div>
+<div class="line"><a name="l01059"></a><span class="lineno"> 1059</span>&#160;    }</div>
+<div class="line"><a name="l01060"></a><span class="lineno"> 1060</span>&#160;    <span class="keywordflow">return</span> amrex::max(<a class="code" href="namespaceLsmVar__SLM.html#aade57530ecba051b2aa9978992798ad4a1a45ac653f8c67fcd92f798c680f514e">ustar</a>, us_min);</div>
+<div class="line"><a name="l01061"></a><span class="lineno"> 1061</span>&#160;}</div>
+<div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca49f68a5c8493ec2c0bf489821c21fc3b">OpenSide::hi</a></div><div class="ttdeci">@ hi</div></div>
+<div class="ttc" id="aERF__Advection_8H_html_a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe"><div class="ttname"><a href="ERF__Advection_8H.html#a3cc8de22318f19d5e4c9c1a41c47b59ca7ce8636c076f5f42316676f7ca5ccfbe">OpenSide::lo</a></div><div class="ttdeci">@ lo</div></div>
+<div class="ttc" id="anamespaceRealBdyVars_html_a625c7f71a96aef964b16933c4569cabfa18f2b09699f8c7ee3796d766f288f411"><div class="ttname"><a href="namespaceRealBdyVars.html#a625c7f71a96aef964b16933c4569cabfa18f2b09699f8c7ee3796d766f288f411">RealBdyVars::U</a></div><div class="ttdeci">@ U</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:178</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a21cb206b0dd78dc2ac7211de8dbcb8d2"><div class="ttname"><a href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2">similarity_funs::calc_psi_m</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real calc_psi_m(amrex::Real zeta) const</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:234</div></div>
+<div class="ttc" id="astructsimilarity__funs_html_a61ce8bed71f6ba44607c2c313217c893"><div class="ttname"><a href="structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893">similarity_funs::calc_zeta_fold</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real calc_zeta_fold(amrex::Real C) const</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:350</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classSurfaceLayer.html#ad35eefe71ee96294dfab06727d316da9">SurfaceLayer::compute_sfc_params_from_lsm_fluxes()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_cgraph.png" border="0" usemap="#aERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_cgraph" alt=""/></div>
+<map name="aERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_cgraph" id="aERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_cgraph">
+<area shape="rect" title=" " alt="" coords="5,129,144,156"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a56bfc91c8ae13d3c3bc638a061e71e3a" title=" " alt="" coords="192,5,389,32"/>
+<area shape="rect" href="structsimilarity__funs.html#a21cb206b0dd78dc2ac7211de8dbcb8d2" title=" " alt="" coords="214,57,367,98"/>
+<area shape="rect" href="structsimilarity__funs.html#af2d77e837d453feccf9d5de094e1653b" title=" " alt="" coords="214,122,367,163"/>
+<area shape="rect" href="structsimilarity__funs.html#a61ce8bed71f6ba44607c2c313217c893" title=" " alt="" coords="214,187,367,229"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c" title=" " alt="" coords="235,253,346,280"/>
+<area shape="rect" href="structsimilarity__funs.html#a2e7b6f6e771c53a23c39c630840b7555" title=" " alt="" coords="437,64,621,91"/>
+<area shape="rect" href="ERF__MOSTUtils_8H.html#a346ecf6c2f47fea59f7620ded98e3668" title=" " alt="" coords="456,224,603,251"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="ERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_icgraph.png" border="0" usemap="#aERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_icgraph" alt=""/></div>
+<map name="aERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_icgraph" id="aERF__MOSTUtils_8H_a2acb4a49367234d8e4ee77fa8bede12a_icgraph">
+<area shape="rect" title=" " alt="" coords="227,20,365,47"/>
+<area shape="rect" href="classSurfaceLayer.html#ad35eefe71ee96294dfab06727d316da9" title=" " alt="" coords="5,5,179,61"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a14e77f8504faa0fd3976b6b4fd12376e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a14e77f8504faa0fd3976b6b4fd12376e">&#9670;&nbsp;</a></span>WaveCoupled_roughness()</h2>
 
@@ -1814,7 +1946,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Minimum friction velocity [m/s] of the prescribed-flux kernels' outputs (see most_flux_outputs). </p>
 
-<p class="reference">Referenced by <a class="el" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f">most_flux_outputs()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ERF__MOSTUtils_8H.html#a7abca698fd094b0b7d38ce151b6b219f">most_flux_outputs()</a>, and <a class="el" href="ERF__MOSTUtils_8H.html#a2acb4a49367234d8e4ee77fa8bede12a">ustar_from_fluxes()</a>.</p>
 
 </div>
 </div>
