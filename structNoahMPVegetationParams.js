@@ -5,6 +5,9 @@ var structNoahMPVegetationParams =
     [ "rgl", "structNoahMPVegetationParams.html#ad7483a9bc13c620ae46620ce3a8d5f78", null ],
     [ "rs_max", "structNoahMPVegetationParams.html#aeea133b1b57b051db78aa3433ee71395", null ],
     [ "rs_min", "structNoahMPVegetationParams.html#a26e25f3cb55e5f351fb2eaae3424a578", null ],
+    [ "slope", "structNoahMPVegetationParams.html#aa5045b7d649deaa2c58db5f335808d02", null ],
+    [ "t_min", "structNoahMPVegetationParams.html#a8576ffa40a76a40824df45c2cb24a266", null ],
     [ "t_opt", "structNoahMPVegetationParams.html#a16843e12e5354b8eb843a1a5768e2c2b", null ],
+    [ "vcmax25", "structNoahMPVegetationParams.html#aa68582f5d1565042b171f941861b988f", null ],
     [ "z0", "structNoahMPVegetationParams.html#a6ab57aad3855b53674176eee062e5f9f", null ]
 ];

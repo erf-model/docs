@@ -210,6 +210,7 @@ var hierarchy =
     [ "LatLonLocation", "structLatLonLocation.html", null ],
     [ "LatLonMap", "classLatLonMap.html", null ],
     [ "erf_sbm::LayoutValidation", "structerf__sbm_1_1LayoutValidation.html", null ],
+    [ "erf_ball_berry::Leaf", "structerf__ball__berry_1_1Leaf.html", null ],
     [ "erf_checkpoint_surface_temperature::LegacyConversionFailure", "structerf__checkpoint__surface__temperature_1_1LegacyConversionFailure.html", null ],
     [ "TopographicShading::Level", "structTopographicShading_1_1Level.html", null ],
     [ "MassSource::LevelGeometry", "structMassSource_1_1LevelGeometry.html", null ],

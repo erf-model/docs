@@ -1,5 +1,13 @@
 var NAVTREEINDEX3 =
 {
+"ERF__Derive_8H.html#a4ae8445c6757b1d0c873e2d4145c1da8":[3,0,1,38,2],
+"ERF__Derive_8H.html#a5127108ae170cb6cfd08886bc34eafc6":[3,0,1,38,20],
+"ERF__Derive_8H.html#a73c1e1bed53bf6998df09bfd3a01a961":[3,0,1,38,6],
+"ERF__Derive_8H.html#a95e8691e3da0b2cf93da2c92e4b973c5":[3,0,1,38,9],
+"ERF__Derive_8H.html#a9935603239fe8510b11179da8e76c39c":[3,0,1,38,13],
+"ERF__Derive_8H.html#ab56d67d467e4381278f3a4ee05d8ac2d":[3,0,1,38,5],
+"ERF__Derive_8H.html#ab8401b563552e46bf3af5e01a6c1894d":[3,0,1,38,3],
+"ERF__Derive_8H.html#ac149fb421d49cbdb1804fbbe2472a307":[3,0,1,38,10],
 "ERF__Derive_8H.html#ac2d2ebac30723dca1d6cac4d24137fe4":[3,0,1,38,18],
 "ERF__Derive_8H.html#ad03a3bd2f99f29c605c4c8332620e0b2":[3,0,1,38,21],
 "ERF__Derive_8H.html#ad2a98426b3ae7eccfb19578dd593c7aa":[3,0,1,38,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX3 =
 "ERF__FireAtmCoupling_8H.html#a9c7da5b6db69337c08064775128e1c18":[3,0,1,9,0,4],
 "ERF__FireAtmCoupling_8H.html#ab8df218b3292f7535a992f01ecac5ca0":[3,0,1,9,0,2],
 "ERF__FireAtmCoupling_8H_source.html":[3,0,1,9,0],
-"ERF__FireCoupler_8H.html":[3,0,1,9,2],
-"ERF__FireCoupler_8H_source.html":[3,0,1,9,2],
-"ERF__FireCoupler_8cpp.html":[3,0,1,9,1],
-"ERF__FireCouplingParams_8H.html":[3,0,1,9,4],
-"ERF__FireCouplingParams_8H_source.html":[3,0,1,9,4],
-"ERF__FireCouplingParams_8cpp.html":[3,0,1,9,3],
-"ERF__FireEngineRegistry_8H.html":[3,0,1,9,7],
-"ERF__FireEngineRegistry_8H.html#a3255c70a5efc9107da7db675a00ea0c3":[3,0,1,9,7,6],
-"ERF__FireEngineRegistry_8H.html#a632bf27a3b7548aa5a5063f9f31e07b0":[3,0,1,9,7,5]
+"ERF__FireCoupler_8H.html":[3,0,1,9,2]
 };

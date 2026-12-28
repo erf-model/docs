@@ -96,7 +96,7 @@ Collaboration diagram for NoahMPVegetationParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structNoahMPVegetationParams__coll__graph.png" border="0" usemap="#aNoahMPVegetationParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aNoahMPVegetationParams_coll__map" id="aNoahMPVegetationParams_coll__map">
-<area shape="rect" title=" " alt="" coords="5,183,200,209"/>
+<area shape="rect" title=" " alt="" coords="5,241,200,268"/>
 <area shape="rect" title=" " alt="" coords="77,5,128,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
@@ -121,6 +121,15 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a6ab57aad3855b53674176eee062e5f9f"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a6ab57aad3855b53674176eee062e5f9f">z0</a></td></tr>
 <tr class="memdesc:a6ab57aad3855b53674176eee062e5f9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Z0MVT momentum roughness length of the vegetation [m].  <a href="structNoahMPVegetationParams.html#a6ab57aad3855b53674176eee062e5f9f">More...</a><br /></td></tr>
 <tr class="separator:a6ab57aad3855b53674176eee062e5f9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa68582f5d1565042b171f941861b988f"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#aa68582f5d1565042b171f941861b988f">vcmax25</a></td></tr>
+<tr class="memdesc:aa68582f5d1565042b171f941861b988f"><td class="mdescLeft">&#160;</td><td class="mdescRight">VCMX25 maximum rate of carboxylation at 25 C [umol CO2/m^2/s].  <a href="structNoahMPVegetationParams.html#aa68582f5d1565042b171f941861b988f">More...</a><br /></td></tr>
+<tr class="separator:aa68582f5d1565042b171f941861b988f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa5045b7d649deaa2c58db5f335808d02"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#aa5045b7d649deaa2c58db5f335808d02">slope</a></td></tr>
+<tr class="memdesc:aa5045b7d649deaa2c58db5f335808d02"><td class="mdescLeft">&#160;</td><td class="mdescRight">MP slope of the conductance-photosynthesis relationship [1].  <a href="structNoahMPVegetationParams.html#aa5045b7d649deaa2c58db5f335808d02">More...</a><br /></td></tr>
+<tr class="separator:aa5045b7d649deaa2c58db5f335808d02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8576ffa40a76a40824df45c2cb24a266"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a8576ffa40a76a40824df45c2cb24a266">t_min</a></td></tr>
+<tr class="memdesc:a8576ffa40a76a40824df45c2cb24a266"><td class="mdescLeft">&#160;</td><td class="mdescRight">TMIN minimum temperature for photosynthesis [K].  <a href="structNoahMPVegetationParams.html#a8576ffa40a76a40824df45c2cb24a266">More...</a><br /></td></tr>
+<tr class="separator:a8576ffa40a76a40824df45c2cb24a266"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a119a457a86fcaceeb4f5a96cfab66181"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a119a457a86fcaceeb4f5a96cfab66181">lai</a> [12]</td></tr>
 <tr class="memdesc:a119a457a86fcaceeb4f5a96cfab66181"><td class="mdescLeft">&#160;</td><td class="mdescRight">LAI_JAN ... LAI_DEC monthly leaf area index [m^2/m^2].  <a href="structNoahMPVegetationParams.html#a119a457a86fcaceeb4f5a96cfab66181">More...</a><br /></td></tr>
 <tr class="separator:a119a457a86fcaceeb4f5a96cfab66181"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -216,6 +225,42 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa5045b7d649deaa2c58db5f335808d02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5045b7d649deaa2c58db5f335808d02">&#9670;&nbsp;</a></span>slope</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real NoahMPVegetationParams::slope</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>MP slope of the conductance-photosynthesis relationship [1]. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
+<a id="a8576ffa40a76a40824df45c2cb24a266"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8576ffa40a76a40824df45c2cb24a266">&#9670;&nbsp;</a></span>t_min</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real NoahMPVegetationParams::t_min</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>TMIN minimum temperature for photosynthesis [K]. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
 <a id="a16843e12e5354b8eb843a1a5768e2c2b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a16843e12e5354b8eb843a1a5768e2c2b">&#9670;&nbsp;</a></span>t_opt</h2>
 
@@ -229,6 +274,24 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>TOPT optimum transpiration air temperature [K]. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
+<a id="aa68582f5d1565042b171f941861b988f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa68582f5d1565042b171f941861b988f">&#9670;&nbsp;</a></span>vcmax25</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real NoahMPVegetationParams::vcmax25</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>VCMX25 maximum rate of carboxylation at 25 C [umol CO2/m^2/s]. </p>
 
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
 

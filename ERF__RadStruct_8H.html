@@ -214,6 +214,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a7774bcb49f4896fcdcd7c23bc55a68cc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadStruct_8H.html#a7774bcb49f4896fcdcd7c23bc55a68cc">AMREX_ENUM</a> (SEBTurbulentFluxSource, <a class="el" href="classSurfaceLayer.html">SurfaceLayer</a>, Defaults)</td></tr>
 <tr class="memdesc:a7774bcb49f4896fcdcd7c23bc55a68cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the simplified surface energy balance takes its sensible (H) and latent (LE) heat fluxes from when no land-surface model supplies them.  <a href="ERF__RadStruct_8H.html#a7774bcb49f4896fcdcd7c23bc55a68cc">More...</a><br /></td></tr>
 <tr class="separator:a7774bcb49f4896fcdcd7c23bc55a68cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a882eccc0fc06548e3c7e047299f85518"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadStruct_8H.html#a882eccc0fc06548e3c7e047299f85518">AMREX_ENUM</a> (SEBStomatalResistance, Jarvis, BallBerry)</td></tr>
+<tr class="memdesc:a882eccc0fc06548e3c7e047299f85518"><td class="mdescLeft">&#160;</td><td class="mdescRight">The stomatal model of the canopy resistance (erf.radiation.seb_stomatal_resistance).  <a href="ERF__RadStruct_8H.html#a882eccc0fc06548e3c7e047299f85518">More...</a><br /></td></tr>
+<tr class="separator:a882eccc0fc06548e3c7e047299f85518"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1645fb5d36c1dc243271358943797223"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__RadStruct_8H.html#a1645fb5d36c1dc243271358943797223">AMREX_ENUM</a> (SEBPrecipitationSource, None, <a class="el" href="classMicrophysics.html">Microphysics</a>)</td></tr>
 <tr class="memdesc:a1645fb5d36c1dc243271358943797223"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the force-restore surface takes its rain from (ERF_ForceRestoreHydrology.H).  <a href="ERF__RadStruct_8H.html#a1645fb5d36c1dc243271358943797223">More...</a><br /></td></tr>
 <tr class="separator:a1645fb5d36c1dc243271358943797223"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -222,7 +225,7 @@ Functions</h2></td></tr>
 <div class="textblock"><p><a class="el" href="classRadiation.html">Radiation</a> model type and control parameters. </p>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="a9a6d6e754b1df55cb2827921ecebd3c5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9a6d6e754b1df55cb2827921ecebd3c5">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a6d6e754b1df55cb2827921ecebd3c5">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[1/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -269,7 +272,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a1645fb5d36c1dc243271358943797223"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1645fb5d36c1dc243271358943797223">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1645fb5d36c1dc243271358943797223">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[2/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -308,8 +311,48 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a882eccc0fc06548e3c7e047299f85518"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a882eccc0fc06548e3c7e047299f85518">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[3/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_ENUM </td>
+          <td>(</td>
+          <td class="paramtype">SEBStomatalResistance&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Jarvis&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">BallBerry&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The stomatal model of the canopy resistance (erf.radiation.seb_stomatal_resistance). </p>
+<ul>
+<li>Jarvis: factors for light, temperature, vapor deficit and soil water on RS, the form of Noah-MP's canopy-resistance option 2 (ERF_SimplifiedSEB.H).</li>
+<li>BallBerry: conductance from photosynthesis and humidity, Noah-MP's option 1, its default (ERF_BallBerry.H). </li>
+</ul>
+
+</div>
+</div>
 <a id="a7774bcb49f4896fcdcd7c23bc55a68cc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7774bcb49f4896fcdcd7c23bc55a68cc">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7774bcb49f4896fcdcd7c23bc55a68cc">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[4/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -349,7 +392,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a5ac3c926c601f22b75bcefe9df414800"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ac3c926c601f22b75bcefe9df414800">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ac3c926c601f22b75bcefe9df414800">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[5/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -389,7 +432,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a5e8cab83c627850a8743a6b29beb2d21"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e8cab83c627850a8743a6b29beb2d21">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[5/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e8cab83c627850a8743a6b29beb2d21">&#9670;&nbsp;</a></span>AMREX_ENUM() <span class="overload">[6/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

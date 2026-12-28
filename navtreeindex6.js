@@ -1,5 +1,13 @@
 var NAVTREEINDEX6 =
 {
+"ERF__IndexDefines_8H.html#a9ab6bf01b348d4b7cef99f3655c9dbb2":[3,0,1,40,9],
+"ERF__IndexDefines_8H.html#a9cdf9eec96791d8431ba6882a0d733e0":[3,0,1,40,35],
+"ERF__IndexDefines_8H.html#aa965e9988f14d5d2a5aef4a942168a15":[3,0,1,40,27],
+"ERF__IndexDefines_8H.html#aa9d1308b0d214f7bfbe9b8c11c4176b7":[3,0,1,40,21],
+"ERF__IndexDefines_8H.html#aabb4e193af171369deb24f5057c12187":[3,0,1,40,42],
+"ERF__IndexDefines_8H.html#aae057dae5f599b944184a0ecf7801064":[3,0,1,40,32],
+"ERF__IndexDefines_8H.html#ab3ef8f76b11f8f21937d4c70231c56e4":[3,0,1,40,18],
+"ERF__IndexDefines_8H.html#abe217ca1b1d100196fa512e1f7153759":[3,0,1,40,34],
 "ERF__IndexDefines_8H.html#abe87e298e9d558e0659a67ad3b9be71f":[3,0,1,40,2],
 "ERF__IndexDefines_8H.html#ac46d015fd5b1ee0060bbaf22e79113e7":[3,0,1,40,31],
 "ERF__IndexDefines_8H.html#ac6f3d51b14f04acc045d644f32375c6d":[3,0,1,40,14],
@@ -241,13 +249,5 @@ var NAVTREEINDEX6 =
 "ERF__InitCustomPertVels__DataAssimilation__ISV_8H.html#ae478668870b1a908d8b34d2ce5e25129":[3,0,1,23,38,22],
 "ERF__InitCustomPertVels__DataAssimilation__ISV_8H.html#afc76506e900c68bcbf23487e6ac15b82":[3,0,1,23,38,7],
 "ERF__InitCustomPertVels__DataAssimilation__ISV_8H_source.html":[3,0,1,23,38],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html":[3,0,1,23,39],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#a05a6cf5425ee9d277307ab329feed8df":[3,0,1,23,39,8],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#a25b93804556621317b9c537f906af664":[3,0,1,23,39,5],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#a3e766fc466013ff394d51a37dc2c2549":[3,0,1,23,39,7],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#a4eb34887b6658629f4af2f94566d486b":[3,0,1,23,39,4],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#a7f5ec7f52c070d5317a24a9996ab0dff":[3,0,1,23,39,0],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#a9fe9be9cdb1b2c38fc4b98d336584439":[3,0,1,23,39,1],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#abd408b9367d48eae9afec6c630e149cf":[3,0,1,23,39,2],
-"ERF__InitCustomPertVels__EkmanSpiral_8H.html#adc419a3f80891c95caf27f27f4197c06":[3,0,1,23,39,3]
+"ERF__InitCustomPertVels__EkmanSpiral_8H.html":[3,0,1,23,39]
 };

@@ -36,6 +36,7 @@ var classForceRestoreLand =
     [ "residual", "classForceRestoreLand.html#ac2dd7f3819e2a08afdf02c85e2dc56a9", null ],
     [ "resize", "classForceRestoreLand.html#ac3066c387a42c3af2152a01e3977a774", null ],
     [ "seb_albedo", "classForceRestoreLand.html#abf8b9e3d24e6d1338add76269cc1a366", null ],
+    [ "seb_ball_berry_resistance", "classForceRestoreLand.html#a22d1bfe9eaceea488a9a32c120968e0d", null ],
     [ "seb_emissivity", "classForceRestoreLand.html#a2fea4dafb7ef2d9af00cf7bda6ef5686", null ],
     [ "seb_ground_evaporation_share", "classForceRestoreLand.html#a1266f1534f08474954964e3fb8f163fa", null ],
     [ "seb_hfx", "classForceRestoreLand.html#ab5f2c495d0f5ffa147d16f7e3babefed", null ],

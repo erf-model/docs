@@ -8,6 +8,11 @@ var ERF__SurfaceMoisture_8H =
       [ "GroundRelativeHumidity", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1", null ],
       [ "VaporDeficitParameter", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc", null ],
       [ "VegetationRoughness", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b", null ],
+      [ "LeafCapacity", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529", null ],
+      [ "LeafSlope", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9", null ],
+      [ "LeafLight", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961", null ],
+      [ "LeafAreaIndex", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2", null ],
+      [ "LeafMinTemperature", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c", null ],
       [ "NumComponents", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
     ] ],
     [ "aerodynamic_resistance", "ERF__SurfaceMoisture_8H.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],

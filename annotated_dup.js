@@ -34,6 +34,9 @@ var annotated_dup =
       [ "ComponentDescriptor", "structerf__auxiliary_1_1ComponentDescriptor.html", "structerf__auxiliary_1_1ComponentDescriptor" ],
       [ "AuxiliaryStateLayout", "classerf__auxiliary_1_1AuxiliaryStateLayout.html", "classerf__auxiliary_1_1AuxiliaryStateLayout" ]
     ] ],
+    [ "erf_ball_berry", "namespaceerf__ball__berry.html", [
+      [ "Leaf", "structerf__ball__berry_1_1Leaf.html", "structerf__ball__berry_1_1Leaf" ]
+    ] ],
     [ "erf_checkpoint_surface_temperature", "namespaceerf__checkpoint__surface__temperature.html", [
       [ "SurfaceTemperatureProvenance", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureProvenance.html", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureProvenance" ],
       [ "SurfaceTemperatureMigrationPlan", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureMigrationPlan.html", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureMigrationPlan" ],
