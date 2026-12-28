@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"ERF__SurfaceGrid_8H.html#a1a1af45068b7eb7f9d2f5fbcc8997b5d":[3,0,1,27,5,5],
+"ERF__SurfaceGrid_8H.html#a2bd80782d878e6028d5057acb9463585":[3,0,1,27,5,3],
 "ERF__SurfaceGrid_8H.html#a2eb8a4bfe6e7323545cbba630dafea5f":[3,0,1,27,5,4],
 "ERF__SurfaceGrid_8H.html#aaf6512e94b420553d1640ca8e0f2ea80":[3,0,1,27,5,6],
 "ERF__SurfaceGrid_8H.html#ad49a862da53967e435484b488bd85a51":[3,0,1,27,5,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "ERF__TerrainMetrics_8H.html#ac9525e0a2d2539f96c7fbebe4f9497a0":[3,0,1,31,57,15],
 "ERF__TerrainMetrics_8H.html#ad06b0ae003cb3d59227ce85a5fa8a669":[3,0,1,31,57,5],
 "ERF__TerrainMetrics_8H.html#ad56aa9e0cc7428ea33d4ac90d91c1f56":[3,0,1,31,57,9],
-"ERF__TerrainMetrics_8H.html#ada12bcb6beb3fa0d00dbdacb37f3c60f":[3,0,1,31,57,20],
-"ERF__TerrainMetrics_8H.html#ae4903e73bbdfe155d450a88e02c7336a":[3,0,1,31,57,12],
-"ERF__TerrainMetrics_8H.html#ae69ea9f45ab883c6456e9d0ffcdfa2fe":[3,0,1,31,57,34]
+"ERF__TerrainMetrics_8H.html#ada12bcb6beb3fa0d00dbdacb37f3c60f":[3,0,1,31,57,20]
 };

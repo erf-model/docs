@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"structRRTMGPSolarChoice.html#a671e6e802237b68f1ce9cb92b17b9c49":[2,0,193,2],
+"structRRTMGPSolarChoice.html#a8ad72ac8e9a3f4830100134dd1eeec74":[2,0,193,0],
 "structRRTMGPSolarChoice.html#a8addd452024ee63088db7585ddc8424e":[2,0,193,3],
 "structRRTMGPSolarChoice.html#a8b1837418bf91f613800c425e4a14079":[2,0,193,4],
 "structRadChoice.html":[2,0,183],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "structSAMPrecipFluxComponents.html":[2,0,203],
 "structSAMPrecipFluxComponents.html#a40101502c2211cf0001012f0e03f76af":[2,0,203,2],
 "structSAMPrecipFluxComponents.html#ae8edc029b5764e27edb4cc2ec82fb4a1":[2,0,203,1],
-"structSAMPrecipFluxComponents.html#af1ea00ef16467afaf9c369d15b24663f":[2,0,203,0],
-"structSAMPrecipSources.html":[2,0,204],
-"structSAMPrecipSources.html#a0e4ce1ba9e2029ac42a565f6f9e4597f":[2,0,204,10]
+"structSAMPrecipFluxComponents.html#af1ea00ef16467afaf9c369d15b24663f":[2,0,203,0]
 };

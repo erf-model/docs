@@ -1,5 +1,7 @@
 var NAVTREEINDEX38 =
 {
+"classPlaneAverage.html#a1f08f5f76700c51c42243410ffce6e66":[2,0,176,31],
+"classPlaneAverage.html#a28920f67533fcba90cee852a7cfeb435":[2,0,176,0],
 "classPlaneAverage.html#a3860fd72df3e8dbb6b8decfdc360864f":[2,0,176,15],
 "classPlaneAverage.html#a42c7dfa900a0b69ba1d294455ca8ba51":[2,0,176,32],
 "classPlaneAverage.html#a45ad4c1f2922be9ba838bab13657385f":[2,0,176,24],
@@ -247,7 +249,5 @@ var NAVTREEINDEX38 =
 "classRadiation.html#af93105fafe4abf6f923848e1061e3811":[2,0,184,5],
 "classRadiation.html#af94938beb93519837bcffb1efa0dc7b6":[2,0,184,125],
 "classRadiation.html#af960561427ca6b9d3f2b2da0c2a3733f":[2,0,184,60],
-"classRadiation.html#af9a60d292ea5c8b36a53ee22b2ece96d":[2,0,184,114],
-"classRadiation.html#afcea03717eabb9680e592537f3af1f84":[2,0,184,87],
-"classRadiation.html#affb1ae6f9a1ab0bebf3b60eb81592666":[2,0,184,162]
+"classRadiation.html#af9a60d292ea5c8b36a53ee22b2ece96d":[2,0,184,114]
 };

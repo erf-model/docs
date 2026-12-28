@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"structerf__sbm_1_1PopulationRemapView.html#ab68e2cefc001bcefbee7e6b5b1191c35":[2,0,16,29,2],
+"structerf__sbm_1_1PopulationRemapView.html#af3d8c00725e40a6c3290d18f13c2313d":[2,0,16,29,8],
 "structerf__sbm_1_1PopulationRemapView.html#af722c0edbd82bf48f6cbe8fe237fd82a":[2,0,16,29,1],
 "structerf__sbm_1_1ReconstructionDelta.html":[2,0,16,36],
 "structerf__sbm_1_1ReconstructionDelta.html#a0c9df03cdac2665a73fed81c3c629909":[2,0,16,36,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#a9be679342b83bd29bcae0904fa55cf17":[2,0,16,0,2,6],
 "structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#aa54abfeab67bda3ee56125c9b3c22e54":[2,0,16,0,2,3],
 "structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#aaee38266478b65994a8d3c604185ffb9":[2,0,16,0,2,5],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#ab649881516b6d34e980897031e51c771":[2,0,16,0,2,4],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#af3b36a2a5d4e54976b6af8b93dcb5b40":[2,0,16,0,2,7],
-"structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#af6ef50621063d38d9df21315f61512c1":[2,0,16,0,2,1]
+"structerf__sbm_1_1erf__detail__SBMTransport_1_1LocalPropertySupport.html#ab649881516b6d34e980897031e51c771":[2,0,16,0,2,4]
 };

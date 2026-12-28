@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"ERF__SBMRemapping_8H.html#a7d48ce6144947d257e83430e76f3274f":[3,0,1,17,6,26,27],
+"ERF__SBMRemapping_8H.html#a935b712c95fbd88fd8818b85ee64a810":[3,0,1,17,6,26,37],
 "ERF__SBMRemapping_8H.html#a95f1c1573e5a95e6703e89e6496c5145":[3,0,1,17,6,26,39],
 "ERF__SBMRemapping_8H.html#a9abe9f8fdd0303702c6247418d5919b0":[3,0,1,17,6,26,14],
 "ERF__SBMRemapping_8H.html#aa2c421a1b417efaabcacfd4460561baf":[3,0,1,17,6,26,40],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__SatAdj_8H.html":[3,0,1,17,5,2],
 "ERF__SatAdj_8H_source.html":[3,0,1,17,5,2],
 "ERF__SatAdj_8cpp.html":[3,0,1,17,5,1],
-"ERF__SaturationUtils_8H.html":[3,0,1,31,45],
-"ERF__SaturationUtils_8H.html#a0661c0fcf9a85062dc203a9dc91e19b7":[3,0,1,31,45,24],
-"ERF__SaturationUtils_8H.html#a1332c033a23d9fb3a56bb57e60217ca2":[3,0,1,31,45,28]
+"ERF__SaturationUtils_8H.html":[3,0,1,31,45]
 };

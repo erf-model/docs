@@ -30,6 +30,7 @@ var ERF__InitCustomPert__MultiSpeciesBubble_8H =
     [ "dz", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#abc695cd190273d99450d0b8f595c5c6b", null ],
     [ "else", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a0544c3fe466e421738dae463968b70ba", null ],
     [ "eq_pot_temp", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a90ac495e0a01273196da003523dc5fa3", null ],
+    [ "fixed_rho", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a136ef3d898e6e3949f7371d754755c16", null ],
     [ "khi", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#ac5421519ed182d85ab2507a4e13b89e0", null ],
     [ "m_ncomp_per_species", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#ab4310488985158e9af1e1f7c80c9fe3f", null ],
     [ "m_nstart_sp", "ERF__InitCustomPert__MultiSpeciesBubble_8H.html#a44bc41a8b531836d178380f409d80baa", null ],

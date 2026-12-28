@@ -1,5 +1,7 @@
 var NAVTREEINDEX27 =
 {
+"ERF__to__REMORA_8cpp.html#aab3ca5a4200ee20126f280e15acd3bf4":[3,0,1,3,0,5],
+"ERF__to__REMORA_8cpp.html#aafeb9816a1a92b0ba9bbb884d19114ec":[3,0,1,3,0,18],
 "ERF__to__REMORA_8cpp.html#ab95296a3889a38706a87623de5de73dc":[3,0,1,3,0,1],
 "ERF__to__REMORA_8cpp.html#abbf3818a6f0b4bcbbde9b06d82c2e534":[3,0,1,3,0,21],
 "ERF__to__REMORA_8cpp.html#ac1f7c54c1ae7f6604b87a70318c2227a":[3,0,1,3,0,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX27 =
 "classCloudChamberBudget.html#aa805016f0cfc45266f8d46b5a71324b9":[2,0,57,16],
 "classCloudChamberBudget.html#aac28175b90bc04fd4f924f7e5c1825b7":[2,0,57,3],
 "classCloudChamberBudget.html#ae8d9cc3a14b0fef2229b97bbe0ba465a":[2,0,57,5],
-"classDustModel.html":[2,0,67],
-"classDustModel.html#a17572d6349e8119f2aebdd610b6eaebd":[2,0,67,1],
-"classDustModel.html#a1b4ecd99fd8b6ba667164d2fc0d4cfa6":[2,0,67,7]
+"classDustModel.html":[2,0,67]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"namespacerrtmgp.html#a49374093beae1d74627741563a8018f9":[1,0,118,8],
+"namespacerrtmgp.html#a4a1c548e48caefc03cf332988e0acdc0":[1,0,118,40],
 "namespacerrtmgp.html#a5880e93afd0b514fdeadc1a74b80001e":[1,0,118,14],
 "namespacerrtmgp.html#a5bdcb46d3d0763ebe14aaab19d71f82e":[1,0,118,9],
 "namespacerrtmgp.html#a5e91d19b115d642a8290a3324aa819e4":[1,0,118,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "structBaseStateParams.html#af135deb366e51728d26eb786158a780a":[2,0,46,7],
 "structBdyTimeWeights.html":[2,0,47],
 "structBdyTimeWeights.html#a61fdfca29ef6694b429000558c0fd568":[2,0,47,1],
-"structBdyTimeWeights.html#adeb2414dd6a9a97e903fdae255396b44":[2,0,47,0],
-"structBdyTimeWeights.html#af449ae2e84ba7fa6c55a38501b14e5bd":[2,0,47,2],
-"structBelowGroundGhostSync.html":[2,0,48]
+"structBdyTimeWeights.html#adeb2414dd6a9a97e903fdae255396b44":[2,0,47,0]
 };

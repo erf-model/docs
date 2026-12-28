@@ -1,5 +1,7 @@
 var NAVTREEINDEX18 =
 {
+"ERF__SAMUtils_8H.html#a83fde8120798fa3e2ed5d2a9c642779b":[3,0,1,17,4,6,53],
+"ERF__SAMUtils_8H.html#a9394a3276c820a418b6dc0cc92074b22":[3,0,1,17,4,6,30],
 "ERF__SAMUtils_8H.html#aa13de173be476c1665e2a9ffefd5b045":[3,0,1,17,4,6,22],
 "ERF__SAMUtils_8H.html#aa28be5bfa2fe4e43f7a876f87726331f":[3,0,1,17,4,6,60],
 "ERF__SAMUtils_8H.html#aa838d63de27130b744073b3f794a59d4":[3,0,1,17,4,6,56],
@@ -247,7 +249,5 @@ var NAVTREEINDEX18 =
 "ERF__SBMRemapping_8H.html#a75c2d7b043b74b8ca25c2739cde7d9b1ac3f87a6bb67eed1cb5f926866cdf2588":[3,0,1,17,6,26,13,2],
 "ERF__SBMRemapping_8H.html#a75c2d7b043b74b8ca25c2739cde7d9b1ad340578aa8dae2d687bf56317fa2c485":[3,0,1,17,6,26,13,1],
 "ERF__SBMRemapping_8H.html#a7a2d0bbc1fe5a3abaa25911b46fab503":[3,0,1,17,6,26,31],
-"ERF__SBMRemapping_8H.html#a7cd188a8adce8a9bf84747cd9179cb17":[3,0,1,17,6,26,18],
-"ERF__SBMRemapping_8H.html#a7d48ce6144947d257e83430e76f3274f":[3,0,1,17,6,26,27],
-"ERF__SBMRemapping_8H.html#a935b712c95fbd88fd8818b85ee64a810":[3,0,1,17,6,26,37]
+"ERF__SBMRemapping_8H.html#a7cd188a8adce8a9bf84747cd9179cb17":[3,0,1,17,6,26,18]
 };

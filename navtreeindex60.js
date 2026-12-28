@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"structBdyTimeWeights.html#af449ae2e84ba7fa6c55a38501b14e5bd":[2,0,47,2],
+"structBelowGroundGhostSync.html":[2,0,48],
 "structBelowGroundGhostSync.html#a4c9d356b81fca560ef2e4ef8fd9d74d5":[2,0,48,2],
 "structBelowGroundGhostSync.html#a594628cbf86325c9dc62c9325004f58f":[2,0,48,1],
 "structBelowGroundGhostSync.html#a87c552b6583712e54b515b297a069062":[2,0,48,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "structFireCouplingParams.html#a4bb26abfd957406e40f4770a4db21dc4":[2,0,84,20],
 "structFireCouplingParams.html#a5540e28a9f74ba3f81760ac4edbce405":[2,0,84,23],
 "structFireCouplingParams.html#a5d351d4570ef2aacd3693764a36cc023":[2,0,84,5],
-"structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19":[2,0,84,17],
-"structFireCouplingParams.html#a6aff5ab905fa67059697c5ec1f74a08d":[2,0,84,10],
-"structFireCouplingParams.html#a6eac7ecdb83505f92223aa4628d0e133":[2,0,84,7]
+"structFireCouplingParams.html#a5f20b585608c844f3cee2fe4e1117c19":[2,0,84,17]
 };

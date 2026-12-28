@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"structWENO5.html":[2,0,317],
+"structWENO5.html#a0eb3eb8be72f02731cd24f03d5c2b9ca":[2,0,317,6],
 "structWENO5.html#a23a4f65c0c04ac32ebf019c7ae707072":[2,0,317,2],
 "structWENO5.html#a28727bda47dc47677cf20c4d4bbda9a8":[2,0,317,10],
 "structWENO5.html#a3acb5e8bde92b17f3eefb2a0cc3dad2e":[2,0,317,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a6a366ab0c2a12141bad86894e300ae69":[2,0,1,14,5],
 "structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a8df6105af142039701593c30455393a8":[2,0,1,14,3],
 "structerf__auxiliary_1_1AuxiliaryStageRecipe.html#a962af14d54f323267cd1716fe6fca012":[2,0,1,14,1],
-"structerf__auxiliary_1_1AuxiliaryStageRecipe.html#acdd7fe4795515e146fd9a2d3b85dbad9":[2,0,1,14,4],
-"structerf__auxiliary_1_1ComponentDescriptor.html":[2,0,1,17],
-"structerf__auxiliary_1_1ComponentDescriptor.html#a2e9637e372476566bde143ef58457a3d":[2,0,1,17,1]
+"structerf__auxiliary_1_1AuxiliaryStageRecipe.html#acdd7fe4795515e146fd9a2d3b85dbad9":[2,0,1,14,4]
 };

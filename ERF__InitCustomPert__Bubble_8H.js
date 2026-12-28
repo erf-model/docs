@@ -1,7 +1,7 @@
 var ERF__InitCustomPert__Bubble_8H =
 [
     [ "AMREX_ALWAYS_ASSERT", "ERF__InitCustomPert__Bubble_8H.html#a3630346674017f796099edb42aaa3da7", null ],
-    [ "ParallelFor", "ERF__InitCustomPert__Bubble_8H.html#a91c34dff6e12a7ff11f29a429e0df91f", null ],
+    [ "ParallelFor", "ERF__InitCustomPert__Bubble_8H.html#af40a9f3bafd5a8f50e0b75c6e2b87d65", null ],
     [ "pp_prob", "ERF__InitCustomPert__Bubble_8H.html#a4ceccadb1d0793b4c2333669f04fc9fb", null ],
     [ "query", "ERF__InitCustomPert__Bubble_8H.html#a314c9e5a3de9b40239bd34ef1a337740", null ],
     [ "query", "ERF__InitCustomPert__Bubble_8H.html#af654c7c9b2f4ca83619eaaa82da06ee5", null ],
@@ -18,6 +18,7 @@ var ERF__InitCustomPert__Bubble_8H =
     [ "do_moist_bubble", "ERF__InitCustomPert__Bubble_8H.html#a3a24b07c0065a0c1137131154ea4f2b0", null ],
     [ "dz", "ERF__InitCustomPert__Bubble_8H.html#abc695cd190273d99450d0b8f595c5c6b", null ],
     [ "else", "ERF__InitCustomPert__Bubble_8H.html#a0544c3fe466e421738dae463968b70ba", null ],
+    [ "fixed_rho", "ERF__InitCustomPert__Bubble_8H.html#a136ef3d898e6e3949f7371d754755c16", null ],
     [ "khi", "ERF__InitCustomPert__Bubble_8H.html#a0e309d9162590f5d8287ae33be5c24ff", null ],
     [ "perturb_rho", "ERF__InitCustomPert__Bubble_8H.html#a9292a690c87531cc708d7c3ef61bfa9e", null ],
     [ "rdOcp", "ERF__InitCustomPert__Bubble_8H.html#a46e52004c860b2aef260fce99d025bce", null ],
