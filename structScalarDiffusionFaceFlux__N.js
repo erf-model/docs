@@ -1,0 +1,27 @@
+var structScalarDiffusionFaceFlux__N =
+[
+    [ "on_surface_z", "structScalarDiffusionFaceFlux__N.html#a0ccc9e125481cd076b7163d4b8648323", null ],
+    [ "X", "structScalarDiffusionFaceFlux__N.html#a094ccc149565562d024db5e997d12967", null ],
+    [ "Y", "structScalarDiffusionFaceFlux__N.html#a9655f94e65cd7d6d73074941142c338c", null ],
+    [ "Z", "structScalarDiffusionFaceFlux__N.html#a64c6c63845e6dfbd0f970e6e71ad0793", null ],
+    [ "bc_comp", "structScalarDiffusionFaceFlux__N.html#a7231db19ccee1d2acbf894f89eef5940", null ],
+    [ "bc_ptr", "structScalarDiffusionFaceFlux__N.html#a8344c5c621ac5d14f638c7104df4ddb9", null ],
+    [ "density", "structScalarDiffusionFaceFlux__N.html#abf35e1088fae429fde1bd056300afbe1", null ],
+    [ "dom_hi", "structScalarDiffusionFaceFlux__N.html#abd0d2c05ca7ff3a0824521e36599d38c", null ],
+    [ "dom_lo", "structScalarDiffusionFaceFlux__N.html#aa68ce19eb6b694897d46fff310422bee", null ],
+    [ "dx_inv", "structScalarDiffusionFaceFlux__N.html#a9d1f6d89d1286a0c70ad7308695bcf22", null ],
+    [ "dy_inv", "structScalarDiffusionFaceFlux__N.html#a9e7cf342a0e17ffdeaf334a0ce1a1bd0", null ],
+    [ "dz_inv", "structScalarDiffusionFaceFlux__N.html#a3238611cb190e47fba246eda4f3f1305", null ],
+    [ "mf_ux", "structScalarDiffusionFaceFlux__N.html#acfe34ec11a9205dbce0b143087767ee6", null ],
+    [ "mf_uy", "structScalarDiffusionFaceFlux__N.html#a1c92534226785df3239fa25775601c5e", null ],
+    [ "mf_vx", "structScalarDiffusionFaceFlux__N.html#a61c04394688ad126f56932063cb197a4", null ],
+    [ "mf_vy", "structScalarDiffusionFaceFlux__N.html#a0eff7d287633cf27a18bd13dc2b63b97", null ],
+    [ "mu_turb", "structScalarDiffusionFaceFlux__N.html#a885a547f99105bff48be607ec36c6ece", null ],
+    [ "prescribed", "structScalarDiffusionFaceFlux__N.html#ada8beeb8a12e67e813fc89e30301b2c4", null ],
+    [ "rho_comp", "structScalarDiffusionFaceFlux__N.html#a30902802635dc63ee535ac98b519abec", null ],
+    [ "scalar", "structScalarDiffusionFaceFlux__N.html#a593ccd91daa81e904a3f425fdaab5104", null ],
+    [ "scalar_comp", "structScalarDiffusionFaceFlux__N.html#a477d8508ba77e0abdae9361cd8868e52", null ],
+    [ "surface", "structScalarDiffusionFaceFlux__N.html#a49b450a154259d647212fd414b2b4650", null ],
+    [ "u", "structScalarDiffusionFaceFlux__N.html#af55c611c8b38ef7f917d0202c0658d0b", null ],
+    [ "v", "structScalarDiffusionFaceFlux__N.html#a9e2776d542cbdb86b483bf545415192c", null ]
+];

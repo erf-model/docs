@@ -1,5 +1,10 @@
 var NAVTREEINDEX4 =
 {
+"ERF__FireAtmCoupling_8H.html#a4834b0149bcc4c44924997a6cb101bd5":[3,0,1,9,0,1],
+"ERF__FireAtmCoupling_8H.html#a9c7da5b6db69337c08064775128e1c18":[3,0,1,9,0,4],
+"ERF__FireAtmCoupling_8H.html#ab8df218b3292f7535a992f01ecac5ca0":[3,0,1,9,0,2],
+"ERF__FireAtmCoupling_8H_source.html":[3,0,1,9,0],
+"ERF__FireCoupler_8H.html":[3,0,1,9,2],
 "ERF__FireCoupler_8H_source.html":[3,0,1,9,2],
 "ERF__FireCoupler_8cpp.html":[3,0,1,9,1],
 "ERF__FireCouplingParams_8H.html":[3,0,1,9,4],
@@ -221,12 +226,12 @@ var NAVTREEINDEX4 =
 "ERF__ForestUtils_8H_source.html":[3,0,1,31,13],
 "ERF__GeneralAD_8H.html":[3,0,1,32,2,1],
 "ERF__GeneralAD_8H_source.html":[3,0,1,32,2,1],
-"ERF__GetRhoAlphaForFaces_8H.html":[3,0,1,6,20],
-"ERF__GetRhoAlphaForFaces_8H.html#a076c4a4df72a6fd403d65557fc0bbf89":[3,0,1,6,20,0],
-"ERF__GetRhoAlphaForFaces_8H_source.html":[3,0,1,6,20],
-"ERF__GetRhoAlpha_8H.html":[3,0,1,6,19],
-"ERF__GetRhoAlpha_8H.html#a2d9fab1270c79ed220ce469f396c04f3":[3,0,1,6,19,0],
-"ERF__GetRhoAlpha_8H_source.html":[3,0,1,6,19],
+"ERF__GetRhoAlphaForFaces_8H.html":[3,0,1,6,21],
+"ERF__GetRhoAlphaForFaces_8H.html#a076c4a4df72a6fd403d65557fc0bbf89":[3,0,1,6,21,0],
+"ERF__GetRhoAlphaForFaces_8H_source.html":[3,0,1,6,21],
+"ERF__GetRhoAlpha_8H.html":[3,0,1,6,20],
+"ERF__GetRhoAlpha_8H.html#a2d9fab1270c79ed220ce469f396c04f3":[3,0,1,6,20,0],
+"ERF__GetRhoAlpha_8H_source.html":[3,0,1,6,20],
 "ERF__GradPStencils_8H.html":[3,0,1,26,10],
 "ERF__GradPStencils_8H.html#a0d378225de7f13f334715a390cb9a1ef":[3,0,1,26,10,4],
 "ERF__GradPStencils_8H.html#a2d3104aae0928868e3168046332bea63":[3,0,1,26,10,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__GridUtils_8H.html#ae7384a4c73e97b7a05717834c3b102f7":[3,0,1,31,14,4],
 "ERF__GridUtils_8H.html#aff966df71b057d306bfcafcfbac29716":[3,0,1,31,14,9],
 "ERF__GridUtils_8H_source.html":[3,0,1,31,14],
-"ERF__GroundAverageDown_8H.html":[3,0,1,31,15],
-"ERF__GroundAverageDown_8H.html#aee62fd6bb3fcfaf1c2072b86f2ef46d8":[3,0,1,31,15,1],
-"ERF__GroundAverageDown_8H_source.html":[3,0,1,31,15],
-"ERF__HITAnelastic_8H.html":[3,0,1,23,3],
-"ERF__HITAnelastic_8H.html#a02a74f5eae36dfbe1374a6ea4edef71a":[3,0,1,23,3,19],
-"ERF__HITAnelastic_8H.html#a4967d917ffcbb20b9412e5d0e56de0d2":[3,0,1,23,3,9]
+"ERF__GroundAverageDown_8H.html":[3,0,1,31,15]
 };

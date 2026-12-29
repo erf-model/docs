@@ -95,6 +95,10 @@ var NAVTREEINDEX0 =
 "ERF__AddMoistNudgingTerms_8cpp.html":[3,0,1,26,0],
 "ERF__AddThinBodySources_8cpp.html":[3,0,1,26,1],
 "ERF__AddThinBodySources_8cpp.html#afe1f106475861ba9ed98d5163c7f4e20":[3,0,1,26,1,0],
+"ERF__AdvDiffSrcForState__N_8cpp.html":[3,0,1,6,0],
+"ERF__AdvDiffSrcForState__N_8cpp.html#a54019c6df21eba2b5e1aefdeb0bcdb6a":[3,0,1,6,0,3],
+"ERF__AdvDiffSrcForState__N_8cpp.html#aa8fa1cc8e671d5bffcbce6e2e12020c9":[3,0,1,6,0,2],
+"ERF__AdvDiffSrcForState__N_8cpp.html#ac8ee2e1f3736fb066583eecc011ba6ef":[3,0,1,6,0,1],
 "ERF__AdvStruct_8H.html":[3,0,1,4,0],
 "ERF__AdvStruct_8H_source.html":[3,0,1,4,0],
 "ERF__AdvanceDycore_8cpp.html":[3,0,1,28,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX0 =
 "ERF__AuxiliaryDiffusionFace_8H.html#ada737ef4722ece60f220d102eeda840aabac152b762896edff34ed668ae1a546f":[3,0,1,1,2,0,1],
 "ERF__AuxiliaryDiffusionFace_8H_source.html":[3,0,1,1,2],
 "ERF__AuxiliaryDiffusion_8H.html":[3,0,1,1,1],
-"ERF__AuxiliaryDiffusion_8H.html#a374dd3e61464eefcce9e31314cf5f1b5":[3,0,1,1,1,10],
-"ERF__AuxiliaryDiffusion_8H.html#a37dbe0d87dabd843ae42c98690a81d04":[3,0,1,1,1,9],
-"ERF__AuxiliaryDiffusion_8H.html#a76076e5f9a33fb047052c40da7fb9e7a":[3,0,1,1,1,6],
-"ERF__AuxiliaryDiffusion_8H.html#ab660070085b85c6e51ec41b439c575ec":[3,0,1,1,1,5],
-"ERF__AuxiliaryDiffusion_8H.html#ab660070085b85c6e51ec41b439c575eca21cdea5fa8b087a59d028dcac881742e":[3,0,1,1,1,5,1]
+"ERF__AuxiliaryDiffusion_8H.html#a374dd3e61464eefcce9e31314cf5f1b5":[3,0,1,1,1,10]
 };

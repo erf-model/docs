@@ -1,6 +1,7 @@
 var ERF__Diffusion_8H =
 [
     [ "AddMomCountergradientSrc", "ERF__Diffusion_8H.html#a9325f4a3a81d76ff379084efa730d9c6", null ],
+    [ "AdvDiffSrcForScalars_N", "ERF__Diffusion_8H.html#a5c1d2776159733efc13be42704a443ee", null ],
     [ "ComputeStrain_EB", "ERF__Diffusion_8H.html#a5c66f922ff54147e8cbea3fb916ffb55", null ],
     [ "ComputeStrain_N", "ERF__Diffusion_8H.html#aa82238e32cce9f203e827f2adbbc63a9", null ],
     [ "ComputeStrain_S", "ERF__Diffusion_8H.html#afe5ea4ee1403bb03e2541b9ecbb6a060", null ],

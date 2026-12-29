@@ -66,6 +66,7 @@ var structSolverChoice =
     [ "cf_loglaw_fill", "structSolverChoice.html#a9bebafe63597ecce5a0e98ae6d94fa26", null ],
     [ "cf_loglaw_z0", "structSolverChoice.html#a89c48eccd842f51d1fd9ceb11830c63e", null ],
     [ "coarse_bckgnd_data_file", "structSolverChoice.html#a90e8e49820a8c5979494cadb75d2ca19", null ],
+    [ "combine_scalar_fluxes", "structSolverChoice.html#aa817083073a55f83a15e00a003820577", null ],
     [ "compressibility_type", "structSolverChoice.html#a718a60b47bbcba733a329351e4968de3", null ],
     [ "compute_mean_vars", "structSolverChoice.html#a417c403dfe208caedf4fbc28cfa4265b", null ],
     [ "const_massflux_layer_hi", "structSolverChoice.html#a8723cbde8960c1b3be22e401485a9d52", null ],
