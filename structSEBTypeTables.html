@@ -98,11 +98,11 @@ Collaboration diagram for SEBTypeTables:</div>
 <div class="dyncontent">
 <div class="center"><img src="structSEBTypeTables__coll__graph.png" border="0" usemap="#aSEBTypeTables_coll__map" alt="Collaboration graph"/></div>
 <map name="aSEBTypeTables_coll__map" id="aSEBTypeTables_coll__map">
-<area shape="rect" title=" " alt="" coords="99,304,218,331"/>
-<area shape="rect" href="structSEBVegetationColumnParams.html" title=" " alt="" coords="267,213,482,240"/>
-<area shape="rect" title=" " alt="" coords="84,5,123,32"/>
-<area shape="rect" href="structSEBSoilColumnParams.html" title=" " alt="" coords="74,213,243,240"/>
-<area shape="rect" title=" " alt="" coords="301,5,352,32"/>
+<area shape="rect" title=" " alt="" coords="101,333,220,360"/>
+<area shape="rect" href="structSEBVegetationColumnParams.html" title=" " alt="" coords="269,243,484,269"/>
+<area shape="rect" title=" " alt="" coords="86,5,125,32"/>
+<area shape="rect" href="structSEBSoilColumnParams.html" title=" " alt="" coords="76,243,245,269"/>
+<area shape="rect" title=" " alt="" coords="303,5,354,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -130,7 +130,7 @@ Static Public Attributes</h2></td></tr>
 <tr class="separator:aff0cffb0402b05f42e0365afe424c720"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The parameters of every soil and land-use category, indexed by the category number (entry 0 is an invalid category). About 2.5 KB in double precision: a kernel reads it through <a class="el" href="classSEBTypeTablesOnDevice.html" title="One copy of make_seb_type_tables() in device memory (host memory in a CPU build), for kernels to read...">SEBTypeTablesOnDevice</a> rather than capturing it, since SYCL devices may limit a kernel's arguments to 2 KB. </p>
+<div class="textblock"><p>The parameters of every soil and land-use category, indexed by the category number (entry 0 is an invalid category). About 3 KB in double precision: a kernel reads it through <a class="el" href="classSEBTypeTablesOnDevice.html" title="One copy of make_seb_type_tables() in device memory (host memory in a CPU build), for kernels to read...">SEBTypeTablesOnDevice</a> rather than capturing it, since SYCL devices may limit a kernel's arguments to 2 KB. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a1ed2ecfdbac4cbcb40f597778d50e911"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1ed2ecfdbac4cbcb40f597778d50e911">&#9670;&nbsp;</a></span>soil_of()</h2>
@@ -157,11 +157,11 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The soil entry of category <code>c</code>, or entry 0 (not usable) outside 1-19. </p>
-<div class="fragment"><div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    {</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;        <span class="keywordflow">return</span> (c &gt;= 1 &amp;&amp; c &lt; <a class="code" href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">n_soil</a>) ? <a class="code" href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">soil</a>[c] : <a class="code" href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">soil</a>[0];</div>
-<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    }</div>
-<div class="ttc" id="astructSEBTypeTables_html_a46d19c603618b8ddc2011e2ba420688e"><div class="ttname"><a href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">SEBTypeTables::n_soil</a></div><div class="ttdeci">static constexpr int n_soil</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:82</div></div>
-<div class="ttc" id="astructSEBTypeTables_html_ac32aefa648c4ba51dd724054b0f7fd16"><div class="ttname"><a href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">SEBTypeTables::soil</a></div><div class="ttdeci">SEBSoilColumnParams soil[n_soil]</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:84</div></div>
+<div class="fragment"><div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    {</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;        <span class="keywordflow">return</span> (c &gt;= 1 &amp;&amp; c &lt; <a class="code" href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">n_soil</a>) ? <a class="code" href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">soil</a>[c] : <a class="code" href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">soil</a>[0];</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;    }</div>
+<div class="ttc" id="astructSEBTypeTables_html_a46d19c603618b8ddc2011e2ba420688e"><div class="ttname"><a href="structSEBTypeTables.html#a46d19c603618b8ddc2011e2ba420688e">SEBTypeTables::n_soil</a></div><div class="ttdeci">static constexpr int n_soil</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:85</div></div>
+<div class="ttc" id="astructSEBTypeTables_html_ac32aefa648c4ba51dd724054b0f7fd16"><div class="ttname"><a href="structSEBTypeTables.html#ac32aefa648c4ba51dd724054b0f7fd16">SEBTypeTables::soil</a></div><div class="ttdeci">SEBSoilColumnParams soil[n_soil]</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:87</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -190,11 +190,11 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The land-use entry of category <code>c</code>, or entry 0 (not valid) outside 1-20. </p>
-<div class="fragment"><div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    {</div>
-<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;        <span class="keywordflow">return</span> (c &gt;= 1 &amp;&amp; c &lt; <a class="code" href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">n_veg</a>) ? <a class="code" href="structSEBTypeTables.html#a2bdf4decdfcca9d745081e1561bee4e2">veg</a>[c] : <a class="code" href="structSEBTypeTables.html#a2bdf4decdfcca9d745081e1561bee4e2">veg</a>[0];</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    }</div>
-<div class="ttc" id="astructSEBTypeTables_html_a2bdf4decdfcca9d745081e1561bee4e2"><div class="ttname"><a href="structSEBTypeTables.html#a2bdf4decdfcca9d745081e1561bee4e2">SEBTypeTables::veg</a></div><div class="ttdeci">SEBVegetationColumnParams veg[n_veg]</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:85</div></div>
-<div class="ttc" id="astructSEBTypeTables_html_aff0cffb0402b05f42e0365afe424c720"><div class="ttname"><a href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">SEBTypeTables::n_veg</a></div><div class="ttdeci">static constexpr int n_veg</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:83</div></div>
+<div class="fragment"><div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    {</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;        <span class="keywordflow">return</span> (c &gt;= 1 &amp;&amp; c &lt; <a class="code" href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">n_veg</a>) ? <a class="code" href="structSEBTypeTables.html#a2bdf4decdfcca9d745081e1561bee4e2">veg</a>[c] : <a class="code" href="structSEBTypeTables.html#a2bdf4decdfcca9d745081e1561bee4e2">veg</a>[0];</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    }</div>
+<div class="ttc" id="astructSEBTypeTables_html_a2bdf4decdfcca9d745081e1561bee4e2"><div class="ttname"><a href="structSEBTypeTables.html#a2bdf4decdfcca9d745081e1561bee4e2">SEBTypeTables::veg</a></div><div class="ttdeci">SEBVegetationColumnParams veg[n_veg]</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:88</div></div>
+<div class="ttc" id="astructSEBTypeTables_html_aff0cffb0402b05f42e0365afe424c720"><div class="ttname"><a href="structSEBTypeTables.html#aff0cffb0402b05f42e0365afe424c720">SEBTypeTables::n_veg</a></div><div class="ttdeci">static constexpr int n_veg</div><div class="ttdef"><b>Definition:</b> ERF_SEBTypeMaps.H:86</div></div>
 </div><!-- fragment -->
 </div>
 </div>

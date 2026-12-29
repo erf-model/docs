@@ -1,5 +1,10 @@
 var NAVTREEINDEX2 =
 {
+"ERF__CloudChamberWallFlux_8H.html#a7d287264b0a3f33cc39ed5308255e5a9a8f5c726a79d28111b32b6a4e3bc56dc5":[3,0,1,6,1,10,2],
+"ERF__CloudChamberWallFlux_8H.html#a85172966d0ccf20e9236cd1d5bec6980":[3,0,1,6,1,24],
+"ERF__CloudChamberWallFlux_8H.html#a85e7bd73520cdff9f4a42f9e6aea213d":[3,0,1,6,1,27],
+"ERF__CloudChamberWallFlux_8H.html#a8a19cfdc4c537e38ebcc8a8a4b23b1ed":[3,0,1,6,1,34],
+"ERF__CloudChamberWallFlux_8H.html#a8de44a2afdb14c12ada1429df44f239d":[3,0,1,6,1,36],
 "ERF__CloudChamberWallFlux_8H.html#a9054bbdc285ff0ceebc47b38f224afc4":[3,0,1,6,1,38],
 "ERF__CloudChamberWallFlux_8H.html#a9c6136f5624a7d499e55ec3a04573703":[3,0,1,6,1,37],
 "ERF__CloudChamberWallFlux_8H.html#a9f0a0d004d38fd745d91900636e1f20e":[3,0,1,6,1,11],
@@ -244,10 +249,5 @@ var NAVTREEINDEX2 =
 "ERF__DataStruct_8H.html#ad4680e1ac992c1e8272b0faaa1bf1d0f":[3,0,1,4,5,23],
 "ERF__DataStruct_8H.html#ad992b8006a5fca7b2276b6d76b0714a0":[3,0,1,4,5,22],
 "ERF__DataStruct_8H.html#adff2ae492eb0758d8e2583003921df44":[3,0,1,4,5,21],
-"ERF__DataStruct_8H.html#afb582070899c7011b2fb9c732a9b1f86":[3,0,1,4,5,28],
-"ERF__DataStruct_8H_source.html":[3,0,1,4,5],
-"ERF__DataStruct_8cpp.html":[3,0,1,4,4],
-"ERF__Derive_8H.html":[3,0,1,38],
-"ERF__Derive_8H.html#a0c8980ef5394dfec6fe6b2fc5a147c09":[3,0,1,38,19],
-"ERF__Derive_8H.html#a1403187af70a286ecec7628b614499ee":[3,0,1,38,12]
+"ERF__DataStruct_8H.html#afb582070899c7011b2fb9c732a9b1f86":[3,0,1,4,5,28]
 };

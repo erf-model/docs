@@ -96,7 +96,7 @@ Collaboration diagram for SEBVegetationColumnParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structSEBVegetationColumnParams__coll__graph.png" border="0" usemap="#aSEBVegetationColumnParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aSEBVegetationColumnParams_coll__map" id="aSEBVegetationColumnParams_coll__map">
-<area shape="rect" title=" " alt="" coords="5,212,220,239"/>
+<area shape="rect" title=" " alt="" coords="5,241,220,268"/>
 <area shape="rect" title=" " alt="" coords="45,5,84,32"/>
 <area shape="rect" title=" " alt="" coords="137,5,187,32"/>
 </map>
@@ -131,6 +131,12 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ab5f390738a970af94cf5b82564c80d8a"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSEBVegetationColumnParams.html#ab5f390738a970af94cf5b82564c80d8a">t_min</a> = 0</td></tr>
 <tr class="memdesc:ab5f390738a970af94cf5b82564c80d8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">TMIN minimum temperature for photosynthesis [K].  <a href="structSEBVegetationColumnParams.html#ab5f390738a970af94cf5b82564c80d8a">More...</a><br /></td></tr>
 <tr class="separator:ab5f390738a970af94cf5b82564c80d8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83103d9171ae25bf37047355cea2153a"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSEBVegetationColumnParams.html#a83103d9171ae25bf37047355cea2153a">height</a> = 0</td></tr>
+<tr class="memdesc:a83103d9171ae25bf37047355cea2153a"><td class="mdescLeft">&#160;</td><td class="mdescRight">HVT height of the canopy top [m].  <a href="structSEBVegetationColumnParams.html#a83103d9171ae25bf37047355cea2153a">More...</a><br /></td></tr>
+<tr class="separator:a83103d9171ae25bf37047355cea2153a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35afdf1962ee317db611b7099937602c"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSEBVegetationColumnParams.html#a35afdf1962ee317db611b7099937602c">wind_absorption</a> = 0</td></tr>
+<tr class="memdesc:a35afdf1962ee317db611b7099937602c"><td class="mdescLeft">&#160;</td><td class="mdescRight">CWPVT canopy wind absorption parameter [1/m].  <a href="structSEBVegetationColumnParams.html#a35afdf1962ee317db611b7099937602c">More...</a><br /></td></tr>
+<tr class="separator:a35afdf1962ee317db611b7099937602c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06f8a4e25f62b1b543e04569abc92076"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSEBVegetationColumnParams.html#a06f8a4e25f62b1b543e04569abc92076">valid</a> = 0</td></tr>
 <tr class="memdesc:a06f8a4e25f62b1b543e04569abc92076"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 when the category exists (1-20)  <a href="structSEBVegetationColumnParams.html#a06f8a4e25f62b1b543e04569abc92076">More...</a><br /></td></tr>
 <tr class="separator:a06f8a4e25f62b1b543e04569abc92076"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -141,6 +147,24 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>One land-use category's canopy parameters used by the moisture of the balance. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
+<a id="a83103d9171ae25bf37047355cea2153a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83103d9171ae25bf37047355cea2153a">&#9670;&nbsp;</a></span>height</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real SEBVegetationColumnParams::height = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>HVT height of the canopy top [m]. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
 <a id="a66dd9ec2a0b72528c055f04db25a71f8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a66dd9ec2a0b72528c055f04db25a71f8">&#9670;&nbsp;</a></span>hs</h2>
 
@@ -316,6 +340,24 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>1 when it has vegetation (LAI &gt; 0 in some month; not 13, 15, 16, 17, 20) </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
+<a id="a35afdf1962ee317db611b7099937602c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35afdf1962ee317db611b7099937602c">&#9670;&nbsp;</a></span>wind_absorption</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real SEBVegetationColumnParams::wind_absorption = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>CWPVT canopy wind absorption parameter [1/m]. </p>
 
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
 

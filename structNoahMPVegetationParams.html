@@ -133,10 +133,37 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a119a457a86fcaceeb4f5a96cfab66181"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a119a457a86fcaceeb4f5a96cfab66181">lai</a> [12]</td></tr>
 <tr class="memdesc:a119a457a86fcaceeb4f5a96cfab66181"><td class="mdescLeft">&#160;</td><td class="mdescRight">LAI_JAN ... LAI_DEC monthly leaf area index [m^2/m^2].  <a href="structNoahMPVegetationParams.html#a119a457a86fcaceeb4f5a96cfab66181">More...</a><br /></td></tr>
 <tr class="separator:a119a457a86fcaceeb4f5a96cfab66181"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c7c92f0c266e2457a9d22d80dacad9e"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a5c7c92f0c266e2457a9d22d80dacad9e">height</a></td></tr>
+<tr class="memdesc:a5c7c92f0c266e2457a9d22d80dacad9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">HVT height of the canopy top [m].  <a href="structNoahMPVegetationParams.html#a5c7c92f0c266e2457a9d22d80dacad9e">More...</a><br /></td></tr>
+<tr class="separator:a5c7c92f0c266e2457a9d22d80dacad9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4171311a82bb381fcafa764111ff4621"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a4171311a82bb381fcafa764111ff4621">wind_absorption</a></td></tr>
+<tr class="memdesc:a4171311a82bb381fcafa764111ff4621"><td class="mdescLeft">&#160;</td><td class="mdescRight">CWPVT canopy wind absorption parameter [1/m].  <a href="structNoahMPVegetationParams.html#a4171311a82bb381fcafa764111ff4621">More...</a><br /></td></tr>
+<tr class="separator:a4171311a82bb381fcafa764111ff4621"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47a170466510e797a9277ad6903e35be"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structNoahMPVegetationParams.html#a47a170466510e797a9277ad6903e35be">sai</a> [12]</td></tr>
+<tr class="memdesc:a47a170466510e797a9277ad6903e35be"><td class="mdescLeft">&#160;</td><td class="mdescRight">SAI_JAN ... SAI_DEC monthly stem area index [m^2/m^2].  <a href="structNoahMPVegetationParams.html#a47a170466510e797a9277ad6903e35be">More...</a><br /></td></tr>
+<tr class="separator:a47a170466510e797a9277ad6903e35be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>One land-use category's parameters, named as in NoahmpTable.TBL. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
+<a id="a5c7c92f0c266e2457a9d22d80dacad9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c7c92f0c266e2457a9d22d80dacad9e">&#9670;&nbsp;</a></span>height</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real NoahMPVegetationParams::height</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>HVT height of the canopy top [m]. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
 <a id="aa6e8072a6346ac321f50296835a9735f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa6e8072a6346ac321f50296835a9735f">&#9670;&nbsp;</a></span>hs</h2>
 
@@ -225,6 +252,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a47a170466510e797a9277ad6903e35be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47a170466510e797a9277ad6903e35be">&#9670;&nbsp;</a></span>sai</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real NoahMPVegetationParams::sai[12]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>SAI_JAN ... SAI_DEC monthly stem area index [m^2/m^2]. </p>
+
+</div>
+</div>
 <a id="aa5045b7d649deaa2c58db5f335808d02"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa5045b7d649deaa2c58db5f335808d02">&#9670;&nbsp;</a></span>slope</h2>
 
@@ -292,6 +335,24 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>VCMX25 maximum rate of carboxylation at 25 C [umol CO2/m^2/s]. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+
+</div>
+</div>
+<a id="a4171311a82bb381fcafa764111ff4621"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4171311a82bb381fcafa764111ff4621">&#9670;&nbsp;</a></span>wind_absorption</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real NoahMPVegetationParams::wind_absorption</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>CWPVT canopy wind absorption parameter [1/m]. </p>
 
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
 

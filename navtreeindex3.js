@@ -1,5 +1,10 @@
 var NAVTREEINDEX3 =
 {
+"ERF__DataStruct_8H_source.html":[3,0,1,4,5],
+"ERF__DataStruct_8cpp.html":[3,0,1,4,4],
+"ERF__Derive_8H.html":[3,0,1,38],
+"ERF__Derive_8H.html#a0c8980ef5394dfec6fe6b2fc5a147c09":[3,0,1,38,19],
+"ERF__Derive_8H.html#a1403187af70a286ecec7628b614499ee":[3,0,1,38,12],
 "ERF__Derive_8H.html#a1d705a95a69d25c44cff59b05cb358e1":[3,0,1,38,11],
 "ERF__Derive_8H.html#a220c8e128c78a53558dff78c07c9ca5f":[3,0,1,38,16],
 "ERF__Derive_8H.html#a25de070c2722529a6981768298e67248":[3,0,1,38,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX3 =
 "ERF__FillPatcher_8H_source.html":[3,0,1,2,14],
 "ERF__FillPatcher_8cpp.html":[3,0,1,2,13],
 "ERF__FillZeroAreaFaceFluxes_8cpp.html":[3,0,1,15,2],
-"ERF__FillZeroAreaFaceFluxes_8cpp.html#a06d3570cc5ce4847ca0b73f84ed619b6":[3,0,1,15,2,0],
-"ERF__FillZeroAreaFaceFluxes_8cpp.html#a107da7bd2e6038750f7763c95925ec7d":[3,0,1,15,2,2],
-"ERF__FillZeroAreaFaceFluxes_8cpp.html#acf2334cd4108103837e372be3ef0188c":[3,0,1,15,2,1],
-"ERF__FireAtmCoupling_8H.html":[3,0,1,9,0],
-"ERF__FireAtmCoupling_8H.html#a07dcb016b5da511f15e51068e6e5f469":[3,0,1,9,0,0],
-"ERF__FireAtmCoupling_8H.html#a3d5df2e454f70034e9efaffd6900f22b":[3,0,1,9,0,3]
+"ERF__FillZeroAreaFaceFluxes_8cpp.html#a06d3570cc5ce4847ca0b73f84ed619b6":[3,0,1,15,2,0]
 };

@@ -37,6 +37,12 @@ var annotated_dup =
     [ "erf_ball_berry", "namespaceerf__ball__berry.html", [
       [ "Leaf", "structerf__ball__berry_1_1Leaf.html", "structerf__ball__berry_1_1Leaf" ]
     ] ],
+    [ "erf_canopy_air", "namespaceerf__canopy__air.html", [
+      [ "JarvisCanopy", "structerf__canopy__air_1_1JarvisCanopy.html", "structerf__canopy__air_1_1JarvisCanopy" ],
+      [ "BallBerryCanopy", "structerf__canopy__air_1_1BallBerryCanopy.html", "structerf__canopy__air_1_1BallBerryCanopy" ],
+      [ "CanopyAir", "structerf__canopy__air_1_1CanopyAir.html", "structerf__canopy__air_1_1CanopyAir" ],
+      [ "Surface", "structerf__canopy__air_1_1Surface.html", "structerf__canopy__air_1_1Surface" ]
+    ] ],
     [ "erf_checkpoint_surface_temperature", "namespaceerf__checkpoint__surface__temperature.html", [
       [ "SurfaceTemperatureProvenance", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureProvenance.html", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureProvenance" ],
       [ "SurfaceTemperatureMigrationPlan", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureMigrationPlan.html", "structerf__checkpoint__surface__temperature_1_1SurfaceTemperatureMigrationPlan" ],

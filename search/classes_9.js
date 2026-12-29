@@ -1,7 +1,4 @@
 var searchData=
 [
-  ['kessler_12493',['Kessler',['../classKessler.html',1,'']]],
-  ['kesslerfacestate_12494',['KesslerFaceState',['../structKesslerFaceState.html',1,'']]],
-  ['kesslersaturationadjustment_12495',['KesslerSaturationAdjustment',['../structKesslerSaturationAdjustment.html',1,'']]],
-  ['kesslersourceterms_12496',['KesslerSourceTerms',['../structKesslerSourceTerms.html',1,'']]]
+  ['jarviscanopy_12522',['JarvisCanopy',['../structerf__canopy__air_1_1JarvisCanopy.html',1,'erf_canopy_air']]]
 ];

@@ -82,6 +82,7 @@ var namespaces_dup =
     [ "erf_actuator", "namespaceerf__actuator.html", "namespaceerf__actuator" ],
     [ "erf_auxiliary", "namespaceerf__auxiliary.html", "namespaceerf__auxiliary" ],
     [ "erf_ball_berry", "namespaceerf__ball__berry.html", "namespaceerf__ball__berry" ],
+    [ "erf_canopy_air", "namespaceerf__canopy__air.html", "namespaceerf__canopy__air" ],
     [ "erf_checkpoint", "namespaceerf__checkpoint.html", [
       [ "file_exists_on_io", "namespaceerf__checkpoint.html#ae1d725be73d8a8ee966fa179224471dc", null ],
       [ "fill_unread_ghosts", "namespaceerf__checkpoint.html#a01085e9e743ed75d567f4231749e1b82", null ],
@@ -366,11 +367,14 @@ var namespaces_dup =
         [ "LeafLight", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961", null ],
         [ "LeafAreaIndex", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2", null ],
         [ "LeafMinTemperature", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c", null ],
+        [ "UnderCanopyResistance", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a", null ],
         [ "NumComponents", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
       ] ],
       [ "aerodynamic_resistance", "namespaceerf__surface__moisture.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],
       [ "canopy_resistance", "namespaceerf__surface__moisture.html#a5f903861ac3af3cfbc90e09e950f4cb6", null ],
+      [ "ground_share_of_fluxes", "namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809", null ],
       [ "surface_layer_aerodynamic_resistance", "namespaceerf__surface__moisture.html#a805a562b6c9271bf51a9b75252174d4d", null ],
+      [ "surface_layer_friction_velocity", "namespaceerf__surface__moisture.html#a77639437b1305f1e6914fe7751e07612", null ],
       [ "surface_mixing_ratio", "namespaceerf__surface__moisture.html#a08aa991026634aa9c133cb8c4988805a", null ],
       [ "two_source_ground_share", "namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e", null ],
       [ "two_source_surface_mixing_ratio", "namespaceerf__surface__moisture.html#a9cb78ab1242bbb7cd3f1f07b96c21626", null ],

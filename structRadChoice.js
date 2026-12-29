@@ -110,6 +110,8 @@ var structRadChoice =
     [ "seb_soil_porosity", "structRadChoice.html#a7c45dc6685c5750ad01362a1f99186fd", null ],
     [ "seb_soil_type", "structRadChoice.html#aaff932f713d4d3de436c63d18f8b7367", null ],
     [ "seb_soil_type_from_file", "structRadChoice.html#ae3ef2ee8533d165310298cfc8c527062", null ],
+    [ "seb_soil_under_canopy", "structRadChoice.html#a0476736965d79114992c447f9d9c7a7e", null ],
+    [ "seb_stem_area_index", "structRadChoice.html#a0e60f1907e47056b260ec7cee11d75a2", null ],
     [ "seb_stomatal_resistance", "structRadChoice.html#a843f12576fbc8d12021cf53f6af50ec4", null ],
     [ "seb_surface_heat_capacity", "structRadChoice.html#afaedbd1b01f4cfc036a567d29a2b339b", null ],
     [ "seb_surface_layer_uses_moisture", "structRadChoice.html#aa1fbaa1a42d3db96b199c6797c0043e1", null ],

@@ -270,7 +270,7 @@ $(document).ready(function(){initNavTree('ERF__SimplifiedSEB_8H_source.html','')
 <div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;<span class="comment"> * @brief The two parts of prognostic_dqs_dt, dq_s/dt = evaporation - restore, with its</span></div>
 <div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;<span class="comment"> *        guards: both 0 and valid = false when an input is not finite or d_s or tau_q is</span></div>
 <div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;<span class="comment"> *        not positive. The update with erf.radiation.seb_moisture_c1_from_soil takes the</span></div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;<span class="comment"> *        parts apart (C1 multiplies the bare-soil share of the evaporation only).</span></div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;<span class="comment"> *        parts apart (C1 multiplies the soil&#39;s share of the evaporation only).</span></div>
 <div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;<span class="comment"> */</span></div>
 <div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
 <div class="line"><a name="l00188"></a><span class="lineno"><a class="line" href="ERF__SimplifiedSEB_8H.html#a70360061e9a9b0f2850cd4f69ccba552">  188</a></span>&#160;<a class="code" href="structSEBMoistureTendency.html">SEBMoistureTendency</a> <a class="code" href="ERF__SimplifiedSEB_8H.html#a70360061e9a9b0f2850cd4f69ccba552">prognostic_dqs_parts</a> (amrex::Real le,</div>
@@ -703,7 +703,7 @@ $(document).ready(function(){initNavTree('ERF__SimplifiedSEB_8H_source.html','')
 <div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;<span class="comment">/**</span></div>
 <div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;<span class="comment"> * @brief The coefficient C1 of the surface soil-water equation (Noilhan and Planton 1989,</span></div>
 <div class="line"><a name="l00617"></a><span class="lineno">  617</span>&#160;<span class="comment"> * Eq. 19), dq_s/dt = C1 (P - E_g) / (rho_w d_s) - (q_s - q_deep) / tau_q, with E_g the</span></div>
-<div class="line"><a name="l00618"></a><span class="lineno">  618</span>&#160;<span class="comment"> * evaporation from the bare soil:</span></div>
+<div class="line"><a name="l00618"></a><span class="lineno">  618</span>&#160;<span class="comment"> * evaporation from the soil:</span></div>
 <div class="line"><a name="l00619"></a><span class="lineno">  619</span>&#160;<span class="comment"> *</span></div>
 <div class="line"><a name="l00620"></a><span class="lineno">  620</span>&#160;<span class="comment"> *   C1 = C1sat (d_s / d_1) (w_sat / w)^(b/2 + 1),  w = min(w_sat, max(w_wilt, q_s)),</span></div>
 <div class="line"><a name="l00621"></a><span class="lineno">  621</span>&#160;<span class="comment"> *</span></div>
