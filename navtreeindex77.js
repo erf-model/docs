@@ -1,5 +1,7 @@
 var NAVTREEINDEX77 =
 {
+"structmynnedmf_1_1MYNNColumnOutput.html#ad98c00d2e1aec937545c844368205eac":[2,0,32,8,23],
+"structmynnedmf_1_1MYNNColumnOutput.html#ae27bd724bd8ddb4b542cd18c82817dce":[2,0,32,8,18],
 "structmynnedmf_1_1MYNNColumnOutput.html#ae73017a31d4398953899b94cd5ce9683":[2,0,32,8,3],
 "structmynnedmf_1_1MYNNColumnOutput.html#ae9ac63ef3cd193aaa18b25599fb48f6b":[2,0,32,8,4],
 "structmynnedmf_1_1MYNNColumnOutput.html#aef3d6f322014fd132d29b8cec4cf8fe5":[2,0,32,8,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX77 =
 "structnoahmp__result__policy_1_1CellPolicy.html#a8c0c7c86b702745220da5f927b454446":[2,0,35,1,2],
 "structnoahmp__result__policy_1_1CellPolicy.html#a9f34888c7eb011135d2265ab98abad2c":[2,0,35,1,4],
 "structnoahmp__result__policy_1_1FluxSelection.html":[2,0,35,0],
-"structnoahmp__result__policy_1_1FluxSelection.html#a17d0f395bd07250e2cbe362547106840":[2,0,35,0,1],
-"structnoahmp__result__policy_1_1FluxSelection.html#ab12ea3809f6bd19c976ca9be57728df1":[2,0,35,0,2],
-"structnoahmp__result__policy_1_1FluxSelection.html#ad67f6f3f60adcf70f49b43e200a0bde6":[2,0,35,0,0]
+"structnoahmp__result__policy_1_1FluxSelection.html#a17d0f395bd07250e2cbe362547106840":[2,0,35,0,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"structerf__hit__anelastic_1_1RuntimeState.html#a0a1687a890d7a961512419347567f1ce":[2,0,11,2,3],
+"structerf__hit__anelastic_1_1RuntimeState.html#a30c5532b5f990a38db2d17ad1a57d1b5":[2,0,11,2,0],
 "structerf__hit__anelastic_1_1RuntimeState.html#a840fe0bccd1c8310929cb2c3957fd1fd":[2,0,11,2,1],
 "structerf__hit__anelastic_1_1RuntimeState.html#afc2b13c588c73e5aa154e614a25914ae":[2,0,11,2,2],
 "structerf__hit__anelastic_1_1StageGain.html":[2,0,11,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "structerf__sbm_1_1ReconstructionDelta.html#a342487493e1f6cfe332361cad1c8a22d":[2,0,17,36,2],
 "structerf__sbm_1_1ReconstructionDelta.html#a6af5a391dd71cc40abb7ddc8c640f7c1":[2,0,17,36,0],
 "structerf__sbm_1_1ReconstructionDelta.html#a7aaf7e56704fde47256e8f06d0f7b771":[2,0,17,36,4],
-"structerf__sbm_1_1ReconstructionDelta.html#a7f9da69bdbe2d75f2d2136cf02817266":[2,0,17,36,5],
-"structerf__sbm_1_1ReconstructionDelta.html#af03afb78a5e35374175a3001d1e250ab":[2,0,17,36,1],
-"structerf__sbm_1_1ReconstructionDelta.html#af7e80813926c5baa7df931a545a2cf77":[2,0,17,36,3]
+"structerf__sbm_1_1ReconstructionDelta.html#a7f9da69bdbe2d75f2d2136cf02817266":[2,0,17,36,5]
 };
