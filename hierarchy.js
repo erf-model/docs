@@ -1,6 +1,7 @@
 var hierarchy =
 [
     [ "ERF::A2OPrecipSnapshot", "structERF_1_1A2OPrecipSnapshot.html", null ],
+    [ "ActiveCells", "classActiveCells.html", null ],
     [ "erf_actuator::ActuatorDeviceBuffers", "structerf__actuator_1_1ActuatorDeviceBuffers.html", null ],
     [ "adiabatic", "structadiabatic.html", null ],
     [ "adiabatic_charnock", "structadiabatic__charnock.html", null ],

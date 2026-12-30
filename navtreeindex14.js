@@ -1,5 +1,9 @@
 var NAVTREEINDEX14 =
 {
+"ERF__NativeScalarDiffusion_8H.html#a0c6a1f4089c7f5951b801d7539579012":[3,0,1,6,27,1],
+"ERF__NativeScalarDiffusion_8H.html#a61d9629dc50ce4006aea4b98602639af":[3,0,1,6,27,3],
+"ERF__NativeScalarDiffusion_8H.html#afcd0530ce2d8e4352736690d314d96cc":[3,0,1,6,27,2],
+"ERF__NativeScalarDiffusion_8H_source.html":[3,0,1,6,27],
 "ERF__NearSurfaceDiagnostics_8H.html":[3,0,1,5,1],
 "ERF__NearSurfaceDiagnostics_8H.html#a13c7ac8ff27d6d680b43ccb2fda362dd":[3,0,1,5,1,7],
 "ERF__NearSurfaceDiagnostics_8H.html#a2f4be658d9cf5b201eb9e294ce1483a2":[3,0,1,5,1,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX14 =
 "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a59e24723f4ab921d41e1b5636b3aaa80":[3,0,1,13,20,2,38],
 "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a5a51b9f7175f649a41f43bf88f6a36cf":[3,0,1,13,20,2,1],
 "ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a5a8effab08a00383e8368e5592ef65bc":[3,0,1,13,20,2,63],
-"ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a5c402aeabf404d94ed23d9722f206f72":[3,0,1,13,20,2,97],
-"ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a5f7e7cf65fbb3ce112b40e636e18f505":[3,0,1,13,20,2,81],
-"ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a62580e36e6295fa27e921a3f9339f6f3":[3,0,1,13,20,2,85],
-"ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a644e36e65aea1f3814bfadf175c361e6":[3,0,1,13,20,2,111],
-"ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a653eab437d18e19385db70a858feb074":[3,0,1,13,20,2,113]
+"ERF__Plotfile2DCatalog_8H.html#a2dd8a06cb41059636688602f49bafad2a5c402aeabf404d94ed23d9722f206f72":[3,0,1,13,20,2,97]
 };

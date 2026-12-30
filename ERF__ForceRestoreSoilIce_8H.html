@@ -445,11 +445,12 @@ Here is the caller graph for this function:</div>
   </dd>
 </dl>
 <div class="fragment"><div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;{</div>
-<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(w) || !(w_sat &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>) || !(w_sat &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    <span class="keywordflow">return</span> amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0),</div>
-<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;                      (w - amrex::Real(<a class="code" href="ERF__ForceRestoreSoilIce_8H.html#a6f93130385d523a570daa6e1cac3db3c">force_restore_soil_ice_w_min</a>)) / w_sat));</div>
+<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;                      (<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a> - amrex::Real(<a class="code" href="ERF__ForceRestoreSoilIce_8H.html#a6f93130385d523a570daa6e1cac3db3c">force_restore_soil_ice_w_min</a>)) / w_sat));</div>
 <div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;}</div>
 <div class="ttc" id="aERF__ForceRestoreSoilIce_8H_html_a6f93130385d523a570daa6e1cac3db3c"><div class="ttname"><a href="ERF__ForceRestoreSoilIce_8H.html#a6f93130385d523a570daa6e1cac3db3c">force_restore_soil_ice_w_min</a></div><div class="ttdeci">constexpr amrex::Real force_restore_soil_ice_w_min</div><div class="ttdoc">The minimum volumetric liquid water content w_min [m^3/m^3] of B00 Sec. 3a.</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreSoilIce.H:95</div></div>
+<div class="ttc" id="anamespaceWSM6SedCellScratch_html_a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9"><div class="ttname"><a href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">WSM6SedCellScratch::w</a></div><div class="ttdeci">@ w</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWSM6.cpp:103</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__ForceRestoreSoilIce_8H.html#a897b379b590e812470960f9ac605f2b9">force_restore_soil_ice_layer()</a>.</p>
 <div class="dynheader">

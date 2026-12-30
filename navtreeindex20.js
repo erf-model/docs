@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"ERF__SEBTypeMaps_8H.html#a6093f34abc7a0be99b282f86fa76cb4f":[3,0,1,14,0,38,10],
+"ERF__SEBTypeMaps_8H.html#abc91a193ed8744e376d73e2dca44a629":[3,0,1,14,0,38,9],
+"ERF__SEBTypeMaps_8H_source.html":[3,0,1,14,0,38],
+"ERF__SEBTypeMaps_8cpp.html":[3,0,1,14,0,37],
 "ERF__SEBTypeMaps_8cpp.html#a0adea35109132b2bea2c89ac92d37945":[3,0,1,14,0,37,0],
 "ERF__SEBTypeMaps_8cpp.html#a609c95891bd3b49dc7ffe2bc16b7651f":[3,0,1,14,0,37,2],
 "ERF__SEBTypeMaps_8cpp.html#a98c798ea335f925ec718997d6284b211":[3,0,1,14,0,37,1],
@@ -160,10 +164,12 @@ var NAVTREEINDEX20 =
 "ERF__SeaLevelPressure_8H_source.html":[3,0,1,5,3],
 "ERF__SeaLevelPressure_8cpp.html":[3,0,1,5,2],
 "ERF__SeaLevelPressure_8cpp.html#a0dec851e0fcbd9ef9bbbe0b92c843a6a":[3,0,1,5,2,0],
-"ERF__SedimentationFlux_8H.html":[3,0,1,17,16],
-"ERF__SedimentationFlux_8H.html#a2cc8b9f39c6e8b67729b459e5fbfa026":[3,0,1,17,16,2],
-"ERF__SedimentationFlux_8H.html#a47aa75012ec159fee27f0806bff6c4c0":[3,0,1,17,16,1],
-"ERF__SedimentationFlux_8H_source.html":[3,0,1,17,16],
+"ERF__SedimentationFlux_8H.html":[3,0,1,17,17],
+"ERF__SedimentationFlux_8H.html#a2cc8b9f39c6e8b67729b459e5fbfa026":[3,0,1,17,17,3],
+"ERF__SedimentationFlux_8H.html#a35dc4ddb54d928b9f115a512d03f035c":[3,0,1,17,17,4],
+"ERF__SedimentationFlux_8H.html#a47aa75012ec159fee27f0806bff6c4c0":[3,0,1,17,17,1],
+"ERF__SedimentationFlux_8H.html#aa75e35f244ef1a20445fe8e0517837ae":[3,0,1,17,17,2],
+"ERF__SedimentationFlux_8H_source.html":[3,0,1,17,17],
 "ERF__SetupDiff_8H.html":[3,0,1,6,32],
 "ERF__SetupDiff_8H_source.html":[3,0,1,6,32],
 "ERF__SetupScalarDiffusion_8H.html":[3,0,1,6,33],
@@ -243,11 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__ShocMoments_8H.html":[3,0,1,21,1,13],
 "ERF__ShocMoments_8H_source.html":[3,0,1,21,1,13],
 "ERF__ShocMoments_8cpp.html":[3,0,1,21,1,12],
-"ERF__ShocMoments_8cpp.html#a10dfa520804eec4e4bd8e205ef361537":[3,0,1,21,1,12,14],
-"ERF__ShocMoments_8cpp.html#a18bd04c3280ebe0a9e091e80d70c33c9":[3,0,1,21,1,12,10],
-"ERF__ShocMoments_8cpp.html#a286624a4c4fb8ce795c36a5096ae3d25":[3,0,1,21,1,12,5],
-"ERF__ShocMoments_8cpp.html#a32c0d559f5ac5d94eec4b7a57ad6feac":[3,0,1,21,1,12,6],
-"ERF__ShocMoments_8cpp.html#a3a7f4075a701063a20774c56ef0fe411":[3,0,1,21,1,12,1],
-"ERF__ShocMoments_8cpp.html#a88bbe82786a88457c890e5d2e1c014bb":[3,0,1,21,1,12,15],
-"ERF__ShocMoments_8cpp.html#a8b69e27c2b3f250ccca3500fc9cc0461":[3,0,1,21,1,12,2]
+"ERF__ShocMoments_8cpp.html#a10dfa520804eec4e4bd8e205ef361537":[3,0,1,21,1,12,14]
 };

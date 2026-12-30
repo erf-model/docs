@@ -1,5 +1,9 @@
 var NAVTREEINDEX17 =
 {
+"ERF__RRTMGP__AMReXLWDriver_8H.html#ad13c066b86419a2164d6c85bfae32d6b":[3,0,1,24,0,8,10],
+"ERF__RRTMGP__AMReXLWDriver_8H_source.html":[3,0,1,24,0,8],
+"ERF__RRTMGP__AMReXLWLoops_8H.html":[3,0,1,24,0,9],
+"ERF__RRTMGP__AMReXLWLoops_8H.html#a01fd8641cbdd86677ddacae699687a34":[3,0,1,24,0,9,5],
 "ERF__RRTMGP__AMReXLWLoops_8H.html#a178c22c061a16b7ea1897dd92d6aceaf":[3,0,1,24,0,9,6],
 "ERF__RRTMGP__AMReXLWLoops_8H.html#a3116f5b36dc7c6222b7aba273e2cf19d":[3,0,1,24,0,9,11],
 "ERF__RRTMGP__AMReXLWLoops_8H.html#a41150f138871a06a23a7af7fd3a541ea":[3,0,1,24,0,9,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX17 =
 "ERF__RebuildBaseState_8cpp.html":[3,0,1,12,22],
 "ERF__RebuildBaseState_8cpp.html#af54fae92272d81b28df332e51a2a2500":[3,0,1,12,22,0],
 "ERF__RefineBox_8cpp.html":[3,0,1,25,0],
-"ERF__RefineHurricane_8cpp.html":[3,0,1,25,1],
-"ERF__RefineHurricane_8cpp.html#a661478614baa822c243e10e73731de2a":[3,0,1,25,1,0],
-"ERF__RefinementCriterion_8H.html":[3,0,1,25,2],
-"ERF__RefinementCriterion_8H_source.html":[3,0,1,25,2],
-"ERF__ResolvedWallFlux_8H.html":[3,0,1,6,29]
+"ERF__RefineHurricane_8cpp.html":[3,0,1,25,1]
 };

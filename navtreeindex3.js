@@ -1,5 +1,9 @@
 var NAVTREEINDEX3 =
 {
+"ERF__DataStruct_8H.html#ad4680e1ac992c1e8272b0faaa1bf1d0f":[3,0,1,4,5,23],
+"ERF__DataStruct_8H.html#ad992b8006a5fca7b2276b6d76b0714a0":[3,0,1,4,5,22],
+"ERF__DataStruct_8H.html#adff2ae492eb0758d8e2583003921df44":[3,0,1,4,5,21],
+"ERF__DataStruct_8H.html#afb582070899c7011b2fb9c732a9b1f86":[3,0,1,4,5,28],
 "ERF__DataStruct_8H_source.html":[3,0,1,4,5],
 "ERF__DataStruct_8cpp.html":[3,0,1,4,4],
 "ERF__Derive_8H.html":[3,0,1,38],
@@ -239,15 +243,11 @@ var NAVTREEINDEX3 =
 "ERF__EpochTime_8H.html#a58d125201639c71a2a778a1b69d5abf3":[3,0,1,31,11,2],
 "ERF__EpochTime_8H.html#a6fab9fdb853a238e649887747be3759b":[3,0,1,31,11,1],
 "ERF__EpochTime_8H_source.html":[3,0,1,31,11],
-"ERF__EulerianMicrophysics_8H.html":[3,0,1,17,10],
-"ERF__EulerianMicrophysics_8H_source.html":[3,0,1,17,10],
+"ERF__EulerianMicrophysics_8H.html":[3,0,1,17,11],
+"ERF__EulerianMicrophysics_8H_source.html":[3,0,1,17,11],
 "ERF__FillBdyCCVels_8cpp.html":[3,0,1,2,9],
 "ERF__FillCoarsePatch_8cpp.html":[3,0,1,2,10],
 "ERF__FillIntermediatePatch_8cpp.html":[3,0,1,2,11],
 "ERF__FillPatch_8cpp.html":[3,0,1,2,12],
-"ERF__FillPatcher_8H.html":[3,0,1,2,14],
-"ERF__FillPatcher_8H_source.html":[3,0,1,2,14],
-"ERF__FillPatcher_8cpp.html":[3,0,1,2,13],
-"ERF__FillZeroAreaFaceFluxes_8cpp.html":[3,0,1,15,2],
-"ERF__FillZeroAreaFaceFluxes_8cpp.html#a06d3570cc5ce4847ca0b73f84ed619b6":[3,0,1,15,2,0]
+"ERF__FillPatcher_8H.html":[3,0,1,2,14]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX1 =
 {
+"ERF__AuxiliaryDiffusionFace_8H.html#ada737ef4722ece60f220d102eeda840aabac152b762896edff34ed668ae1a546f":[3,0,1,1,2,0,1],
+"ERF__AuxiliaryDiffusionFace_8H_source.html":[3,0,1,1,2],
+"ERF__AuxiliaryDiffusion_8H.html":[3,0,1,1,1],
+"ERF__AuxiliaryDiffusion_8H.html#a374dd3e61464eefcce9e31314cf5f1b5":[3,0,1,1,1,10],
 "ERF__AuxiliaryDiffusion_8H.html#a37dbe0d87dabd843ae42c98690a81d04":[3,0,1,1,1,9],
 "ERF__AuxiliaryDiffusion_8H.html#a76076e5f9a33fb047052c40da7fb9e7a":[3,0,1,1,1,6],
 "ERF__AuxiliaryDiffusion_8H.html#ab660070085b85c6e51ec41b439c575ec":[3,0,1,1,1,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX1 =
 "ERF__CloudChamberWallFlux_8H.html#a6d984fb216f94955ea4fb178315a3141":[3,0,1,6,1,44],
 "ERF__CloudChamberWallFlux_8H.html#a7319b8d1c2300c7dabd3762a41cfeabf":[3,0,1,6,1,43],
 "ERF__CloudChamberWallFlux_8H.html#a798e4105e3a372d6d40ef8922a4f49b8":[3,0,1,6,1,31],
-"ERF__CloudChamberWallFlux_8H.html#a7cc5b29789d1869be36bb21b74bda790":[3,0,1,6,1,33],
-"ERF__CloudChamberWallFlux_8H.html#a7d287264b0a3f33cc39ed5308255e5a9":[3,0,1,6,1,10],
-"ERF__CloudChamberWallFlux_8H.html#a7d287264b0a3f33cc39ed5308255e5a9a2eefe6c8f723e0eb0f229933b0f07544":[3,0,1,6,1,10,3],
-"ERF__CloudChamberWallFlux_8H.html#a7d287264b0a3f33cc39ed5308255e5a9a6adf97f83acf6453d4a6a4b1070f3754":[3,0,1,6,1,10,0],
-"ERF__CloudChamberWallFlux_8H.html#a7d287264b0a3f33cc39ed5308255e5a9a7d486371bb65b0633535ceba4189d8ed":[3,0,1,6,1,10,1]
+"ERF__CloudChamberWallFlux_8H.html#a7cc5b29789d1869be36bb21b74bda790":[3,0,1,6,1,33]
 };

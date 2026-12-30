@@ -1,11 +1,15 @@
 var NAVTREEINDEX12 =
 {
+"ERF__Kokkos_8H.html#a878d2d11bb29ca141a1af1674712aa2b":[3,0,1,22,0,5],
+"ERF__Kokkos_8H.html#a9f6de9f44ad035816820dbb492be6cde":[3,0,1,22,0,6],
+"ERF__Kokkos_8H.html#aa630517ef7020f7b5e39c6bf3f6d4f93":[3,0,1,22,0,2],
+"ERF__Kokkos_8H.html#ac835594e63b2eb3240f8ed950b88892c":[3,0,1,22,0,4],
 "ERF__Kokkos_8H.html#ad9bc05397fd660f7037450087628cfb8":[3,0,1,22,0,10],
 "ERF__Kokkos_8H_source.html":[3,0,1,22,0],
 "ERF__LSM__Types_8H.html":[3,0,1,14,5],
 "ERF__LSM__Types_8H_source.html":[3,0,1,14,5],
-"ERF__LagrangianMicrophysics_8H.html":[3,0,1,17,11],
-"ERF__LagrangianMicrophysics_8H_source.html":[3,0,1,17,11],
+"ERF__LagrangianMicrophysics_8H.html":[3,0,1,17,12],
+"ERF__LagrangianMicrophysics_8H_source.html":[3,0,1,17,12],
 "ERF__LandSurface_8H.html":[3,0,1,14,4],
 "ERF__LandSurface_8H_source.html":[3,0,1,14,4],
 "ERF__LargeScaleForcingData_8H.html":[3,0,1,4,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX12 =
 "ERF__MaterialProperties_8H.html#a9bd43c8bbe5f9fe965027489b52e6441":[3,0,1,16,1,8],
 "ERF__MaterialProperties_8H.html#aab3649a423971059794f41d2a34c234a":[3,0,1,16,1,3],
 "ERF__MaterialProperties_8H.html#ab60ab340659e270ccf6fff1085eaac64":[3,0,1,16,1,6],
-"ERF__MaterialProperties_8H_source.html":[3,0,1,16,1],
-"ERF__MaterialProperties_8cpp.html":[3,0,1,16,0],
-"ERF__MaterialProperties_8cpp.html#a1068a24a60a53feeaafbf97fb09ee2c1":[3,0,1,16,0,2],
-"ERF__MaterialProperties_8cpp.html#a34214d4be4561f8950fadf2b4fafc5a5":[3,0,1,16,0,3],
-"ERF__MaterialProperties_8cpp.html#a3457f65a811cff737b96b5ff40332063":[3,0,1,16,0,5]
+"ERF__MaterialProperties_8H_source.html":[3,0,1,16,1]
 };

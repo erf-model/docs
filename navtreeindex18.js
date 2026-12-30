@@ -1,5 +1,9 @@
 var NAVTREEINDEX18 =
 {
+"ERF__RefineHurricane_8cpp.html#a661478614baa822c243e10e73731de2a":[3,0,1,25,1,0],
+"ERF__RefinementCriterion_8H.html":[3,0,1,25,2],
+"ERF__RefinementCriterion_8H_source.html":[3,0,1,25,2],
+"ERF__ResolvedWallFlux_8H.html":[3,0,1,6,29],
 "ERF__ResolvedWallFlux_8H.html#af4bb1fd6bad609edefd5f661c60672ef":[3,0,1,6,29,0],
 "ERF__ResolvedWallFlux_8H_source.html":[3,0,1,6,29],
 "ERF__RichardsonNumber_8H.html":[3,0,1,6,30],
@@ -245,9 +249,5 @@ var NAVTREEINDEX18 =
 "ERF__SBMParticleMixing_8cpp.html#a3af6f41861b910b00dc1ad8e60351792":[3,0,1,17,6,21,2],
 "ERF__SBMParticleMixing_8cpp.html#a3caad06b5d0d72b7fd6756497435592a":[3,0,1,17,6,21,15],
 "ERF__SBMParticleMixing_8cpp.html#a62dff56ff3444e7394b04cf21ce4e913":[3,0,1,17,6,21,0],
-"ERF__SBMParticleMixing_8cpp.html#a7351ff2d5cae6bf752f9038f80824f58":[3,0,1,17,6,21,14],
-"ERF__SBMParticleMixing_8cpp.html#a7be40ff462ba09350fcdcfe2475bf422":[3,0,1,17,6,21,12],
-"ERF__SBMParticleMixing_8cpp.html#a9558a135241477b20f10c5441e3d9988":[3,0,1,17,6,21,4],
-"ERF__SBMParticleMixing_8cpp.html#ac71d1d4ca7caacbb3b5a7c8184af22ab":[3,0,1,17,6,21,6],
-"ERF__SBMParticleMixing_8cpp.html#ad563d940f182694c6d09635b2639073e":[3,0,1,17,6,21,5]
+"ERF__SBMParticleMixing_8cpp.html#a7351ff2d5cae6bf752f9038f80824f58":[3,0,1,17,6,21,14]
 };

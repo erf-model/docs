@@ -614,12 +614,12 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00892"></a><span class="lineno">  892</span>&#160; </div>
 <div class="line"><a name="l00893"></a><span class="lineno">  893</span>&#160;                Real z_hi = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (z_arr(i,j,k) + z_arr(i,j,k+1));</div>
 <div class="line"><a name="l00894"></a><span class="lineno">  894</span>&#160;                Real z_lo = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (z_arr(i,j,k) + z_arr(i,j,k-1));</div>
-<div class="line"><a name="l00895"></a><span class="lineno">  895</span>&#160;                Real <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> = z_hi - z_lo;</div>
+<div class="line"><a name="l00895"></a><span class="lineno">  895</span>&#160;                Real <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#abc695cd190273d99450d0b8f595c5c6b">dz</a> = z_hi - z_lo;</div>
 <div class="line"><a name="l00896"></a><span class="lineno">  896</span>&#160; </div>
 <div class="line"><a name="l00897"></a><span class="lineno">  897</span>&#160;                Real vortz = cc_vort_z(i,j,k,dat,z_arr,mfx,mfy,two_dx,two_dy); <span class="comment">// dv/dx - du/dy</span></div>
-<div class="line"><a name="l00898"></a><span class="lineno">  898</span>&#160;                Real w     = dat(i,j,k,2); <span class="comment">// vertical velocity</span></div>
+<div class="line"><a name="l00898"></a><span class="lineno">  898</span>&#160;                Real <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>     = dat(i,j,k,2); <span class="comment">// vertical velocity</span></div>
 <div class="line"><a name="l00899"></a><span class="lineno">  899</span>&#160; </div>
-<div class="line"><a name="l00900"></a><span class="lineno">  900</span>&#160;                int_hel += vortz * w * <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>;</div>
+<div class="line"><a name="l00900"></a><span class="lineno">  900</span>&#160;                int_hel += vortz * <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a> * <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#abc695cd190273d99450d0b8f595c5c6b">dz</a>;</div>
 <div class="line"><a name="l00901"></a><span class="lineno">  901</span>&#160;            }</div>
 <div class="line"><a name="l00902"></a><span class="lineno">  902</span>&#160;        }</div>
 <div class="line"><a name="l00903"></a><span class="lineno">  903</span>&#160; </div>
@@ -631,9 +631,10 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00909"></a><span class="lineno">  909</span>&#160;}</div>
 <div class="ttc" id="aERF__DataStruct_8H_html_a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7"><div class="ttname"><a href="ERF__DataStruct_8H.html#a627f1f843904477f763577ad1460de01afbade9e36a3f36d3d676c1b808451dd7">Coord::z</a></div><div class="ttdeci">@ z</div></div>
 <div class="ttc" id="aERF__InitCustomPert__AnelasticWallDiffusion_8H_html_a0ff1c019188789cc0c35749d6f523b86"><div class="ttname"><a href="ERF__InitCustomPert__AnelasticWallDiffusion_8H.html#a0ff1c019188789cc0c35749d6f523b86">AMREX_ALWAYS_ASSERT_WITH_MESSAGE</a></div><div class="ttdeci">AMREX_ALWAYS_ASSERT_WITH_MESSAGE(axis &gt;=0 &amp;&amp;axis&lt; AMREX_SPACEDIM, &quot;prob.axis must be 0, 1 or 2&quot;)</div></div>
+<div class="ttc" id="aERF__InitCustomPert__Bubble_8H_html_abc695cd190273d99450d0b8f595c5c6b"><div class="ttname"><a href="ERF__InitCustomPert__Bubble_8H.html#abc695cd190273d99450d0b8f595c5c6b">dz</a></div><div class="ttdeci">const Real dz</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_Bubble.H:34</div></div>
 <div class="ttc" id="aERF__InitCustomPert__KE_8H_html_a0bf09411f9d81d1b592910222600fb45"><div class="ttname"><a href="ERF__InitCustomPert__KE_8H.html#a0bf09411f9d81d1b592910222600fb45">klo</a></div><div class="ttdeci">const int klo</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_KE.H:9</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a85c9f06fb84cd004c8d9e084b72855dd"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a></div><div class="ttdeci">constexpr amrex::Real myhalf</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:41</div></div>
-<div class="ttc" id="anamespaceWDM6SedCellScratch_html_a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7"><div class="ttname"><a href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">WDM6SedCellScratch::dz</a></div><div class="ttdeci">@ dz</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWDM6.cpp:267</div></div>
+<div class="ttc" id="anamespaceWSM6SedCellScratch_html_a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9"><div class="ttname"><a href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">WSM6SedCellScratch::w</a></div><div class="ttdeci">@ w</div><div class="ttdef"><b>Definition:</b> ERF_AdvanceWSM6.cpp:103</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classERF.html#a7a8be4f695780e660f26222295c3c520">ERF::compute_tag_field()</a>, and <a class="el" href="classERF.html#acf3039bca346f059829657aaa321faa6">ERF::FillPlot3DVars()</a>.</p>
 <div class="dynheader">
@@ -1252,10 +1253,10 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00756"></a><span class="lineno">  756</span>&#160;    <a class="code" href="ERF__Morrison__Advance__F_8H.html#a96f0cb4e119c1e0f8b04a98c27031bae">ParallelFor</a>(bx, [=] AMREX_GPU_DEVICE(<span class="keywordtype">int</span> i, <span class="keywordtype">int</span> j, <span class="keywordtype">int</span> k) noexcept</div>
 <div class="line"><a name="l00757"></a><span class="lineno">  757</span>&#160;    {</div>
 <div class="line"><a name="l00758"></a><span class="lineno">  758</span>&#160;        Real vortz = cc_vort_z(i,j,k,dat,z_arr,mfx,mfy,two_dx,two_dy); <span class="comment">// dv/dx - du/dy</span></div>
-<div class="line"><a name="l00759"></a><span class="lineno">  759</span>&#160;        Real w     = dat(i,j,k,2);</div>
+<div class="line"><a name="l00759"></a><span class="lineno">  759</span>&#160;        Real <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>     = dat(i,j,k,2);</div>
 <div class="line"><a name="l00760"></a><span class="lineno">  760</span>&#160; </div>
 <div class="line"><a name="l00761"></a><span class="lineno">  761</span>&#160;        <span class="comment">// Helicity</span></div>
-<div class="line"><a name="l00762"></a><span class="lineno">  762</span>&#160;        dfab(i,j,k,dcomp) = vortz * w;</div>
+<div class="line"><a name="l00762"></a><span class="lineno">  762</span>&#160;        dfab(i,j,k,dcomp) = vortz * <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>;</div>
 <div class="line"><a name="l00763"></a><span class="lineno">  763</span>&#160;    });</div>
 <div class="line"><a name="l00764"></a><span class="lineno">  764</span>&#160;}</div>
 </div><!-- fragment -->
@@ -1442,8 +1443,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00611"></a><span class="lineno">  611</span>&#160;    {</div>
 <div class="line"><a name="l00612"></a><span class="lineno">  612</span>&#160;        Real u = dat(i,j,k,0);</div>
 <div class="line"><a name="l00613"></a><span class="lineno">  613</span>&#160;        Real <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = dat(i,j,k,1);</div>
-<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;        Real w = dat(i,j,k,2);</div>
-<div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;        tfab(i,j,k,dcomp) = std::sqrt(u*u + <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>*<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> + w*w);</div>
+<div class="line"><a name="l00614"></a><span class="lineno">  614</span>&#160;        Real <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a> = dat(i,j,k,2);</div>
+<div class="line"><a name="l00615"></a><span class="lineno">  615</span>&#160;        tfab(i,j,k,dcomp) = std::sqrt(u*u + <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>*<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> + <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>*<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>);</div>
 <div class="line"><a name="l00616"></a><span class="lineno">  616</span>&#160;    });</div>
 <div class="line"><a name="l00617"></a><span class="lineno">  617</span>&#160;}</div>
 <div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_ae6e3b1d3fc5690e515f0001a1891fa5d"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a></div><div class="ttdeci">std::vector&lt; T &gt; v</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:24</div></div>
@@ -1632,8 +1633,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00638"></a><span class="lineno">  638</span>&#160;    {</div>
 <div class="line"><a name="l00639"></a><span class="lineno">  639</span>&#160;        Real u = dat(i,j,k,0);</div>
 <div class="line"><a name="l00640"></a><span class="lineno">  640</span>&#160;        Real <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> = dat(i,j,k,1);</div>
-<div class="line"><a name="l00641"></a><span class="lineno">  641</span>&#160;        Real w = dat(i,j,k,2);</div>
-<div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;        tfab(i,j,k,dcomp) = u*u + <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>*<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> + w*w;</div>
+<div class="line"><a name="l00641"></a><span class="lineno">  641</span>&#160;        Real <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a> = dat(i,j,k,2);</div>
+<div class="line"><a name="l00642"></a><span class="lineno">  642</span>&#160;        tfab(i,j,k,dcomp) = u*u + <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a>*<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#ae6e3b1d3fc5690e515f0001a1891fa5d">v</a> + <a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>*<a class="code" href="namespaceWSM6SedCellScratch.html#a3faac009df237bed34e95caa4bec3930a6e450df63127a48de963f8037fe4c4a9">w</a>;</div>
 <div class="line"><a name="l00643"></a><span class="lineno">  643</span>&#160;    });</div>
 <div class="line"><a name="l00644"></a><span class="lineno">  644</span>&#160;}</div>
 </div><!-- fragment -->
@@ -2725,11 +2726,11 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00942"></a><span class="lineno">  942</span>&#160;        {</div>
 <div class="line"><a name="l00943"></a><span class="lineno">  943</span>&#160;            Real z_hi = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (z_arr(i,j,k+1) + z_arr(i,j,k));</div>
 <div class="line"><a name="l00944"></a><span class="lineno">  944</span>&#160;            Real z_lo = <a class="code" href="ERF__NumericalConstants_8H.html#a85c9f06fb84cd004c8d9e084b72855dd">myhalf</a> * (z_arr(i,j,k-1) + z_arr(i,j,k));</div>
-<div class="line"><a name="l00945"></a><span class="lineno">  945</span>&#160;            Real <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a> = z_hi - z_lo;</div>
+<div class="line"><a name="l00945"></a><span class="lineno">  945</span>&#160;            Real <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#abc695cd190273d99450d0b8f595c5c6b">dz</a> = z_hi - z_lo;</div>
 <div class="line"><a name="l00946"></a><span class="lineno">  946</span>&#160; </div>
 <div class="line"><a name="l00947"></a><span class="lineno">  947</span>&#160;            Real rhoQ1 = dat(i, j, k, <a class="code" href="ERF__IndexDefines_8H.html#aa965e9988f14d5d2a5aef4a942168a15">RhoQ1_comp</a>);</div>
 <div class="line"><a name="l00948"></a><span class="lineno">  948</span>&#160; </div>
-<div class="line"><a name="l00949"></a><span class="lineno">  949</span>&#160;            integral_qv += rhoQ1 * <a class="code" href="namespaceWDM6SedCellScratch.html#a3c792271a2d2577da86a9b7907a7304daeaf93dae2185f9a45d471709664f2de7">dz</a>;</div>
+<div class="line"><a name="l00949"></a><span class="lineno">  949</span>&#160;            integral_qv += rhoQ1 * <a class="code" href="ERF__InitCustomPert__Bubble_8H.html#abc695cd190273d99450d0b8f595c5c6b">dz</a>;</div>
 <div class="line"><a name="l00950"></a><span class="lineno">  950</span>&#160;        }</div>
 <div class="line"><a name="l00951"></a><span class="lineno">  951</span>&#160; </div>
 <div class="line"><a name="l00952"></a><span class="lineno">  952</span>&#160;        <span class="comment">// Store vertical integral into *all* levels for this (i,j)</span></div>

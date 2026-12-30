@@ -10,6 +10,7 @@ var dir_988434024952cd186327a8c7555a3c66 =
     [ "SuperDropletsMoist", "dir_224926dfef8159d1eb8cfa33e5ac5f1d.html", "dir_224926dfef8159d1eb8cfa33e5ac5f1d" ],
     [ "WDM6", "dir_a0ee36c1439104cede728da5cb67528e.html", "dir_a0ee36c1439104cede728da5cb67528e" ],
     [ "WSM6", "dir_09a5afd7345d920a0005d58376bb73ed.html", "dir_09a5afd7345d920a0005d58376bb73ed" ],
+    [ "ERF_ActiveColumns.H", "ERF__ActiveColumns_8H.html", "ERF__ActiveColumns_8H" ],
     [ "ERF_EulerianMicrophysics.H", "ERF__EulerianMicrophysics_8H.html", [
       [ "EulerianMicrophysics", "classEulerianMicrophysics.html", "classEulerianMicrophysics" ]
     ] ],

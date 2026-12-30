@@ -1,5 +1,9 @@
 var NAVTREEINDEX19 =
 {
+"ERF__SBMParticleMixing_8cpp.html#a7be40ff462ba09350fcdcfe2475bf422":[3,0,1,17,6,21,12],
+"ERF__SBMParticleMixing_8cpp.html#a9558a135241477b20f10c5441e3d9988":[3,0,1,17,6,21,4],
+"ERF__SBMParticleMixing_8cpp.html#ac71d1d4ca7caacbb3b5a7c8184af22ab":[3,0,1,17,6,21,6],
+"ERF__SBMParticleMixing_8cpp.html#ad563d940f182694c6d09635b2639073e":[3,0,1,17,6,21,5],
 "ERF__SBMPhysicalBoundary_8H.html":[3,0,1,17,6,24],
 "ERF__SBMPhysicalBoundary_8H.html#a2594f51f4a6bc128e4630b654c100b0b":[3,0,1,17,6,24,6],
 "ERF__SBMPhysicalBoundary_8H.html#a5f2c30585aabcb707cd5ae9d96c784f0":[3,0,1,17,6,24,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX19 =
 "ERF__SEBTypeMaps_8H.html":[3,0,1,14,0,38],
 "ERF__SEBTypeMaps_8H.html#a0adea35109132b2bea2c89ac92d37945":[3,0,1,14,0,38,8],
 "ERF__SEBTypeMaps_8H.html#a1e132b8a83aede7e77121fbacb2619d6":[3,0,1,14,0,38,12],
-"ERF__SEBTypeMaps_8H.html#a3ac0b92edd4a3843b9aebd5737d47bfa":[3,0,1,14,0,38,11],
-"ERF__SEBTypeMaps_8H.html#a6093f34abc7a0be99b282f86fa76cb4f":[3,0,1,14,0,38,10],
-"ERF__SEBTypeMaps_8H.html#abc91a193ed8744e376d73e2dca44a629":[3,0,1,14,0,38,9],
-"ERF__SEBTypeMaps_8H_source.html":[3,0,1,14,0,38],
-"ERF__SEBTypeMaps_8cpp.html":[3,0,1,14,0,37]
+"ERF__SEBTypeMaps_8H.html#a3ac0b92edd4a3843b9aebd5737d47bfa":[3,0,1,14,0,38,11]
 };

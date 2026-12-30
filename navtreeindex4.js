@@ -1,5 +1,9 @@
 var NAVTREEINDEX4 =
 {
+"ERF__FillPatcher_8H_source.html":[3,0,1,2,14],
+"ERF__FillPatcher_8cpp.html":[3,0,1,2,13],
+"ERF__FillZeroAreaFaceFluxes_8cpp.html":[3,0,1,15,2],
+"ERF__FillZeroAreaFaceFluxes_8cpp.html#a06d3570cc5ce4847ca0b73f84ed619b6":[3,0,1,15,2,0],
 "ERF__FillZeroAreaFaceFluxes_8cpp.html#a107da7bd2e6038750f7763c95925ec7d":[3,0,1,15,2,2],
 "ERF__FillZeroAreaFaceFluxes_8cpp.html#acf2334cd4108103837e372be3ef0188c":[3,0,1,15,2,1],
 "ERF__FireAtmCoupling_8H.html":[3,0,1,9,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX4 =
 "ERF__GetRhoAlpha_8H.html":[3,0,1,6,20],
 "ERF__GetRhoAlpha_8H.html#a2d9fab1270c79ed220ce469f396c04f3":[3,0,1,6,20,0],
 "ERF__GetRhoAlpha_8H_source.html":[3,0,1,6,20],
-"ERF__GradPStencils_8H.html":[3,0,1,26,10],
-"ERF__GradPStencils_8H.html#a0d378225de7f13f334715a390cb9a1ef":[3,0,1,26,10,4],
-"ERF__GradPStencils_8H.html#a2d3104aae0928868e3168046332bea63":[3,0,1,26,10,0],
-"ERF__GradPStencils_8H.html#ac67579d96023f4ba46aa87559f9e6467":[3,0,1,26,10,1],
-"ERF__GradPStencils_8H.html#adeda3d2be565c726f20440e5c2a99fa3":[3,0,1,26,10,2]
+"ERF__GradPStencils_8H.html":[3,0,1,26,10]
 };

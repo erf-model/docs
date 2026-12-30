@@ -1,5 +1,11 @@
 var NAVTREEINDEX24 =
 {
+"ERF__UpdateGeostrophicProfile__RICO_8H.html":[3,0,1,23,61],
+"ERF__UpdateGeostrophicProfile__RICO_8H.html#aac2e5b107bfa4ac340f62bd3584c3c3b":[3,0,1,23,61,0],
+"ERF__UpdateGeostrophicProfile__RICO_8H_source.html":[3,0,1,23,61],
+"ERF__UpdateGeostrophicProfile__SineMassFlux_8H.html":[3,0,1,23,62],
+"ERF__UpdateGeostrophicProfile__SineMassFlux_8H.html#aac2e5b107bfa4ac340f62bd3584c3c3b":[3,0,1,23,62,0],
+"ERF__UpdateGeostrophicProfile__SineMassFlux_8H_source.html":[3,0,1,23,62],
 "ERF__UpdateKessler_8cpp.html":[3,0,1,17,0,4],
 "ERF__UpdateMorrison_8cpp.html":[3,0,1,17,2,12],
 "ERF__UpdateRhoQtSources__Bomex_8H.html":[3,0,1,23,63],
@@ -243,11 +249,5 @@ var NAVTREEINDEX24 =
 "ERF__Utils_8H.html#accb87d367dfa749571761aa789fd3fea":[3,0,1,31,65,22],
 "ERF__Utils_8H.html#acebead6f3a33cb7737a1fea98341c3ae":[3,0,1,31,65,5],
 "ERF__Utils_8H.html#ade14a6aa24a07311a381556306d3e62e":[3,0,1,31,65,17],
-"ERF__Utils_8H.html#ae4ec302147b124c88534706646a1cd71":[3,0,1,31,65,11],
-"ERF__Utils_8H.html#ae73f998519cf6628e7c4a90cea4cb4f5":[3,0,1,31,65,8],
-"ERF__Utils_8H.html#aeb7450538d7139212cfc15e6fcd383fc":[3,0,1,31,65,27],
-"ERF__Utils_8H.html#af201d25507c085bccb92d2dc74c3cb90":[3,0,1,31,65,12],
-"ERF__Utils_8H.html#af4a2cf5eb4601a9de9d12390158c74ea":[3,0,1,31,65,37],
-"ERF__Utils_8H.html#af8cfce51746e33d860ce205a8390c0ed":[3,0,1,31,65,2],
-"ERF__Utils_8H.html#af8cfce51746e33d860ce205a8390c0eda03c2e7e41ffc181a4e84080b4710e81e":[3,0,1,31,65,2,1]
+"ERF__Utils_8H.html#ae4ec302147b124c88534706646a1cd71":[3,0,1,31,65,11]
 };

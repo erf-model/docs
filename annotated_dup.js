@@ -327,6 +327,7 @@ var annotated_dup =
     [ "surface_layer_stress", "namespacesurface__layer__stress.html", [
       [ "FaceStressResult", "structsurface__layer__stress_1_1FaceStressResult.html", "structsurface__layer__stress_1_1FaceStressResult" ]
     ] ],
+    [ "ActiveCells", "classActiveCells.html", "classActiveCells" ],
     [ "adiabatic", "structadiabatic.html", "structadiabatic" ],
     [ "adiabatic_charnock", "structadiabatic__charnock.html", "structadiabatic__charnock" ],
     [ "adiabatic_donelan", "structadiabatic__donelan.html", "structadiabatic__donelan" ],
