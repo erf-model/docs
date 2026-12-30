@@ -1,5 +1,16 @@
 var NAVTREEINDEX60 =
 {
+"namespacerrtmgp_1_1kokkos__backend.html#ab99cbbbae92f1aaf67416d4d86349b7e":[1,0,120,2,1],
+"namespacerrtmgp_1_1kokkos__backend.html#aeaec239ce38c2694067c1f9b84dc1385":[1,0,120,2,3],
+"namespaces.html":[1,0],
+"namespacesaturation__funcs.html":[1,0,121],
+"namespacesaturation__funcs.html#a1068a24a60a53feeaafbf97fb09ee2c1":[1,0,121,5],
+"namespacesaturation__funcs.html#a34214d4be4561f8950fadf2b4fafc5a5":[1,0,121,7],
+"namespacesaturation__funcs.html#a3457f65a811cff737b96b5ff40332063":[1,0,121,11],
+"namespacesaturation__funcs.html#a49fb8e196f8a40d9590fe9da77ce7e74":[1,0,121,2],
+"namespacesaturation__funcs.html#a79a910dfe8dcd315ba57111260ed3832":[1,0,121,8],
+"namespacesaturation__funcs.html#a9bb07940e7d0b53e0f608dc4a5c9921a":[1,0,121,4],
+"namespacesaturation__funcs.html#a9bd43c8bbe5f9fe965027489b52e6441":[1,0,121,10],
 "namespacesaturation__funcs.html#aa675e7b5c5296bdfa641923e202f3372":[1,0,121,1],
 "namespacesaturation__funcs.html#aab3649a423971059794f41d2a34c234a":[1,0,121,0],
 "namespacesaturation__funcs.html#ab60ab340659e270ccf6fff1085eaac64":[1,0,121,6],
@@ -238,16 +249,5 @@ var NAVTREEINDEX60 =
 "structDiffusiveRateSettings.html#af98035e599b7fa9bf320ad761f286e0e":[2,0,65,14],
 "structDirectionSelector.html":[2,0,66],
 "structDirectionSelector.html#a3950b636303028f398441fdc43d66dba":[2,0,66,0],
-"structDirectionSelector_3_010_01_4.html":[2,0,67],
-"structDirectionSelector_3_010_01_4.html#a74c1bd1dca28b374962977ab8e32595e":[2,0,67,0],
-"structDirectionSelector_3_011_01_4.html":[2,0,68],
-"structDirectionSelector_3_011_01_4.html#ae5631c2b7917d2bc7cb479a266a61834":[2,0,68,0],
-"structDirectionSelector_3_012_01_4.html":[2,0,69],
-"structDirectionSelector_3_012_01_4.html#a5708ddb92c7d49cc9ba821f978251160":[2,0,69,0],
-"structDustInit.html":[2,0,70],
-"structDustInit.html#a0a448fa5600f6f35d218022511e0a68e":[2,0,70,5],
-"structDustInit.html#a3776cf2b74bf067bbc2406b753909f15":[2,0,70,0],
-"structDustInit.html#ab7c084def14f6f70d7c691ff09c7f86f":[2,0,70,3],
-"structDustInit.html#acde0bdee0ddcee6a67fb7db2ea07e2a8":[2,0,70,2],
-"structDustInit.html#ae42030c21e18b245ba2dfc9a238194bb":[2,0,70,4]
+"structDirectionSelector_3_010_01_4.html":[2,0,67]
 };

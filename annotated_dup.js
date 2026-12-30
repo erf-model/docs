@@ -100,7 +100,8 @@ var annotated_dup =
       [ "PrecipSlots", "structerf__noahmp_1_1PrecipSlots.html", "structerf__noahmp_1_1PrecipSlots" ],
       [ "ClampedPrecipCell", "structerf__noahmp_1_1ClampedPrecipCell.html", "structerf__noahmp_1_1ClampedPrecipCell" ],
       [ "InvariantPrecipCell", "structerf__noahmp_1_1InvariantPrecipCell.html", "structerf__noahmp_1_1InvariantPrecipCell" ],
-      [ "NoahmpBlockViews", "structerf__noahmp_1_1NoahmpBlockViews.html", "structerf__noahmp_1_1NoahmpBlockViews" ]
+      [ "NoahmpBlockViews", "structerf__noahmp_1_1NoahmpBlockViews.html", "structerf__noahmp_1_1NoahmpBlockViews" ],
+      [ "HostThreadRun", "structerf__noahmp_1_1HostThreadRun.html", "structerf__noahmp_1_1HostThreadRun" ]
     ] ],
     [ "erf_plotfile", "namespaceerf__plotfile.html", [
       [ "Plot3DSelectionCapabilities", "structerf__plotfile_1_1Plot3DSelectionCapabilities.html", "structerf__plotfile_1_1Plot3DSelectionCapabilities" ]

@@ -1,5 +1,13 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__auxiliary.html#ab967a4eabbe6e144c9ddfefc152cf76c":[1,0,11,43],
+"namespaceerf__auxiliary.html#abc9ab4c6f70613a12dd467ffd9bb2695":[1,0,11,55],
+"namespaceerf__auxiliary.html#abf9c1a9d3c44bf16781b83e143602473":[1,0,11,27],
+"namespaceerf__auxiliary.html#abf9c1a9d3c44bf16781b83e143602473a324118a6721dd6b8a9b9f4e327df2bf5":[1,0,11,27,1],
+"namespaceerf__auxiliary.html#abf9c1a9d3c44bf16781b83e143602473aa34285645af2703a9501db6fc881e5df":[1,0,11,27,0],
+"namespaceerf__auxiliary.html#ac1472de9585593195cae2778264db85f":[1,0,11,57],
+"namespaceerf__auxiliary.html#ad42a3897de9a43c33da4c2633fad7ddf":[1,0,11,48],
+"namespaceerf__auxiliary.html#ad4e97695c6399e7c7fbbac345818f329":[1,0,11,22],
 "namespaceerf__auxiliary.html#ad5b8d46047b80f6a1cede52183d7482a":[1,0,11,60],
 "namespaceerf__auxiliary.html#ada737ef4722ece60f220d102eeda840a":[1,0,11,24],
 "namespaceerf__auxiliary.html#ada737ef4722ece60f220d102eeda840aa03f4a47830f97377a35321051685071e":[1,0,11,24,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__detail__ShocDriver.html#a319599affa53c8e3ee6e132805c131d2":[1,0,34,2],
 "namespaceerf__detail__ShocDriver.html#a53285ab04f487981907940d4bd6f7c3b":[1,0,34,12],
 "namespaceerf__detail__ShocDriver.html#a591710b0a7135a94468d8b60de77a353":[1,0,34,1],
-"namespaceerf__detail__ShocDriver.html#a63c8b34575b4a8242da45fcedb79bd20":[1,0,34,4],
-"namespaceerf__detail__ShocDriver.html#a7e6f00d07a2b5a83860a3e8567d4da8f":[1,0,34,15],
-"namespaceerf__detail__ShocDriver.html#a7f2b422fe69aafb872b8e9e47cfbe0ff":[1,0,34,3],
-"namespaceerf__detail__ShocDriver.html#a8505f5e46e51cf7d12c26ff4668617b1":[1,0,34,10],
-"namespaceerf__detail__ShocDriver.html#aa65c1fe9663c9a513f78cd07841f0d65":[1,0,34,14],
-"namespaceerf__detail__ShocDriver.html#aa7450b5eb985565010a18fb61ca173a2":[1,0,34,13],
-"namespaceerf__detail__ShocDriver.html#ab3b868472f9ef330bde7f2f3fba05d89":[1,0,34,11],
-"namespaceerf__detail__ShocDriver.html#aced4661b25f32f584b666ba56dd11683":[1,0,34,8],
-"namespaceerf__detail__ShocDriver.html#ad390306e3b1e34e93d1d0a7b5f4d76e0":[1,0,34,7]
+"namespaceerf__detail__ShocDriver.html#a63c8b34575b4a8242da45fcedb79bd20":[1,0,34,4]
 };

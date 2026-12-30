@@ -83,7 +83,9 @@ $(document).ready(function(){initNavTree('namespaceerf__noahmp.html',''); initRe
 
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle">
 <div class="title">erf_noahmp Namespace Reference</div>  </div>
 </div><!--header-->
@@ -99,7 +101,237 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__noahmp_1_1NoahmpBlockViews.html">NoahmpBlockViews</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__noahmp_1_1HostThreadRun.html">HostThreadRun</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:adca53c7be56779def2ac83be58e42d95"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__noahmp.html#adca53c7be56779def2ac83be58e42d95">park_failed_helper</a> (const char *msg)</td></tr>
+<tr class="separator:adca53c7be56779def2ac83be58e42d95"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65177dfde25fe48bb9824055ea0d8e5d"><td class="memTemplParams" colspan="2">template&lt;typename F &gt; </td></tr>
+<tr class="memitem:a65177dfde25fe48bb9824055ea0d8e5d"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceerf__noahmp.html#a65177dfde25fe48bb9824055ea0d8e5d">run_on_host_threads</a> (const int <a class="el" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, const int nthreads, const F &amp;f, std::string &amp;msg)</td></tr>
+<tr class="separator:a65177dfde25fe48bb9824055ea0d8e5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ae48bd8bd090c079f91efb09c650897dd"><td class="memItemLeft" align="right" valign="top">thread_local <a class="el" href="structerf__noahmp_1_1HostThreadRun.html">HostThreadRun</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__noahmp.html#ae48bd8bd090c079f91efb09c650897dd">t_host_thread_run</a> = nullptr</td></tr>
+<tr class="memdesc:ae48bd8bd090c079f91efb09c650897dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The run this thread is a helper of; null on every other thread.  <a href="namespaceerf__noahmp.html#ae48bd8bd090c079f91efb09c650897dd">More...</a><br /></td></tr>
+<tr class="separator:ae48bd8bd090c079f91efb09c650897dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Host threads that run Noah-MP's blocks (erf.noahmp_host_threads), and what a fatal error inside one of them does.</p>
+<p>Noah-MP reports a fatal error by calling a handler that must not return, from inside its Fortran. On a helper thread that handler may not call amrex::Abort: MPI is not initialized for calls from several threads, and with amrex.throw_exception = 1 the exception would leave the thread. It cannot unwind the Fortran either. So it records the message and parks the thread for good, the other helpers finish the block they are on, and the calling thread, which runs no block itself, aborts. </p>
+</div><h2 class="groupheader">Function Documentation</h2>
+<a id="adca53c7be56779def2ac83be58e42d95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adca53c7be56779def2ac83be58e42d95">&#9670;&nbsp;</a></span>park_failed_helper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void erf_noahmp::park_failed_helper </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>msg</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For the fatal-error handler: on a helper thread, record the error and never return. On any other thread, return at once.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">msg</td><td>the error message; may be null </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;{</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    HostThreadRun* <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a> = <a class="code" href="namespaceerf__noahmp.html#ae48bd8bd090c079f91efb09c650897dd">t_host_thread_run</a>;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keywordflow">if</span> (!<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>) { <span class="keywordflow">return</span>; }</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    {</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;        std::lock_guard&lt;std::mutex&gt; lock(<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;mtx);</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        <span class="keywordflow">if</span> (!<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;failed) {</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;            <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;failed = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;            <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;msg = (msg) ? msg : <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;        }</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;        --<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;active;</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;        <span class="comment">// Notify under the lock: once it is released the caller may be gone</span></div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;        <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;cv.notify_all();</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    }</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordflow">for</span> (;;) { std::this_thread::sleep_for(std::chrono::hours(1)); }</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;}</div>
+<div class="ttc" id="anamespaceerf__noahmp_html_ae48bd8bd090c079f91efb09c650897dd"><div class="ttname"><a href="namespaceerf__noahmp.html#ae48bd8bd090c079f91efb09c650897dd">erf_noahmp::t_host_thread_run</a></div><div class="ttdeci">thread_local HostThreadRun * t_host_thread_run</div><div class="ttdoc">The run this thread is a helper of; null on every other thread.</div><div class="ttdef"><b>Definition:</b> ERF_NOAHMP_HostThreads.H:36</div></div>
+<div class="ttc" id="anamespaceerf__preflight_html_ab940d11a42ab960fa3b20446fab2efcf"><div class="ttname"><a href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">erf_preflight::run</a></div><div class="ttdeci">int run(int argc, char *argv[])</div><div class="ttdef"><b>Definition:</b> ERF_InputPreflight.cpp:333</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classNOAHMP.html#a46e30153bacad3c8fcb61002a97e89ea">NOAHMP::Init()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_cgraph.png" border="0" usemap="#anamespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_cgraph" alt=""/></div>
+<map name="anamespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_cgraph" id="anamespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,187,47"/>
+<area shape="rect" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf" title=" " alt="" coords="235,13,365,39"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_icgraph.png" border="0" usemap="#anamespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_icgraph" alt=""/></div>
+<map name="anamespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_icgraph" id="anamespaceerf__noahmp_adca53c7be56779def2ac83be58e42d95_icgraph">
+<area shape="rect" title=" " alt="" coords="164,5,345,47"/>
+<area shape="rect" href="classNOAHMP.html#a46e30153bacad3c8fcb61002a97e89ea" title=" " alt="" coords="5,13,116,39"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a65177dfde25fe48bb9824055ea0d8e5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65177dfde25fe48bb9824055ea0d8e5d">&#9670;&nbsp;</a></span>run_on_host_threads()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename F &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool erf_noahmp::run_on_host_threads </td>
+          <td>(</td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>nthreads</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const F &amp;&#160;</td>
+          <td class="paramname"><em>f</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;&#160;</td>
+          <td class="paramname"><em>msg</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Run f(0) ... f(n-1), each once, on up to nthreads helper threads, or on this one if nthreads or n is 1. Host work only: f must not use the GPU, MPI or AMReX's memory arenas.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>number of calls </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nthreads</td><td>threads to run them on </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>the work </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">msg</td><td>message of the first fatal error, may be empty </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false if a helper met a fatal error; the caller must then abort </dd></dl>
+<div class="fragment"><div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;{</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="keywordflow">if</span> (<a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a> &lt;= 1 || nthreads &lt;= 1) {</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> m = 0; m &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>; ++m) { f(m); }</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;    }</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160; </div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    <span class="comment">// Shared with the helpers, since a parked one outlives this call</span></div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keyword">auto</span> <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a> = std::make_shared&lt;HostThreadRun&gt;();</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;    <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;active = nthreads;</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160; </div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    std::vector&lt;std::thread&gt; helpers;</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a> = 0; <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a> &lt; nthreads; ++<a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">t</a>) {</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        helpers.emplace_back([<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>, <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>, &amp;f] () {</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;            <a class="code" href="namespaceerf__noahmp.html#ae48bd8bd090c079f91efb09c650897dd">t_host_thread_run</a> = <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>.get();</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;            std::unique_lock&lt;std::mutex&gt; lock(<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;mtx);</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;            <span class="keywordflow">while</span> (!<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;failed &amp;&amp; <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;next &lt; <a class="code" href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a>) {</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;                <span class="keyword">const</span> <span class="keywordtype">int</span> m = <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;next++;</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;                lock.unlock();</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;                f(m);</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;                lock.lock();</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;            }</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;            --<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;active;</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;            <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;cv.notify_all();</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;        });</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    }</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160; </div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    <span class="keywordtype">bool</span> ok;</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    {</div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;        std::unique_lock&lt;std::mutex&gt; lock(<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;mtx);</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;        <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;cv.wait(lock, [&amp;<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>] () { <span class="keywordflow">return</span> <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;active == 0; });</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;        ok  = !<a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;failed;</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;        msg = <a class="code" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf">run</a>-&gt;msg;</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    }</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; h : helpers) {</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;        <span class="keywordflow">if</span> (ok) { h.join(); } <span class="keywordflow">else</span> { h.detach(); }</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    }</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    <span class="keywordflow">return</span> ok;</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;}</div>
+<div class="ttc" id="aERF__RRTMGP__AMReXLoad_8cpp_html_aca6d5f19795344b3003a0d73238a3aa9"><div class="ttname"><a href="ERF__RRTMGP__AMReXLoad_8cpp.html#aca6d5f19795344b3003a0d73238a3aa9">n</a></div><div class="ttdeci">std::array&lt; int, N &gt; n</div><div class="ttdef"><b>Definition:</b> ERF_RRTMGP_AMReXLoad.cpp:23</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4acd9c9ab9115542c95cb81d1fccb59419">WSM6Ind::t</a></div><div class="ttdeci">@ t</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:295</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="classNOAHMP.html#ab8aa96815cb01a8aa37962c68bbdb84b">NOAHMP::Advance_With_State()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_cgraph.png" border="0" usemap="#anamespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_cgraph" alt=""/></div>
+<map name="anamespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_cgraph" id="anamespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,157,47"/>
+<area shape="rect" href="namespaceerf__preflight.html#ab940d11a42ab960fa3b20446fab2efcf" title=" " alt="" coords="205,13,336,39"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_icgraph.png" border="0" usemap="#anamespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_icgraph" alt=""/></div>
+<map name="anamespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_icgraph" id="anamespaceerf__noahmp_a65177dfde25fe48bb9824055ea0d8e5d_icgraph">
+<area shape="rect" title=" " alt="" coords="236,5,388,47"/>
+<area shape="rect" href="classNOAHMP.html#ab8aa96815cb01a8aa37962c68bbdb84b" title=" " alt="" coords="5,5,188,47"/>
+</map>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Variable Documentation</h2>
+<a id="ae48bd8bd090c079f91efb09c650897dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae48bd8bd090c079f91efb09c650897dd">&#9670;&nbsp;</a></span>t_host_thread_run</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">thread_local <a class="el" href="structerf__noahmp_1_1HostThreadRun.html">HostThreadRun</a>* erf_noahmp::t_host_thread_run = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The run this thread is a helper of; null on every other thread. </p>
+
+<p class="reference">Referenced by <a class="el" href="namespaceerf__noahmp.html#adca53c7be56779def2ac83be58e42d95">park_failed_helper()</a>, and <a class="el" href="namespaceerf__noahmp.html#a65177dfde25fe48bb9824055ea0d8e5d">run_on_host_threads()</a>.</p>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

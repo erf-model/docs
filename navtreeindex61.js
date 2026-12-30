@@ -1,5 +1,16 @@
 var NAVTREEINDEX61 =
 {
+"structDirectionSelector_3_010_01_4.html#a74c1bd1dca28b374962977ab8e32595e":[2,0,67,0],
+"structDirectionSelector_3_011_01_4.html":[2,0,68],
+"structDirectionSelector_3_011_01_4.html#ae5631c2b7917d2bc7cb479a266a61834":[2,0,68,0],
+"structDirectionSelector_3_012_01_4.html":[2,0,69],
+"structDirectionSelector_3_012_01_4.html#a5708ddb92c7d49cc9ba821f978251160":[2,0,69,0],
+"structDustInit.html":[2,0,70],
+"structDustInit.html#a0a448fa5600f6f35d218022511e0a68e":[2,0,70,5],
+"structDustInit.html#a3776cf2b74bf067bbc2406b753909f15":[2,0,70,0],
+"structDustInit.html#ab7c084def14f6f70d7c691ff09c7f86f":[2,0,70,3],
+"structDustInit.html#acde0bdee0ddcee6a67fb7db2ea07e2a8":[2,0,70,2],
+"structDustInit.html#ae42030c21e18b245ba2dfc9a238194bb":[2,0,70,4],
 "structDustInit.html#af0f8f5813bad924ffe74f78aa678ae28":[2,0,70,1],
 "structDustStep.html":[2,0,72],
 "structDustStep.html#a251972eced05df5f01624466c2094887":[2,0,72,7],
@@ -238,16 +249,5 @@ var NAVTREEINDEX61 =
 "structForceRestoreHydrology_1_1StepSums.html#a053bdfeee3dc2a1ed18258493e409444":[2,0,107,0,1],
 "structForceRestoreHydrology_1_1StepSums.html#a1cd45be7c23c9016d349f639b58d2aa5":[2,0,107,0,0],
 "structForceRestoreHydrology_1_1StepSums.html#a208c800c8361c31f01b7fb849214d6c4":[2,0,107,0,6],
-"structForceRestoreHydrology_1_1StepSums.html#a4df3918c91bbe25dcca0a59188d40737":[2,0,107,0,3],
-"structForceRestoreHydrology_1_1StepSums.html#a606d45250992a2f90b817b5e930fb3c1":[2,0,107,0,5],
-"structForceRestoreHydrology_1_1StepSums.html#a7129dbeb21de9474f84239d7fc3141b7":[2,0,107,0,4],
-"structForceRestoreHydrology_1_1StepSums.html#adecdbc1f3975367ac92dc03cf21f1f92":[2,0,107,0,2],
-"structForceRestoreLand_1_1Residual.html":[2,0,110,0],
-"structForceRestoreLand_1_1Residual.html#a3703a5e210d1a5198abc81e5a2c7486d":[2,0,110,0,1],
-"structForceRestoreLand_1_1Residual.html#adf138ef0d88165d4d08fadbe32ae5958":[2,0,110,0,2],
-"structForceRestoreLand_1_1Residual.html#ae6a9c825a975188adb3ad426f2569628":[2,0,110,0,0],
-"structForceRestoreLand_1_1StepStats.html":[2,0,110,1],
-"structForceRestoreLand_1_1StepStats.html#a58effe4b7b4c2f8cb53da79cf278c99c":[2,0,110,1,0],
-"structForceRestoreLand_1_1StepStats.html#ac1b0acda96c6841673edef8909d486e7":[2,0,110,1,1],
-"structForceRestoreLand_1_1StepStats.html#ae1be37003220d273bffeba877dcbb62c":[2,0,110,1,2]
+"structForceRestoreHydrology_1_1StepSums.html#a4df3918c91bbe25dcca0a59188d40737":[2,0,107,0,3]
 };
