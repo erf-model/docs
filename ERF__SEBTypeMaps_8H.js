@@ -5,6 +5,7 @@ var ERF__SEBTypeMaps_8H =
     [ "SEBTypeTables", "structSEBTypeTables.html", "structSEBTypeTables" ],
     [ "SEBTypeTablesOnDevice", "classSEBTypeTablesOnDevice.html", "classSEBTypeTablesOnDevice" ],
     [ "SEBTypeMaps", "structSEBTypeMaps.html", "structSEBTypeMaps" ],
+    [ "SEBLeafColumns", "structSEBLeafColumns.html", "structSEBLeafColumns" ],
     [ "SEBTypeCounts", "structSEBTypeCounts.html", "structSEBTypeCounts" ],
     [ "SEBAbovePorosity", "structSEBAbovePorosity.html", "structSEBAbovePorosity" ],
     [ "make_seb_type_tables", "ERF__SEBTypeMaps_8H.html#a0adea35109132b2bea2c89ac92d37945", null ],

@@ -378,7 +378,7 @@ var classERF =
     [ "set_cf_zghost_projection", "classERF.html#aef45b01fcd4280dcc8fbaeccc59c697c", null ],
     [ "set_lagged_mp_heating", "classERF.html#a3f33dd5cb32a4f085498b782ed7644b2", null ],
     [ "set_nest_start_times", "classERF.html#ae95aa5a3b663422070a0388892c4ecde", null ],
-    [ "set_surface_layer_skin", "classERF.html#a6b20252480e48bd6b464d89320691fb4", null ],
+    [ "set_surface_layer_skin", "classERF.html#af04dd1e0facc01784d67efc34bd4d1de", null ],
     [ "set_surface_layer_snow_roughness", "classERF.html#a3d7bc22275de4017be189f36462a2ea4", null ],
     [ "SetCouplerGridRotation", "classERF.html#a1396421b6ed7dfaa7fbeef1124588c41", null ],
     [ "SetDirsForPlotfilesAndCheckpointsForDA", "classERF.html#a792aa92a74e6a53836b2235050d9173e", null ],

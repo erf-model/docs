@@ -177,6 +177,9 @@ var annotated_dup =
       [ "Residual", "structerf__skin__moisture_1_1Residual.html", "structerf__skin__moisture_1_1Residual" ],
       [ "Solution", "structerf__skin__moisture_1_1Solution.html", "structerf__skin__moisture_1_1Solution" ]
     ] ],
+    [ "erf_surface_moisture", "namespaceerf__surface__moisture.html", [
+      [ "WetLeafFluxes", "structerf__surface__moisture_1_1WetLeafFluxes.html", "structerf__surface__moisture_1_1WetLeafFluxes" ]
+    ] ],
     [ "erf_surface_temperature", "namespaceerf__surface__temperature.html", [
       [ "SurfacePressureResult", "structerf__surface__temperature_1_1SurfacePressureResult.html", "structerf__surface__temperature_1_1SurfacePressureResult" ],
       [ "ConversionFailure", "structerf__surface__temperature_1_1ConversionFailure.html", "structerf__surface__temperature_1_1ConversionFailure" ]
@@ -386,6 +389,9 @@ var annotated_dup =
     [ "FloodForcing", "structFloodForcing.html", "structFloodForcing" ],
     [ "FloodGrid", "structFloodGrid.html", null ],
     [ "FloodSurfacePressureSources", "structFloodSurfacePressureSources.html", "structFloodSurfacePressureSources" ],
+    [ "ForceRestoreCanopyWater", "classForceRestoreCanopyWater.html", "classForceRestoreCanopyWater" ],
+    [ "ForceRestoreCanopyWaterFluxes", "structForceRestoreCanopyWaterFluxes.html", "structForceRestoreCanopyWaterFluxes" ],
+    [ "ForceRestoreCanopyWaterParams", "structForceRestoreCanopyWaterParams.html", "structForceRestoreCanopyWaterParams" ],
     [ "ForceRestoreHydrology", "classForceRestoreHydrology.html", "classForceRestoreHydrology" ],
     [ "ForceRestoreHydrologyFluxes", "structForceRestoreHydrologyFluxes.html", "structForceRestoreHydrologyFluxes" ],
     [ "ForceRestoreHydrologyParams", "structForceRestoreHydrologyParams.html", "structForceRestoreHydrologyParams" ],
@@ -513,6 +519,7 @@ var annotated_dup =
     [ "SDSampledWeight", "structSDSampledWeight.html", "structSDSampledWeight" ],
     [ "SEBAbovePorosity", "structSEBAbovePorosity.html", "structSEBAbovePorosity" ],
     [ "SEBLandMaskView", "structSEBLandMaskView.html", "structSEBLandMaskView" ],
+    [ "SEBLeafColumns", "structSEBLeafColumns.html", "structSEBLeafColumns" ],
     [ "SEBMoistureC1", "structSEBMoistureC1.html", "structSEBMoistureC1" ],
     [ "SEBMoistureTendency", "structSEBMoistureTendency.html", "structSEBMoistureTendency" ],
     [ "SEBSkinInitReport", "structSEBSkinInitReport.html", "structSEBSkinInitReport" ],

@@ -335,7 +335,7 @@ Variables</h2></td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">w_sf</td><td>ice content of the surface layer [m^3/m^3]; 0 without soil freezing </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">w_pf</td><td>ice content of the layer below it [m^3/m^3]; 0 without soil freezing </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">c1</td><td>the C1 term of the rain into the surface layer (NP89 Eqs. 11 and 19, integrated over the step: <a class="el" href="structSEBMoistureC1.html" title="The C1 term of the surface soil-water equation, integrated exactly over a step.">SEBMoistureC1</a>) with erf.radiation.seb_moisture_c1_from_soil, whose porosity also bounds q_s; default-constructed, C1 = 1 and prm.w_sat </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">p_column_only</td><td>the part of p [kg/m^2/s] that enters the column (q_deep) and not the surface layer, in [0, p]; 0 by default. With C1 from the soil the balance takes only the soil's share of the evaporation from q_s, so the sublimation the snow layer returns enters q_s at that share and the column in full (<a class="el" href="classForceRestoreHydrology.html#ae78422b85bb3c261c1ed09fab44aec65" title="One hydrology step on every open column of lev, after the balance has updated T_s and q_s....">ForceRestoreHydrology::step</a>). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">p_column_only</td><td>the part of p [kg/m^2/s] that enters the column (q_deep) and not the surface layer, in [0, p]; 0 by default. With C1 from the soil the balance takes only the soil's share of the evaporation from q_s, so the sublimation the snow layer returns enters q_s at that share and the column in full (<a class="el" href="classForceRestoreHydrology.html#abf0c35f80389beece866f656b48e346b" title="One hydrology step on every open column of lev, after the balance has updated T_s and q_s....">ForceRestoreHydrology::step</a>). </td></tr>
   </table>
   </dd>
 </dl>
@@ -457,14 +457,14 @@ Variables</h2></td></tr>
 <div class="ttc" id="astructForceRestoreHydrologyParams_html_aed6245e7a2379e35827903400503a589"><div class="ttname"><a href="structForceRestoreHydrologyParams.html#aed6245e7a2379e35827903400503a589">ForceRestoreHydrologyParams::d_s</a></div><div class="ttdeci">amrex::Real d_s</div><div class="ttdoc">Surface layer depth d_1 [m] (seb_moisture_layer_depth_m)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreHydrology.H:84</div></div>
 <div class="ttc" id="astructForceRestoreHydrologyParams_html_af32a5fa7e987855cc35401f943bf909e"><div class="ttname"><a href="structForceRestoreHydrologyParams.html#af32a5fa7e987855cc35401f943bf909e">ForceRestoreHydrologyParams::d_2</a></div><div class="ttdeci">amrex::Real d_2</div><div class="ttdoc">Column depth d_2 [m] (seb_deep_layer_depth_m)</div><div class="ttdef"><b>Definition:</b> ERF_ForceRestoreHydrology.H:85</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classForceRestoreHydrology.html#ae78422b85bb3c261c1ed09fab44aec65">ForceRestoreHydrology::step()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classForceRestoreHydrology.html#abf0c35f80389beece866f656b48e346b">ForceRestoreHydrology::step()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ForceRestoreHydrology_8H_a81cd44ec7ee9fa03c4fc87a0727d99e3_icgraph.png" border="0" usemap="#aERF__ForceRestoreHydrology_8H_a81cd44ec7ee9fa03c4fc87a0727d99e3_icgraph" alt=""/></div>
 <map name="aERF__ForceRestoreHydrology_8H_a81cd44ec7ee9fa03c4fc87a0727d99e3_icgraph" id="aERF__ForceRestoreHydrology_8H_a81cd44ec7ee9fa03c4fc87a0727d99e3_icgraph">
 <area shape="rect" title="One step of the force&#45;restore hydrology for one column, after the balance has updated T_s and q_s (pr..." alt="" coords="228,13,443,39"/>
-<area shape="rect" href="classForceRestoreHydrology.html#ae78422b85bb3c261c1ed09fab44aec65" title="One hydrology step on every open column of lev, after the balance has updated T_s and q_s...." alt="" coords="5,5,180,47"/>
+<area shape="rect" href="classForceRestoreHydrology.html#abf0c35f80389beece866f656b48e346b" title="One hydrology step on every open column of lev, after the balance has updated T_s and q_s...." alt="" coords="5,5,180,47"/>
 </map>
 </div>
 

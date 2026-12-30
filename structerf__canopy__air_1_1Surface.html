@@ -96,7 +96,7 @@ Collaboration diagram for erf_canopy_air::Surface:</div>
 <div class="dyncontent">
 <div class="center"><img src="structerf__canopy__air_1_1Surface__coll__graph.png" border="0" usemap="#aerf__canopy__air_1_1Surface_coll__map" alt="Collaboration graph"/></div>
 <map name="aerf__canopy__air_1_1Surface_coll__map" id="aerf__canopy__air_1_1Surface_coll__map">
-<area shape="rect" title=" " alt="" coords="5,124,180,151"/>
+<area shape="rect" title=" " alt="" coords="5,153,180,180"/>
 <area shape="rect" title=" " alt="" coords="67,5,118,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
@@ -110,8 +110,11 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a962ba46ae74ed2c3fb611b4cafb824a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">the soil's share of the flux, bare and under the canopy [1]  <a href="structerf__canopy__air_1_1Surface.html#a962ba46ae74ed2c3fb611b4cafb824a9">More...</a><br /></td></tr>
 <tr class="separator:a962ba46ae74ed2c3fb611b4cafb824a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af3eca392304642f148be584a64972b9d"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__canopy__air_1_1Surface.html#af3eca392304642f148be584a64972b9d">r_c</a></td></tr>
-<tr class="memdesc:af3eca392304642f148be584a64972b9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">canopy resistance at the canopy air's humidity [s/m]  <a href="structerf__canopy__air_1_1Surface.html#af3eca392304642f148be584a64972b9d">More...</a><br /></td></tr>
 <tr class="separator:af3eca392304642f148be584a64972b9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0aa107940feca544cc8d8a33affb5a7b"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__canopy__air_1_1Surface.html#a0aa107940feca544cc8d8a33affb5a7b">wet_share</a> = amrex::Real(0.0)</td></tr>
+<tr class="separator:a0aa107940feca544cc8d8a33affb5a7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35b2e217d3ba2df56891184f461581c2"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__canopy__air_1_1Surface.html#a35b2e217d3ba2df56891184f461581c2">wet_remainder</a> = amrex::Real(0.0)</td></tr>
+<tr class="separator:a35b2e217d3ba2df56891184f461581c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>What the surface layer takes from a column with soil under its canopy. </p>
@@ -163,10 +166,38 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
 <p>canopy resistance at the canopy air's humidity [s/m] </p>
 
 <p class="reference">Referenced by <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>.</p>
+
+</div>
+</div>
+<a id="a35b2e217d3ba2df56891184f461581c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35b2e217d3ba2df56891184f461581c2">&#9670;&nbsp;</a></span>wet_remainder</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real erf_canopy_air::Surface::wet_remainder = amrex::Real(0.0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0aa107940feca544cc8d8a33affb5a7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0aa107940feca544cc8d8a33affb5a7b">&#9670;&nbsp;</a></span>wet_share</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real erf_canopy_air::Surface::wet_share = amrex::Real(0.0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>With water on the leaves (<a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html">erf_surface_moisture::WetLeafFluxes</a>): the leaves' share of the flux, and the part of their flux the share does not carry [kg/kg m/s]; 0 without </p>
 
 </div>
 </div>

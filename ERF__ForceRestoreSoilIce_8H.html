@@ -258,7 +258,7 @@ Variables</h2></td></tr>
 </ul>
 <p>Time integration. B00 applies the phase change at the end of a step, forward in time. With the first argument of each min, the latent heat relaxes the temperature toward T_f at the rate r = (1 - p_ng) K_s eps / (tau_i C_I C), with C = C_T for the surface layer and C_s for the deep layer, which is linear in the temperature while eps is held at its value at the start of the step. It is integrated exactly here, T_new - T_f = (T_old - T_f) exp(-r dt), as the hydrology integrates its relaxation terms: the temperature cannot cross T_f whatever the step, and for r dt &lt;&lt; 1 this is B00's rate times dt. The second argument (the water there is) becomes the fraction 1 - exp(-(1 - p_ng) dt/tau_i) of it, at most all of it. With eps held, a step of an hour freezes up to a few per cent more than the coupled equations give (eps falls as the water freezes).</p>
 <p>Each layer conserves its water and heat to round-off: rho_w d_s (dq_s + dw_sf) = 0, rho_w [d_2 dq_deep + (d_2 - d_s) dw_pf] = 0, C dT = L_f (mass frozen - mass melted).</p>
-<p>Not here: the sublimation of soil ice (B00 Eq. 20), and the changes to the coefficients C_1, C_2, w_seq and C_G (B00 appendix B), which the balance does not use. The reduced porosity, field capacity and wilting point (B00 Eqs. 16-17) are applied by the hydrology (ERF_ForceRestoreHydrology.H) and by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a>.</p>
+<p>Not here: the sublimation of soil ice (B00 Eq. 20), and the changes to the coefficients C_1, C_2, w_seq and C_G (B00 appendix B), which the balance does not use. The reduced porosity, field capacity and wilting point (B00 Eqs. 16-17) are applied by the hydrology (ERF_ForceRestoreHydrology.H) and by <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a>.</p>
 <p>Reference:</p><ul>
 <li>Boone, A., V. Masson, T. Meyers, and J. Noilhan, 2000: The influence of the inclusion of soil freezing on simulations by a soil-vegetation-atmosphere transfer scheme. J. Appl. Meteor., 39, 1544-1569, doi:10.1175/1520-0450(2000)039&lt;1544:TIOTIO&gt;2.0.CO;2. </li>
 </ul>
@@ -892,14 +892,14 @@ Here is the caller graph for this function:</div>
 <div class="line"><a name="l00360"></a><span class="lineno">  360</span>&#160;    <span class="keywordflow">return</span> amrex::max(amrex::min(w_sat, amrex::Real(<a class="code" href="ERF__ForceRestoreSoilIce_8H.html#a6f93130385d523a570daa6e1cac3db3c">force_restore_soil_ice_w_min</a>)), w_sat - w_f);</div>
 <div class="line"><a name="l00361"></a><span class="lineno">  361</span>&#160;}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2">ForceRestoreLand::seb_surface_moisture()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc">ForceRestoreLand::seb_surface_moisture()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__ForceRestoreSoilIce_8H_a8ff1538aeaa4331f271e75afebff80ae_icgraph.png" border="0" usemap="#aERF__ForceRestoreSoilIce_8H_a8ff1538aeaa4331f271e75afebff80ae_icgraph" alt=""/></div>
 <map name="aERF__ForceRestoreSoilIce_8H_a8ff1538aeaa4331f271e75afebff80ae_icgraph" id="aERF__ForceRestoreSoilIce_8H_a8ff1538aeaa4331f271e75afebff80ae_icgraph">
 <area shape="rect" title="Porosity left to liquid water by the ice, B00 Eq. (16): w_sat &#45; w_f, at least w_min and at most w_sat..." alt="" coords="223,5,361,47"/>
-<area shape="rect" href="classForceRestoreLand.html#a1576a6c5f42f8f6cce73929c1c7106b2" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf...." alt="" coords="5,5,175,47"/>
+<area shape="rect" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf...." alt="" coords="5,5,175,47"/>
 </map>
 </div>
 

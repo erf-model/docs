@@ -14,5 +14,7 @@ var structerf__skin__moisture_1_1Sources =
     [ "r_soil", "structerf__skin__moisture_1_1Sources.html#ae6a87fd3a0d2ef137214c105332b1959", null ],
     [ "r_u_ustar", "structerf__skin__moisture_1_1Sources.html#a9b8648f2bbf142147723cb095c7010ea", null ],
     [ "rh_ground", "structerf__skin__moisture_1_1Sources.html#a6c0e323b70bbbd90c98f32a22aedc085", null ],
-    [ "use_ball_berry", "structerf__skin__moisture_1_1Sources.html#a76d4707d1437a4b4d6e6abf01df55e9d", null ]
+    [ "use_ball_berry", "structerf__skin__moisture_1_1Sources.html#a76d4707d1437a4b4d6e6abf01df55e9d", null ],
+    [ "wet_leaves", "structerf__skin__moisture_1_1Sources.html#a1e6f77f5ef3d428a81e843b8898ddde5", null ],
+    [ "wet_limit", "structerf__skin__moisture_1_1Sources.html#afd19cca98792f03de06469e6eca3fb8f", null ]
 ];
