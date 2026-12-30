@@ -563,6 +563,7 @@ var annotated_dup =
     [ "StructureFire", "structStructureFire.html", "structStructureFire" ],
     [ "StructureInit", "structStructureInit.html", "structStructureInit" ],
     [ "StructureModel", "classStructureModel.html", "classStructureModel" ],
+    [ "StructureRadiation", "structStructureRadiation.html", "structStructureRadiation" ],
     [ "StructureStep", "structStructureStep.html", "structStructureStep" ],
     [ "SubgridClouds", "structSubgridClouds.html", "structSubgridClouds" ],
     [ "surface_flux", "structsurface__flux.html", "structsurface__flux" ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structDustInit.html#af0f8f5813bad924ffe74f78aa678ae28":[2,0,70,1],
 "structDustStep.html":[2,0,72],
 "structDustStep.html#a251972eced05df5f01624466c2094887":[2,0,72,7],
 "structDustStep.html#a3c00f2d078dca5c74ce19ba76149834c":[2,0,72,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structForceRestoreLand_1_1StepStats.html":[2,0,110,1],
 "structForceRestoreLand_1_1StepStats.html#a58effe4b7b4c2f8cb53da79cf278c99c":[2,0,110,1,0],
 "structForceRestoreLand_1_1StepStats.html#ac1b0acda96c6841673edef8909d486e7":[2,0,110,1,1],
-"structForceRestoreLand_1_1StepStats.html#ae1be37003220d273bffeba877dcbb62c":[2,0,110,1,2],
-"structForceRestoreLand_1_1StepStats.html#af5e075009ff6b77d5c4e1ab4ef1d3615":[2,0,110,1,3]
+"structForceRestoreLand_1_1StepStats.html#ae1be37003220d273bffeba877dcbb62c":[2,0,110,1,2]
 };

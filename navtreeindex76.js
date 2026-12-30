@@ -1,5 +1,17 @@
 var NAVTREEINDEX76 =
 {
+"structif__bld_1_1HorizMasks.html#a57a388605c398429faf07bd1e77c451f":[2,0,28,2,0],
+"structif__bld_1_1HorizMasks.html#a8fcf04d065914e1e2f12db06a2421cac":[2,0,28,2,1],
+"structif__bld_1_1HorizMasks.html#a98f22576d5843b2050ec7bfe17650c5a":[2,0,28,2,5],
+"structif__bld_1_1HorizMasks.html#aaf2e69fc71417c331620f23261af4b68":[2,0,28,2,7],
+"structif__bld_1_1HorizMasks.html#ac81679d7254201759bbf1904b31fe114":[2,0,28,2,6],
+"structif__bld_1_1HorizMasks.html#af2c765a7881e1e64f4b3e1554e8cc56d":[2,0,28,2,3],
+"structif__bld_1_1VertFace.html":[2,0,28,1],
+"structif__bld_1_1VertFace.html#a077304cbdcc75f15a2705be9453aff40":[2,0,28,1,3],
+"structif__bld_1_1VertFace.html#a46375ab5cb65e4d0536a8d4c800db1c4":[2,0,28,1,5],
+"structif__bld_1_1VertFace.html#aa4cb35233d7a4d9e07114c58e30dc5eb":[2,0,28,1,6],
+"structif__bld_1_1VertFace.html#ab60ae060a79099740ee791c6e1edec46":[2,0,28,1,0],
+"structif__bld_1_1VertFace.html#ad2dbee38230017abdb25aa96d529abce":[2,0,28,1,4],
 "structif__bld_1_1VertFace.html#ade9b676c1fb20dc3ec9c011ac4bf31fc":[2,0,28,1,2],
 "structif__bld_1_1VertFace.html#ae3c87de1cc865deb4066fa383cb9b773":[2,0,28,1,7],
 "structif__bld_1_1VertFace.html#aefbaee52f3a1f0a48d97c59dbfc9473c":[2,0,28,1,1],
@@ -237,17 +249,5 @@ var NAVTREEINDEX76 =
 "structmynnedmf_1_1MYNNColumnState.html#acfb30c58210ae43d6929019716969157":[2,0,32,7,12],
 "structmynnedmf_1_1MYNNColumnState.html#aeea82240489a344765a9ce5a082baa0e":[2,0,32,7,10],
 "structmynnedmf_1_1MYNNColumnState.html#af1ccc12092f025f20248827e2468a73e":[2,0,32,7,4],
-"structmynnedmf_1_1MYNNColumnState.html#af46d269aa6c4c46a8582d2e7cb56be9f":[2,0,32,7,5],
-"structmynnedmf_1_1MYNNColumnState.html#aff3531ce7e27f160518a296447b1aa8f":[2,0,32,7,9],
-"structmynnedmf_1_1MYNNConstants.html":[2,0,32,4],
-"structmynnedmf_1_1MYNNConstants.html#a00627befba05084078e3b83d472a2dc2":[2,0,32,4,7],
-"structmynnedmf_1_1MYNNConstants.html#a15afdea1546728a288e7c0fc73e7dfb1":[2,0,32,4,3],
-"structmynnedmf_1_1MYNNConstants.html#a18b416637d90c5b32606d205401c1bf9":[2,0,32,4,27],
-"structmynnedmf_1_1MYNNConstants.html#a1a3018c0d1fb2e7d12310b559a4837f7":[2,0,32,4,23],
-"structmynnedmf_1_1MYNNConstants.html#a2cfeb0aee82624bdbad495dbbd1feae3":[2,0,32,4,15],
-"structmynnedmf_1_1MYNNConstants.html#a339627eeeb81b03e4b543511139a1546":[2,0,32,4,24],
-"structmynnedmf_1_1MYNNConstants.html#a3b0885741c8fb6ffbbf639353c14fd14":[2,0,32,4,25],
-"structmynnedmf_1_1MYNNConstants.html#a44d0c81de70a20c27801ca84dfc7ecfe":[2,0,32,4,29],
-"structmynnedmf_1_1MYNNConstants.html#a47761fca125b8dd01d603d9768a8cb5c":[2,0,32,4,12],
-"structmynnedmf_1_1MYNNConstants.html#a5402f48edbf4099b5f75f6474050786d":[2,0,32,4,16]
+"structmynnedmf_1_1MYNNColumnState.html#af46d269aa6c4c46a8582d2e7cb56be9f":[2,0,32,7,5]
 };

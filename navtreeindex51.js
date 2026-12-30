@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__auxiliary.html#ad5b8d46047b80f6a1cede52183d7482a":[1,0,11,60],
 "namespaceerf__auxiliary.html#ada737ef4722ece60f220d102eeda840a":[1,0,11,24],
 "namespaceerf__auxiliary.html#ada737ef4722ece60f220d102eeda840aa03f4a47830f97377a35321051685071e":[1,0,11,24,0],
 "namespaceerf__auxiliary.html#ada737ef4722ece60f220d102eeda840aab5ab32aaf61f2047c1eafca60e3edbed":[1,0,11,24,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__detail__ShocDriver.html#aa7450b5eb985565010a18fb61ca173a2":[1,0,34,13],
 "namespaceerf__detail__ShocDriver.html#ab3b868472f9ef330bde7f2f3fba05d89":[1,0,34,11],
 "namespaceerf__detail__ShocDriver.html#aced4661b25f32f584b666ba56dd11683":[1,0,34,8],
-"namespaceerf__detail__ShocDriver.html#ad390306e3b1e34e93d1d0a7b5f4d76e0":[1,0,34,7],
-"namespaceerf__detail__ShocDriver.html#ade46d4d1406bcd00efadee72a429c6a2":[1,0,34,9]
+"namespaceerf__detail__ShocDriver.html#ad390306e3b1e34e93d1d0a7b5f4d76e0":[1,0,34,7]
 };

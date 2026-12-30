@@ -1,5 +1,17 @@
 var NAVTREEINDEX72 =
 {
+"structerf__ball__berry_1_1Leaf.html#a565355a2052408959c8f207887494f4c":[2,0,2,0,2],
+"structerf__ball__berry_1_1Leaf.html#a7641666a67bd7a433f3e4cca79b750b3":[2,0,2,0,7],
+"structerf__ball__berry_1_1Leaf.html#a8759efab71a33c4bc2617fa9d38c5a8d":[2,0,2,0,6],
+"structerf__ball__berry_1_1Leaf.html#a8f44bd957ae073d6447f301ab4ce3705":[2,0,2,0,3],
+"structerf__ball__berry_1_1Leaf.html#a9048e677d5883205e321e9fe73dbc66a":[2,0,2,0,5],
+"structerf__ball__berry_1_1Leaf.html#aa92f7542a6824f2caf1122926431b575":[2,0,2,0,1],
+"structerf__ball__berry_1_1Leaf.html#ac5d9d1e862f806aea6a3c55d6e017b7c":[2,0,2,0,0],
+"structerf__canopy__air_1_1BallBerryCanopy.html":[2,0,3,1],
+"structerf__canopy__air_1_1BallBerryCanopy.html#a3db9ed8731fce71e4fc50e2ed1fecf41":[2,0,3,1,0],
+"structerf__canopy__air_1_1BallBerryCanopy.html#a733369f9dc4502934d912e10fa09b90e":[2,0,3,1,2],
+"structerf__canopy__air_1_1BallBerryCanopy.html#a801419f3a1af6291937e77b20e6eeddf":[2,0,3,1,3],
+"structerf__canopy__air_1_1BallBerryCanopy.html#ab65b6638459a39deba86341cd69b86e1":[2,0,3,1,4],
 "structerf__canopy__air_1_1BallBerryCanopy.html#ac576bfada57a0f6e190861d823e23a53":[2,0,3,1,1],
 "structerf__canopy__air_1_1CanopyAir.html":[2,0,3,2],
 "structerf__canopy__air_1_1CanopyAir.html#a773fa77703151583cf1a8af090211dc6":[2,0,3,2,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__inputs__detail_1_1EntryInfo.html#a6b3278d10e377924fc2f94f09e253060":[2,0,12,0,0],
 "structerf__inputs__detail_1_1EntryInfo.html#a7640799e923f3f7ca382344c34cc1d02":[2,0,12,0,3],
 "structerf__inputs__detail_1_1EntryInfo.html#a9445d8ce34c261058b1e41d43750e7eb":[2,0,12,0,2],
-"structerf__inputs__detail_1_1ScanState.html":[2,0,12,1],
-"structerf__inputs__detail_1_1ScanState.html#a37898ebb54d5f456c889fb818ac1d7f2":[2,0,12,1,0],
-"structerf__inputs__detail_1_1ScanState.html#a69e9e77b47f1f6307e882e4e8ae04962":[2,0,12,1,2],
-"structerf__inputs__detail_1_1ScanState.html#a9f89414920232b88f90fff93eff7d050":[2,0,12,1,3],
-"structerf__inputs__detail_1_1ScanState.html#aaf2b740138dc1a7aa480e48d71ba5445":[2,0,12,1,4],
-"structerf__inputs__detail_1_1ScanState.html#aee8079a13f35632fd032ba1a4f58ba04":[2,0,12,1,1],
-"structerf__inputs__detail_1_1ScanState.html#af79f8522f4dd0b1fb765a5aa1d0b551c":[2,0,12,1,5],
-"structerf__interval__means_1_1LevelMetadata.html":[2,0,13,0],
-"structerf__interval__means_1_1LevelMetadata.html#a183886a10613615f7e38fc500eaa68b6":[2,0,13,0,1],
-"structerf__interval__means_1_1LevelMetadata.html#a717f7c5d6eecd38b52f6d7835404bd1f":[2,0,13,0,3],
-"structerf__interval__means_1_1LevelMetadata.html#aa31291ffe8d6c20302945fb66b4c7e98":[2,0,13,0,2],
-"structerf__interval__means_1_1LevelMetadata.html#aa368b30b949bd6ef49f21431ddce7a61":[2,0,13,0,4],
-"structerf__interval__means_1_1LevelMetadata.html#ac5b050b43468d2590b01bd14008878fc":[2,0,13,0,0]
+"structerf__inputs__detail_1_1ScanState.html":[2,0,12,1]
 };

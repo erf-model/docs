@@ -525,6 +525,7 @@ var hierarchy =
     [ "StructureFire", "structStructureFire.html", null ],
     [ "StructureInit", "structStructureInit.html", null ],
     [ "StructureModel", "classStructureModel.html", null ],
+    [ "StructureRadiation", "structStructureRadiation.html", null ],
     [ "StructureStep", "structStructureStep.html", null ],
     [ "SubgridClouds", "structSubgridClouds.html", null ],
     [ "erf_topography::Sun", "structerf__topography_1_1Sun.html", null ],

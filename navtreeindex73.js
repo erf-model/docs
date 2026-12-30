@@ -1,5 +1,17 @@
 var NAVTREEINDEX73 =
 {
+"structerf__inputs__detail_1_1ScanState.html#a37898ebb54d5f456c889fb818ac1d7f2":[2,0,12,1,0],
+"structerf__inputs__detail_1_1ScanState.html#a69e9e77b47f1f6307e882e4e8ae04962":[2,0,12,1,2],
+"structerf__inputs__detail_1_1ScanState.html#a9f89414920232b88f90fff93eff7d050":[2,0,12,1,3],
+"structerf__inputs__detail_1_1ScanState.html#aaf2b740138dc1a7aa480e48d71ba5445":[2,0,12,1,4],
+"structerf__inputs__detail_1_1ScanState.html#aee8079a13f35632fd032ba1a4f58ba04":[2,0,12,1,1],
+"structerf__inputs__detail_1_1ScanState.html#af79f8522f4dd0b1fb765a5aa1d0b551c":[2,0,12,1,5],
+"structerf__interval__means_1_1LevelMetadata.html":[2,0,13,0],
+"structerf__interval__means_1_1LevelMetadata.html#a183886a10613615f7e38fc500eaa68b6":[2,0,13,0,1],
+"structerf__interval__means_1_1LevelMetadata.html#a717f7c5d6eecd38b52f6d7835404bd1f":[2,0,13,0,3],
+"structerf__interval__means_1_1LevelMetadata.html#aa31291ffe8d6c20302945fb66b4c7e98":[2,0,13,0,2],
+"structerf__interval__means_1_1LevelMetadata.html#aa368b30b949bd6ef49f21431ddce7a61":[2,0,13,0,4],
+"structerf__interval__means_1_1LevelMetadata.html#ac5b050b43468d2590b01bd14008878fc":[2,0,13,0,0],
 "structerf__interval__means_1_1Metadata.html":[2,0,13,1],
 "structerf__interval__means_1_1Metadata.html#a529205b455057b77b4c3722b26987ce0":[2,0,13,1,2],
 "structerf__interval__means_1_1Metadata.html#a6dd5d63381277e6bc4b7a82c3f933e35":[2,0,13,1,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX73 =
 "structerf__sbm_1_1RouteDestination.html#a01d086f8e5d8e352a3c8d4f8dc767d22":[2,0,17,30,1],
 "structerf__sbm_1_1RouteDestination.html#a1dfdf3977d71519d7423e394b7235063":[2,0,17,30,2],
 "structerf__sbm_1_1RouteDestination.html#a669a9bff4e1e8345c655b15703ffa581":[2,0,17,30,0],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html":[2,0,17,4,0],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a10111c6d5dc0d660681d06dae1bcc7b0":[2,0,17,4,0,3],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a1296f2ed8f7dc4cac10b115ff477b92c":[2,0,17,4,0,1],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a3837b41ab31663ee9adc04cebd6dd7ca":[2,0,17,4,0,6],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a6dc296be6295f73a330d19cd2d68d88c":[2,0,17,4,0,2],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a88c4834a3729792f5f1c7bb95b587596":[2,0,17,4,0,5],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#a8f4da2b9f49266f51753e09fdf6f57f1":[2,0,17,4,0,4],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#acecde4adefeff4ac69dd07b6586588c0":[2,0,17,4,0,7],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#aced639e1255d90c313f62ff57344b168":[2,0,17,4,0,0],
-"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html#aeb56953a567d0493d8a5ab523a678bd8":[2,0,17,4,0,8],
-"structerf__sbm_1_1SBMAMRStageGhostProbe.html":[2,0,17,41],
-"structerf__sbm_1_1SBMAMRStageGhostProbe.html#a03c13754cc41b972f15a6bb07c414464":[2,0,17,41,14],
-"structerf__sbm_1_1SBMAMRStageGhostProbe.html#a093e83e7436d713ea1ad558cff21d61a":[2,0,17,41,28]
+"structerf__sbm_1_1SBMAMRFluxRegister_1_1SideState.html":[2,0,17,4,0]
 };

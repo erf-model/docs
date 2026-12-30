@@ -7,6 +7,7 @@ var structStructureStep =
     [ "fire", "structStructureStep.html#acba35734d840dec37a021e35f23b8898", null ],
     [ "geom", "structStructureStep.html#a39c6d81d11177013168ce6d9abb6a20f", null ],
     [ "lev", "structStructureStep.html#ae5ec0aa0b6c8dbe3069ef6b7300fc303", null ],
+    [ "radiation", "structStructureStep.html#acc3f87769e4a10bfb4aca462262acb49", null ],
     [ "time", "structStructureStep.html#a7855a586f889e919a46752cf19872a79", null ],
     [ "unit_map_factors", "structStructureStep.html#af1e63e2128d74bdb9b02d0558a2c36a3", null ],
     [ "xvel", "structStructureStep.html#a9649dcb67c3eeb40b2179f9729f17fed", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"namespaceerf__detail__ShocDriver.html#ade46d4d1406bcd00efadee72a429c6a2":[1,0,34,9],
 "namespaceerf__detail__ShocDriver.html#ae4dbd454431ba5efd2c50e461a4760e4":[1,0,34,6],
 "namespaceerf__detail__ShocImplicit.html":[1,0,35],
 "namespaceerf__detail__ShocImplicit.html#a136de4aed4f4df8e4f9ca33f6618d792":[1,0,35,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "namespaceerf__provenance.html#af940da8918ee091cd1a564fd2ebf4fadaef41311079c448d0beb06ec07db0bf8c":[1,0,58,5,0],
 "namespaceerf__resolved__wall__flux.html":[1,0,59],
 "namespaceerf__resolved__wall__flux.html#af4bb1fd6bad609edefd5f661c60672ef":[1,0,59,0],
-"namespaceerf__sbm.html":[1,0,60],
-"namespaceerf__sbm.html#a025431cb6d97d87cac4329af20e31a9a":[1,0,60,106]
+"namespaceerf__sbm.html":[1,0,60]
 };
