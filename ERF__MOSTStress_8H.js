@@ -20,5 +20,8 @@ var ERF__MOSTStress_8H =
     [ "bulk_coeff_flux", "structbulk__coeff__flux.html", "structbulk__coeff__flux" ],
     [ "rico_flux", "structrico__flux.html", "structrico__flux" ],
     [ "rotate_flux", "structrotate__flux.html", "structrotate__flux" ],
+    [ "surface_temp_buoyant_q_surf", "ERF__MOSTStress_8H.html#a50ca1be9bd92ab056ab43c98657bee5e", null ],
+    [ "surface_temp_wind", "ERF__MOSTStress_8H.html#abbaef702e1cd647917554374299397e0", null ],
+    [ "surface_temp_wstar", "ERF__MOSTStress_8H.html#a4cea2af87b84fec251513a8941d02c08", null ],
     [ "most_min_wind_speed", "ERF__MOSTStress_8H.html#a316d891d5bd4e2547fca83757b95b8e4", null ]
 ];

@@ -16,11 +16,8 @@ var ERF__SurfaceMoisture_8H =
       [ "UnderCanopyResistance", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a", null ],
       [ "NumComponents", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
     ] ],
-    [ "aerodynamic_resistance", "ERF__SurfaceMoisture_8H.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],
     [ "canopy_resistance", "ERF__SurfaceMoisture_8H.html#a5f903861ac3af3cfbc90e09e950f4cb6", null ],
     [ "ground_share_of_fluxes", "ERF__SurfaceMoisture_8H.html#a1c763b7202bf0d783d56d552683a4809", null ],
-    [ "surface_layer_aerodynamic_resistance", "ERF__SurfaceMoisture_8H.html#a805a562b6c9271bf51a9b75252174d4d", null ],
-    [ "surface_layer_friction_velocity", "ERF__SurfaceMoisture_8H.html#a77639437b1305f1e6914fe7751e07612", null ],
     [ "surface_mixing_ratio", "ERF__SurfaceMoisture_8H.html#a08aa991026634aa9c133cb8c4988805a", null ],
     [ "two_source_ground_share", "ERF__SurfaceMoisture_8H.html#af393e50806c23413cc3f742a04e0922e", null ],
     [ "two_source_surface_mixing_ratio", "ERF__SurfaceMoisture_8H.html#a9cb78ab1242bbb7cd3f1f07b96c21626", null ],

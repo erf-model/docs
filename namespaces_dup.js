@@ -338,6 +338,7 @@ var namespaces_dup =
       [ "apply", "namespaceerf__resolved__wall__flux.html#af4bb1fd6bad609edefd5f661c60672ef", null ]
     ] ],
     [ "erf_sbm", "namespaceerf__sbm.html", "namespaceerf__sbm" ],
+    [ "erf_skin_moisture", "namespaceerf__skin__moisture.html", "namespaceerf__skin__moisture" ],
     [ "erf_structure", "namespaceerf__structure.html", [
       [ "cell_source_total", "namespaceerf__structure.html#a26a37ae889b38cedfac3e6f588e2a722", null ],
       [ "cell_source_total", "namespaceerf__structure.html#a98e501e79b6a7af5e0aa46663d8ba694", null ],
@@ -370,11 +371,8 @@ var namespaces_dup =
         [ "UnderCanopyResistance", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a", null ],
         [ "NumComponents", "namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
       ] ],
-      [ "aerodynamic_resistance", "namespaceerf__surface__moisture.html#ab881e64ab9b28f7d7dc2a827b131fe00", null ],
       [ "canopy_resistance", "namespaceerf__surface__moisture.html#a5f903861ac3af3cfbc90e09e950f4cb6", null ],
       [ "ground_share_of_fluxes", "namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809", null ],
-      [ "surface_layer_aerodynamic_resistance", "namespaceerf__surface__moisture.html#a805a562b6c9271bf51a9b75252174d4d", null ],
-      [ "surface_layer_friction_velocity", "namespaceerf__surface__moisture.html#a77639437b1305f1e6914fe7751e07612", null ],
       [ "surface_mixing_ratio", "namespaceerf__surface__moisture.html#a08aa991026634aa9c133cb8c4988805a", null ],
       [ "two_source_ground_share", "namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e", null ],
       [ "two_source_surface_mixing_ratio", "namespaceerf__surface__moisture.html#a9cb78ab1242bbb7cd3f1f07b96c21626", null ],

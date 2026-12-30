@@ -169,6 +169,14 @@ var annotated_dup =
       [ "EndpointTransform", "structerf__sbm_1_1EndpointTransform.html", "structerf__sbm_1_1EndpointTransform" ],
       [ "SpectralGrid", "classerf__sbm_1_1SpectralGrid.html", "classerf__sbm_1_1SpectralGrid" ]
     ] ],
+    [ "erf_skin_moisture", "namespaceerf__skin__moisture.html", [
+      [ "Sources", "structerf__skin__moisture_1_1Sources.html", "structerf__skin__moisture_1_1Sources" ],
+      [ "Air", "structerf__skin__moisture_1_1Air.html", "structerf__skin__moisture_1_1Air" ],
+      [ "Transfer", "structerf__skin__moisture_1_1Transfer.html", "structerf__skin__moisture_1_1Transfer" ],
+      [ "Point", "structerf__skin__moisture_1_1Point.html", "structerf__skin__moisture_1_1Point" ],
+      [ "Residual", "structerf__skin__moisture_1_1Residual.html", "structerf__skin__moisture_1_1Residual" ],
+      [ "Solution", "structerf__skin__moisture_1_1Solution.html", "structerf__skin__moisture_1_1Solution" ]
+    ] ],
     [ "erf_surface_temperature", "namespaceerf__surface__temperature.html", [
       [ "SurfacePressureResult", "structerf__surface__temperature_1_1SurfacePressureResult.html", "structerf__surface__temperature_1_1SurfacePressureResult" ],
       [ "ConversionFailure", "structerf__surface__temperature_1_1ConversionFailure.html", "structerf__surface__temperature_1_1ConversionFailure" ]

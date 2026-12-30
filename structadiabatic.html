@@ -167,13 +167,13 @@ Private Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;    {</div>
-<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;        <a class="code" href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">mdata</a>.<a class="code" href="structmost__data.html#af1d069399319831cf4ae17fba1dda19f">surf_temp_flux</a>  = Tflux;</div>
-<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;        <a class="code" href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">mdata</a>.<a class="code" href="structmost__data.html#a0171f1cdf5ab8c1685475e5212246888">surf_moist_flux</a> = Qvflux;</div>
-<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;    }</div>
-<div class="ttc" id="astructadiabatic_html_afdc69c66b9c49f67d4f2409bc1f3ce29"><div class="ttname"><a href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">adiabatic::mdata</a></div><div class="ttdeci">most_data mdata</div><div class="ttdef"><b>Definition:</b> ERF_MOSTStress.H:83</div></div>
-<div class="ttc" id="astructmost__data_html_a0171f1cdf5ab8c1685475e5212246888"><div class="ttname"><a href="structmost__data.html#a0171f1cdf5ab8c1685475e5212246888">most_data::surf_moist_flux</a></div><div class="ttdeci">amrex::Real surf_moist_flux</div><div class="ttdoc">Moisture flux.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:22</div></div>
-<div class="ttc" id="astructmost__data_html_af1d069399319831cf4ae17fba1dda19f"><div class="ttname"><a href="structmost__data.html#af1d069399319831cf4ae17fba1dda19f">most_data::surf_temp_flux</a></div><div class="ttdeci">amrex::Real surf_temp_flux</div><div class="ttdoc">Heat flux TODO: decide whether this is &lt;θ'w'&gt; or &lt;θv'w'&gt; under moist conditions.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:21</div></div>
+<div class="fragment"><div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    {</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;        <a class="code" href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">mdata</a>.<a class="code" href="structmost__data.html#af1d069399319831cf4ae17fba1dda19f">surf_temp_flux</a>  = Tflux;</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;        <a class="code" href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">mdata</a>.<a class="code" href="structmost__data.html#a0171f1cdf5ab8c1685475e5212246888">surf_moist_flux</a> = Qvflux;</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    }</div>
+<div class="ttc" id="astructadiabatic_html_afdc69c66b9c49f67d4f2409bc1f3ce29"><div class="ttname"><a href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">adiabatic::mdata</a></div><div class="ttdeci">most_data mdata</div><div class="ttdef"><b>Definition:</b> ERF_MOSTStress.H:150</div></div>
+<div class="ttc" id="astructmost__data_html_a0171f1cdf5ab8c1685475e5212246888"><div class="ttname"><a href="structmost__data.html#a0171f1cdf5ab8c1685475e5212246888">most_data::surf_moist_flux</a></div><div class="ttdeci">amrex::Real surf_moist_flux</div><div class="ttdoc">Moisture flux.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:25</div></div>
+<div class="ttc" id="astructmost__data_html_af1d069399319831cf4ae17fba1dda19f"><div class="ttname"><a href="structmost__data.html#af1d069399319831cf4ae17fba1dda19f">most_data::surf_temp_flux</a></div><div class="ttdeci">amrex::Real surf_temp_flux</div><div class="ttdoc">Heat flux TODO: decide whether this is &lt;θ'w'&gt; or &lt;θv'w'&gt; under moist conditions.</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:24</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -327,18 +327,18 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Iterate MOST state for one surface point.</p>
 <dl class="section user"><dt>Calling sequence</dt><dd>i, j, k, max_iters, zref_arr, z0_arr, umm_arr, tm_arr, tvm_arr, qvm_arr, u_star_arr, w_star_arr, t_star_arr, q_star_arr, t_surf_arr, q_surf_arr, olen_arr, pblh_arr, Hwave_arr, Lwave_arr, eta_arr. </dd></dl>
-<div class="fragment"><div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    {</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;        olen_arr(i,j,k)   = <a class="code" href="ERF__Constants_8H.html#a319ff1c970342978d83ed3795c78afa7">bogus_large_value</a>;</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        amrex::Real umm   = std::max(umm_arr(i,j,k), <a class="code" href="structadiabatic.html#a9ac801e4bb0aaa9992aade3cebc4b054">WSMIN</a>);</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;        u_star_arr(i,j,k) = <a class="code" href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">mdata</a>.<a class="code" href="structmost__data.html#a73da7dc37cb1555348e956a4e2c932fe">kappa</a> * umm / <a class="code" href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c">most_bracket</a>(std::log(zref_arr(i,j,k) / z0_arr(i,j,k)), <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>);</div>
-<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;        t_star_arr(i,j,k) = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;        q_star_arr(i,j,k) = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    }</div>
+<div class="fragment"><div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;    {</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;        olen_arr(i,j,k)   = <a class="code" href="ERF__Constants_8H.html#a319ff1c970342978d83ed3795c78afa7">bogus_large_value</a>;</div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;        amrex::Real umm   = std::max(umm_arr(i,j,k), <a class="code" href="structadiabatic.html#a9ac801e4bb0aaa9992aade3cebc4b054">WSMIN</a>);</div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;        u_star_arr(i,j,k) = <a class="code" href="structadiabatic.html#afdc69c66b9c49f67d4f2409bc1f3ce29">mdata</a>.<a class="code" href="structmost__data.html#a73da7dc37cb1555348e956a4e2c932fe">kappa</a> * umm / <a class="code" href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c">most_bracket</a>(std::log(zref_arr(i,j,k) / z0_arr(i,j,k)), <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>);</div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;        t_star_arr(i,j,k) = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;        q_star_arr(i,j,k) = <a class="code" href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a>;</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;    }</div>
 <div class="ttc" id="aERF__Constants_8H_html_a319ff1c970342978d83ed3795c78afa7"><div class="ttname"><a href="ERF__Constants_8H.html#a319ff1c970342978d83ed3795c78afa7">bogus_large_value</a></div><div class="ttdeci">constexpr amrex::Real bogus_large_value</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:19</div></div>
-<div class="ttc" id="aERF__MOSTUtils_8H_html_a4130b132abf1e31530d71d74a8fafa6c"><div class="ttname"><a href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c">most_bracket</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real most_bracket(amrex::Real C, amrex::Real psi)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:522</div></div>
+<div class="ttc" id="aERF__MOSTUtils_8H_html_a4130b132abf1e31530d71d74a8fafa6c"><div class="ttname"><a href="ERF__MOSTUtils_8H.html#a4130b132abf1e31530d71d74a8fafa6c">most_bracket</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real most_bracket(amrex::Real C, amrex::Real psi)</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:525</div></div>
 <div class="ttc" id="aERF__NumericalConstants_8H_html_a6b7c73c34b8e65d792a04602474f08b5"><div class="ttname"><a href="ERF__NumericalConstants_8H.html#a6b7c73c34b8e65d792a04602474f08b5">zero</a></div><div class="ttdeci">constexpr amrex::Real zero</div><div class="ttdef"><b>Definition:</b> ERF_NumericalConstants.H:36</div></div>
-<div class="ttc" id="astructadiabatic_html_a9ac801e4bb0aaa9992aade3cebc4b054"><div class="ttname"><a href="structadiabatic.html#a9ac801e4bb0aaa9992aade3cebc4b054">adiabatic::WSMIN</a></div><div class="ttdeci">const amrex::Real WSMIN</div><div class="ttdef"><b>Definition:</b> ERF_MOSTStress.H:85</div></div>
-<div class="ttc" id="astructmost__data_html_a73da7dc37cb1555348e956a4e2c932fe"><div class="ttname"><a href="structmost__data.html#a73da7dc37cb1555348e956a4e2c932fe">most_data::kappa</a></div><div class="ttdeci">amrex::Real kappa</div><div class="ttdoc">von Karman constant</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:19</div></div>
+<div class="ttc" id="astructadiabatic_html_a9ac801e4bb0aaa9992aade3cebc4b054"><div class="ttname"><a href="structadiabatic.html#a9ac801e4bb0aaa9992aade3cebc4b054">adiabatic::WSMIN</a></div><div class="ttdeci">const amrex::Real WSMIN</div><div class="ttdef"><b>Definition:</b> ERF_MOSTStress.H:152</div></div>
+<div class="ttc" id="astructmost__data_html_a73da7dc37cb1555348e956a4e2c932fe"><div class="ttname"><a href="structmost__data.html#a73da7dc37cb1555348e956a4e2c932fe">most_data::kappa</a></div><div class="ttdeci">amrex::Real kappa</div><div class="ttdoc">von Karman constant</div><div class="ttdef"><b>Definition:</b> ERF_MOSTUtils.H:22</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -382,8 +382,8 @@ Here is the call graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;{ <a class="code" href="structadiabatic.html#a6c7e923e1a01f0f0408829081a6b215c">sfuns</a> = sf; }</div>
-<div class="ttc" id="astructadiabatic_html_a6c7e923e1a01f0f0408829081a6b215c"><div class="ttname"><a href="structadiabatic.html#a6c7e923e1a01f0f0408829081a6b215c">adiabatic::sfuns</a></div><div class="ttdeci">similarity_funs sfuns</div><div class="ttdef"><b>Definition:</b> ERF_MOSTStress.H:84</div></div>
+<div class="fragment"><div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;{ <a class="code" href="structadiabatic.html#a6c7e923e1a01f0f0408829081a6b215c">sfuns</a> = sf; }</div>
+<div class="ttc" id="astructadiabatic_html_a6c7e923e1a01f0f0408829081a6b215c"><div class="ttname"><a href="structadiabatic.html#a6c7e923e1a01f0f0408829081a6b215c">adiabatic::sfuns</a></div><div class="ttdeci">similarity_funs sfuns</div><div class="ttdef"><b>Definition:</b> ERF_MOSTStress.H:151</div></div>
 </div><!-- fragment -->
 </div>
 </div>
