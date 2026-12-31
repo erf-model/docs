@@ -52,6 +52,7 @@ var classForceRestoreLand =
     [ "seb_q_deep_state", "classForceRestoreLand.html#acc5a55b22cb2cf517552ea028c5786de", null ],
     [ "seb_q_sfc", "classForceRestoreLand.html#ab236d0877ffa66446654742f5694e2d1", null ],
     [ "seb_q_sfc_state", "classForceRestoreLand.html#a156988c74e33fc1490b1d106890cac6a", null ],
+    [ "seb_snow_share", "classForceRestoreLand.html#a15a1f292248c5bf9d8623da1530c97d0", null ],
     [ "seb_surface_moisture", "classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc", null ],
     [ "seb_surface_moisture_field", "classForceRestoreLand.html#a574223df2b61708f84ba05081e05dac0", null ],
     [ "seb_sw_net", "classForceRestoreLand.html#a7cc5a7d6cd689eb03651a97e8119d28a", null ],

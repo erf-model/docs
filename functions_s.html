@@ -764,6 +764,9 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 <li>seb_snow_density_min_kg_m3
 : <a class="el" href="structRadChoice.html#ace0a1e4fdac7e3c6b4aced62f2f5965b">RadChoice</a>
 </li>
+<li>seb_snow_direct_sublimation
+: <a class="el" href="structRadChoice.html#aaa2cfa978c69ecde461c00f4a1fcf82c">RadChoice</a>
+</li>
 <li>seb_snow_enable
 : <a class="el" href="structRadChoice.html#a1be7c07e004a8693d2531ddf9d7f1f65">RadChoice</a>
 </li>
@@ -781,6 +784,9 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 </li>
 <li>seb_snow_roughness_length_m
 : <a class="el" href="structRadChoice.html#a2672c47e000373efc5cbf888b293e08c">RadChoice</a>
+</li>
+<li>seb_snow_share()
+: <a class="el" href="classForceRestoreLand.html#a15a1f292248c5bf9d8623da1530c97d0">ForceRestoreLand</a>
 </li>
 <li>seb_snow_thermal_swe_kg_m2
 : <a class="el" href="structRadChoice.html#a50e757419cdfff58d0f06b940eefb363">RadChoice</a>
@@ -1214,7 +1220,7 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 , <a class="el" href="structsurface__temp__wave__coupled.html#a8cdc7262a175d33edb60fe9098d35c6f">surface_temp_wave_coupled</a>
 </li>
 <li>set_skin_moisture()
-: <a class="el" href="classSurfaceLayer.html#a177658ab5db740031366692b3692e604">SurfaceLayer</a>
+: <a class="el" href="classSurfaceLayer.html#af8846fdd3ea2d92ec16946f0f129fe6a">SurfaceLayer</a>
 </li>
 <li>set_skin_temperature()
 : <a class="el" href="classSurfaceLayer.html#ada95584fb0823b4faa41eb93da824c41">SurfaceLayer</a>
@@ -1227,6 +1233,9 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 </li>
 <li>set_slow_rhs_pre()
 : <a class="el" href="classMRISplitIntegrator.html#a20fffd8f91d7b3aa3fa5273f803f09d3">MRISplitIntegrator&lt; T &gt;</a>
+</li>
+<li>set_snow_share()
+: <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources</a>
 </li>
 <li>set_soil_layers()
 : <a class="el" href="classWRFSurfaceFields.html#a6d643aa58c65aff85d9ebb5d955b1a7b">WRFSurfaceFields</a>
@@ -1632,6 +1641,7 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 </li>
 <li>share()
 : <a class="el" href="classForceRestoreCanopyWater.html#a87b8b675146808dddf790e6529a70be3">ForceRestoreCanopyWater</a>
+, <a class="el" href="classForceRestoreSnow.html#a715e63c9d33ace468b621a15728c072e">ForceRestoreSnow</a>
 </li>
 <li>shear_prod
 : <a class="el" href="structShocColumnData.html#a5b6a4bffca3c0253270cd43cecbbcac6">ShocColumnData</a>
@@ -1909,7 +1919,8 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 : <a class="el" href="classSurfaceLayer.html#a541a2e4eefff3bd7c15fea9a7a4334e3">SurfaceLayer</a>
 </li>
 <li>snow
-: <a class="el" href="structSAMPrecipFluxComponents.html#a40101502c2211cf0001012f0e03f76af">SAMPrecipFluxComponents</a>
+: <a class="el" href="structForceRestoreSnowAreas.html#aa2cdce892a8594c089804e5fd2e1b064">ForceRestoreSnowAreas</a>
+, <a class="el" href="structSAMPrecipFluxComponents.html#a40101502c2211cf0001012f0e03f76af">SAMPrecipFluxComponents</a>
 , <a class="el" href="structSAMSurfaceAccumulation.html#a948f3e9ace83f97423825fa972e600fa">SAMSurfaceAccumulation</a>
 , <a class="el" href="structSurfacePrecipAccumulationSources.html#a235ff6fbf1bac13f09f6af7e9888dfa8">SurfacePrecipAccumulationSources</a>
 </li>
@@ -1925,8 +1936,23 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 <li>snow_emis_rad
 : <a class="el" href="classSLM.html#a0d8cf483dce6995f8ed2888011bd48d5">SLM</a>
 </li>
+<li>snow_fraction
+: <a class="el" href="structerf__skin__moisture_1_1Sources.html#a3780ca005be3a821c5224e9a66faad5c">erf_skin_moisture::Sources</a>
+</li>
+<li>snow_free_surface()
+: <a class="el" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee">erf_skin_moisture::Sources</a>
+</li>
+<li>snow_limit
+: <a class="el" href="structerf__skin__moisture_1_1Sources.html#a0d555e5292b932ccd6536db92afba78e">erf_skin_moisture::Sources</a>
+</li>
+<li>snow_remainder
+: <a class="el" href="structerf__canopy__air_1_1Surface.html#a00dea82098bf831a2e7df315c177f722">erf_canopy_air::Surface</a>
+</li>
 <li>snow_roughness_conflict()
 : <a class="el" href="classSurfaceLayer.html#a6939e22090478c8aa5c948e6fb68d304">SurfaceLayer</a>
+</li>
+<li>snow_share
+: <a class="el" href="structerf__canopy__air_1_1Surface.html#a3493d400b22f0347905d9ea2537e6cdc">erf_canopy_air::Surface</a>
 </li>
 <li>snow_swe()
 : <a class="el" href="classForceRestoreLand.html#a928b0450f70129d333b9d67b819c000a">ForceRestoreLand</a>
@@ -2398,7 +2424,7 @@ $(document).ready(function(){initNavTree('functions_s.html',''); initResizable()
 : <a class="el" href="structDustInit.html#acde0bdee0ddcee6a67fb7db2ea07e2a8">DustInit</a>
 , <a class="el" href="structDustStep.html#a3c00f2d078dca5c74ce19ba76149834c">DustStep</a>
 , <a class="el" href="classForceRestoreCanopyWater.html#a4a983194a8e234878cedae17c60045ae">ForceRestoreCanopyWater</a>
-, <a class="el" href="classForceRestoreHydrology.html#abf0c35f80389beece866f656b48e346b">ForceRestoreHydrology</a>
+, <a class="el" href="classForceRestoreHydrology.html#a13bd336653fc58e4fbc9b09f807c4e8e">ForceRestoreHydrology</a>
 , <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20">ForceRestoreLand</a>
 , <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow</a>
 , <a class="el" href="classForceRestoreSoilIce.html#af4aef6e2ddfd3a6d4fd2f0643ed02efd">ForceRestoreSoilIce</a>

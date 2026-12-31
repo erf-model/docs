@@ -90,7 +90,7 @@ $(document).ready(function(){initNavTree('structSEBLeafColumns.html',''); initRe
 </div><!--header-->
 <div class="contents">
 
-<p>What <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a> needs for the water on the leaves (erf.radiation.seb_canopy_interception): the columns the canopy water step treats as without leaves, and the step. The two fields are the ones handed to <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20" title="Advance the force-restore state of lev by dt_step: the balance, then the snow layer and the hydrology...">ForceRestoreLand::step</a>, so that the surface layer forms no wet-leaf flux where the step holds no water.  
+<p>What <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a> needs for the water on the leaves (erf.radiation.seb_canopy_interception): the columns the canopy water step treats as without leaves, and the step. The two fields are the ones handed to <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20" title="Advance the force-restore state of lev by dt_step: the balance, then the snow layer and the hydrology...">ForceRestoreLand::step</a>, so that the surface layer forms no wet-leaf flux where the step holds no water. The snow's own flux (erf.radiation.seb_snow_direct_sublimation) takes the same: the snow step holds no snow in those columns, and the snow gives at most what there is of it over the step.  
  <a href="structSEBLeafColumns.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="ERF__SEBTypeMaps_8H_source.html">ERF_SEBTypeMaps.H</a>&gt;</code></p>
@@ -117,7 +117,7 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a914b4774b8cfa3313f2e3f83ffedb88c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>What <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a> needs for the water on the leaves (erf.radiation.seb_canopy_interception): the columns the canopy water step treats as without leaves, and the step. The two fields are the ones handed to <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20" title="Advance the force-restore state of lev by dt_step: the balance, then the snow layer and the hydrology...">ForceRestoreLand::step</a>, so that the surface layer forms no wet-leaf flux where the step holds no water. </p>
+<div class="textblock"><p>What <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a> needs for the water on the leaves (erf.radiation.seb_canopy_interception): the columns the canopy water step treats as without leaves, and the step. The two fields are the ones handed to <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20" title="Advance the force-restore state of lev by dt_step: the balance, then the snow layer and the hydrology...">ForceRestoreLand::step</a>, so that the surface layer forms no wet-leaf flux where the step holds no water. The snow's own flux (erf.radiation.seb_snow_direct_sublimation) takes the same: the snow step holds no snow in those columns, and the snow gives at most what there is of it over the step. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a914b4774b8cfa3313f2e3f83ffedb88c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a914b4774b8cfa3313f2e3f83ffedb88c">&#9670;&nbsp;</a></span>dt</h2>
@@ -130,7 +130,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>The step [s] over which the leaves can give their water; &lt;= 0 or not finite: the evaporation of the water on the leaves is not limited. </p>
+<p>The step [s] over which the leaves can give their water, or the snow sublimate; &lt;= 0 or not finite: the evaporation of the water on the leaves and the sublimation of the snow are not limited. </p>
 
 <p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc">ForceRestoreLand::seb_surface_moisture()</a>, and <a class="el" href="classERF.html#af04dd1e0facc01784d67efc34bd4d1de">ERF::set_surface_layer_skin()</a>.</p>
 

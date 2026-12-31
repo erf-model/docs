@@ -99,9 +99,9 @@ Collaboration diagram for ForceRestoreSnowParams:</div>
 <div class="dyncontent">
 <div class="center"><img src="structForceRestoreSnowParams__coll__graph.png" border="0" usemap="#aForceRestoreSnowParams_coll__map" alt="Collaboration graph"/></div>
 <map name="aForceRestoreSnowParams_coll__map" id="aForceRestoreSnowParams_coll__map">
-<area shape="rect" title="Parameters of one snow step (from erf.radiation.seb_*)." alt="" coords="6,241,197,268"/>
+<area shape="rect" title="Parameters of one snow step (from erf.radiation.seb_*)." alt="" coords="11,241,202,268"/>
 <area shape="rect" title=" " alt="" coords="5,5,56,32"/>
-<area shape="rect" title=" " alt="" coords="147,5,197,32"/>
+<area shape="rect" title=" " alt="" coords="157,5,208,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -149,8 +149,9 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a3711d33920c82ae3bacc1d39f57b7df2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Restore period of the balance [s] (seb_restore_timescale_s)  <a href="structForceRestoreSnowParams.html#a3711d33920c82ae3bacc1d39f57b7df2">More...</a><br /></td></tr>
 <tr class="separator:a3711d33920c82ae3bacc1d39f57b7df2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72bc608ecfcbb008106cf2dd377e4717"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#a72bc608ecfcbb008106cf2dd377e4717">canopy_masking</a> = false</td></tr>
-<tr class="memdesc:a72bc608ecfcbb008106cf2dd377e4717"><td class="mdescLeft">&#160;</td><td class="mdescRight">The canopy masks the snow; melt at T_n (seb_snow_canopy_masking)  <a href="structForceRestoreSnowParams.html#a72bc608ecfcbb008106cf2dd377e4717">More...</a><br /></td></tr>
 <tr class="separator:a72bc608ecfcbb008106cf2dd377e4717"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ac3b098ce67993813abed3fd56f9c44"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structForceRestoreSnowParams.html#a3ac3b098ce67993813abed3fd56f9c44">direct_sublimation</a> = false</td></tr>
+<tr class="separator:a3ac3b098ce67993813abed3fd56f9c44"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Parameters of one snow step (from erf.radiation.seb_*). </p>
@@ -251,10 +252,26 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
 <p>The canopy masks the snow; melt at T_n (seb_snow_canopy_masking) </p>
 
 <p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#af3ad651f8f17b2e29d684d1e0293cfd0">ForceRestoreSnow::apply_albedo()</a>, <a class="el" href="ERF__ForceRestoreSnow_8H.html#a6e6ec9075fb097a36a449032c5de5e4e">force_restore_snow_step_ageing()</a>, and <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>.</p>
+
+</div>
+</div>
+<a id="a3ac3b098ce67993813abed3fd56f9c44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ac3b098ce67993813abed3fd56f9c44">&#9670;&nbsp;</a></span>direct_sublimation</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ForceRestoreSnowParams::direct_sublimation = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The step is handed the snow's own sublimation E_n, not the column's evaporation (seb_snow_direct_sublimation) </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7">ForceRestoreSnow::step()</a>, and <a class="el" href="classForceRestoreLand.html#a9e8094b61c7c2973532285069def9f20">ForceRestoreLand::step()</a>.</p>
 
 </div>
 </div>

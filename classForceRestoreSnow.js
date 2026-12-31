@@ -27,6 +27,7 @@ var classForceRestoreSnow =
     [ "params", "classForceRestoreSnow.html#a757d48687b17690a8a14c47b40cfa3ef", null ],
     [ "read_checkpoint", "classForceRestoreSnow.html#a07675a6bee56e2a931c00e902809862c", null ],
     [ "resize", "classForceRestoreSnow.html#aec526a2fa2e2a5741e0b552823621591", null ],
+    [ "share", "classForceRestoreSnow.html#a715e63c9d33ace468b621a15728c072e", null ],
     [ "soil_water", "classForceRestoreSnow.html#af188e747a44af76b57dc9fe60ac95bd6", null ],
     [ "step", "classForceRestoreSnow.html#a0073f90f8cf947276c4c5f329d7f16a7", null ],
     [ "swe", "classForceRestoreSnow.html#af978b7310b9251a913e8ce1da721e6fe", null ],
@@ -35,6 +36,7 @@ var classForceRestoreSnow =
     [ "m_age", "classForceRestoreSnow.html#a8ca04cfae35dcf181c2128af3bffdbfa", null ],
     [ "m_restart_albedo", "classForceRestoreSnow.html#a55912b7e5f2901158acd4f9c4983fa00", null ],
     [ "m_restart_density", "classForceRestoreSnow.html#a8751c4ad6a2215f02e01f7936903a761", null ],
+    [ "m_share", "classForceRestoreSnow.html#a260932c5549468b60b53f00dece0e00d", null ],
     [ "m_soil_water", "classForceRestoreSnow.html#a9b54c10db85bbaef710b5d46e166e004", null ],
     [ "m_swe", "classForceRestoreSnow.html#a497ad601137a5aef170f982fdf9e7382", null ],
     [ "m_totals", "classForceRestoreSnow.html#a55571abc037688c194ac78e90d76caaf", null ]

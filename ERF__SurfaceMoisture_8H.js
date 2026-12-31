@@ -17,6 +17,9 @@ var ERF__SurfaceMoisture_8H =
       [ "UnderCanopyResistance", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a", null ],
       [ "WetLeafFraction", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61", null ],
       [ "WetLeafWaterRate", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7", null ],
+      [ "SnowFraction", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa21cdd04a16c2932b842246f5714ad917", null ],
+      [ "SnowFreeVegetationFraction", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aaffcf7378d70bd3b3303ef6be2e74483c", null ],
+      [ "SnowWaterRate", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa3677d4913e7e38668ea155929d79b479", null ],
       [ "NumComponents", "ERF__SurfaceMoisture_8H.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40", null ]
     ] ],
     [ "LeavesFlux", "ERF__SurfaceMoisture_8H.html#abe4b3311f179e7da5bf7669f9be5660a", [
@@ -24,14 +27,22 @@ var ERF__SurfaceMoisture_8H =
       [ "LeavesRemainder", "ERF__SurfaceMoisture_8H.html#abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b", null ],
       [ "NumLeavesFlux", "ERF__SurfaceMoisture_8H.html#abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b", null ]
     ] ],
+    [ "SnowFlux", "ERF__SurfaceMoisture_8H.html#a6d00a4182935150a8c4d32a27d8f3989", [
+      [ "SnowShare", "ERF__SurfaceMoisture_8H.html#a6d00a4182935150a8c4d32a27d8f3989ae94787164100ab1a98b2f6fc21703f20", null ],
+      [ "SnowRemainder", "ERF__SurfaceMoisture_8H.html#a6d00a4182935150a8c4d32a27d8f3989adfb7e0f512052ea2f603344cf924fb33", null ],
+      [ "NumSnowFlux", "ERF__SurfaceMoisture_8H.html#a6d00a4182935150a8c4d32a27d8f3989aaaac542678a64373ea476d46a7efba62", null ]
+    ] ],
     [ "canopy_resistance", "ERF__SurfaceMoisture_8H.html#a5f903861ac3af3cfbc90e09e950f4cb6", null ],
     [ "ground_share_of_fluxes", "ERF__SurfaceMoisture_8H.html#a1c763b7202bf0d783d56d552683a4809", null ],
+    [ "remainder_of_fluxes", "ERF__SurfaceMoisture_8H.html#ab04022932c3a0ab70cb848e631119ccd", null ],
+    [ "snow_flux", "ERF__SurfaceMoisture_8H.html#a4be1e2f7190f81395a55ba93dc0f924f", null ],
     [ "surface_mixing_ratio", "ERF__SurfaceMoisture_8H.html#a08aa991026634aa9c133cb8c4988805a", null ],
     [ "two_source_fluxes_with_wet_leaves", "ERF__SurfaceMoisture_8H.html#a93bc83f5ac00b4a82243cc0a21f4e051", null ],
     [ "two_source_ground_share", "ERF__SurfaceMoisture_8H.html#af393e50806c23413cc3f742a04e0922e", null ],
     [ "two_source_surface_mixing_ratio", "ERF__SurfaceMoisture_8H.html#a9cb78ab1242bbb7cd3f1f07b96c21626", null ],
     [ "vapor_deficit_factor", "ERF__SurfaceMoisture_8H.html#aa07ec5555749d0194d79382652353c31", null ],
     [ "no_flux_resistance", "ERF__SurfaceMoisture_8H.html#aa07504dfbf19402354c996f1b486de45", null ],
+    [ "no_snow_limit", "ERF__SurfaceMoisture_8H.html#a54c795d7327ac553bddfa58dc6c68cc3", null ],
     [ "no_wet_leaf_limit", "ERF__SurfaceMoisture_8H.html#afd5567fd34a78f71e4642b3f916569dd", null ],
     [ "no_wet_leaves", "ERF__SurfaceMoisture_8H.html#a82f45b4028025f2d0093fe845b341e68", null ]
 ];

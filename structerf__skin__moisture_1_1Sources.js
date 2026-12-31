@@ -1,6 +1,8 @@
 var structerf__skin__moisture_1_1Sources =
 [
     [ "set_canopy_resistance", "structerf__skin__moisture_1_1Sources.html#a632f56ff997e22125e37b93f45115832", null ],
+    [ "set_snow_share", "structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9", null ],
+    [ "snow_free_surface", "structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee", null ],
     [ "surface", "structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d", null ],
     [ "f_veg", "structerf__skin__moisture_1_1Sources.html#a8d6c817730b01f6c1f9b11166c6e6e06", null ],
     [ "hs", "structerf__skin__moisture_1_1Sources.html#ad42acb496c0f8d3723da79135a5f1136", null ],
@@ -14,6 +16,8 @@ var structerf__skin__moisture_1_1Sources =
     [ "r_soil", "structerf__skin__moisture_1_1Sources.html#ae6a87fd3a0d2ef137214c105332b1959", null ],
     [ "r_u_ustar", "structerf__skin__moisture_1_1Sources.html#a9b8648f2bbf142147723cb095c7010ea", null ],
     [ "rh_ground", "structerf__skin__moisture_1_1Sources.html#a6c0e323b70bbbd90c98f32a22aedc085", null ],
+    [ "snow_fraction", "structerf__skin__moisture_1_1Sources.html#a3780ca005be3a821c5224e9a66faad5c", null ],
+    [ "snow_limit", "structerf__skin__moisture_1_1Sources.html#a0d555e5292b932ccd6536db92afba78e", null ],
     [ "use_ball_berry", "structerf__skin__moisture_1_1Sources.html#a76d4707d1437a4b4d6e6abf01df55e9d", null ],
     [ "wet_leaves", "structerf__skin__moisture_1_1Sources.html#a1e6f77f5ef3d428a81e843b8898ddde5", null ],
     [ "wet_limit", "structerf__skin__moisture_1_1Sources.html#afd19cca98792f03de06469e6eca3fb8f", null ]

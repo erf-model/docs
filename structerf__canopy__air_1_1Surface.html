@@ -96,7 +96,7 @@ Collaboration diagram for erf_canopy_air::Surface:</div>
 <div class="dyncontent">
 <div class="center"><img src="structerf__canopy__air_1_1Surface__coll__graph.png" border="0" usemap="#aerf__canopy__air_1_1Surface_coll__map" alt="Collaboration graph"/></div>
 <map name="aerf__canopy__air_1_1Surface_coll__map" id="aerf__canopy__air_1_1Surface_coll__map">
-<area shape="rect" title=" " alt="" coords="5,153,180,180"/>
+<area shape="rect" title=" " alt="" coords="5,183,180,209"/>
 <area shape="rect" title=" " alt="" coords="67,5,118,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
@@ -115,9 +115,13 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a0aa107940feca544cc8d8a33affb5a7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a35b2e217d3ba2df56891184f461581c2"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__canopy__air_1_1Surface.html#a35b2e217d3ba2df56891184f461581c2">wet_remainder</a> = amrex::Real(0.0)</td></tr>
 <tr class="separator:a35b2e217d3ba2df56891184f461581c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3493d400b22f0347905d9ea2537e6cdc"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__canopy__air_1_1Surface.html#a3493d400b22f0347905d9ea2537e6cdc">snow_share</a> = amrex::Real(0.0)</td></tr>
+<tr class="separator:a3493d400b22f0347905d9ea2537e6cdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00dea82098bf831a2e7df315c177f722"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structerf__canopy__air_1_1Surface.html#a00dea82098bf831a2e7df315c177f722">snow_remainder</a> = amrex::Real(0.0)</td></tr>
+<tr class="separator:a00dea82098bf831a2e7df315c177f722"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>What the surface layer takes from a column with soil under its canopy. </p>
+<div class="textblock"><p>What the surface layer takes from a column: its surface mixing ratio and the parts of its flux. </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a962ba46ae74ed2c3fb611b4cafb824a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a962ba46ae74ed2c3fb611b4cafb824a9">&#9670;&nbsp;</a></span>ground_share</h2>
@@ -133,7 +137,7 @@ Public Attributes</h2></td></tr>
 
 <p>the soil's share of the flux, bare and under the canopy [1] </p>
 
-<p class="reference">Referenced by <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>, and <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>.</p>
 
 </div>
 </div>
@@ -151,7 +155,7 @@ Public Attributes</h2></td></tr>
 
 <p>surface mixing ratio [kg/kg] </p>
 
-<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621">erf_skin_moisture::Residual::at()</a>, <a class="el" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603">erf_skin_moisture::solve()</a>, <a class="el" href="namespaceerf__skin__moisture.html#ad64103e468925651a8c6cfe68b415bbf">erf_skin_moisture::surface_at()</a>, and <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621">erf_skin_moisture::Residual::at()</a>, <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources::set_snow_share()</a>, <a class="el" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603">erf_skin_moisture::solve()</a>, <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>, <a class="el" href="namespaceerf__skin__moisture.html#ad64103e468925651a8c6cfe68b415bbf">erf_skin_moisture::surface_at()</a>, and <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>.</p>
 
 </div>
 </div>
@@ -169,6 +173,39 @@ Public Attributes</h2></td></tr>
 <p>canopy resistance at the canopy air's humidity [s/m] </p>
 
 <p class="reference">Referenced by <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>.</p>
+
+</div>
+</div>
+<a id="a00dea82098bf831a2e7df315c177f722"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00dea82098bf831a2e7df315c177f722">&#9670;&nbsp;</a></span>snow_remainder</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real erf_canopy_air::Surface::snow_remainder = amrex::Real(0.0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources::set_snow_share()</a>, and <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
+
+</div>
+</div>
+<a id="a3493d400b22f0347905d9ea2537e6cdc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3493d400b22f0347905d9ea2537e6cdc">&#9670;&nbsp;</a></span>snow_share</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real erf_canopy_air::Surface::snow_share = amrex::Real(0.0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>With a flux of the snow's own (<a class="el" href="namespaceerf__surface__moisture.html#a4be1e2f7190f81395a55ba93dc0f924f">erf_surface_moisture::snow_flux</a>): the snow's share of the flux, and the part of its flux the share does not carry [kg/kg m/s]; 0 without </p>
+
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources::set_snow_share()</a>, and <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
 
 </div>
 </div>

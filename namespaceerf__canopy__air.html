@@ -252,8 +252,9 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__canopy__air_a0401299e2e84b1b541366239280b884a_icgraph.png" border="0" usemap="#anamespaceerf__canopy__air_a0401299e2e84b1b541366239280b884a_icgraph" alt=""/></div>
 <map name="anamespaceerf__canopy__air_a0401299e2e84b1b541366239280b884a_icgraph" id="anamespaceerf__canopy__air_a0401299e2e84b1b541366239280b884a_icgraph">
-<area shape="rect" title=" " alt="" coords="1215,100,1376,141"/>
-<area shape="rect" href="namespaceerf__canopy__air.html#a8c4d70dc08741cc4f8b8bfe543e67936" title=" " alt="" coords="981,100,1167,141"/>
+<area shape="rect" title=" " alt="" coords="1465,100,1627,141"/>
+<area shape="rect" href="namespaceerf__canopy__air.html#a8c4d70dc08741cc4f8b8bfe543e67936" title=" " alt="" coords="1232,100,1417,141"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,100,1184,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,100,933,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,71,739,112"/>
 <area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>
@@ -347,23 +348,23 @@ template&lt;typename Canopy &gt; </div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160;{</div>
-<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;    <span class="keyword">using</span> amrex::Real;</div>
-<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160;    <span class="keyword">const</span> Real f = amrex::max(Real(0.0), amrex::min(Real(1.0), f_veg));</div>
-<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;    <span class="keyword">const</span> Real rh = amrex::max(Real(0.0), amrex::min(Real(1.0), rh_ground));</div>
-<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;    <span class="keyword">const</span> Real q_ground = rh * q_sat;</div>
-<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;    <span class="keyword">const</span> Real bare = (Real(1.0) - f) * (q_ground - q_air) / (r_a + r_soil);</div>
-<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    <span class="keyword">const</span> Real q_start = (f &gt; Real(0.0)) ? q_air + (q_surf_before - q_air - r_a * bare) / f : q_air;</div>
-<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    <span class="keyword">const</span> CanopyAir air = <a class="code" href="namespaceerf__canopy__air.html#a0401299e2e84b1b541366239280b884a">solve_canopy_air</a>(r_a, r_u + r_soil, q_ground, q_sat, q_air, q_start, canopy);</div>
-<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    <span class="keyword">const</span> Real under = f * (q_ground - air.q) / (r_u + r_soil);</div>
-<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;    <span class="keyword">const</span> Real leaves = f * (q_sat - air.q) / air.r_c;</div>
-<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;    <span class="keywordflow">return</span> {q_air + f * (air.q - q_air) + r_a * bare,</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;            <a class="code" href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">erf_surface_moisture::ground_share_of_fluxes</a>(bare + under, leaves), air.r_c};</div>
-<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;{</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;    <span class="keyword">using</span> amrex::Real;</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    <span class="keyword">const</span> Real f = amrex::max(Real(0.0), amrex::min(Real(1.0), f_veg));</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    <span class="keyword">const</span> Real rh = amrex::max(Real(0.0), amrex::min(Real(1.0), rh_ground));</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    <span class="keyword">const</span> Real q_ground = rh * q_sat;</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;    <span class="keyword">const</span> Real bare = (Real(1.0) - f) * (q_ground - q_air) / (r_a + r_soil);</div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;    <span class="keyword">const</span> Real q_start = (f &gt; Real(0.0)) ? q_air + (q_surf_before - q_air - r_a * bare) / f : q_air;</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;    <span class="keyword">const</span> CanopyAir air = <a class="code" href="namespaceerf__canopy__air.html#a0401299e2e84b1b541366239280b884a">solve_canopy_air</a>(r_a, r_u + r_soil, q_ground, q_sat, q_air, q_start, canopy);</div>
+<div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;    <span class="keyword">const</span> Real under = f * (q_ground - air.q) / (r_u + r_soil);</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    <span class="keyword">const</span> Real leaves = f * (q_sat - air.q) / air.r_c;</div>
+<div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;    <span class="keywordflow">return</span> {q_air + f * (air.q - q_air) + r_a * bare,</div>
+<div class="line"><a name="l00268"></a><span class="lineno">  268</span>&#160;            <a class="code" href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">erf_surface_moisture::ground_share_of_fluxes</a>(bare + under, leaves), air.r_c};</div>
+<div class="line"><a name="l00269"></a><span class="lineno">  269</span>&#160;}</div>
 <div class="ttc" id="anamespaceerf__canopy__air_html_a0401299e2e84b1b541366239280b884a"><div class="ttname"><a href="namespaceerf__canopy__air.html#a0401299e2e84b1b541366239280b884a">erf_canopy_air::solve_canopy_air</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE CanopyAir solve_canopy_air(const amrex::Real r_a, const amrex::Real r_ground, const amrex::Real q_ground, const amrex::Real q_sat, const amrex::Real q_air, const amrex::Real q_start, const Canopy &amp;canopy)</div><div class="ttdef"><b>Definition:</b> ERF_CanopyAir.H:145</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_a1c763b7202bf0d783d56d552683a4809"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">erf_surface_moisture::ground_share_of_fluxes</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ground_share_of_fluxes(const amrex::Real g, const amrex::Real c)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:206</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_a1c763b7202bf0d783d56d552683a4809"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">erf_surface_moisture::ground_share_of_fluxes</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ground_share_of_fluxes(const amrex::Real g, const amrex::Real c)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:235</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee">erf_skin_moisture::Sources::snow_free_surface()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -380,7 +381,8 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__canopy__air_a8c4d70dc08741cc4f8b8bfe543e67936_icgraph.png" border="0" usemap="#anamespaceerf__canopy__air_a8c4d70dc08741cc4f8b8bfe543e67936_icgraph" alt=""/></div>
 <map name="anamespaceerf__canopy__air_a8c4d70dc08741cc4f8b8bfe543e67936_icgraph" id="anamespaceerf__canopy__air_a8c4d70dc08741cc4f8b8bfe543e67936_icgraph">
-<area shape="rect" title=" " alt="" coords="981,100,1167,141"/>
+<area shape="rect" title=" " alt="" coords="1232,100,1417,141"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,100,1184,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,100,933,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,71,739,112"/>
 <area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>

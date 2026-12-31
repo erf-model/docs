@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"ERF__SEBTypeMaps_8H.html":[3,0,1,14,0,38],
+"ERF__SEBTypeMaps_8H.html#a0adea35109132b2bea2c89ac92d37945":[3,0,1,14,0,38,8],
+"ERF__SEBTypeMaps_8H.html#a1e132b8a83aede7e77121fbacb2619d6":[3,0,1,14,0,38,12],
+"ERF__SEBTypeMaps_8H.html#a3ac0b92edd4a3843b9aebd5737d47bfa":[3,0,1,14,0,38,11],
 "ERF__SEBTypeMaps_8H.html#a6093f34abc7a0be99b282f86fa76cb4f":[3,0,1,14,0,38,10],
 "ERF__SEBTypeMaps_8H.html#abc91a193ed8744e376d73e2dca44a629":[3,0,1,14,0,38,9],
 "ERF__SEBTypeMaps_8H_source.html":[3,0,1,14,0,38],
@@ -245,9 +249,5 @@ var NAVTREEINDEX20 =
 "ERF__ShocImplicit_8cpp.html#ac08758b6ee138be936c146e8410945ef":[3,0,1,21,1,10,0],
 "ERF__ShocImplicit_8cpp.html#accd5b63db1a36bd39a56b9a0f4f2c85d":[3,0,1,21,1,10,6],
 "ERF__ShocImplicit_8cpp.html#ad90f413698ca0e4e3113deacd8877bb1":[3,0,1,21,1,10,8],
-"ERF__ShocImplicit_8cpp.html#afff6fe26c4880deeb092d45b78356a3d":[3,0,1,21,1,10,7],
-"ERF__ShocMoments_8H.html":[3,0,1,21,1,13],
-"ERF__ShocMoments_8H_source.html":[3,0,1,21,1,13],
-"ERF__ShocMoments_8cpp.html":[3,0,1,21,1,12],
-"ERF__ShocMoments_8cpp.html#a10dfa520804eec4e4bd8e205ef361537":[3,0,1,21,1,12,14]
+"ERF__ShocImplicit_8cpp.html#afff6fe26c4880deeb092d45b78356a3d":[3,0,1,21,1,10,7]
 };

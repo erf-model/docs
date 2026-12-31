@@ -118,6 +118,10 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a">UnderCanopyResistance</a>
 , <a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61">WetLeafFraction</a>
 , <a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7">WetLeafWaterRate</a>
+, <a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21cdd04a16c2932b842246f5714ad917">SnowFraction</a>
+, <br />
+&#160;&#160;<a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaffcf7378d70bd3b3303ef6be2e74483c">SnowFreeVegetationFraction</a>
+, <a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa3677d4913e7e38668ea155929d79b479">SnowWaterRate</a>
 , <a class="el" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40">NumComponents</a>
 <br />
  }</td></tr>
@@ -127,6 +131,11 @@ Enumerations</h2></td></tr>
 , <a class="el" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b">NumLeavesFlux</a>
  }</td></tr>
 <tr class="separator:abe4b3311f179e7da5bf7669f9be5660a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d00a4182935150a8c4d32a27d8f3989"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989">SnowFlux</a> : int { <a class="el" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989ae94787164100ab1a98b2f6fc21703f20">SnowShare</a> = 0
+, <a class="el" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989adfb7e0f512052ea2f603344cf924fb33">SnowRemainder</a>
+, <a class="el" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989aaaac542678a64373ea476d46a7efba62">NumSnowFlux</a>
+ }</td></tr>
+<tr class="separator:a6d00a4182935150a8c4d32a27d8f3989"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
@@ -140,6 +149,10 @@ Functions</h2></td></tr>
 <tr class="separator:a9cb78ab1242bbb7cd3f1f07b96c21626"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c763b7202bf0d783d56d552683a4809"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">ground_share_of_fluxes</a> (const amrex::Real <a class="el" href="ERF__InitCustomPertVels__MovingTerrain_8H.html#a3de20e6c53dab6e405480f55ede7c937">g</a>, const amrex::Real c)</td></tr>
 <tr class="separator:a1c763b7202bf0d783d56d552683a4809"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab04022932c3a0ab70cb848e631119ccd"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#ab04022932c3a0ab70cb848e631119ccd">remainder_of_fluxes</a> (const amrex::Real part, const amrex::Real rest)</td></tr>
+<tr class="separator:ab04022932c3a0ab70cb848e631119ccd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4be1e2f7190f81395a55ba93dc0f924f"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a4be1e2f7190f81395a55ba93dc0f924f">snow_flux</a> (const amrex::Real r_a, const amrex::Real snow_fraction, const amrex::Real q_sat, const amrex::Real q_air, const amrex::Real limit=<a class="el" href="namespaceerf__surface__moisture.html#a54c795d7327ac553bddfa58dc6c68cc3">no_snow_limit</a>)</td></tr>
+<tr class="separator:a4be1e2f7190f81395a55ba93dc0f924f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af393e50806c23413cc3f742a04e0922e"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e">two_source_ground_share</a> (const amrex::Real r_a, const amrex::Real <a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>, const amrex::Real r_soil, const amrex::Real f_veg, const amrex::Real q_sat, const amrex::Real rh_ground, const amrex::Real q_air)</td></tr>
 <tr class="separator:af393e50806c23413cc3f742a04e0922e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a93bc83f5ac00b4a82243cc0a21f4e051"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE <a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html">WetLeafFluxes</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a93bc83f5ac00b4a82243cc0a21f4e051">two_source_fluxes_with_wet_leaves</a> (const amrex::Real r_a, const amrex::Real <a class="el" href="ERF__InitCustomPert__SuperCell_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>, const amrex::Real r_soil, const amrex::Real f_veg, const amrex::Real q_sat, const amrex::Real rh_ground, const amrex::Real q_air, const amrex::Real wet, const amrex::Real wet_limit=<a class="el" href="namespaceerf__surface__moisture.html#afd5567fd34a78f71e4642b3f916569dd">no_wet_leaf_limit</a>)</td></tr>
@@ -147,6 +160,8 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
 Variables</h2></td></tr>
+<tr class="memitem:a54c795d7327ac553bddfa58dc6c68cc3"><td class="memItemLeft" align="right" valign="top">constexpr amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a54c795d7327ac553bddfa58dc6c68cc3">no_snow_limit</a> = amrex::Real(-1.0)</td></tr>
+<tr class="separator:a54c795d7327ac553bddfa58dc6c68cc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82f45b4028025f2d0093fe845b341e68"><td class="memItemLeft" align="right" valign="top">constexpr amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#a82f45b4028025f2d0093fe845b341e68">no_wet_leaves</a> = amrex::Real(-1.0)</td></tr>
 <tr class="separator:a82f45b4028025f2d0093fe845b341e68"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd5567fd34a78f71e4642b3f916569dd"><td class="memItemLeft" align="right" valign="top">constexpr amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceerf__surface__moisture.html#afd5567fd34a78f71e4642b3f916569dd">no_wet_leaf_limit</a> = amrex::Real(-1.0)</td></tr>
@@ -168,7 +183,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Components of the per-column field the balance hands the surface layer (<a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a>): the soil-water factor beta in [0, 1]; with a soil type, the bare-soil resistance [s/m] and the relative humidity of the bare soil's pore air; with a vegetation type as well, the vegetated fraction and the canopy resistance without its vapor-deficit factor [s/m], and the canopy's vapor-deficit parameter HS [1/(kg/kg)], which canopy_resistance applies with the air's mixing ratio; and the roughness length of the vegetation [m] (Noah-MP's Z0MVT of the land-use category), which the snow's masking by the canopy takes (erf.radiation.seb_snow_canopy_masking, ERF_ForceRestoreSnow.H). With erf.radiation.seb_stomatal_resistance = ball_berry the canopy resistance needs the air's humidity inside its iteration, so the surface layer forms it whole (ERF_BallBerry.H) from the components LeafCapacity to LeafMinTemperature: the leaf's carboxylation rate at 25 C with its nitrogen and soil-water factors [umol/m^2/s], the slope MP, the absorbed light [W/m^2], the leaf area index and TMIN [K]; it writes the result into CanopyResistanceWithoutVPD, with an HS of 0. The five are 0 with the Jarvis form. With erf.radiation.seb_soil_under_canopy the vegetated fraction has soil under its leaves: UnderCanopyResistance is the aerodynamic resistance between that soil and the canopy air times u* <a href="ERF_CanopyAir.H">1</a>, and 0 without. With erf.radiation.seb_canopy_interception the leaves hold water (ERF_ForceRestoreCanopyWater.H): WetLeafFraction is the fraction of them under a film of water, in [0, 1], no_wet_leaves (-1) in a column whose leaves can hold none (no canopy, no leaf area, water, a building footprint), and 0 without the reservoir; WetLeafWaterRate is that water over the step [kg/m^2/s], the most the wet leaves can give, or no_wet_leaf_limit (-1) where no step is known or there is no reservoir. Absent pieces are a fraction of 0, a roughness length of 0, resistances of no_flux_resistance (1e6 s/m), a relative humidity of 1 and an HS of 0. With erf.radiation.seb_soil_type_from_file and seb_vegetation_type_from_file the parameters differ from column to column. </p>
+<p>Components of the per-column field the balance hands the surface layer (<a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc" title="What level lev&#39;s surface hands the surface layer for its surface mixing ratio (erf....">ForceRestoreLand::seb_surface_moisture</a>): the soil-water factor beta in [0, 1]; with a soil type, the bare-soil resistance [s/m] and the relative humidity of the bare soil's pore air; with a vegetation type as well, the vegetated fraction and the canopy resistance without its vapor-deficit factor [s/m], and the canopy's vapor-deficit parameter HS [1/(kg/kg)], which canopy_resistance applies with the air's mixing ratio; and the roughness length of the vegetation [m] (Noah-MP's Z0MVT of the land-use category), which the snow's masking by the canopy takes (erf.radiation.seb_snow_canopy_masking, ERF_ForceRestoreSnow.H). With erf.radiation.seb_stomatal_resistance = ball_berry the canopy resistance needs the air's humidity inside its iteration, so the surface layer forms it whole (ERF_BallBerry.H) from the components LeafCapacity to LeafMinTemperature: the leaf's carboxylation rate at 25 C with its nitrogen and soil-water factors [umol/m^2/s], the slope MP, the absorbed light [W/m^2], the leaf area index and TMIN [K]; it writes the result into CanopyResistanceWithoutVPD, with an HS of 0. The five are 0 with the Jarvis form. With erf.radiation.seb_soil_under_canopy the vegetated fraction has soil under its leaves: UnderCanopyResistance is the aerodynamic resistance between that soil and the canopy air times u* <a href="ERF_CanopyAir.H">1</a>, and 0 without. With erf.radiation.seb_canopy_interception the leaves hold water (ERF_ForceRestoreCanopyWater.H): WetLeafFraction is the fraction of them under a film of water, in [0, 1], no_wet_leaves (-1) in a column whose leaves can hold none (no canopy, no leaf area, water, a building footprint), and 0 without the reservoir; WetLeafWaterRate is that water over the step [kg/m^2/s], the most the wet leaves can give, or no_wet_leaf_limit (-1) where no step is known or there is no reservoir. With erf.radiation.seb_snow_direct_sublimation the snow-covered part of the column has a vapor flux of its own (snow_flux): SnowFraction is that part, in [0, 1], and 0 without the input, on a building footprint and on water; SnowFreeVegetationFraction is the vegetated fraction of the rest of the column, which is VegetationFraction unless erf.radiation.seb_snow_canopy_masking makes the two differ (ERF_ForceRestoreSnow.H); and SnowWaterRate is the snow water equivalent over the step [kg/m^2/s], the most the snow can give, or no_snow_limit (-1) where no step is known. Absent pieces are a fraction of 0, a roughness length of 0, resistances of no_flux_resistance (1e6 s/m), a relative humidity of 1 and an HS of 0. With erf.radiation.seb_soil_type_from_file and seb_vegetation_type_from_file the parameters differ from column to column. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b"></a>SoilFactor&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f"></a>VegetationFraction&#160;</td><td class="fielddoc"></td></tr>
@@ -185,42 +200,51 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a"></a>UnderCanopyResistance&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61"></a>WetLeafFraction&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7"></a>WetLeafWaterRate&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aa21cdd04a16c2932b842246f5714ad917"></a>SnowFraction&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aaffcf7378d70bd3b3303ef6be2e74483c"></a>SnowFreeVegetationFraction&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aa3677d4913e7e38668ea155929d79b479"></a>SnowWaterRate&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40"></a>NumComponents&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;               : <span class="keywordtype">int</span> {</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b">SoilFactor</a> = 0,</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f">VegetationFraction</a>,</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c">CanopyResistanceWithoutVPD</a>,</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708">SoilResistance</a>,</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1">GroundRelativeHumidity</a>,</div>
-<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc">VaporDeficitParameter</a>,</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b">VegetationRoughness</a>,</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529">LeafCapacity</a>,</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9">LeafSlope</a>,</div>
-<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961">LeafLight</a>,</div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2">LeafAreaIndex</a>,</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c">LeafMinTemperature</a>,</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a">UnderCanopyResistance</a>,</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61">WetLeafFraction</a>,</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7">WetLeafWaterRate</a>,</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40">NumComponents</a></div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;};</div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1">erf_surface_moisture::GroundRelativeHumidity</a></div><div class="ttdeci">@ GroundRelativeHumidity</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:56</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc">erf_surface_moisture::VaporDeficitParameter</a></div><div class="ttdeci">@ VaporDeficitParameter</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:57</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708">erf_surface_moisture::SoilResistance</a></div><div class="ttdeci">@ SoilResistance</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:55</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f">erf_surface_moisture::VegetationFraction</a></div><div class="ttdeci">@ VegetationFraction</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:53</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b">erf_surface_moisture::VegetationRoughness</a></div><div class="ttdeci">@ VegetationRoughness</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:58</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a">erf_surface_moisture::UnderCanopyResistance</a></div><div class="ttdeci">@ UnderCanopyResistance</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:64</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2">erf_surface_moisture::LeafAreaIndex</a></div><div class="ttdeci">@ LeafAreaIndex</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:62</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40">erf_surface_moisture::NumComponents</a></div><div class="ttdeci">@ NumComponents</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:67</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9">erf_surface_moisture::LeafSlope</a></div><div class="ttdeci">@ LeafSlope</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:60</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c">erf_surface_moisture::CanopyResistanceWithoutVPD</a></div><div class="ttdeci">@ CanopyResistanceWithoutVPD</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:54</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7">erf_surface_moisture::WetLeafWaterRate</a></div><div class="ttdeci">@ WetLeafWaterRate</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:66</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61">erf_surface_moisture::WetLeafFraction</a></div><div class="ttdeci">@ WetLeafFraction</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:65</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529">erf_surface_moisture::LeafCapacity</a></div><div class="ttdeci">@ LeafCapacity</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:59</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c">erf_surface_moisture::LeafMinTemperature</a></div><div class="ttdeci">@ LeafMinTemperature</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:63</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961">erf_surface_moisture::LeafLight</a></div><div class="ttdeci">@ LeafLight</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:61</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b">erf_surface_moisture::SoilFactor</a></div><div class="ttdeci">@ SoilFactor</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:52</div></div>
+<div class="fragment"><div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;               : <span class="keywordtype">int</span> {</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b">SoilFactor</a> = 0,</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f">VegetationFraction</a>,</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c">CanopyResistanceWithoutVPD</a>,</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708">SoilResistance</a>,</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1">GroundRelativeHumidity</a>,</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc">VaporDeficitParameter</a>,</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b">VegetationRoughness</a>,</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529">LeafCapacity</a>,</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9">LeafSlope</a>,</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961">LeafLight</a>,</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2">LeafAreaIndex</a>,</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c">LeafMinTemperature</a>,</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a">UnderCanopyResistance</a>,</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61">WetLeafFraction</a>,</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7">WetLeafWaterRate</a>,</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21cdd04a16c2932b842246f5714ad917">SnowFraction</a>,</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaffcf7378d70bd3b3303ef6be2e74483c">SnowFreeVegetationFraction</a>,</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa3677d4913e7e38668ea155929d79b479">SnowWaterRate</a>,</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40">NumComponents</a></div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;};</div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa0b402ae475615a80855b15987ef0cca1">erf_surface_moisture::GroundRelativeHumidity</a></div><div class="ttdeci">@ GroundRelativeHumidity</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:63</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa173b5bdb632ca04cee8321c0bd28d7dc">erf_surface_moisture::VaporDeficitParameter</a></div><div class="ttdeci">@ VaporDeficitParameter</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:64</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa21cdd04a16c2932b842246f5714ad917"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21cdd04a16c2932b842246f5714ad917">erf_surface_moisture::SnowFraction</a></div><div class="ttdeci">@ SnowFraction</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:74</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa21dccdf1904002be7647b7f47f857708">erf_surface_moisture::SoilResistance</a></div><div class="ttdeci">@ SoilResistance</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:62</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa25dfce9797cc5644eb58553f46c80d7f">erf_surface_moisture::VegetationFraction</a></div><div class="ttdeci">@ VegetationFraction</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:60</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa360b8cee44c008fb21920d98f192675b">erf_surface_moisture::VegetationRoughness</a></div><div class="ttdeci">@ VegetationRoughness</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:65</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa3677d4913e7e38668ea155929d79b479"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa3677d4913e7e38668ea155929d79b479">erf_surface_moisture::SnowWaterRate</a></div><div class="ttdeci">@ SnowWaterRate</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:76</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa39abfffd0bfdd821cd8de3c5fa3d7f6a">erf_surface_moisture::UnderCanopyResistance</a></div><div class="ttdeci">@ UnderCanopyResistance</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:71</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa4a86795f5b3c13c909004cb77357c7c2">erf_surface_moisture::LeafAreaIndex</a></div><div class="ttdeci">@ LeafAreaIndex</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:69</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa5af32f819265f7a0b9128953b8a65d40">erf_surface_moisture::NumComponents</a></div><div class="ttdeci">@ NumComponents</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:77</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aa93ddffa2eb49f3b6d9d5b9cbeb7978a9">erf_surface_moisture::LeafSlope</a></div><div class="ttdeci">@ LeafSlope</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:67</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaabdf2a48acd30893b97d6ffdfc3de58c">erf_surface_moisture::CanopyResistanceWithoutVPD</a></div><div class="ttdeci">@ CanopyResistanceWithoutVPD</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:61</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aab4c48755cf849944e9871e52b036e6a7">erf_surface_moisture::WetLeafWaterRate</a></div><div class="ttdeci">@ WetLeafWaterRate</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:73</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aad755338c58e1d8a0adc7e1ee3d0bca61">erf_surface_moisture::WetLeafFraction</a></div><div class="ttdeci">@ WetLeafFraction</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:72</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aadb1964760a67c15be14d31968e2dc529">erf_surface_moisture::LeafCapacity</a></div><div class="ttdeci">@ LeafCapacity</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:66</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae0da998acf89cba876ac432114703a5c">erf_surface_moisture::LeafMinTemperature</a></div><div class="ttdeci">@ LeafMinTemperature</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:70</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aae6e6ebeaf2d9f698f5e5f453d02c7961">erf_surface_moisture::LeafLight</a></div><div class="ttdeci">@ LeafLight</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:68</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaf87503fc3dcdd129353aa836faca5c9b">erf_surface_moisture::SoilFactor</a></div><div class="ttdeci">@ SoilFactor</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:59</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_ad52981881b38f49aa4f92ded62999e8aaffcf7378d70bd3b3303ef6be2e74483c"><div class="ttname"><a href="namespaceerf__surface__moisture.html#ad52981881b38f49aa4f92ded62999e8aaffcf7378d70bd3b3303ef6be2e74483c">erf_surface_moisture::SnowFreeVegetationFraction</a></div><div class="ttdeci">@ SnowFreeVegetationFraction</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:75</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -243,14 +267,44 @@ Variables</h2></td></tr>
 </td></tr>
 <tr><td class="fieldname"><a id="abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b"></a>NumLeavesFlux&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;                : <span class="keywordtype">int</span> {</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa02c5336b5bf1c8bc943707e62ed5ecce">LeavesShare</a> = 0,  <span class="comment">///&lt; the leaves&#39; share of the vapor flux [-]</span></div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b">LeavesRemainder</a>,  <span class="comment">///&lt; the part of E_r the share does not carry [kg/m^2/s]</span></div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b">NumLeavesFlux</a></div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;};</div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_abe4b3311f179e7da5bf7669f9be5660aa02c5336b5bf1c8bc943707e62ed5ecce"><div class="ttname"><a href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa02c5336b5bf1c8bc943707e62ed5ecce">erf_surface_moisture::LeavesShare</a></div><div class="ttdeci">@ LeavesShare</div><div class="ttdoc">the leaves' share of the vapor flux [-]</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:77</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b">erf_surface_moisture::NumLeavesFlux</a></div><div class="ttdeci">@ NumLeavesFlux</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:79</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b">erf_surface_moisture::LeavesRemainder</a></div><div class="ttdeci">@ LeavesRemainder</div><div class="ttdoc">the part of E_r the share does not carry [kg/m^2/s]</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:78</div></div>
+<div class="fragment"><div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;                : <span class="keywordtype">int</span> {</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa02c5336b5bf1c8bc943707e62ed5ecce">LeavesShare</a> = 0,  <span class="comment">///&lt; the leaves&#39; share of the vapor flux [-]</span></div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b">LeavesRemainder</a>,  <span class="comment">///&lt; the part of E_r the share does not carry [kg/m^2/s]</span></div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b">NumLeavesFlux</a></div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;};</div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_abe4b3311f179e7da5bf7669f9be5660aa02c5336b5bf1c8bc943707e62ed5ecce"><div class="ttname"><a href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa02c5336b5bf1c8bc943707e62ed5ecce">erf_surface_moisture::LeavesShare</a></div><div class="ttdeci">@ LeavesShare</div><div class="ttdoc">the leaves' share of the vapor flux [-]</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:87</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aa19343a12051fc049ff9339c60057e64b">erf_surface_moisture::NumLeavesFlux</a></div><div class="ttdeci">@ NumLeavesFlux</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:89</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b"><div class="ttname"><a href="namespaceerf__surface__moisture.html#abe4b3311f179e7da5bf7669f9be5660aad3a7855e0ffc8e3506da1b5583f8098b">erf_surface_moisture::LeavesRemainder</a></div><div class="ttdeci">@ LeavesRemainder</div><div class="ttdoc">the part of E_r the share does not carry [kg/m^2/s]</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:88</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a6d00a4182935150a8c4d32a27d8f3989"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d00a4182935150a8c4d32a27d8f3989">&#9670;&nbsp;</a></span>SnowFlux</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989">erf_surface_moisture::SnowFlux</a> : int</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What the surface layer hands back about the snow (erf.radiation.seb_snow_direct_sublimation), per column: E_n, the vapor flux of the snow-covered part, is SnowShare times the vapor flux of the step plus SnowRemainder (ground_share_of_fluxes and remainder_of_fluxes of snow_flux and the rest of the column's). </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a6d00a4182935150a8c4d32a27d8f3989ae94787164100ab1a98b2f6fc21703f20"></a>SnowShare&#160;</td><td class="fielddoc"><p>the snow's share of the vapor flux [-] </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a6d00a4182935150a8c4d32a27d8f3989adfb7e0f512052ea2f603344cf924fb33"></a>SnowRemainder&#160;</td><td class="fielddoc"><p>the part of E_n the share does not carry [kg/m^2/s] </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a6d00a4182935150a8c4d32a27d8f3989aaaac542678a64373ea476d46a7efba62"></a>NumSnowFlux&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<div class="fragment"><div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;              : <span class="keywordtype">int</span> {</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989ae94787164100ab1a98b2f6fc21703f20">SnowShare</a> = 0,  <span class="comment">///&lt; the snow&#39;s share of the vapor flux [-]</span></div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989adfb7e0f512052ea2f603344cf924fb33">SnowRemainder</a>,  <span class="comment">///&lt; the part of E_n the share does not carry [kg/m^2/s]</span></div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <a class="code" href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989aaaac542678a64373ea476d46a7efba62">NumSnowFlux</a></div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;};</div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_a6d00a4182935150a8c4d32a27d8f3989aaaac542678a64373ea476d46a7efba62"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989aaaac542678a64373ea476d46a7efba62">erf_surface_moisture::NumSnowFlux</a></div><div class="ttdeci">@ NumSnowFlux</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:102</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_a6d00a4182935150a8c4d32a27d8f3989adfb7e0f512052ea2f603344cf924fb33"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989adfb7e0f512052ea2f603344cf924fb33">erf_surface_moisture::SnowRemainder</a></div><div class="ttdeci">@ SnowRemainder</div><div class="ttdoc">the part of E_n the share does not carry [kg/m^2/s]</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:101</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_a6d00a4182935150a8c4d32a27d8f3989ae94787164100ab1a98b2f6fc21703f20"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a6d00a4182935150a8c4d32a27d8f3989ae94787164100ab1a98b2f6fc21703f20">erf_surface_moisture::SnowShare</a></div><div class="ttdeci">@ SnowShare</div><div class="ttdoc">the snow's share of the vapor flux [-]</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:100</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -302,14 +356,14 @@ Variables</h2></td></tr>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;{</div>
-<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;    <span class="comment">// A local copy: amrex::min takes references, which CUDA cannot bind to</span></div>
-<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;    <span class="comment">// a namespace constexpr in device code</span></div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    <span class="keyword">const</span> amrex::Real r_max = <a class="code" href="namespaceerf__surface__moisture.html#aa07504dfbf19402354c996f1b486de45">no_flux_resistance</a>;</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;    <span class="keywordflow">return</span> amrex::min(r_max, r_c_without_vpd / <a class="code" href="namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31">vapor_deficit_factor</a>(hs, q_sat, q_air));</div>
-<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;}</div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_aa07504dfbf19402354c996f1b486de45"><div class="ttname"><a href="namespaceerf__surface__moisture.html#aa07504dfbf19402354c996f1b486de45">erf_surface_moisture::no_flux_resistance</a></div><div class="ttdeci">constexpr amrex::Real no_flux_resistance</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:134</div></div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_aa07ec5555749d0194d79382652353c31"><div class="ttname"><a href="namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31">erf_surface_moisture::vapor_deficit_factor</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real vapor_deficit_factor(const amrex::Real hs, const amrex::Real q_sat, const amrex::Real q_air)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:122</div></div>
+<div class="fragment"><div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;{</div>
+<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;    <span class="comment">// A local copy: amrex::min takes references, which CUDA cannot bind to</span></div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;    <span class="comment">// a namespace constexpr in device code</span></div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;    <span class="keyword">const</span> amrex::Real r_max = <a class="code" href="namespaceerf__surface__moisture.html#aa07504dfbf19402354c996f1b486de45">no_flux_resistance</a>;</div>
+<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;    <span class="keywordflow">return</span> amrex::min(r_max, r_c_without_vpd / <a class="code" href="namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31">vapor_deficit_factor</a>(hs, q_sat, q_air));</div>
+<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;}</div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_aa07504dfbf19402354c996f1b486de45"><div class="ttname"><a href="namespaceerf__surface__moisture.html#aa07504dfbf19402354c996f1b486de45">erf_surface_moisture::no_flux_resistance</a></div><div class="ttdeci">constexpr amrex::Real no_flux_resistance</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:163</div></div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_aa07ec5555749d0194d79382652353c31"><div class="ttname"><a href="namespaceerf__surface__moisture.html#aa07ec5555749d0194d79382652353c31">erf_surface_moisture::vapor_deficit_factor</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real vapor_deficit_factor(const amrex::Real hs, const amrex::Real q_sat, const amrex::Real q_air)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:151</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="structerf__canopy__air_1_1JarvisCanopy.html#af0fa441c8fc940f2a87c7f6f63cc75e2">erf_canopy_air::JarvisCanopy::operator()()</a>.</p>
 <div class="dynheader">
@@ -361,19 +415,19 @@ Here is the caller graph for this function:</div>
 <p>The soil's share g / (g + c) of a flux made of the soil's part g and the canopy's part c. The force-restore surface water takes C1 on this part of the latent heat only (Noilhan and Planton 1989, Eq. 11). s E = g / (g + c) E is the bare-soil flux, bounded as the total E (proportional to g + c) goes to zero; where the two parts cancel (the soil takes up the vapor the canopy gives off) the ratio itself is regularized continuously,</p>
 <p>s = g (g + c) / ((g + c)^2 + eps^2), eps = 1e-3 (|g| + |c|),</p>
 <p>which differs from g / (g + c) by a relative 1e-6 where |g + c| &gt;= |g| + |c| / 1000 and is 0 where g + c = 0, and where neither part carries a flux. s is negative when the soil takes up vapor while the canopy transpires, and above 1 when it takes up more than the net dew. </p>
-<div class="fragment"><div class="line"><a name="l00207"></a><span class="lineno">  207</span>&#160;{</div>
-<div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;    <span class="keyword">const</span> amrex::Real sum = <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> + c;</div>
-<div class="line"><a name="l00209"></a><span class="lineno">  209</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> = amrex::Real(1.0e-3) * (std::abs(<a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>) + std::abs(c));</div>
-<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> = sum * sum + <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> * <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a>;</div>
-<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) || !(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
-<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;    <span class="keyword">const</span> amrex::Real s = <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> * sum / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>;</div>
-<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;    <span class="keywordflow">return</span> amrex::Math::isfinite(s) ? s : amrex::Real(0.0);</div>
-<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;{</div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    <span class="keyword">const</span> amrex::Real sum = <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> + c;</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> = amrex::Real(1.0e-3) * (std::abs(<a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>) + std::abs(c));</div>
+<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> = sum * sum + <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> * <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a>;</div>
+<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) || !(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
+<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;    <span class="keyword">const</span> amrex::Real s = <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> * sum / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>;</div>
+<div class="line"><a name="l00242"></a><span class="lineno">  242</span>&#160;    <span class="keywordflow">return</span> amrex::Math::isfinite(s) ? s : amrex::Real(0.0);</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;}</div>
 <div class="ttc" id="anamespaceSLMDefaultParams_html_a86ce9524d36af5c77685da73721ceb5f"><div class="ttname"><a href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">SLMDefaultParams::den</a></div><div class="ttdeci">constexpr std::array&lt; amrex::Real, num_veg_params &gt; den</div><div class="ttdef"><b>Definition:</b> ERF_SLM_DefaultParams.H:16</div></div>
 <div class="ttc" id="anamespaceerf__detail__ShocMoments_html_abdca3961c578b7fe0332cd971f9dea6d"><div class="ttname"><a href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">erf_detail_ShocMoments::eps</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE Real eps()</div><div class="ttdef"><b>Definition:</b> ERF_ShocMoments.cpp:19</div></div>
 <div class="ttc" id="anamespacemodule__model__constants_html_a1f0c74f0fd17b1b38de53299cadb3fdf"><div class="ttname"><a href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">module_model_constants::g</a></div><div class="ttdeci">real(c_double), parameter g</div><div class="ttdef"><b>Definition:</b> ERF_module_model_constants.F90:19</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html#ad882841f9d4678745e4b4793450f6b8c">erf_surface_moisture::WetLeafFluxes::ground_share()</a>, <a class="el" href="namespaceerf__canopy__air.html#a8c4d70dc08741cc4f8b8bfe543e67936">erf_canopy_air::surface_with_soil_under_canopy()</a>, <a class="el" href="namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e">two_source_ground_share()</a>, <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>, and <a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html#a78e33dcf9d9dfc1199836c9eb75c25b7">erf_surface_moisture::WetLeafFluxes::wet_share()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html#ad882841f9d4678745e4b4793450f6b8c">erf_surface_moisture::WetLeafFluxes::ground_share()</a>, <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources::set_snow_share()</a>, <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>, <a class="el" href="namespaceerf__canopy__air.html#a8c4d70dc08741cc4f8b8bfe543e67936">erf_canopy_air::surface_with_soil_under_canopy()</a>, <a class="el" href="namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e">two_source_ground_share()</a>, <a class="el" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548">erf_skin_moisture::weighted_surface()</a>, and <a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html#a78e33dcf9d9dfc1199836c9eb75c25b7">erf_surface_moisture::WetLeafFluxes::wet_share()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -388,19 +442,168 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__surface__moisture_a1c763b7202bf0d783d56d552683a4809_icgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_a1c763b7202bf0d783d56d552683a4809_icgraph" alt=""/></div>
 <map name="anamespaceerf__surface__moisture_a1c763b7202bf0d783d56d552683a4809_icgraph" id="anamespaceerf__surface__moisture_a1c763b7202bf0d783d56d552683a4809_icgraph">
-<area shape="rect" title=" " alt="" coords="1251,136,1433,177"/>
-<area shape="rect" href="structerf__surface__moisture_1_1WetLeafFluxes.html#ad882841f9d4678745e4b4793450f6b8c" title=" " alt="" coords="981,5,1203,47"/>
-<area shape="rect" href="namespaceerf__canopy__air.html#a8c4d70dc08741cc4f8b8bfe543e67936" title=" " alt="" coords="999,71,1185,112"/>
-<area shape="rect" href="namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e" title=" " alt="" coords="993,136,1191,177"/>
-<area shape="rect" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548" title=" " alt="" coords="787,260,933,301"/>
-<area shape="rect" href="structerf__surface__moisture_1_1WetLeafFluxes.html#a78e33dcf9d9dfc1199836c9eb75c25b7" title=" " alt="" coords="992,201,1192,243"/>
-<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,136,933,177"/>
-<area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,195,739,236"/>
-<area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,195,349,236"/>
-<area shape="rect" href="namespaceerf__skin__moisture.html#af17591d868cdefaf3e4ca3353d862573" title=" " alt="" coords="397,195,544,236"/>
-<area shape="rect" href="namespaceerf__skin__moisture.html#ad64103e468925651a8c6cfe68b415bbf" title=" " alt="" coords="397,260,544,301"/>
-<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a6c94c3064b6d57ac4e541a4d590e9b8b" title=" " alt="" coords="5,161,155,203"/>
-<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a8c473e81573de00fe31be40e71d5b4d1" title=" " alt="" coords="5,227,155,268"/>
+<area shape="rect" title=" " alt="" coords="1501,201,1684,243"/>
+<area shape="rect" href="structerf__surface__moisture_1_1WetLeafFluxes.html#ad882841f9d4678745e4b4793450f6b8c" title=" " alt="" coords="1232,201,1453,243"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,228,933,269"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9" title=" " alt="" coords="990,319,1175,360"/>
+<area shape="rect" href="namespaceerf__canopy__air.html#a8c4d70dc08741cc4f8b8bfe543e67936" title=" " alt="" coords="1250,5,1435,47"/>
+<area shape="rect" href="namespaceerf__surface__moisture.html#af393e50806c23413cc3f742a04e0922e" title=" " alt="" coords="1243,71,1442,112"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#acfe5b193ab6b443662a272f348bb4548" title=" " alt="" coords="787,377,933,419"/>
+<area shape="rect" href="structerf__surface__moisture_1_1WetLeafFluxes.html#a78e33dcf9d9dfc1199836c9eb75c25b7" title=" " alt="" coords="1243,136,1443,177"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,136,1184,177"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,257,739,299"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,257,349,299"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#af17591d868cdefaf3e4ca3353d862573" title=" " alt="" coords="397,257,544,299"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#ad64103e468925651a8c6cfe68b415bbf" title=" " alt="" coords="397,323,544,364"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a6c94c3064b6d57ac4e541a4d590e9b8b" title=" " alt="" coords="5,224,155,265"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a8c473e81573de00fe31be40e71d5b4d1" title=" " alt="" coords="5,289,155,331"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab04022932c3a0ab70cb848e631119ccd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab04022932c3a0ab70cb848e631119ccd">&#9670;&nbsp;</a></span>remainder_of_fluxes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real erf_surface_moisture::remainder_of_fluxes </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>part</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>rest</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The part of the flux <code>part</code> that ground_share_of_fluxes(part, rest) times the sum does not give, in the units of the two: with s the share and S = part + rest, part = s S + remainder_of_fluxes(part, rest) to rounding, for every pair of fluxes. With the regularization of ground_share_of_fluxes, s S = part S^2 / (S^2 + eps^2), so the remainder is part eps^2 / (S^2 + eps^2): a relative 1e-6 of part away from the cancellation and all of part where S = 0. </p>
+<div class="fragment"><div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;{</div>
+<div class="line"><a name="l00257"></a><span class="lineno">  257</span>&#160;    <span class="keyword">const</span> amrex::Real sum = part + rest;</div>
+<div class="line"><a name="l00258"></a><span class="lineno">  258</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> = amrex::Real(1.0e-3) * (std::abs(part) + std::abs(rest));</div>
+<div class="line"><a name="l00259"></a><span class="lineno">  259</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> = sum * sum + <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> * <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a>;</div>
+<div class="line"><a name="l00260"></a><span class="lineno">  260</span>&#160;    <span class="keywordflow">if</span> (!amrex::Math::isfinite(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>) || !(<a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a> &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(0.0); }</div>
+<div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    <span class="keyword">const</span> amrex::Real r = part * (<a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> * <a class="code" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d">eps</a> / <a class="code" href="namespaceSLMDefaultParams.html#a86ce9524d36af5c77685da73721ceb5f">den</a>);</div>
+<div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;    <span class="keywordflow">return</span> amrex::Math::isfinite(r) ? r : amrex::Real(0.0);</div>
+<div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources::set_snow_share()</a>, <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>, and <a class="el" href="structerf__surface__moisture_1_1WetLeafFluxes.html#a6436d4a4f45d60047ddc20e360202a9b">erf_surface_moisture::WetLeafFluxes::wet_remainder()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_cgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_cgraph" alt=""/></div>
+<map name="anamespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_cgraph" id="anamespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,168,47"/>
+<area shape="rect" href="namespaceerf__detail__ShocMoments.html#abdca3961c578b7fe0332cd971f9dea6d" title=" " alt="" coords="216,13,431,39"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_icgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_icgraph" alt=""/></div>
+<map name="anamespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_icgraph" id="anamespaceerf__surface__moisture_ab04022932c3a0ab70cb848e631119ccd_icgraph">
+<area shape="rect" title=" " alt="" coords="1440,64,1603,105"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9" title=" " alt="" coords="990,5,1175,47"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,127,933,168"/>
+<area shape="rect" href="structerf__surface__moisture_1_1WetLeafFluxes.html#a6436d4a4f45d60047ddc20e360202a9b" title=" " alt="" coords="1232,122,1392,178"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#ad64103e468925651a8c6cfe68b415bbf" title=" " alt="" coords="397,5,544,47"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a6c94c3064b6d57ac4e541a4d590e9b8b" title=" " alt="" coords="5,37,155,79"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a8c473e81573de00fe31be40e71d5b4d1" title=" " alt="" coords="5,103,155,144"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,71,739,112"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#af17591d868cdefaf3e4ca3353d862573" title=" " alt="" coords="397,71,544,112"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,127,1184,168"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a4be1e2f7190f81395a55ba93dc0f924f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4be1e2f7190f81395a55ba93dc0f924f">&#9670;&nbsp;</a></span>snow_flux()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real erf_surface_moisture::snow_flux </td>
+          <td>(</td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>r_a</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>snow_fraction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>q_sat</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>q_air</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const amrex::Real&#160;</td>
+          <td class="paramname"><em>limit</em> = <code><a class="el" href="namespaceerf__surface__moisture.html#a54c795d7327ac553bddfa58dc6c68cc3">no_snow_limit</a></code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The vapor flux of the snow-covered part of a column, divided by the air's density [kg/kg m/s], positive upward (erf.radiation.seb_snow_direct_sublimation):</p>
+<p>E_n / rho = p_n (q_sat - q_air) / r_a,</p>
+<p>with p_n the snow-covered fraction of the column. The snow is a surface of ice in contact with the air: it gives vapor at the potential rate, through the aerodynamic resistance alone. No canopy resistance, soil resistance or soil-water factor applies to it. q_sat is the saturation mixing ratio the surface layer uses for the whole column (over liquid water, at the surface temperature). An upward flux is held to <code>limit</code>, the snow there is over the step and the air's density, so that the snow is not asked for more than it holds; the rest of the potential rate is not evaporated. A downward flux (q_sat &lt; q_air) forms at the potential rate without a limit.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">snow_fraction</td><td>snow-covered fraction of the column, held in [0, 1] </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limit</td><td>the largest upward flux [kg/kg m/s]; negative: no limit </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><a name="l00290"></a><span class="lineno">  290</span>&#160;{</div>
+<div class="line"><a name="l00291"></a><span class="lineno">  291</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), snow_fraction));</div>
+<div class="line"><a name="l00292"></a><span class="lineno">  292</span>&#160;    amrex::Real flux = <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">p</a> * (q_sat - q_air) / r_a;</div>
+<div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;    <span class="keywordflow">if</span> (limit &gt;= amrex::Real(0.0) &amp;&amp; flux &gt; limit) { flux = limit; }</div>
+<div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <span class="keywordflow">return</span> flux;</div>
+<div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;}</div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad6cb403596ec7a348234a3a3bf0221bc">WSM6Ind::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:303</div></div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9">erf_skin_moisture::Sources::set_snow_share()</a>, and <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceerf__surface__moisture_a4be1e2f7190f81395a55ba93dc0f924f_icgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_a4be1e2f7190f81395a55ba93dc0f924f_icgraph" alt=""/></div>
+<map name="anamespaceerf__surface__moisture_a4be1e2f7190f81395a55ba93dc0f924f_icgraph" id="anamespaceerf__surface__moisture_a4be1e2f7190f81395a55ba93dc0f924f_icgraph">
+<area shape="rect" title=" " alt="" coords="1020,41,1180,83"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a8cd731f9b0929394f32e74058f7874b9" title=" " alt="" coords="592,5,777,47"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="825,71,972,112"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#ad64103e468925651a8c6cfe68b415bbf" title=" " alt="" coords="397,5,544,47"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a6c94c3064b6d57ac4e541a4d590e9b8b" title=" " alt="" coords="5,37,155,79"/>
+<area shape="rect" href="namespacerrtmgp_1_1amrex__port.html#a8c473e81573de00fe31be40e71d5b4d1" title=" " alt="" coords="5,103,155,144"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="611,71,758,112"/>
+<area shape="rect" href="namespaceerf__skin__moisture.html#af17591d868cdefaf3e4ca3353d862573" title=" " alt="" coords="397,71,544,112"/>
 </map>
 </div>
 
@@ -446,10 +649,10 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;{</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>));</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> * q_sat + (amrex::Real(1.0) - <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) * q_air;</div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;{</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), <a class="code" href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">beta</a>));</div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a> * q_sat + (amrex::Real(1.0) - <a class="code" href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">b</a>) * q_air;</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;}</div>
 <div class="ttc" id="anamespaceSLM__DST_html_ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7"><div class="ttname"><a href="namespaceSLM__DST.html#ad7c36c681c6bb9b5164e60b56eff9f0ea305e1b84959c5478a92080f7e8c9e9e7">SLM_DST::beta</a></div><div class="ttdeci">@ beta</div><div class="ttdef"><b>Definition:</b> ERF_SLM.H:155</div></div>
 <div class="ttc" id="anamespacelong__tail_html_ad0a02b4e86830f1f65e110d7ad0e9581"><div class="ttname"><a href="namespacelong__tail.html#ad0a02b4e86830f1f65e110d7ad0e9581">long_tail::b</a></div><div class="ttdeci">constexpr amrex::Real b</div><div class="ttdoc">Coefficients b and d of the ECMWF long-tail functions.</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:30</div></div>
 </div><!-- fragment -->
@@ -535,33 +738,34 @@ Here is the caller graph for this function:</div>
   </table>
   </dd>
 </dl>
-<div class="fragment"><div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;{</div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
-<div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), wet));</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    <span class="keyword">const</span> amrex::Real deficit = q_sat - q_air;</div>
-<div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;    WetLeafFluxes out{};</div>
-<div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;    out.ground = (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil);</div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;    <span class="keywordflow">if</span> (deficit &gt; amrex::Real(0.0)) {</div>
-<div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;        out.dry = f * (amrex::Real(1.0) - <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) * deficit / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>);</div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;        out.wet = f * <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> * deficit / r_a;</div>
-<div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;        <span class="keywordflow">if</span> (wet_limit &gt;= amrex::Real(0.0) &amp;&amp; out.wet &gt; wet_limit) { out.wet = wet_limit; }</div>
-<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;        out.dry = amrex::Real(0.0);</div>
-<div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;        out.wet = f * deficit / r_a;</div>
-<div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;    }</div>
-<div class="line"><a name="l00347"></a><span class="lineno">  347</span>&#160;    <span class="keywordflow">return</span> out;</div>
-<div class="line"><a name="l00348"></a><span class="lineno">  348</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00402"></a><span class="lineno">  402</span>&#160;{</div>
+<div class="line"><a name="l00403"></a><span class="lineno">  403</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
+<div class="line"><a name="l00404"></a><span class="lineno">  404</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
+<div class="line"><a name="l00405"></a><span class="lineno">  405</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), wet));</div>
+<div class="line"><a name="l00406"></a><span class="lineno">  406</span>&#160;    <span class="keyword">const</span> amrex::Real deficit = q_sat - q_air;</div>
+<div class="line"><a name="l00407"></a><span class="lineno">  407</span>&#160;    WetLeafFluxes out{};</div>
+<div class="line"><a name="l00408"></a><span class="lineno">  408</span>&#160;    out.ground = (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil);</div>
+<div class="line"><a name="l00409"></a><span class="lineno">  409</span>&#160;    <span class="keywordflow">if</span> (deficit &gt; amrex::Real(0.0)) {</div>
+<div class="line"><a name="l00410"></a><span class="lineno">  410</span>&#160;        out.dry = f * (amrex::Real(1.0) - <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a>) * deficit / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>);</div>
+<div class="line"><a name="l00411"></a><span class="lineno">  411</span>&#160;        out.wet = f * <a class="code" href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">d</a> * deficit / r_a;</div>
+<div class="line"><a name="l00412"></a><span class="lineno">  412</span>&#160;        <span class="keywordflow">if</span> (wet_limit &gt;= amrex::Real(0.0) &amp;&amp; out.wet &gt; wet_limit) { out.wet = wet_limit; }</div>
+<div class="line"><a name="l00413"></a><span class="lineno">  413</span>&#160;    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a name="l00414"></a><span class="lineno">  414</span>&#160;        out.dry = amrex::Real(0.0);</div>
+<div class="line"><a name="l00415"></a><span class="lineno">  415</span>&#160;        out.wet = f * deficit / r_a;</div>
+<div class="line"><a name="l00416"></a><span class="lineno">  416</span>&#160;    }</div>
+<div class="line"><a name="l00417"></a><span class="lineno">  417</span>&#160;    <span class="keywordflow">return</span> out;</div>
+<div class="line"><a name="l00418"></a><span class="lineno">  418</span>&#160;}</div>
 <div class="ttc" id="aERF__InitCustomPert__SquallLine_8H_html_a999c9f8e87c5af5341310a89dbc54e13"><div class="ttname"><a href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a></div><div class="ttdeci">Real r_c</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_SquallLine.H:57</div></div>
 <div class="ttc" id="anamespacelong__tail_html_a1750f7f954440c0e0aa5f90d33d84426"><div class="ttname"><a href="namespacelong__tail.html#a1750f7f954440c0e0aa5f90d33d84426">long_tail::d</a></div><div class="ttdeci">constexpr amrex::Real d</div><div class="ttdef"><b>Definition:</b> ERF_LongTailMixing.H:31</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee">erf_skin_moisture::Sources::snow_free_surface()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__surface__moisture_a93bc83f5ac00b4a82243cc0a21f4e051_icgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_a93bc83f5ac00b4a82243cc0a21f4e051_icgraph" alt=""/></div>
 <map name="anamespaceerf__surface__moisture_a93bc83f5ac00b4a82243cc0a21f4e051_icgraph" id="anamespaceerf__surface__moisture_a93bc83f5ac00b4a82243cc0a21f4e051_icgraph">
-<area shape="rect" title=" " alt="" coords="981,93,1165,149"/>
+<area shape="rect" title=" " alt="" coords="1232,93,1416,149"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,100,1184,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,100,933,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,71,739,112"/>
 <area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>
@@ -632,17 +836,17 @@ Here is the caller graph for this function:</div>
 <p>The bare-soil share of the two-source flux of two_source_surface_mixing_ratio (ground_share_of_fluxes), with</p>
 <p>g = (1 - f_veg) (rh_ground q_sat - q_air) / (r_a + r_soil), c = f_veg (q_sat - q_air) / (r_a + r_c),</p>
 <p>1 without a canopy (f_veg = 0). </p>
-<div class="fragment"><div class="line"><a name="l00234"></a><span class="lineno">  234</span>&#160;{</div>
-<div class="line"><a name="l00235"></a><span class="lineno">  235</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
-<div class="line"><a name="l00236"></a><span class="lineno">  236</span>&#160;    <span class="keywordflow">if</span> (!(f &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(1.0); }</div>
-<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
-<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> = (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil);</div>
-<div class="line"><a name="l00239"></a><span class="lineno">  239</span>&#160;    <span class="keyword">const</span> amrex::Real c = f * (q_sat - q_air) / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>);</div>
-<div class="line"><a name="l00240"></a><span class="lineno">  240</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">ground_share_of_fluxes</a>(<a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>, c);</div>
-<div class="line"><a name="l00241"></a><span class="lineno">  241</span>&#160;}</div>
-<div class="ttc" id="anamespaceerf__surface__moisture_html_a1c763b7202bf0d783d56d552683a4809"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">erf_surface_moisture::ground_share_of_fluxes</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ground_share_of_fluxes(const amrex::Real g, const amrex::Real c)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:206</div></div>
+<div class="fragment"><div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;{</div>
+<div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
+<div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;    <span class="keywordflow">if</span> (!(f &gt; amrex::Real(0.0))) { <span class="keywordflow">return</span> amrex::Real(1.0); }</div>
+<div class="line"><a name="l00318"></a><span class="lineno">  318</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
+<div class="line"><a name="l00319"></a><span class="lineno">  319</span>&#160;    <span class="keyword">const</span> amrex::Real <a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a> = (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil);</div>
+<div class="line"><a name="l00320"></a><span class="lineno">  320</span>&#160;    <span class="keyword">const</span> amrex::Real c = f * (q_sat - q_air) / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>);</div>
+<div class="line"><a name="l00321"></a><span class="lineno">  321</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">ground_share_of_fluxes</a>(<a class="code" href="namespacemodule__model__constants.html#a1f0c74f0fd17b1b38de53299cadb3fdf">g</a>, c);</div>
+<div class="line"><a name="l00322"></a><span class="lineno">  322</span>&#160;}</div>
+<div class="ttc" id="anamespaceerf__surface__moisture_html_a1c763b7202bf0d783d56d552683a4809"><div class="ttname"><a href="namespaceerf__surface__moisture.html#a1c763b7202bf0d783d56d552683a4809">erf_surface_moisture::ground_share_of_fluxes</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real ground_share_of_fluxes(const amrex::Real g, const amrex::Real c)</div><div class="ttdef"><b>Definition:</b> ERF_SurfaceMoisture.H:235</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee">erf_skin_moisture::Sources::snow_free_surface()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -658,7 +862,8 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_icgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_icgraph" alt=""/></div>
 <map name="anamespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_icgraph" id="anamespaceerf__surface__moisture_af393e50806c23413cc3f742a04e0922e_icgraph">
-<area shape="rect" title=" " alt="" coords="981,100,1180,141"/>
+<area shape="rect" title=" " alt="" coords="1232,100,1431,141"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,100,1184,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,100,933,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,71,739,112"/>
 <area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>
@@ -731,20 +936,21 @@ Here is the caller graph for this function:</div>
 <li>(1 - f_veg) (rh_ground q_sat - q_air) / (r_a + r_soil) ],</li>
 </ul>
 <p>so that the surface layer's flux (q_surf - q_air) / r_a is the sum of the two. With rh_ground = 1 it is beta q_sat + (1 - beta) q_air with beta = f_veg r_a/(r_a + r_c) + (1 - f_veg) r_a/(r_a + r_soil). Over dry soil q_surf can fall below q_air: the soil then takes up water vapor, as in Noah-MP. </p>
-<div class="fragment"><div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;{</div>
-<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
-<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
-<div class="line"><a name="l00186"></a><span class="lineno">  186</span>&#160;    <span class="keywordflow">return</span> q_air + r_a * (f * (q_sat - q_air) / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>) +</div>
-<div class="line"><a name="l00187"></a><span class="lineno">  187</span>&#160;                          (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil));</div>
-<div class="line"><a name="l00188"></a><span class="lineno">  188</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;{</div>
+<div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;    <span class="keyword">const</span> amrex::Real f = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), f_veg));</div>
+<div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;    <span class="keyword">const</span> amrex::Real rh = amrex::max(amrex::Real(0.0), amrex::min(amrex::Real(1.0), rh_ground));</div>
+<div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;    <span class="keywordflow">return</span> q_air + r_a * (f * (q_sat - q_air) / (r_a + <a class="code" href="ERF__InitCustomPert__SquallLine_8H.html#a999c9f8e87c5af5341310a89dbc54e13">r_c</a>) +</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;                          (amrex::Real(1.0) - f) * (rh * q_sat - q_air) / (r_a + r_soil));</div>
+<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;}</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d">erf_skin_moisture::Sources::surface()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee">erf_skin_moisture::Sources::snow_free_surface()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="namespaceerf__surface__moisture_a9cb78ab1242bbb7cd3f1f07b96c21626_icgraph.png" border="0" usemap="#anamespaceerf__surface__moisture_a9cb78ab1242bbb7cd3f1f07b96c21626_icgraph" alt=""/></div>
 <map name="anamespaceerf__surface__moisture_a9cb78ab1242bbb7cd3f1f07b96c21626_icgraph" id="anamespaceerf__surface__moisture_a9cb78ab1242bbb7cd3f1f07b96c21626_icgraph">
-<area shape="rect" title=" " alt="" coords="981,93,1141,149"/>
+<area shape="rect" title=" " alt="" coords="1232,93,1392,149"/>
+<area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a541af978ee7b439e4738d19d6eb3e0ee" title=" " alt="" coords="981,100,1184,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Sources.html#a30241e15292f685955e960c930eee52d" title=" " alt="" coords="787,100,933,141"/>
 <area shape="rect" href="structerf__skin__moisture_1_1Residual.html#a3f683ea77920c73ab3c237f58445b621" title=" " alt="" coords="592,71,739,112"/>
 <area shape="rect" href="namespaceerf__skin__moisture.html#ace2e3baad4b79f7f57a0fb6555b54603" title=" " alt="" coords="203,71,349,112"/>
@@ -789,10 +995,10 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <p>The vapor-deficit factor of the Jarvis canopy resistance, 1 / (1 + HS * max(0, q_sat - q_air)), floored at 0.01 as in Noah-MP (ResistanceCanopyStomataJarvisMod). </p>
-<div class="fragment"><div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;{</div>
-<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    <span class="keyword">const</span> amrex::Real deficit = amrex::max(amrex::Real(0.0), q_sat - q_air);</div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    <span class="keywordflow">return</span> amrex::max(amrex::Real(0.01), amrex::Real(1.0) / (amrex::Real(1.0) + hs * deficit));</div>
-<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;{</div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;    <span class="keyword">const</span> amrex::Real deficit = amrex::max(amrex::Real(0.0), q_sat - q_air);</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    <span class="keywordflow">return</span> amrex::max(amrex::Real(0.01), amrex::Real(1.0) / (amrex::Real(1.0) + hs * deficit));</div>
+<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="namespaceerf__surface__moisture.html#a5f903861ac3af3cfbc90e09e950f4cb6">canopy_resistance()</a>.</p>
 <div class="dynheader">
@@ -831,6 +1037,31 @@ Here is the caller graph for this function:</div>
 <p>The largest resistance [s/m]: a canopy or soil at this resistance does not transpire or evaporate. Noah-MP has no such cap; it keeps the resistances finite. </p>
 
 <p class="reference">Referenced by <a class="el" href="namespaceerf__surface__moisture.html#a5f903861ac3af3cfbc90e09e950f4cb6">canopy_resistance()</a>, <a class="el" href="structerf__canopy__air_1_1BallBerryCanopy.html#a3db9ed8731fce71e4fc50e2ed1fecf41">erf_canopy_air::BallBerryCanopy::operator()()</a>, <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc">ForceRestoreLand::seb_surface_moisture()</a>, and <a class="el" href="structerf__skin__moisture_1_1Sources.html#a632f56ff997e22125e37b93f45115832">erf_skin_moisture::Sources::set_canopy_resistance()</a>.</p>
+
+</div>
+</div>
+<a id="a54c795d7327ac553bddfa58dc6c68cc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54c795d7327ac553bddfa58dc6c68cc3">&#9670;&nbsp;</a></span>no_snow_limit</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr amrex::Real erf_surface_moisture::no_snow_limit = amrex::Real(-1.0)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>SnowWaterRate where the sublimation of the snow has no limit (no step is known yet). Used by value, as no_wet_leaves. </p>
+
+<p class="reference">Referenced by <a class="el" href="classForceRestoreLand.html#a77f3caf019aa447a615966c3f59f08cc">ForceRestoreLand::seb_surface_moisture()</a>.</p>
 
 </div>
 </div>
