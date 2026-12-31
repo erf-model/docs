@@ -387,8 +387,8 @@ Enumerations</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:a0fe02f7f3982b90945fb66c8ac37b085"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__WSM6_8H.html#a0fe02f7f3982b90945fb66c8ac37b085">wsm6_copy_state_to_micro_cell</a> (const amrex::Array4&lt; const amrex::Real &gt; &amp;states, const amrex::Array4&lt; const amrex::Real &gt; &amp;base, const amrex::Array4&lt; amrex::Real &gt; &amp;rho, const amrex::Array4&lt; amrex::Real &gt; &amp;theta, const amrex::Array4&lt; amrex::Real &gt; &amp;tabs, const amrex::Array4&lt; amrex::Real &gt; &amp;pres, const amrex::Array4&lt; amrex::Real &gt; &amp;qv, const amrex::Array4&lt; amrex::Real &gt; &amp;qc, const amrex::Array4&lt; amrex::Real &gt; &amp;qi, const amrex::Array4&lt; amrex::Real &gt; &amp;qr, const amrex::Array4&lt; amrex::Real &gt; &amp;qs, const amrex::Array4&lt; amrex::Real &gt; &amp;qg, const amrex::Real <a class="el" href="ERF__InitCustomPert__SLM_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, const bool use_anelastic_reference_pressure, const int i, const int j, const int k) noexcept</td></tr>
 <tr class="separator:a0fe02f7f3982b90945fb66c8ac37b085"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a857b60e947714ca3395ae541832daf45"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__WSM6_8H.html#a857b60e947714ca3395ae541832daf45">wsm6_theta_from_temperature_and_pressure</a> (const amrex::Real rho, const amrex::Real temperature, const amrex::Real pressure, const amrex::Real qv, const amrex::Real configured_rdOcp, const bool use_anelastic_reference_pressure) noexcept</td></tr>
-<tr class="separator:a857b60e947714ca3395ae541832daf45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23cb4abc05e65f929c8bdcfa7b0d6193"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__WSM6_8H.html#a23cb4abc05e65f929c8bdcfa7b0d6193">wsm6_theta_from_temperature_and_pressure</a> (const amrex::Real temperature, const amrex::Real pressure, const amrex::Real configured_rdOcp, const bool use_anelastic_reference_pressure) noexcept</td></tr>
+<tr class="separator:a23cb4abc05e65f929c8bdcfa7b0d6193"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2df21baf4739784bafd35af41d9cf780"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ERF__WSM6_8H.html#a2df21baf4739784bafd35af41d9cf780">wsm6_copy_micro_to_state_cell</a> (const amrex::Array4&lt; amrex::Real &gt; &amp;states, const amrex::Array4&lt; amrex::Real &gt; &amp;theta, const amrex::Array4&lt; const amrex::Real &gt; &amp;rho, const amrex::Array4&lt; const amrex::Real &gt; &amp;tabs, const amrex::Array4&lt; const amrex::Real &gt; &amp;pres, const amrex::Array4&lt; const amrex::Real &gt; &amp;qv, const amrex::Array4&lt; const amrex::Real &gt; &amp;qc, const amrex::Array4&lt; const amrex::Real &gt; &amp;qi, const amrex::Array4&lt; const amrex::Real &gt; &amp;qr, const amrex::Array4&lt; const amrex::Real &gt; &amp;qs, const amrex::Array4&lt; const amrex::Real &gt; &amp;qg, const bool use_anelastic_reference_pressure, const amrex::Real <a class="el" href="ERF__InitCustomPert__SLM_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, const int i, const int j, const int k) noexcept</td></tr>
 <tr class="separator:a2df21baf4739784bafd35af41d9cf780"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -510,19 +510,18 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;{</div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    <span class="keyword">const</span> amrex::Real theta_value = <a class="code" href="ERF__WSM6_8H.html#a857b60e947714ca3395ae541832daf45">wsm6_theta_from_temperature_and_pressure</a>(</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;        <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k), <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929ad9e1ccdffb3a1e62594c849d0bad6fcb">tabs</a>(i,j,k), <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929ac3148480ff1463291a6c364809cf4592">pres</a>(i,j,k), <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a70d4780ae9b25c43ab25f60da4b169a6">qv</a>(i,j,k), <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>,</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;        use_anelastic_reference_pressure);</div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;    <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a58c44eabbff033d99d214c8b090ea283">theta</a>(i,j,k) = theta_value;</div>
-<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * theta_value;</div>
-<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#aa965e9988f14d5d2a5aef4a942168a15">RhoQ1_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a70d4780ae9b25c43ab25f60da4b169a6">qv</a>(i,j,k));</div>
-<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a3bf0a4783e82ba30db2b7c0a332c2f16">RhoQ2_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9a38e84314d1b0ab72ac9edfce3c5334">qc</a>(i,j,k));</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a49fe20d81f4d923a4a6ec4eb1652072b">RhoQ3_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9c77ea1e9b474d8224a046a0fbd345c1">qi</a>(i,j,k));</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a28c5deab9008c0999c26affeff2fa6da">RhoQ4_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad34f237cf676e1399e8404971b27c777">qr</a>(i,j,k));</div>
-<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#ac46d015fd5b1ee0060bbaf22e79113e7">RhoQ5_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4aa73a854b17790b2aab5b75c7a208117e">qs</a>(i,j,k));</div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#aae057dae5f599b944184a0ecf7801064">RhoQ6_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a2f6142ce8bd50287dc15909808f329b4">qg</a>(i,j,k));</div>
-<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;{</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    <span class="keyword">const</span> amrex::Real theta_value = <a class="code" href="ERF__WSM6_8H.html#a23cb4abc05e65f929c8bdcfa7b0d6193">wsm6_theta_from_temperature_and_pressure</a>(</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;        <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929ad9e1ccdffb3a1e62594c849d0bad6fcb">tabs</a>(i,j,k), <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929ac3148480ff1463291a6c364809cf4592">pres</a>(i,j,k), <a class="code" href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a>, use_anelastic_reference_pressure);</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;    <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a58c44eabbff033d99d214c8b090ea283">theta</a>(i,j,k) = theta_value;</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * theta_value;</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#aa965e9988f14d5d2a5aef4a942168a15">RhoQ1_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a70d4780ae9b25c43ab25f60da4b169a6">qv</a>(i,j,k));</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a3bf0a4783e82ba30db2b7c0a332c2f16">RhoQ2_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9a38e84314d1b0ab72ac9edfce3c5334">qc</a>(i,j,k));</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a49fe20d81f4d923a4a6ec4eb1652072b">RhoQ3_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9c77ea1e9b474d8224a046a0fbd345c1">qi</a>(i,j,k));</div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#a28c5deab9008c0999c26affeff2fa6da">RhoQ4_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad34f237cf676e1399e8404971b27c777">qr</a>(i,j,k));</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#ac46d015fd5b1ee0060bbaf22e79113e7">RhoQ5_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4aa73a854b17790b2aab5b75c7a208117e">qs</a>(i,j,k));</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    states(i,j,k,<a class="code" href="ERF__IndexDefines_8H.html#aae057dae5f599b944184a0ecf7801064">RhoQ6_comp</a>) = <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>(i,j,k) * amrex::max(amrex::Real(0), <a class="code" href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a2f6142ce8bd50287dc15909808f329b4">qg</a>(i,j,k));</div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;}</div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a28c5deab9008c0999c26affeff2fa6da"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a28c5deab9008c0999c26affeff2fa6da">RhoQ4_comp</a></div><div class="ttdeci">#define RhoQ4_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:81</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a28f96fd04e1ff08fa7a8f53ccde0f877"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a28f96fd04e1ff08fa7a8f53ccde0f877">RhoTheta_comp</a></div><div class="ttdeci">#define RhoTheta_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:62</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_a3bf0a4783e82ba30db2b7c0a332c2f16"><div class="ttname"><a href="ERF__IndexDefines_8H.html#a3bf0a4783e82ba30db2b7c0a332c2f16">RhoQ2_comp</a></div><div class="ttdeci">#define RhoQ2_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:79</div></div>
@@ -531,17 +530,17 @@ Functions</h2></td></tr>
 <div class="ttc" id="aERF__IndexDefines_8H_html_aae057dae5f599b944184a0ecf7801064"><div class="ttname"><a href="ERF__IndexDefines_8H.html#aae057dae5f599b944184a0ecf7801064">RhoQ6_comp</a></div><div class="ttdeci">#define RhoQ6_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:83</div></div>
 <div class="ttc" id="aERF__IndexDefines_8H_html_ac46d015fd5b1ee0060bbaf22e79113e7"><div class="ttname"><a href="ERF__IndexDefines_8H.html#ac46d015fd5b1ee0060bbaf22e79113e7">RhoQ5_comp</a></div><div class="ttdeci">#define RhoQ5_comp</div><div class="ttdef"><b>Definition:</b> ERF_IndexDefines.H:82</div></div>
 <div class="ttc" id="aERF__InitCustomPert__ABL_8H_html_a46e52004c860b2aef260fce99d025bce"><div class="ttname"><a href="ERF__InitCustomPert__ABL_8H.html#a46e52004c860b2aef260fce99d025bce">rdOcp</a></div><div class="ttdeci">const Real rdOcp</div><div class="ttdef"><b>Definition:</b> ERF_InitCustomPert_ABL.H:128</div></div>
-<div class="ttc" id="aERF__WSM6_8H_html_a857b60e947714ca3395ae541832daf45"><div class="ttname"><a href="ERF__WSM6_8H.html#a857b60e947714ca3395ae541832daf45">wsm6_theta_from_temperature_and_pressure</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real wsm6_theta_from_temperature_and_pressure(const amrex::Real rho, const amrex::Real temperature, const amrex::Real pressure, const amrex::Real qv, const amrex::Real configured_rdOcp, const bool use_anelastic_reference_pressure) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:80</div></div>
+<div class="ttc" id="aERF__WSM6_8H_html_a23cb4abc05e65f929c8bdcfa7b0d6193"><div class="ttname"><a href="ERF__WSM6_8H.html#a23cb4abc05e65f929c8bdcfa7b0d6193">wsm6_theta_from_temperature_and_pressure</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real wsm6_theta_from_temperature_and_pressure(const amrex::Real temperature, const amrex::Real pressure, const amrex::Real configured_rdOcp, const bool use_anelastic_reference_pressure) noexcept</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:84</div></div>
 <div class="ttc" id="anamespaceMicVar__WSM6_html_ad6f1b052106a0b7f681c185e58f65929a58c44eabbff033d99d214c8b090ea283"><div class="ttname"><a href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a58c44eabbff033d99d214c8b090ea283">MicVar_WSM6::theta</a></div><div class="ttdeci">@ theta</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:24</div></div>
 <div class="ttc" id="anamespaceMicVar__WSM6_html_ad6f1b052106a0b7f681c185e58f65929a70d4780ae9b25c43ab25f60da4b169a6"><div class="ttname"><a href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a70d4780ae9b25c43ab25f60da4b169a6">MicVar_WSM6::qv</a></div><div class="ttdeci">@ qv</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:27</div></div>
 <div class="ttc" id="anamespaceMicVar__WSM6_html_ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01"><div class="ttname"><a href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">MicVar_WSM6::rho</a></div><div class="ttdeci">@ rho</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:23</div></div>
 <div class="ttc" id="anamespaceMicVar__WSM6_html_ad6f1b052106a0b7f681c185e58f65929ac3148480ff1463291a6c364809cf4592"><div class="ttname"><a href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929ac3148480ff1463291a6c364809cf4592">MicVar_WSM6::pres</a></div><div class="ttdeci">@ pres</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:26</div></div>
 <div class="ttc" id="anamespaceMicVar__WSM6_html_ad6f1b052106a0b7f681c185e58f65929ad9e1ccdffb3a1e62594c849d0bad6fcb"><div class="ttname"><a href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929ad9e1ccdffb3a1e62594c849d0bad6fcb">MicVar_WSM6::tabs</a></div><div class="ttdeci">@ tabs</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:25</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a2f6142ce8bd50287dc15909808f329b4"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a2f6142ce8bd50287dc15909808f329b4">WSM6Ind::qg</a></div><div class="ttdeci">@ qg</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:301</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a9a38e84314d1b0ab72ac9edfce3c5334"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9a38e84314d1b0ab72ac9edfce3c5334">WSM6Ind::qc</a></div><div class="ttdeci">@ qc</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:297</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a9c77ea1e9b474d8224a046a0fbd345c1"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9c77ea1e9b474d8224a046a0fbd345c1">WSM6Ind::qi</a></div><div class="ttdeci">@ qi</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:298</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4aa73a854b17790b2aab5b75c7a208117e"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4aa73a854b17790b2aab5b75c7a208117e">WSM6Ind::qs</a></div><div class="ttdeci">@ qs</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:300</div></div>
-<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad34f237cf676e1399e8404971b27c777"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad34f237cf676e1399e8404971b27c777">WSM6Ind::qr</a></div><div class="ttdeci">@ qr</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:299</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a2f6142ce8bd50287dc15909808f329b4"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a2f6142ce8bd50287dc15909808f329b4">WSM6Ind::qg</a></div><div class="ttdeci">@ qg</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:302</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a9a38e84314d1b0ab72ac9edfce3c5334"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9a38e84314d1b0ab72ac9edfce3c5334">WSM6Ind::qc</a></div><div class="ttdeci">@ qc</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:298</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4a9c77ea1e9b474d8224a046a0fbd345c1"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4a9c77ea1e9b474d8224a046a0fbd345c1">WSM6Ind::qi</a></div><div class="ttdeci">@ qi</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:299</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4aa73a854b17790b2aab5b75c7a208117e"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4aa73a854b17790b2aab5b75c7a208117e">WSM6Ind::qs</a></div><div class="ttdeci">@ qs</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:301</div></div>
+<div class="ttc" id="anamespaceWSM6Ind_html_ad71248f8e2ba05b1a68560e118e024f4ad34f237cf676e1399e8404971b27c777"><div class="ttname"><a href="namespaceWSM6Ind.html#ad71248f8e2ba05b1a68560e118e024f4ad34f237cf676e1399e8404971b27c777">WSM6Ind::qr</a></div><div class="ttdeci">@ qr</div><div class="ttdef"><b>Definition:</b> ERF_WSM6.H:300</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="classWSM6.html#aa1ade1b9b9e4effa8525e530e7bd4a5b">WSM6::Copy_Micro_to_State()</a>.</p>
 <div class="dynheader">
@@ -549,10 +548,9 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="ERF__WSM6_8H_a2df21baf4739784bafd35af41d9cf780_cgraph.png" border="0" usemap="#aERF__WSM6_8H_a2df21baf4739784bafd35af41d9cf780_cgraph" alt=""/></div>
 <map name="aERF__WSM6_8H_a2df21baf4739784bafd35af41d9cf780_cgraph" id="aERF__WSM6_8H_a2df21baf4739784bafd35af41d9cf780_cgraph">
-<area shape="rect" title=" " alt="" coords="5,23,168,65"/>
-<area shape="rect" href="ERF__WSM6_8H.html#a857b60e947714ca3395ae541832daf45" title=" " alt="" coords="216,23,444,65"/>
-<area shape="rect" href="ERF__EOS_8H.html#ad97c90b84a6617d787d38efa59e4f166" title=" " alt="" coords="492,5,628,32"/>
-<area shape="rect" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2" title=" " alt="" coords="493,56,627,83"/>
+<area shape="rect" title=" " alt="" coords="5,5,168,47"/>
+<area shape="rect" href="ERF__WSM6_8H.html#a23cb4abc05e65f929c8bdcfa7b0d6193" title=" " alt="" coords="216,5,444,47"/>
+<area shape="rect" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2" title=" " alt="" coords="492,13,625,39"/>
 </map>
 </div>
 <div class="dynheader">
@@ -734,8 +732,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a857b60e947714ca3395ae541832daf45"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a857b60e947714ca3395ae541832daf45">&#9670;&nbsp;</a></span>wsm6_theta_from_temperature_and_pressure()</h2>
+<a id="a23cb4abc05e65f929c8bdcfa7b0d6193"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23cb4abc05e65f929c8bdcfa7b0d6193">&#9670;&nbsp;</a></span>wsm6_theta_from_temperature_and_pressure()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -747,12 +745,6 @@ Here is the call graph for this function:</div>
           <td class="memname">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real wsm6_theta_from_temperature_and_pressure </td>
           <td>(</td>
           <td class="paramtype">const amrex::Real&#160;</td>
-          <td class="paramname"><em>rho</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const amrex::Real&#160;</td>
           <td class="paramname"><em>temperature</em>, </td>
         </tr>
         <tr>
@@ -760,12 +752,6 @@ Here is the call graph for this function:</div>
           <td></td>
           <td class="paramtype">const amrex::Real&#160;</td>
           <td class="paramname"><em>pressure</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const amrex::Real&#160;</td>
-          <td class="paramname"><em>qv</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -791,31 +777,29 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;{</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    <span class="keywordflow">return</span> use_anelastic_reference_pressure</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;        ? <a class="code" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2">getThgivenTandP</a>(temperature, pressure, configured_rdOcp)</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;        : <a class="code" href="ERF__EOS_8H.html#ad97c90b84a6617d787d38efa59e4f166">getThgivenRandT</a>(<a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a83b0949edf71fb191e56dddb3ddbda01">rho</a>, temperature, <a class="code" href="ERF__Constants_8H.html#af138df04a1c81f39657c2a5a3337f4bb">RdoCp</a>, <a class="code" href="namespaceMicVar__WSM6.html#ad6f1b052106a0b7f681c185e58f65929a70d4780ae9b25c43ab25f60da4b169a6">qv</a>);</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;}</div>
+<div class="fragment"><div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;{</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    <span class="keyword">const</span> amrex::Real theta_rdOcp = use_anelastic_reference_pressure</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;        ? configured_rdOcp : <a class="code" href="ERF__Constants_8H.html#af138df04a1c81f39657c2a5a3337f4bb">RdoCp</a>;</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2">getThgivenTandP</a>(temperature, pressure, theta_rdOcp);</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;}</div>
 <div class="ttc" id="aERF__Constants_8H_html_af138df04a1c81f39657c2a5a3337f4bb"><div class="ttname"><a href="ERF__Constants_8H.html#af138df04a1c81f39657c2a5a3337f4bb">RdoCp</a></div><div class="ttdeci">constexpr amrex::Real RdoCp</div><div class="ttdef"><b>Definition:</b> ERF_Constants.H:57</div></div>
 <div class="ttc" id="aERF__EOS_8H_html_a8770405e52bfe8feb427eca945370fb2"><div class="ttname"><a href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2">getThgivenTandP</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real getThgivenTandP(const amrex::Real T, const amrex::Real P, const amrex::Real rdOcp)</div><div class="ttdef"><b>Definition:</b> ERF_EOS.H:18</div></div>
-<div class="ttc" id="aERF__EOS_8H_html_ad97c90b84a6617d787d38efa59e4f166"><div class="ttname"><a href="ERF__EOS_8H.html#ad97c90b84a6617d787d38efa59e4f166">getThgivenRandT</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real getThgivenRandT(const amrex::Real rho, const amrex::Real T, const amrex::Real rdOcp, const amrex::Real qv=amrex::Real(0))</div><div class="ttdef"><b>Definition:</b> ERF_EOS.H:64</div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="ERF__WSM6_8H.html#a2df21baf4739784bafd35af41d9cf780">wsm6_copy_micro_to_state_cell()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="ERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_cgraph.png" border="0" usemap="#aERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_cgraph" alt=""/></div>
-<map name="aERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_cgraph" id="aERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_cgraph">
-<area shape="rect" title=" " alt="" coords="5,23,233,65"/>
-<area shape="rect" href="ERF__EOS_8H.html#ad97c90b84a6617d787d38efa59e4f166" title=" " alt="" coords="281,5,417,32"/>
-<area shape="rect" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2" title=" " alt="" coords="283,56,416,83"/>
+<div class="center"><img src="ERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_cgraph.png" border="0" usemap="#aERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_cgraph" alt=""/></div>
+<map name="aERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_cgraph" id="aERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,233,47"/>
+<area shape="rect" href="ERF__EOS_8H.html#a8770405e52bfe8feb427eca945370fb2" title=" " alt="" coords="281,13,415,39"/>
 </map>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="ERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_icgraph.png" border="0" usemap="#aERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_icgraph" alt=""/></div>
-<map name="aERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_icgraph" id="aERF__WSM6_8H_a857b60e947714ca3395ae541832daf45_icgraph">
+<div class="center"><img src="ERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_icgraph.png" border="0" usemap="#aERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_icgraph" alt=""/></div>
+<map name="aERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_icgraph" id="aERF__WSM6_8H_a23cb4abc05e65f929c8bdcfa7b0d6193_icgraph">
 <area shape="rect" title=" " alt="" coords="673,5,901,47"/>
 <area shape="rect" href="ERF__WSM6_8H.html#a2df21baf4739784bafd35af41d9cf780" title=" " alt="" coords="463,5,625,47"/>
 <area shape="rect" href="classWSM6.html#aa1ade1b9b9e4effa8525e530e7bd4a5b" title=" " alt="" coords="248,5,415,47"/>
