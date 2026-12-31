@@ -1,5 +1,8 @@
 var NAVTREEINDEX61 =
 {
+"structDiffusiveRateSettings.html#a016ff34d850282ff03167c2ca94745c4":[2,0,66,3],
+"structDiffusiveRateSettings.html#a03b2035fe4458f9e3ea6202cd598312c":[2,0,66,10],
+"structDiffusiveRateSettings.html#a065c857beb4eb4de3d8ca85dd80ea6c9":[2,0,66,11],
 "structDiffusiveRateSettings.html#a096f2a4471149d8fb385da2e67eb684b":[2,0,66,7],
 "structDiffusiveRateSettings.html#a1892ab010fe28b1fa92aa3dc223309ef":[2,0,66,9],
 "structDiffusiveRateSettings.html#a1d265ebc221c2fbbb9a6c506c604a8a9":[2,0,66,12],
@@ -246,8 +249,5 @@ var NAVTREEINDEX61 =
 "structForceRestoreCanopyWater_1_1StepSums.html#ad09eada2bfdd94ef826700e6fb143ccf":[2,0,105,0,0],
 "structForceRestoreCanopyWater_1_1StepSums.html#af633d7e38243e8263b71300872b73e1f":[2,0,105,0,4],
 "structForceRestoreHydrologyFluxes.html":[2,0,109],
-"structForceRestoreHydrologyFluxes.html#a10605539cf38e3d7b6a264f6d983062e":[2,0,109,0],
-"structForceRestoreHydrologyFluxes.html#aa181286af093b5d094c08a18c1782ff9":[2,0,109,2],
-"structForceRestoreHydrologyFluxes.html#aeedfb748f65b202bd90fc54d98c634da":[2,0,109,1],
-"structForceRestoreHydrologyParams.html":[2,0,110]
+"structForceRestoreHydrologyFluxes.html#a10605539cf38e3d7b6a264f6d983062e":[2,0,109,0]
 };

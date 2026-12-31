@@ -48,6 +48,7 @@ var structSolverChoice =
     [ "abl_geo_forcing", "structSolverChoice.html#ac949dda50e419af79c3915b88319ace2", null ],
     [ "abl_geo_wind_table", "structSolverChoice.html#a11a26e88a82b292dd93fd684ad525375", null ],
     [ "abl_pressure_grad", "structSolverChoice.html#a78134024e67244f72eeebd5ca89521c9", null ],
+    [ "advance_atmosphere", "structSolverChoice.html#a3043ec8e35068431afb3810a7fb65992", null ],
     [ "advChoice", "structSolverChoice.html#a7116cd238a1ddbc4324978a48695eca4", null ],
     [ "auto_raise_beta_s", "structSolverChoice.html#a87e584b9241f492993aec1639baaeca5", null ],
     [ "ave_plane", "structSolverChoice.html#a2a8692be6bad4b699043f5b4f9d5343c", null ],

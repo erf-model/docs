@@ -1,5 +1,8 @@
 var NAVTREEINDEX48 =
 {
+"classerf__sbm_1_1SBMStateManager.html#aa84093b41d53ce28b504ee1a94577e83":[2,0,17,40,24],
+"classerf__sbm_1_1SBMStateManager.html#ab0517c22e844cfe42a5a6ec69c8f120b":[2,0,17,40,2],
+"classerf__sbm_1_1SBMStateManager.html#abf5f9ca5796d952869b1fa57fac3f3e0":[2,0,17,40,7],
 "classerf__sbm_1_1SBMStateManager.html#ad04bd76a5acedb78f56e3b2b81e95336":[2,0,17,40,6],
 "classerf__sbm_1_1SBMStateManager.html#ad35a14f2264a5ae61df420edbafdedff":[2,0,17,40,14],
 "classerf__sbm_1_1SBMStateManager.html#ad8460974cd9f320bc2e2bb99d9931521":[2,0,17,40,19],
@@ -246,8 +249,5 @@ var NAVTREEINDEX48 =
 "functions_func.html":[2,3,1],
 "functions_func_b.html":[2,3,1,1],
 "functions_func_c.html":[2,3,1,2],
-"functions_func_d.html":[2,3,1,3],
-"functions_func_e.html":[2,3,1,4],
-"functions_func_f.html":[2,3,1,5],
-"functions_func_g.html":[2,3,1,6]
+"functions_func_d.html":[2,3,1,3]
 };

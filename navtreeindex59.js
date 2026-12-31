@@ -1,5 +1,8 @@
 var NAVTREEINDEX59 =
 {
+"namespaceplotfile2d.html#a2dd8a06cb41059636688602f49bafad2afce645f0a2377e0d1038b4bf0aa0865a":[1,0,118,18,57],
+"namespaceplotfile2d.html#a2fc7f324e08c5e3ea81dd4e80719c1ee":[1,0,118,102],
+"namespaceplotfile2d.html#a315b9398730442d504fc848a492cc792":[1,0,118,88],
 "namespaceplotfile2d.html#a3318a92098f0e55c7283afaa72a98069":[1,0,118,96],
 "namespaceplotfile2d.html#a33e87e37e46571ae03b5e734fa67e542":[1,0,118,112],
 "namespaceplotfile2d.html#a36271f5e8ea03252877e78843d8eba25":[1,0,118,71],
@@ -246,8 +249,5 @@ var NAVTREEINDEX59 =
 "namespacerrtmgp_1_1amrex__port.html#aeb410026b18ecc5e1c760cff22f6d67f":[1,0,120,1,61],
 "namespacerrtmgp_1_1amrex__port.html#af261ea46f55393c8280c7bcbbdc2bda1":[1,0,120,1,49],
 "namespacerrtmgp_1_1amrex__port.html#afa3c3a13d5270b139f6b02446ebadc2c":[1,0,120,1,17],
-"namespacerrtmgp_1_1amrex__port_1_1detail.html":[1,0,120,1,0],
-"namespacerrtmgp_1_1amrex__port_1_1detail.html#a55bac2db50011117971cde6a87e6f050":[1,0,120,1,0,0],
-"namespacerrtmgp_1_1amrex__port_1_1lw__driver__detail.html":[1,0,120,1,1],
-"namespacerrtmgp_1_1amrex__port_1_1lw__driver__detail.html#a0cb076d350e8bfcccd2c3336a056d840":[1,0,120,1,1,2]
+"namespacerrtmgp_1_1amrex__port_1_1detail.html":[1,0,120,1,0]
 };

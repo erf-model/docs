@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html":[2,0,1,2],
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a4ea9450b0a03cb6e30e50d2e882d6247":[2,0,1,2,2],
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a7b1f1d786b8d5c80126cd6999d96f594":[2,0,1,2,1],
+"structerf__auxiliary_1_1MappedDiffusionCoefficients.html#a9615d75d4db43ae03cb9a2a5e920a250":[2,0,1,2,0],
 "structerf__auxiliary_1_1MappedDiffusionMetrics.html":[2,0,1,1],
 "structerf__auxiliary_1_1MappedDiffusionMetrics.html#a301c02eb534e330c61e0bd5b0bda736a":[2,0,1,1,6],
 "structerf__auxiliary_1_1MappedDiffusionMetrics.html#a5ddbc6a666f19cee099eedb496727467":[2,0,1,1,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "structerf__hit__anelastic_1_1Config.html#a2a3d5c58c61b40bfbc414a67b97cbccc":[2,0,11,0,21],
 "structerf__hit__anelastic_1_1Config.html#a4f28101b90f5e93dae3031526d45a93c":[2,0,11,0,4],
 "structerf__hit__anelastic_1_1Config.html#a58338638c8e0393bb6a51cf73da67ba5":[2,0,11,0,25],
-"structerf__hit__anelastic_1_1Config.html#a5baa318ac147e0a8a680ad8ee58d0a74":[2,0,11,0,22],
-"structerf__hit__anelastic_1_1Config.html#a630adc66849e46dfa9a987453151471a":[2,0,11,0,10],
-"structerf__hit__anelastic_1_1Config.html#a78a1255ee4cb82e00b94fc2dfc0fd65b":[2,0,11,0,11],
-"structerf__hit__anelastic_1_1Config.html#a79c91909a638f901e845a456ed2bcf44":[2,0,11,0,3],
-"structerf__hit__anelastic_1_1Config.html#a876305f3ef603f0226d6e1c430c19d0e":[2,0,11,0,13]
+"structerf__hit__anelastic_1_1Config.html#a5baa318ac147e0a8a680ad8ee58d0a74":[2,0,11,0,22]
 };

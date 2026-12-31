@@ -1,5 +1,9 @@
 var NAVTREEINDEX80 =
 {
+"structsurface__temp__wave__coupled.html":[2,0,293],
+"structsurface__temp__wave__coupled.html#a0141e11a93c0d41c8827493177ff254a":[2,0,293,9],
+"structsurface__temp__wave__coupled.html#a2a663fad6d183ced2edb1dc99fe104bf":[2,0,293,4],
+"structsurface__temp__wave__coupled.html#a3715864e9c6bfdc6e4556925d0fc48fa":[2,0,293,8],
 "structsurface__temp__wave__coupled.html#a44d84ddefc6dc5572f1b1e614996b288":[2,0,293,5],
 "structsurface__temp__wave__coupled.html#a6313c22feef948baab880eba3a5d1a17":[2,0,293,3],
 "structsurface__temp__wave__coupled.html#a8cdc7262a175d33edb60fe9098d35c6f":[2,0,293,2],

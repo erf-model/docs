@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structSDDistributionParams.html#aea1861a60664fbac1893d7a2b607f884":[2,0,227,10],
+"structSDInputs.html":[2,0,231],
+"structSDInputs.html#a0e21d3f1206808c1250cf6316876b5c8":[2,0,231,6],
 "structSDInputs.html#a48fc035e4624a8a4156b56f6e612215f":[2,0,231,0],
 "structSDInputs.html#a499b1836ab51581ff11c2f2363ba303c":[2,0,231,2],
 "structSDInputs.html#a5c2e207f31b84b32b2050d238da4d6cc":[2,0,231,8],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structShocColumnData.html#abb95aacab1568120c49cf176a5a35990":[2,0,249,7],
 "structShocColumnData.html#abe868539855590d4acead16bdebeb45e":[2,0,249,67],
 "structShocColumnData.html#abed62e561a5bc6ec6231d300d64ca35b":[2,0,249,8],
-"structShocColumnData.html#ac0681a255c883e814bce950c85296c72":[2,0,249,37],
-"structShocColumnData.html#ac72b6687bd61baa942d362c611280547":[2,0,249,34],
-"structShocColumnData.html#acd6ddd44dc3093bda7c591ad2770557c":[2,0,249,22],
-"structShocColumnData.html#acf92d0a9072afa93ab55fbf10a66d1e2":[2,0,249,55]
+"structShocColumnData.html#ac0681a255c883e814bce950c85296c72":[2,0,249,37]
 };

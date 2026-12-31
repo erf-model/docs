@@ -1,5 +1,8 @@
 var NAVTREEINDEX51 =
 {
+"namespaceerf__auxiliary.html#a75ec07616630fd421d869e5e25021e85ab2ee912b91d69b435159c7c3f6df7f5f":[1,0,11,29,2],
+"namespaceerf__auxiliary.html#a76076e5f9a33fb047052c40da7fb9e7a":[1,0,11,35],
+"namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6":[1,0,11,28],
 "namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6a7ba201eb5e95abb7b2934e1538de5c88":[1,0,11,28,2],
 "namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6abb7185eb8fbddce3055170e6e4cedddf":[1,0,11,28,1],
 "namespaceerf__auxiliary.html#a771ec62d568054a7f3cf03a314f1a2a6ac3258725f41c3168bd68aea44789d5ce":[1,0,11,28,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX51 =
 "namespaceerf__detail__ForestDrag.html":[1,0,29],
 "namespaceerf__detail__ForestDrag.html#a1f65a20eecf0290fb0569c18ea0d0450":[1,0,29,0],
 "namespaceerf__detail__ForestDrag.html#a361e4d0b27d43f25fae51a44a964cf9e":[1,0,29,2],
-"namespaceerf__detail__ForestDrag.html#a919b81f87543804625e4d99c04d8c1ac":[1,0,29,1],
-"namespaceerf__detail__MakeNewArrays.html":[1,0,30],
-"namespaceerf__detail__MakeNewArrays.html#a5eb928f982e00399a6ada27244828695":[1,0,30,2],
-"namespaceerf__detail__MakeNewArrays.html#ad815865f34853e895550c681006034ab":[1,0,30,0]
+"namespaceerf__detail__ForestDrag.html#a919b81f87543804625e4d99c04d8c1ac":[1,0,29,1]
 };

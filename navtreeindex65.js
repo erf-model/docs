@@ -1,5 +1,8 @@
 var NAVTREEINDEX65 =
 {
+"structRadChoice.html#a65c0d3ff780912072350ae77b863d2c9":[2,0,191,126],
+"structRadChoice.html#a65d6f99594e82b8558ef0afdfbeb6749":[2,0,191,31],
+"structRadChoice.html#a687f2bb45073554a50972815c413366b":[2,0,191,3],
 "structRadChoice.html#a6a9c2e44576ec9cb9de3abb78ddf0fbd":[2,0,191,147],
 "structRadChoice.html#a6bd18e7734d05329dc5102bf6533caf6":[2,0,191,13],
 "structRadChoice.html#a6c076fe7b0b886a094b2b59f99e7816c":[2,0,191,120],
@@ -246,8 +249,5 @@ var NAVTREEINDEX65 =
 "structSDDistributionParams.html#acdbd2bfafd59e622ec768f5bf9083548":[2,0,227,13],
 "structSDDistributionParams.html#ad52ed32d8833e32e744f407b90e9bd42":[2,0,227,16],
 "structSDDistributionParams.html#ae1e5ccc8b6db28c8216b5bb73d1064ce":[2,0,227,5],
-"structSDDistributionParams.html#ae597881a391759d943fc480af5826a06":[2,0,227,1],
-"structSDDistributionParams.html#aea1861a60664fbac1893d7a2b607f884":[2,0,227,10],
-"structSDInputs.html":[2,0,231],
-"structSDInputs.html#a0e21d3f1206808c1250cf6316876b5c8":[2,0,231,6]
+"structSDDistributionParams.html#ae597881a391759d943fc480af5826a06":[2,0,227,1]
 };

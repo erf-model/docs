@@ -1,5 +1,9 @@
 var NAVTREEINDEX79 =
 {
+"structrrtmgp_1_1amrex__port_1_1MinorSpecies.html#afa22b7dea386676c1d36347b8877c569":[2,0,38,0,3,7],
+"structrrtmgp_1_1amrex__port_1_1RadTables.html":[2,0,38,0,5],
+"structrrtmgp_1_1amrex__port_1_1RadTables.html#a0a5edea12784c3bf9ad9b58c64331860":[2,0,38,0,5,41],
+"structrrtmgp_1_1amrex__port_1_1RadTables.html#a0cc031a745069f0ab5cb0a186abe3f79":[2,0,38,0,5,26],
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#a153a0bb3965487bf09ece4965687c974":[2,0,38,0,5,44],
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#a15fd3f7687d2298095d34616c79ca16b":[2,0,38,0,5,48],
 "structrrtmgp_1_1amrex__port_1_1RadTables.html#a2310e55bdaf82f37ad4f6f59d043bc33":[2,0,38,0,5,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX79 =
 "structsurface__temp__mod__charnock.html#a98f673e5030f4509a8874466337f50c4":[2,0,292,4],
 "structsurface__temp__mod__charnock.html#abdbaeb4415bea6e707230a7d9dcee56a":[2,0,292,6],
 "structsurface__temp__mod__charnock.html#ad46a3125a8d9e6c9cfd1c17d7d0a652f":[2,0,292,1],
-"structsurface__temp__mod__charnock.html#aec5ebd02c9cc040f289080a042ca315c":[2,0,292,3],
-"structsurface__temp__wave__coupled.html":[2,0,293],
-"structsurface__temp__wave__coupled.html#a0141e11a93c0d41c8827493177ff254a":[2,0,293,9],
-"structsurface__temp__wave__coupled.html#a2a663fad6d183ced2edb1dc99fe104bf":[2,0,293,4],
-"structsurface__temp__wave__coupled.html#a3715864e9c6bfdc6e4556925d0fc48fa":[2,0,293,8]
+"structsurface__temp__mod__charnock.html#aec5ebd02c9cc040f289080a042ca315c":[2,0,292,3]
 };
